@@ -327,12 +327,14 @@ function audioKey(lang, text) {
   }
   return (h1 >>> 0).toString(16).padStart(8, '0') + (h2 >>> 0).toString(16).padStart(8, '0');
 }
-let audioIdx = null, curAudio = null;
-fetch('audio/index.json').then(r => r.ok ? r.json() : []).then(a => { audioIdx = new Set(a); }).catch(() => { audioIdx = new Set(); });
+let audioIdx = null, curAudio = null; // key -> folder that holds the recording
+// grades 1-2 + lessons live in audio/, grades 3-6 stories in the separate voice/ site
+Promise.all(['audio/', 'voice/'].map(base => fetch(base + 'index.json').then(r => r.ok ? r.json() : []).catch(() => []).then(keys => [base, keys])))
+  .then(parts => { const m = new Map(); parts.forEach(([base, keys]) => keys.forEach(k => { if (!m.has(k)) m.set(k, base); })); audioIdx = m; });
 function stopAudio() { if (curAudio) { try { curAudio.pause(); } catch (e) {} curAudio = null; } }
 function playRec(key, rate) {
   return new Promise(res => {
-    const a = new Audio(`audio/${key.slice(0, 2)}/${key}.mp3`);
+    const a = new Audio(`${audioIdx.get(key) || 'audio/'}${key.slice(0, 2)}/${key}.mp3`);
     curAudio = a;
     a.playbackRate = Math.max(0.6, Math.min(1.4, (rate / 0.85) * (vpref.speed || 1)));
     let done = false;
