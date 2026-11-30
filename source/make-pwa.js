@@ -11,9 +11,10 @@ dataFiles.forEach(f => fs.copyFileSync(path.join(here, 'out', 'data', f), path.j
 const version = 'yf-' + Date.now();
 
 const head = `<!doctype html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Youssef &amp; Friends</title>
 <meta name="description" content="Youssef &amp; Friends: Arabic, Islamic studies, English, Math, Science, Social Studies and 336 read-aloud stories.">

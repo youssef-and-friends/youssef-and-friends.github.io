@@ -1,5 +1,5 @@
 // Youssef & Friends offline cache
-const CACHE = 'yf-1796065912724';
+const CACHE = 'yf-1796067108585';
 const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","data/curr-math-g1.json","data/curr-math-g2.json","data/curr-math-g3.json","data/curr-math-g4.json","data/curr-math-g5.json","data/curr-math-g6.json","data/curr-science-g1.json","data/curr-science-g2.json","data/curr-science-g3.json","data/curr-science-g4.json","data/curr-science-g5.json","data/curr-science-g6.json","data/curr-social-g1.json","data/curr-social-g2.json","data/curr-social-g3.json","data/curr-social-g4.json","data/curr-social-g5.json","data/curr-social-g6.json","data/stories-g1-ar.json","data/stories-g1-en.json","data/stories-g2-ar.json","data/stories-g2-en.json","data/stories-g3-ar.json","data/stories-g3-en.json","data/stories-g4-ar.json","data/stories-g4-en.json","data/stories-g5-ar.json","data/stories-g5-en.json","data/stories-g6-ar.json","data/stories-g6-en.json"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));

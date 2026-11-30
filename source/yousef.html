@@ -1,4 +1,5 @@
 <title>Youssef & Friends</title>
+<meta name="google" content="notranslate">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,10 +42,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 
 /* home */
 .hero{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:6px 0 22px}
-.hero-name{font-family:var(--f-ar);font-weight:800;font-size:clamp(64px,16vw,120px);line-height:.95;display:flex;direction:rtl}
-.hero-name span{display:inline-block;animation:float 3s ease-in-out infinite}
-.hero-name span:nth-child(1){color:var(--ar)} .hero-name span:nth-child(2){color:var(--en);animation-delay:.3s}
-.hero-name span:nth-child(3){color:var(--is);animation-delay:.6s} .hero-name span:nth-child(4){color:var(--ma);animation-delay:.9s}
+.hero-name{font-family:var(--f-ar);font-weight:800;font-size:clamp(72px,18vw,128px);line-height:1.2;direction:rtl;background:linear-gradient(90deg,var(--ma),var(--is),var(--en),var(--ar));-webkit-background-clip:text;background-clip:text;color:transparent;animation:float 3s ease-in-out infinite;padding-inline:6px}
 .hero-txt{min-width:0;flex:1 1 220px}
 .hero-txt h1{margin:0;font-size:clamp(24px,5vw,34px);line-height:1.1;text-wrap:balance}
 .hero-txt .hero-ar{font-size:24px;font-weight:800;color:var(--ink);margin:2px 0 0}
@@ -244,7 +242,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 </style>
 
 <header class="top"><div class="top-in">
-  <button class="brand" id="homeBtn" aria-label="Home"><span class="logo">🏠</span><span class="brand-t"><b>Youssef &amp; Friends</b><small>يُوسُفُ وَأَصْحَابُهُ</small></span></button>
+  <button class="brand notranslate" translate="no" id="homeBtn" aria-label="Home"><span class="logo">🏠</span><span class="brand-t"><b>Youssef &amp; Friends</b><small>يُوسُفُ وَأَصْحَابُهُ</small></span></button>
   <div class="top-r"><button class="vbtn" id="voiceBtn" aria-label="إعدادات الصوت">🔊</button>
   <div class="stars" id="stars" title="Stars">⭐ <span id="starN">0</span></div></div>
 </div></header>
@@ -842,9 +840,9 @@ function room(s, inner) { view.innerHTML = `<section class="room" dir="${s.dir}"
 function renderHome() {
   view.innerHTML = `
   <section class="hero">
-    <div class="hero-name" aria-label="يوسف"><span>ي</span><span>و</span><span>س</span><span>ف</span></div>
+    <div class="hero-name notranslate" translate="no" lang="ar">يُوسُف</div>
     <div class="hero-txt">
-      <h1>Youssef &amp; Friends 👋</h1><p class="hero-ar">يُوسُفُ وَأَصْحَابُهُ</p>
+      <h1 translate="no" class="notranslate">Youssef &amp; Friends 👋</h1><p class="hero-ar notranslate" translate="no" lang="ar">يُوسُفُ وَأَصْحَابُهُ</p>
       <p>اختار مادة، اسمع، اقرأ، والعب واجمع نجوم ⭐</p>
       <button class="hello" id="hello">🔊 قول أهلًا</button>
     </div>
