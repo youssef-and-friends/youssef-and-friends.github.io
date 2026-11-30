@@ -1,0 +1,762 @@
+[
+ {
+  "t": "Adding Unlike Fractions",
+  "i": "🧩",
+  "std": "5.NF.A.1, 5.NF.A.2",
+  "lesson": [
+   [
+    "🧩",
+    "To add fractions with different denominators, first find a common denominator."
+   ],
+   [
+    "🔢",
+    "For 1/2 + 1/3, both 2 and 3 go into 6. 1/2 = 3/6 and 1/3 = 2/6, so the sum is 5/6."
+   ],
+   [
+    "➖",
+    "Subtract the same way. 3/4 − 1/8 = 6/8 − 1/8 = 5/8."
+   ],
+   [
+    "🍰",
+    "With mixed numbers, add the wholes and the fractions. 2 1/2 + 1 1/4 = 3 + 2/4 + 1/4 = 3 3/4."
+   ],
+   [
+    "🎯",
+    "Check with benchmarks. 1/2 + 3/5 is a bit more than 1, so an answer like 4/7 cannot be right."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is 1/2 + 1/4?",
+    "opts": [
+     "3/4",
+     "2/6",
+     "2/4"
+    ]
+   },
+   {
+    "p": "What is 1/3 + 1/6?",
+    "opts": [
+     "1/2",
+     "2/9",
+     "2/6"
+    ]
+   },
+   {
+    "p": "What is 2/3 + 1/4?",
+    "opts": [
+     "11/12",
+     "3/7",
+     "3/12"
+    ]
+   },
+   {
+    "p": "What is 5/6 − 1/3?",
+    "opts": [
+     "1/2",
+     "4/3",
+     "4/6"
+    ]
+   },
+   {
+    "p": "What is 3/5 − 1/2?",
+    "opts": [
+     "1/10",
+     "2/3",
+     "2/5"
+    ]
+   },
+   {
+    "p": "What is 3/4 + 1/2?",
+    "opts": [
+     "1 1/4",
+     "4/6",
+     "1 1/2"
+    ]
+   },
+   {
+    "p": "What is 2 1/3 + 1 1/2?",
+    "opts": [
+     "3 5/6",
+     "3 2/5",
+     "4 1/6"
+    ]
+   },
+   {
+    "p": "What is 4 3/4 − 2 1/2?",
+    "opts": [
+     "2 1/4",
+     "2 1/2",
+     "7 1/4"
+    ]
+   },
+   {
+    "p": "What is the least common denominator of 1/4 and 1/6?",
+    "opts": [
+     "12",
+     "24",
+     "10"
+    ]
+   },
+   {
+    "p": "Jo walks 1/2 mile to school and then 2/5 mile to the park. How far does she walk in all?",
+    "opts": [
+     "9/10 mile",
+     "3/7 mile",
+     "3/10 mile"
+    ]
+   },
+   {
+    "p": "A jug has 7/8 liter of juice. Tim pours out 1/4 liter. How much juice is left?",
+    "opts": [
+     "5/8 liter",
+     "6/4 liter",
+     "6/8 liter"
+    ]
+   },
+   {
+    "p": "Which sum is closest to 1?",
+    "opts": [
+     "1/2 + 4/9",
+     "1/2 + 1/9",
+     "1/8 + 1/9"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Multiplying and Dividing Fractions",
+  "i": "✖️",
+  "std": "5.NF.B.4, 5.NF.B.5, 5.NF.B.6, 5.NF.B.7",
+  "lesson": [
+   [
+    "✖️",
+    "To multiply fractions, multiply the tops and multiply the bottoms. 2/3 × 4/5 = 8/15."
+   ],
+   [
+    "🔢",
+    "A whole number times a fraction: 3 × 2/5 = 6/5, which is 1 1/5."
+   ],
+   [
+    "🍫",
+    "1/2 × 1/3 means half of a third, which is 1/6."
+   ],
+   [
+    "📏",
+    "Multiplying by a fraction less than 1 makes a number smaller. 1/2 × 8 = 4."
+   ],
+   [
+    "➗",
+    "Dividing a whole number by a unit fraction asks how many pieces fit. 3 ÷ 1/4 = 12, because each whole holds 4 fourths."
+   ],
+   [
+    "🍕",
+    "Dividing a unit fraction by a whole number shares it. 1/2 ÷ 3 = 1/6."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is 1/2 × 1/4?",
+    "opts": [
+     "1/8",
+     "2/6",
+     "1/6"
+    ]
+   },
+   {
+    "p": "What is 2/3 × 3/4?",
+    "opts": [
+     "1/2",
+     "5/7",
+     "6/7"
+    ]
+   },
+   {
+    "p": "What is 4 × 3/8?",
+    "opts": [
+     "1 1/2",
+     "12/32",
+     "7/8"
+    ]
+   },
+   {
+    "p": "What is 1/3 of 12?",
+    "opts": [
+     "4",
+     "36",
+     "9"
+    ]
+   },
+   {
+    "p": "What is 3/5 × 10?",
+    "opts": [
+     "6",
+     "30",
+     "2"
+    ]
+   },
+   {
+    "p": "What is 2/5 × 5/6?",
+    "opts": [
+     "1/3",
+     "7/11",
+     "10/11"
+    ]
+   },
+   {
+    "p": "What is 4 ÷ 1/2?",
+    "opts": [
+     "8",
+     "2",
+     "1/8"
+    ]
+   },
+   {
+    "p": "What is 2 ÷ 1/3?",
+    "opts": [
+     "6",
+     "2/3",
+     "1/6"
+    ]
+   },
+   {
+    "p": "What is 1/4 ÷ 2?",
+    "opts": [
+     "1/8",
+     "1/2",
+     "2/4"
+    ]
+   },
+   {
+    "p": "What is 1/5 ÷ 4?",
+    "opts": [
+     "1/20",
+     "4/5",
+     "1/9"
+    ]
+   },
+   {
+    "p": "A recipe uses 3/4 cup of sugar. How much sugar is needed for half of the recipe?",
+    "opts": [
+     "3/8 cup",
+     "3/2 cup",
+     "1/4 cup"
+    ]
+   },
+   {
+    "p": "Is 5 × 2/3 more than, less than, or equal to 5?",
+    "opts": [
+     "less than 5",
+     "more than 5",
+     "equal to 5"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Decimals to Thousandths",
+  "i": "🔢",
+  "std": "5.NBT.A.3, 5.NBT.A.4, 5.NBT.B.7",
+  "lesson": [
+   [
+    "🔢",
+    "Decimals go to the thousandths. In 4.375, the 3 is tenths, the 7 is hundredths, and the 5 is thousandths."
+   ],
+   [
+    "🧮",
+    "Expanded form shows each place: 4.375 = 4 + 0.3 + 0.07 + 0.005."
+   ],
+   [
+    "⚖️",
+    "Compare place by place from the left. 0.405 > 0.399 because 4 tenths is more than 3 tenths."
+   ],
+   [
+    "➕",
+    "Line up the decimal points to add or subtract. 3.45 + 1.2 = 4.65."
+   ],
+   [
+    "✖️",
+    "To multiply decimals, multiply as whole numbers, then count the decimal places. 3 × 4 = 12, so 0.3 × 0.4 = 0.12."
+   ],
+   [
+    "🎯",
+    "To round 2.678 to the nearest hundredth, look at the thousandths digit. It is 8, so round up to 2.68."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "In 6.284, which digit is in the hundredths place?",
+    "opts": [
+     "8",
+     "2",
+     "4"
+    ]
+   },
+   {
+    "p": "What is the value of the 5 in 0.157?",
+    "opts": [
+     "5 hundredths",
+     "5 tenths",
+     "5 thousandths"
+    ]
+   },
+   {
+    "p": "Which is greater, 0.52 or 0.519?",
+    "opts": [
+     "0.52",
+     "0.519",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Round 3.746 to the nearest tenth.",
+    "opts": [
+     "3.7",
+     "3.8",
+     "3.75"
+    ]
+   },
+   {
+    "p": "Round 9.384 to the nearest hundredth.",
+    "opts": [
+     "9.38",
+     "9.39",
+     "9.4"
+    ]
+   },
+   {
+    "p": "What is 2.5 + 1.38?",
+    "opts": [
+     "3.88",
+     "1.63",
+     "4.38"
+    ]
+   },
+   {
+    "p": "What is 7.2 − 3.45?",
+    "opts": [
+     "3.75",
+     "4.25",
+     "4.35"
+    ]
+   },
+   {
+    "p": "What is 0.6 × 0.3?",
+    "opts": [
+     "0.18",
+     "1.8",
+     "0.9"
+    ]
+   },
+   {
+    "p": "What is 1.5 × 4?",
+    "opts": [
+     "6",
+     "0.6",
+     "60"
+    ]
+   },
+   {
+    "p": "What is 4.8 ÷ 2?",
+    "opts": [
+     "2.4",
+     "24",
+     "0.24"
+    ]
+   },
+   {
+    "p": "How do you say 0.207 in words?",
+    "opts": [
+     "two hundred seven thousandths",
+     "two hundred seven hundredths",
+     "twenty-seven thousandths"
+    ]
+   },
+   {
+    "p": "Pens cost $1.25 each. How much do 3 pens cost?",
+    "opts": [
+     "$3.75",
+     "$3.15",
+     "$4.25"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Powers of Ten and Order of Operations",
+  "i": "🧮",
+  "std": "5.NBT.A.1, 5.NBT.A.2, 5.OA.A.1, 5.OA.A.2",
+  "lesson": [
+   [
+    "🔟",
+    "Multiplying by 10 moves each digit one place to the left. 3.7 × 10 = 37."
+   ],
+   [
+    "⬅️",
+    "Dividing by 10 moves each digit one place to the right. 45 ÷ 100 = 0.45."
+   ],
+   [
+    "💯",
+    "10 to the second power, written 10², means 10 × 10 = 100. 10 to the third power is 1,000. The exponent tells how many zeros."
+   ],
+   [
+    "🧮",
+    "Order of operations: do parentheses first, then multiply and divide from left to right, then add and subtract from left to right."
+   ],
+   [
+    "🎯",
+    "So 3 + 4 × 2 = 3 + 8 = 11. But (3 + 4) × 2 = 7 × 2 = 14."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is 6.4 × 10?",
+    "opts": [
+     "64",
+     "0.64",
+     "640"
+    ]
+   },
+   {
+    "p": "What is 2.35 × 100?",
+    "opts": [
+     "235",
+     "23.5",
+     "2,350"
+    ]
+   },
+   {
+    "p": "What is 58 ÷ 10?",
+    "opts": [
+     "5.8",
+     "580",
+     "0.58"
+    ]
+   },
+   {
+    "p": "What is 7 ÷ 1,000?",
+    "opts": [
+     "0.007",
+     "0.07",
+     "7,000"
+    ]
+   },
+   {
+    "p": "What is 10 to the third power?",
+    "v": "10³",
+    "opts": [
+     "1,000",
+     "30",
+     "100"
+    ]
+   },
+   {
+    "p": "What is 4 × 10 to the second power?",
+    "v": "4 × 10²",
+    "opts": [
+     "400",
+     "40",
+     "80"
+    ]
+   },
+   {
+    "p": "What is 5 + 3 × 2?",
+    "opts": [
+     "11",
+     "16",
+     "10"
+    ]
+   },
+   {
+    "p": "What is (5 + 3) × 2?",
+    "opts": [
+     "16",
+     "11",
+     "10"
+    ]
+   },
+   {
+    "p": "What is 20 − 12 ÷ 4?",
+    "opts": [
+     "17",
+     "2",
+     "8"
+    ]
+   },
+   {
+    "p": "What is 2 × (9 − 4) + 1?",
+    "opts": [
+     "11",
+     "12",
+     "15"
+    ]
+   },
+   {
+    "p": "What is 18 ÷ (3 + 3) × 2?",
+    "opts": [
+     "6",
+     "1.5",
+     "12"
+    ]
+   },
+   {
+    "p": "Which expression means add 8 and 7, then multiply by 2?",
+    "opts": [
+     "(8 + 7) × 2",
+     "8 + 7 × 2",
+     "8 × 2 + 7"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Volume",
+  "i": "📦",
+  "std": "5.MD.C.3, 5.MD.C.4, 5.MD.C.5",
+  "lesson": [
+   [
+    "🧊",
+    "Volume is how much space is inside a solid. We measure it by counting unit cubes, like cubic centimeters."
+   ],
+   [
+    "📦",
+    "Volume of a box = length × width × height. A box 4 by 3 by 2 holds 4 × 3 × 2 = 24 cubic units."
+   ],
+   [
+    "🏢",
+    "You can also use base times height. The base is 4 × 3 = 12 square units. Stack 2 layers to get 24 cubic units."
+   ],
+   [
+    "➕",
+    "To find the volume of two boxes joined together, add their volumes. 24 + 10 = 34 cubic units."
+   ],
+   [
+    "📐",
+    "Volume is always measured in cubic units, like cubic inches or cubic meters."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is the volume of a box 5 centimeters long, 2 centimeters wide, and 3 centimeters high?",
+    "opts": [
+     "30 cubic centimeters",
+     "10 cubic centimeters",
+     "13 cubic centimeters"
+    ]
+   },
+   {
+    "p": "A cube has edges of 4 inches. What is its volume?",
+    "opts": [
+     "64 cubic inches",
+     "12 cubic inches",
+     "16 cubic inches"
+    ]
+   },
+   {
+    "p": "A box has a base area of 15 square feet and a height of 4 feet. What is its volume?",
+    "opts": [
+     "60 cubic feet",
+     "19 cubic feet",
+     "30 cubic feet"
+    ]
+   },
+   {
+    "p": "How many unit cubes fill a box that is 3 by 3 by 3?",
+    "opts": [
+     "27",
+     "9",
+     "18"
+    ]
+   },
+   {
+    "p": "A box is 10 meters long, 5 meters wide, and 2 meters high. What is its volume?",
+    "opts": [
+     "100 cubic meters",
+     "17 cubic meters",
+     "50 cubic meters"
+    ]
+   },
+   {
+    "p": "A box has a volume of 48 cubic centimeters. It is 4 centimeters long and 3 centimeters wide. How tall is it?",
+    "opts": [
+     "4 centimeters",
+     "12 centimeters",
+     "41 centimeters"
+    ]
+   },
+   {
+    "p": "Which unit measures volume?",
+    "opts": [
+     "cubic inches",
+     "square inches",
+     "inches"
+    ]
+   },
+   {
+    "p": "Two boxes are joined. One has a volume of 20 cubic units and the other has 36. What is the total volume?",
+    "opts": [
+     "56 cubic units",
+     "16 cubic units",
+     "720 cubic units"
+    ]
+   },
+   {
+    "p": "A fish tank is 6 feet by 2 feet by 3 feet. What is its volume?",
+    "opts": [
+     "36 cubic feet",
+     "11 cubic feet",
+     "12 cubic feet"
+    ]
+   },
+   {
+    "p": "One layer of a box holds 8 cubes. There are 5 layers. How many cubes fill the box?",
+    "opts": [
+     "40",
+     "13",
+     "45"
+    ]
+   },
+   {
+    "p": "If you double the height of a box, what happens to its volume?",
+    "opts": [
+     "it doubles",
+     "it stays the same",
+     "it is cut in half"
+    ]
+   },
+   {
+    "p": "A cube has a volume of 8 cubic centimeters. How long is each edge?",
+    "opts": [
+     "2 centimeters",
+     "4 centimeters",
+     "8 centimeters"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "The Coordinate Plane",
+  "i": "📍",
+  "std": "5.G.A.1, 5.G.A.2, 5.OA.B.3",
+  "lesson": [
+   [
+    "🗺️",
+    "A coordinate plane has two number lines. The x-axis goes across, and the y-axis goes up."
+   ],
+   [
+    "📍",
+    "A point is named by an ordered pair (x, y). The first number tells how far to go across. The second number tells how far to go up."
+   ],
+   [
+    "🎯",
+    "To plot (3, 5), start at the origin (0, 0), go right 3, then go up 5."
+   ],
+   [
+    "🔄",
+    "Order matters. (2, 6) and (6, 2) are different points."
+   ],
+   [
+    "📈",
+    "A rule can make points. If y is always x + 2, the points are (1, 3), (2, 4), and (3, 5)."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is the point where the x-axis and the y-axis meet called?",
+    "opts": [
+     "the origin",
+     "the axis",
+     "the ordered pair"
+    ]
+   },
+   {
+    "p": "What are the coordinates of the origin?",
+    "opts": [
+     "(0, 0)",
+     "(1, 1)",
+     "(0, 1)"
+    ]
+   },
+   {
+    "p": "To plot (4, 7), how far do you move to the right?",
+    "opts": [
+     "4",
+     "7",
+     "11"
+    ]
+   },
+   {
+    "p": "To plot (4, 7), how far do you move up?",
+    "opts": [
+     "7",
+     "4",
+     "3"
+    ]
+   },
+   {
+    "p": "A point is 5 units to the right of the origin and 2 units up. What is the point?",
+    "opts": [
+     "(5, 2)",
+     "(2, 5)",
+     "(5, 0)"
+    ]
+   },
+   {
+    "p": "Which point is on the x-axis?",
+    "opts": [
+     "(6, 0)",
+     "(0, 6)",
+     "(6, 6)"
+    ]
+   },
+   {
+    "p": "Which point is on the y-axis?",
+    "opts": [
+     "(0, 3)",
+     "(3, 0)",
+     "(3, 3)"
+    ]
+   },
+   {
+    "p": "How far apart are the points (2, 5) and (2, 9)?",
+    "opts": [
+     "4 units",
+     "7 units",
+     "14 units"
+    ]
+   },
+   {
+    "p": "How far apart are the points (1, 3) and (8, 3)?",
+    "opts": [
+     "7 units",
+     "9 units",
+     "5 units"
+    ]
+   },
+   {
+    "p": "The rule is y = x + 3. What is y when x is 4?",
+    "opts": [
+     "7",
+     "12",
+     "1"
+    ]
+   },
+   {
+    "p": "The rule is y = 2 × x. Which point follows the rule?",
+    "opts": [
+     "(3, 6)",
+     "(6, 3)",
+     "(3, 5)"
+    ]
+   },
+   {
+    "p": "The school is at (3, 2). The park is 2 units straight up from the school. Where is the park?",
+    "opts": [
+     "(3, 4)",
+     "(5, 2)",
+     "(5, 4)"
+    ]
+   }
+  ]
+ }
+]

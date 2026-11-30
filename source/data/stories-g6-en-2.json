@@ -1,0 +1,912 @@
+[
+ {
+  "id": "g6-en-14",
+  "t": "The Moving Puzzle",
+  "c": "🌍",
+  "topic": "Science",
+  "pages": [
+   [
+    "🗺️✂️",
+    "Tamer was cutting out a world map for a class project when he noticed something odd. The east coast of South America looked as if it could fit into the west coast of Africa. He slid the two pieces together like a puzzle. They matched surprisingly well. He wondered whether the continents had once been joined."
+   ],
+   [
+    "👨‍🔬🧊",
+    "More than a hundred years ago, a German scientist named Alfred Wegener had the same thought. In 1912, he proposed that all the continents were once joined in a giant landmass. He called it Pangaea, meaning all lands. Over millions of years, he said, the pieces slowly drifted apart. His idea was called continental drift."
+   ],
+   [
+    "🦎🌿",
+    "Wegener gathered evidence. Fossils of a small freshwater reptile called Mesosaurus were found in both South America and southern Africa. It could not have swum across an ocean. Fossils of the same ancient plant, Glossopteris, appeared on several continents, including Antarctica. Matching rock layers and scratches left by ancient glaciers also lined up when the continents were fitted together."
+   ],
+   [
+    "🤷❌",
+    "Still, most scientists rejected Wegener’s idea. He could not explain what force could move entire continents. For decades, continental drift was treated as a strange guess. Wegener died in 1930 on an expedition in Greenland, before his idea was accepted. Science sometimes needs new tools to test bold ideas."
+   ],
+   [
+    "🌊🗺️",
+    "In the 1950s and 1960s, scientists mapped the ocean floor using sound waves. Marie Tharp, working with Bruce Heezen, drew maps that revealed a long underwater mountain chain down the middle of the Atlantic Ocean. Scientist Harry Hess suggested that new seafloor forms at this ridge as hot rock rises from below. The seafloor spreads outward, carrying the continents with it. These discoveries led to the theory of plate tectonics."
+   ],
+   [
+    "🔥🔄",
+    "According to plate tectonics, Earth’s outer shell is broken into large pieces called plates. The plates rest on a hot, slowly flowing layer of the mantle. Heat from deep inside Earth creates convection currents in the mantle, and these help move the plates. Plates move only a few centimeters each year, about as fast as your fingernails grow. Over millions of years, that adds up to thousands of kilometers."
+   ],
+   [
+    "⛰️🤜",
+    "Where plates collide, at a convergent boundary, mountains can rise. The Himalayas, with Mount Everest, formed when the Indian plate pushed slowly into the Eurasian plate. Where plates pull apart, at a divergent boundary, new crust forms. Where plates slide past each other, at a transform boundary, earthquakes often happen. California’s San Andreas Fault is a famous example."
+   ],
+   [
+    "🏖️📏",
+    "Egypt has its own example close to home. The Red Sea formed as the Arabian plate slowly pulled away from the African plate. It is still widening by about one to two centimeters each year. Millions of years from now, it may become a much wider ocean. Some scientists think it shows how the Atlantic Ocean began."
+   ],
+   [
+    "🧩🌟",
+    "Tamer presented his puzzle map to the class with a new understanding. The continents are not fixed, because they ride on moving plates. Wegener’s fitting coastlines were the first clue, and ocean maps provided the rest. Earth is a restless planet that is still changing today. The map in your atlas is only a snapshot in a very long story."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Wegener call the giant ancient landmass?",
+    "opts": [
+     "Pangaea",
+     "Atlantis",
+     "Antarctica"
+    ]
+   },
+   {
+    "p": "Why did Mesosaurus fossils support Wegener’s idea?",
+    "opts": [
+     "The reptile could not have crossed an ocean",
+     "It was a very large animal",
+     "It lived only in Greenland"
+    ]
+   },
+   {
+    "p": "What lesson about science does Wegener’s story teach?",
+    "opts": [
+     "Bold ideas may need new evidence before they are accepted",
+     "Scientists never change their minds",
+     "Maps are always wrong"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-15",
+  "t": "Below Zero in Sinai",
+  "c": "🌡️",
+  "topic": "Math",
+  "pages": [
+   [
+    "🏔️🌙",
+    "In January, Malak’s family took a trip to Saint Catherine in the mountains of South Sinai. During the day, the air felt cool and fresh. At night, her father pointed to the thermometer outside their lodge. It read negative 3 degrees Celsius. Malak had never seen a temperature below zero in Egypt before."
+   ],
+   [
+    "📏➖",
+    "Her father explained that numbers less than zero are called negative numbers. On a number line, zero sits in the middle. Positive numbers go to the right, and negative numbers go to the left. Negative 3 is three steps to the left of zero. The farther left a number is, the smaller its value."
+   ],
+   [
+    "🌡️🔄",
+    "Malak thought of the thermometer as a number line standing up. Temperatures above zero are positive, and those below zero are negative. Water freezes at 0 degrees Celsius. That is why there was frost on the car’s windshield in the morning. Negative 3 was colder than zero, and colder still than positive 5."
+   ],
+   [
+    "⚖️🤔",
+    "Her little brother Ali asked which was colder, negative 3 or negative 8. He guessed negative 3, because 3 is smaller than 8. Malak drew a number line in the frost on the car window. Negative 8 was farther to the left, so it was smaller and colder. She explained that negative 8 is less than negative 3."
+   ],
+   [
+    "🪞↔️",
+    "Malak noticed that 3 and negative 3 were the same distance from zero, just on opposite sides. Her father said they are called opposites. The distance from zero is called the absolute value. Both 3 and negative 3 have an absolute value of 3. Distance is never negative, because you cannot walk a negative number of steps."
+   ],
+   [
+    "☀️📈",
+    "By noon, the temperature rose to 8 degrees. Malak wanted to know how much warmer it was than at night. From negative 3 up to zero is 3 degrees, and from zero to 8 is 8 more degrees. So the temperature rose by 11 degrees. Counting the steps on the number line made the problem easy."
+   ],
+   [
+    "🏜️⬇️",
+    "On the drive home, her father told them about the Qattara Depression in Egypt’s Western Desert. Its lowest point is about 133 meters below sea level. Geographers write that elevation as negative 133 meters. Mount Catherine, the highest mountain in Egypt, rises about 2,629 meters above sea level. Sea level works like zero on a number line."
+   ],
+   [
+    "💳🧮",
+    "Ali then asked if negative numbers were only about cold and low places. Their mother said they also appear with money. If you borrow 20 pounds from a friend, you could write your balance as negative 20 until you pay it back. Goal differences in football and floors below ground in a building can be negative too. Negative numbers are everywhere once you notice them."
+   ],
+   [
+    "📓⭐",
+    "Back in Cairo, Malak showed her math teacher a photo of the frosty thermometer. She explained the number line, opposites, and absolute value to the class. Her teacher asked how far apart negative 133 and 2,629 are. Malak said you add their distances from zero to get 2,762 meters. The class cheered, and Malak felt proud that a cold night had taught her so much."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What was the temperature at night in Saint Catherine?",
+    "opts": [
+     "Negative 3 degrees Celsius",
+     "Negative 8 degrees Celsius",
+     "Zero degrees Celsius"
+    ]
+   },
+   {
+    "p": "Which number is smaller, negative 8 or negative 3?",
+    "opts": [
+     "Negative 8",
+     "Negative 3",
+     "They are equal"
+    ]
+   },
+   {
+    "p": "If the temperature rises from negative 4 to 6 degrees, how many degrees did it rise?",
+    "opts": [
+     "10 degrees",
+     "2 degrees",
+     "6 degrees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-16",
+  "t": "The Last Leaf",
+  "c": "🍂",
+  "topic": "Story",
+  "pages": [
+   [
+    "🎨🏘️",
+    "In a small neighborhood of New York City called Greenwich Village, many young artists lived in old brick buildings. Two friends, Sue and Johnsy, shared a studio at the top of one of them. They both dreamed of becoming great painters. One cold November, a serious illness called pneumonia swept through the neighborhood. Johnsy became very sick."
+   ],
+   [
+    "🩺😔",
+    "The doctor visited and spoke quietly with Sue in the hallway. He said Johnsy had a chance to recover, but only if she wanted to get well. Right now, she seemed to have given up hope. The doctor said medicine could not do much for a patient who had decided she would not recover. Sue cried alone for a while, then came back smiling for her friend."
+   ],
+   [
+    "🍂🔢",
+    "Sue found Johnsy staring out the window and counting backward. Twelve, eleven, ten, she whispered. Outside, an old ivy vine climbed the brick wall of the next building. The cold wind was blowing its leaves away one by one. Johnsy said that when the last leaf fell, she would die too."
+   ],
+   [
+    "🙅‍♀️🖌️",
+    "Sue told her that was nonsense, but Johnsy would not stop watching the vine. Downstairs lived an old artist named Behrman. For forty years, he had talked about painting a masterpiece, but he had never even started it. He was gruff, but he was fiercely protective of the two young women. When Sue told him about Johnsy’s idea, he grumbled loudly about such foolishness."
+   ],
+   [
+    "🌧️🌬️",
+    "That night, a terrible storm of rain and wind beat against the windows. Sue was sure the last leaf would be gone by morning. She drew the curtain so Johnsy would not see. In the gray morning light, Johnsy asked her to raise the curtain. Sue did so with shaking hands."
+   ],
+   [
+    "🍃😮",
+    "There, against the brick wall, one ivy leaf still clung to the vine. It was dark green near the stem and yellow at the edges. It had survived the whole storm. That night the wind blew again, and the rain beat down. But the next morning, the leaf was still there."
+   ],
+   [
+    "🥣💪",
+    "Johnsy looked at the leaf for a long time. Then she told Sue that she had been wrong to want to give up. Something had made that last leaf stay to show her how wrong it was to lose hope. She asked for some soup and a mirror. The doctor said she was now winning the fight against the illness."
+   ],
+   [
+    "🪜🕯️",
+    "A few days later, Sue sat beside Johnsy’s bed with sad news. Old Behrman had caught pneumonia too, and he had died in the hospital. On the night of the storm, he had been found soaking wet and cold. Beside him were a ladder, a lantern, and brushes with green and yellow paint. Sue told Johnsy to look at the leaf again and notice that it never moved in the wind."
+   ],
+   [
+    "🍁💚",
+    "The last leaf was not real at all. Behrman had gone out into the storm and painted it on the wall the night the real last leaf fell. It was his masterpiece, painted not for fame but to give a young friend hope. O. Henry published this story in 1907, and it is famous for its surprise ending. It reminds readers that hope and quiet kindness can be the greatest works of art."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Johnsy believe would happen when the last leaf fell?",
+    "opts": [
+     "She would die",
+     "She would become famous",
+     "Spring would come"
+    ]
+   },
+   {
+    "p": "Why did the leaf never move in the wind?",
+    "opts": [
+     "It was painted on the wall",
+     "It was made of metal",
+     "The wind had stopped"
+    ]
+   },
+   {
+    "p": "What is a theme of the story?",
+    "opts": [
+     "Hope and kindness can save lives",
+     "Art is a waste of time",
+     "Storms are always dangerous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-17",
+  "t": "The Wall and the Paper",
+  "c": "🏯",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "🏞️🌾",
+    "Ancient Chinese civilization grew along two great rivers, the Yellow River and the Yangtze. The Yellow River carried fine yellow soil that made the land fertile. But its floods could also be deadly, so it was sometimes called China’s Sorrow. Farmers grew millet in the north and rice in the wetter south. From these farming villages, powerful kingdoms arose."
+   ],
+   [
+    "🦴✍️",
+    "During the Shang dynasty, more than three thousand years ago, kings asked questions about the future. Priests carved the questions onto animal bones and turtle shells, then heated them until they cracked. These oracle bones contain the earliest known Chinese writing. Many of the characters are ancestors of the ones still used today. Chinese writing has continued for over three thousand years."
+   ],
+   [
+    "📜🧘",
+    "Later, the Zhou dynasty taught the idea of the Mandate of Heaven. It meant that heaven gave a ruler the right to rule only if he ruled fairly. A wise teacher named Confucius lived during this time, around 2,500 years ago. He taught respect for parents, honesty, good manners, and the importance of learning. His ideas shaped Chinese families and government for centuries."
+   ],
+   [
+    "👑🔗",
+    "In 221 BCE, the ruler of the state of Qin conquered his rivals and united China. He called himself Qin Shi Huang, the First Emperor. He made everyone use the same writing, the same coins, and the same weights and measures. He even set one standard width for cart axles, so carts could use the same road ruts. The name China probably comes from Qin."
+   ],
+   [
+    "🧱🐎",
+    "The First Emperor ordered older walls in the north to be joined and extended. They protected China from horse-riding raiders from the northern grasslands. Later dynasties rebuilt and lengthened the walls many times. Most of the Great Wall that tourists visit today was built during the Ming dynasty, more than a thousand years later. Contrary to a popular myth, it cannot be seen from space with the naked eye."
+   ],
+   [
+    "🗿💂",
+    "In 1974, farmers digging a well near the city of Xi’an struck pieces of clay. They had discovered the First Emperor’s Terracotta Army. Thousands of life-size clay soldiers, horses, and chariots had been buried near his tomb to guard him in the afterlife. Each soldier’s face is different. It is one of the greatest archaeological finds in history."
+   ],
+   [
+    "📄🌳",
+    "During the Han dynasty, a court official named Cai Lun improved the making of paper around the year 105 CE. He mixed tree bark, hemp, old rags, and fishing nets with water and pounded them into pulp. The pulp was spread thin and dried into sheets. Paper was lighter than bamboo strips and cheaper than silk. It made writing and books much easier to share."
+   ],
+   [
+    "🐫🛤️",
+    "The Han also opened trade routes later known as the Silk Road. Chinese silk traveled west, while horses, glass, and new ideas traveled east. In the 700s, the art of papermaking reached the Muslim city of Samarkand. Soon paper mills opened in Baghdad, and paper spread across the Islamic world and later into Europe. The books in your school library owe something to this journey."
+   ],
+   [
+    "🧭🏺",
+    "Ancient China also gave the world silk, porcelain, and the magnetic compass. Its great walls and clay armies show the power of its emperors. Its paper and writing show the power of ideas. Chinese inventions still shape how we live and learn. Next time you write on a sheet of paper, remember Cai Lun."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Cai Lun use to make paper?",
+    "opts": [
+     "Bark, hemp, rags, and fishing nets",
+     "Gold and silver",
+     "Clay and stone"
+    ]
+   },
+   {
+    "p": "Why did the First Emperor make everyone use the same coins and writing?",
+    "opts": [
+     "To unite and organize his empire",
+     "To confuse traders",
+     "To decorate his palace"
+    ]
+   },
+   {
+    "p": "Which statement about the Great Wall is a myth?",
+    "opts": [
+     "It can be seen from space with the naked eye",
+     "Later dynasties rebuilt it",
+     "It protected against northern raiders"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-18",
+  "t": "Pulled Together",
+  "c": "🪐",
+  "topic": "Science",
+  "pages": [
+   [
+    "🌌🏛️",
+    "Hassan sat in the dark dome of a planetarium as stars appeared overhead. The guide, Dr. Amal, asked the audience a question. What invisible force holds the whole solar system together? Hassan whispered the answer to his friend. It was gravity."
+   ],
+   [
+    "☁️🌀",
+    "Dr. Amal explained that about 4.6 billion years ago, our solar system began as a huge cloud of gas and dust. Gravity pulled the cloud inward until it collapsed and began to spin. Most of the material gathered at the center and became the Sun. The leftover material clumped together to form planets, moons, and smaller objects. The Sun holds about 99.8 percent of all the mass in the solar system."
+   ],
+   [
+    "🍎👨‍🔬",
+    "Gravity is a force of attraction between any two objects that have mass. In 1687, Isaac Newton explained that the same force that makes an apple fall also keeps the Moon in orbit. The more mass objects have, the stronger the pull between them. The farther apart they are, the weaker the pull. Because the Sun is so massive, its gravity reaches across billions of kilometers."
+   ],
+   [
+    "🔄🌍",
+    "So why doesn’t Earth fall into the Sun? Dr. Amal said Earth is moving forward very fast, about 30 kilometers every second. Gravity pulls it toward the Sun, while its forward motion carries it sideways. The result is a curved path called an orbit. Earth takes about 365 days to complete one orbit."
+   ],
+   [
+    "🪨🔴",
+    "The four planets closest to the Sun are Mercury, Venus, Earth, and Mars. They are called the inner or terrestrial planets because they are small and rocky. Venus is the hottest planet because its thick atmosphere traps heat. Mars looks red because of iron-rich dust on its surface. Between Mars and Jupiter lies the asteroid belt, full of rocky leftovers."
+   ],
+   [
+    "🪐🧊",
+    "Beyond the asteroid belt are the giant planets. Jupiter and Saturn are gas giants, made mostly of hydrogen and helium. Jupiter is so large that more than a thousand Earths could fit inside it. Uranus and Neptune are called ice giants, and Neptune takes about 165 years to orbit the Sun. Pluto was reclassified as a dwarf planet in 2006."
+   ],
+   [
+    "⚖️🌕",
+    "Gravity also decides how much you weigh. Your mass stays the same everywhere, but your weight changes with gravity. On the Moon, you would weigh about one sixth of your weight on Earth. On Jupiter, you would weigh about two and a half times as much. Hassan laughed, imagining himself bouncing across the Moon."
+   ],
+   [
+    "🌊🌙",
+    "The Moon’s gravity affects Earth too. It pulls on the oceans, creating bulges of water that cause high and low tides. Fishermen in Alexandria notice only small tides on the Mediterranean, while some coasts have tides many meters high. Gravity even keeps our atmosphere close to Earth so we can breathe. Without it, the air would drift away into space."
+   ],
+   [
+    "⭐🔭",
+    "At the end of the show, Dr. Amal pointed to bright stars with Arabic names, such as Aldebaran, Altair, and Vega. Arab and Muslim astronomers studied and named many stars centuries ago. Hassan walked out into the night and looked up at the real sky. He thought about the invisible force that shaped the planets and kept the Moon circling Earth. Gravity was everywhere, holding everything together."
+   ]
+  ],
+  "q": [
+   {
+    "p": "How much would you weigh on the Moon compared to Earth?",
+    "opts": [
+     "About one sixth",
+     "About twice as much",
+     "Exactly the same"
+    ]
+   },
+   {
+    "p": "Why doesn’t Earth fall into the Sun?",
+    "opts": [
+     "Its forward motion and gravity combine into an orbit",
+     "The Sun pushes it away",
+     "Earth has no mass"
+    ]
+   },
+   {
+    "p": "What is the main idea of the story?",
+    "opts": [
+     "Gravity shapes and holds the solar system together",
+     "All planets are the same",
+     "Stars only have English names"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-19",
+  "t": "The Song of the Sirens",
+  "c": "🎶",
+  "topic": "Story",
+  "pages": [
+   [
+    "⛵🌊",
+    "Long ago, the Greek poet Homer told the story of Odysseus, the clever king of a rocky island called Ithaca. After a long war at Troy, Odysseus set sail for home with his crew. He longed to see his family and his island again. But the gods had made his journey long and full of dangers. It would take him ten years to get home."
+   ],
+   [
+    "🏝️🔮",
+    "On one island, Odysseus met Circe, a powerful enchantress. Before he left, she warned him about the dangers ahead. Soon his ship would pass the island of the Sirens. These creatures sang songs so beautiful that sailors forgot everything and steered toward them. The ships were wrecked on the rocks, and the sailors never returned home."
+   ],
+   [
+    "🐝🕯️",
+    "Circe told Odysseus exactly what to do. His sailors must plug their ears with soft beeswax so they could not hear the song. If Odysseus wished to hear it himself, he must be tied tightly to the ship’s mast. He must order his crew to tie him even tighter if he begged to be set free. Odysseus listened carefully and thanked her."
+   ],
+   [
+    "🚣🤫",
+    "As the ship drew near the Sirens’ island, the wind suddenly died. The sea became smooth and silent. The crew lowered the sails and began to row. Odysseus cut a large block of beeswax, warmed it in his hands, and pressed it into each sailor’s ears. Then they tied him to the mast with strong ropes."
+   ],
+   [
+    "🎶✨",
+    "Soon, a sweet sound drifted over the water. The Sirens called Odysseus by name and praised his fame. They promised that anyone who listened would sail away wiser, knowing everything that happens on Earth. Odysseus felt a deep longing to go to them. He shouted and signaled to his men to untie him."
+   ],
+   [
+    "🪢💪",
+    "But the sailors could not hear the song or his words. Following his earlier orders, two of them rose and tied him even tighter. They kept rowing steadily past the island. Odysseus pulled against the ropes, but they held. Slowly, the song grew faint and then disappeared."
+   ],
+   [
+    "😌🙏",
+    "When the island was far behind, the sailors took the wax from their ears. They untied their captain from the mast. Odysseus was exhausted but safe. He was grateful that he had planned ahead while his mind was clear. He knew he would not have been strong enough to resist the song alone."
+   ],
+   [
+    "🧠🗺️",
+    "Odysseus had shown wisdom in two ways. He listened to good advice from someone who knew more than he did. He also knew his own weakness and made a plan to protect himself from it. The crew trusted him and followed his instructions exactly. Teamwork and planning saved them all."
+   ],
+   [
+    "🏛️📖",
+    "The Odyssey is one of the oldest stories in Western literature, composed nearly three thousand years ago. Today, people still use the phrase siren song for something tempting but harmful. Think of a game that keeps calling you when you should be studying. Like Odysseus, we can plan ahead and set limits before temptation arrives. Being clever means knowing both your strengths and your weaknesses."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Why did the sailors plug their ears with beeswax?",
+    "opts": [
+     "So they could not hear the Sirens’ song",
+     "To keep out the cold wind",
+     "To sleep better at night"
+    ]
+   },
+   {
+    "p": "Why did Odysseus order his crew to tie him tighter if he begged?",
+    "opts": [
+     "He knew the song would make him lose control",
+     "He wanted to test the ropes",
+     "He was angry at the crew"
+    ]
+   },
+   {
+    "p": "What lesson does the story teach?",
+    "opts": [
+     "Plan ahead to resist temptation",
+     "Always follow beautiful music",
+     "Never take advice from others"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-20",
+  "t": "The Voice of the Assembly",
+  "c": "🏛️",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "⛰️⛵",
+    "Ancient Greece was a land of rocky mountains, narrow valleys, and many islands. Because mountains separated communities, Greeks did not form one big kingdom. Instead, they lived in hundreds of independent city-states, each called a polis. Each polis had its own government, laws, and army. The two most famous were Athens and Sparta."
+   ],
+   [
+    "👦🌅",
+    "Imagine a boy named Nikias living in Athens around 430 BCE. Before sunrise, his father set off to climb a hill called the Pnyx. There, thousands of citizens gathered for the Assembly. Nikias was too young to attend, but he loved to hear about the debates. One day, his father promised, Nikias would vote too."
+   ],
+   [
+    "🗳️✋",
+    "In Athens, citizens did not elect representatives to vote for them. They voted on laws themselves, which is called direct democracy. Any citizen could stand up and speak to the Assembly. Votes were often taken by a show of hands. The word democracy comes from two Greek words, demos meaning people and kratos meaning power or rule."
+   ],
+   [
+    "📜🏛️",
+    "This system began with reforms by a leader named Cleisthenes around 508 BCE. He reorganized the citizens into ten tribes that mixed people from different areas. Each tribe chose fifty men to sit on a Council of 500. Council members were chosen by lot, like drawing names from a jar, so that ordinary men had a real chance to serve. The Council prepared topics for the Assembly to discuss."
+   ],
+   [
+    "⚖️👥",
+    "Athenians also served on juries in the courts. Juries were very large, often several hundred citizens, so that it was hard to bribe them. Jurors often voted by dropping pebbles or tokens into urns. There were no professional lawyers, so people spoke for themselves. Nikias’s father said a citizen’s duty was to take part, not just to watch."
+   ],
+   [
+    "🏺✍️",
+    "Once a year, the Assembly could vote to send away a leader who seemed too powerful. Each citizen scratched a name on a broken piece of pottery called an ostrakon. If enough votes were cast, the person with the most votes had to leave Athens for ten years. This is where the word ostracize comes from. It was meant to protect democracy from anyone who might become a tyrant."
+   ],
+   [
+    "🚫👩",
+    "Athenian democracy was a great step, but it was not equal for everyone. Only free men born to Athenian parents could be citizens. Women, enslaved people, and foreigners living in Athens could not vote. In fact, most people in Athens had no voice in government. Modern democracies have tried to include far more people."
+   ],
+   [
+    "🏛️🎭",
+    "Under the leader Pericles, Athens enjoyed a golden age. Citizens built the Parthenon, a marble temple on the Acropolis, between 447 and 432 BCE. Playwrights wrote dramas performed in open-air theaters. Philosophers such as Socrates, Plato, and Aristotle asked deep questions about justice and truth. Their ideas are still studied around the world."
+   ],
+   [
+    "🌍🗳️",
+    "Nearly 2,500 years later, many countries use ideas that began in Athens. Citizens vote, juries decide cases, and people debate laws in public. Most modern democracies are representative, meaning citizens elect leaders to vote for them. When you vote for a class president, you are joining a tradition from ancient Greece. The power of the people is an idea worth protecting."
+   ]
+  ],
+  "q": [
+   {
+    "p": "How were members of the Council of 500 chosen?",
+    "opts": [
+     "By lot, like drawing names",
+     "By how rich they were",
+     "By the king"
+    ]
+   },
+   {
+    "p": "Why were Athenian juries so large?",
+    "opts": [
+     "To make bribery difficult",
+     "Because trials were short",
+     "Because there were no judges’ chairs"
+    ]
+   },
+   {
+    "p": "What does the author want readers to understand about Athenian democracy?",
+    "opts": [
+     "It was an important beginning but left many people out",
+     "It included everyone equally",
+     "It was exactly like modern government"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-21",
+  "t": "The Garden Plot Puzzle",
+  "c": "📐",
+  "topic": "Math",
+  "pages": [
+   [
+    "🌱🏫",
+    "The sixth graders at Yara’s school were planning a new garden in the courtyard. Their teacher, Mr. Fawzy, gave each team a plot of land with a different shape. Yara’s team needed to know the area of their plot to buy the right amount of soil. Area is the amount of space inside a flat shape. It is measured in square units, such as square meters."
+   ],
+   [
+    "⬛📏",
+    "The first garden bed was a rectangle, 8 meters long and 5 meters wide. Yara remembered that the area of a rectangle is length times width. Eight times five equals 40, so the bed covered 40 square meters. Her teammate Omar pictured 40 one-meter squares filling the bed. That helped him understand what square units meant."
+   ],
+   [
+    "🔺✂️",
+    "The second bed was shaped like a triangle, with a base of 6 meters and a height of 4 meters. Mr. Fawzy drew a rectangle around the triangle with the same base and height. The triangle filled exactly half of the rectangle. So the area of a triangle is one half times base times height. Half of 6 times 4 is 12 square meters."
+   ],
+   [
+    "📐⬆️",
+    "Omar asked which side counted as the height. Mr. Fawzy explained that the height must be perpendicular to the base, meaning it meets the base at a right angle. It is not always one of the triangle’s sides. Sometimes it is a dotted line drawn straight up from the base to the top point. Measuring a slanted side by mistake gives the wrong area."
+   ],
+   [
+    "▶️🔄",
+    "The third bed was a parallelogram, with a base of 7 meters and a height of 3 meters. Yara cut a paper model of it and snipped off a triangle from one end. She slid the triangle to the other side, and the shape became a rectangle. The area stayed the same: base times height. Seven times three equals 21 square meters."
+   ],
+   [
+    "🧩➕",
+    "The last bed had an unusual shape with five sides. Instead of looking for a new formula, the team split it into simpler shapes. It became one rectangle of 6 meters by 4 meters and one triangle with a base of 6 meters and a height of 2 meters. The rectangle was 24 square meters, and the triangle was 6 square meters. Together, the shape had an area of 30 square meters."
+   ],
+   [
+    "❓🧮",
+    "Then Mr. Fawzy gave them a challenge. Another team had a triangular bed with an area of 24 square meters and a base of 8 meters, but the height was missing. Yara wrote an equation: 24 equals one half times 8 times h. One half times 8 is 4, so 24 equals 4 times h. Dividing both sides by 4, she found that h equals 6 meters."
+   ],
+   [
+    "🪣🌻",
+    "Finally, the team added all their areas: 40 plus 12 plus 21 plus 30. The total was 103 square meters. Each bag of soil covered 10 square meters, so they needed 11 bags, since 10 bags would leave a small part uncovered. Mr. Fawzy praised them for rounding up instead of down. Running out of soil would have left part of a bed empty."
+   ],
+   [
+    "🌷😊",
+    "A few weeks later, sunflowers, mint, and tomatoes grew in every bed. Yara realized that complicated shapes are just simple shapes joined together. Rectangles, triangles, and parallelograms were the building blocks of every plot. She also learned that an equation could find a missing measurement. The garden had taught her geometry in a way she would never forget."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What is the area of a triangle with a base of 6 m and a height of 4 m?",
+    "opts": [
+     "12 square meters",
+     "24 square meters",
+     "10 square meters"
+    ]
+   },
+   {
+    "p": "A triangle has an area of 24 square meters and a base of 8 m. What is its height?",
+    "opts": [
+     "6 meters",
+     "3 meters",
+     "16 meters"
+    ]
+   },
+   {
+    "p": "Why did the team buy 11 bags of soil instead of 10?",
+    "opts": [
+     "10 bags would not cover all 103 square meters",
+     "The bags were on sale",
+     "They wanted extra soil for home"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-22",
+  "t": "Heat on the Move",
+  "c": "🔥",
+  "topic": "Science",
+  "pages": [
+   [
+    "☕❄️",
+    "On a chilly winter morning, Sara helped her grandmother make tea in the kitchen. Her grandmother put a metal pot of water on the stove. Sara asked how the heat got from the flame into the water. Her grandmother, a retired science teacher, smiled. She said heat travels in three main ways: conduction, convection, and radiation."
+   ],
+   [
+    "🔥➡️",
+    "First, she explained that heat is the transfer of thermal energy. Thermal energy always moves from a hotter object to a cooler one. It keeps moving until both objects reach the same temperature. When you hold a cold can, your hand feels cold because energy is leaving your hand. Cold does not flow into you, because heat flows out."
+   ],
+   [
+    "🥄🌡️",
+    "Sara left a metal spoon in the pot, and soon its handle felt hot. This was conduction, the transfer of heat through direct contact. The fast-moving particles in the hot part bumped into nearby particles, passing energy along the spoon. Metals are good conductors because they pass heat quickly. Wood, plastic, and air are poor conductors, called insulators."
+   ],
+   [
+    "🧤🍳",
+    "That is why the pot had a handle made of wood. Sara’s grandmother also used thick cloth gloves to lift the hot tray from the oven. The gloves trap air, which slows conduction. Sara realized that the wool scarf she wore outdoors worked the same way. It did not make heat; it only slowed the loss of her body’s heat."
+   ],
+   [
+    "🫖🔄",
+    "As the water heated, Sara saw tea leaves swirling in circles. Her grandmother said this was convection, the transfer of heat by moving liquids or gases. Water at the bottom warmed, became less dense, and rose. Cooler, denser water sank to take its place. This circular flow is called a convection current."
+   ],
+   [
+    "🌬️🏖️",
+    "Convection happens in air too. Warm air near a heater rises, and cooler air sinks, slowly warming the whole room. At the beach in summer, land heats faster than the sea during the day. Warm air rises over the land, and cool air from the sea moves in to replace it. That cool wind is called a sea breeze."
+   ],
+   [
+    "☀️🌞",
+    "Then Sara stood by the sunny window and felt warmth on her face. Her grandmother asked how the Sun’s heat crossed millions of kilometers of empty space. There is no air in space for conduction or convection. The answer is radiation, energy that travels as waves, such as light and infrared rays. Radiation can travel through empty space."
+   ],
+   [
+    "🍵🧊",
+    "Sara’s grandmother poured the tea into a vacuum flask to keep it hot for later. The flask has two walls with almost no air between them, which blocks conduction and convection. Its shiny inside surface reflects radiation back toward the tea. It keeps cold drinks cold for the same reasons. One clever design slows all three kinds of heat transfer."
+   ],
+   [
+    "📓✨",
+    "That evening, Sara made a chart in her science notebook. She wrote conduction beside the hot spoon, convection beside the swirling tea, and radiation beside the sunny window. She added examples of conductors and insulators. Her grandmother checked the chart and gave it a gold star. Sara now saw energy on the move all around her."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Which type of heat transfer brings the Sun’s energy to Earth?",
+    "opts": [
+     "Radiation",
+     "Conduction",
+     "Convection"
+    ]
+   },
+   {
+    "p": "Why does a wool scarf keep you warm?",
+    "opts": [
+     "It slows the loss of body heat",
+     "It produces its own heat",
+     "It conducts heat quickly"
+    ]
+   },
+   {
+    "p": "In which direction does thermal energy always flow?",
+    "opts": [
+     "From hotter objects to cooler ones",
+     "From cooler objects to hotter ones",
+     "It never moves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-23",
+  "t": "The Robot That Would Not Turn",
+  "c": "🤖",
+  "topic": "Story",
+  "pages": [
+   [
+    "🤖🏫",
+    "Three weeks before the regional robotics competition, Yassin’s team had a problem. Their robot could drive forward perfectly, but every time it tried to turn left, it spun in circles. Yassin was the team captain, and he hated to lose. He wanted to rebuild the whole robot from scratch. The rest of the team looked at one another nervously."
+   ],
+   [
+    "🧑‍💻🤫",
+    "Dina, the quietest member, raised her hand. She suggested that the problem might be in the code, not the wheels. Yassin brushed her idea aside without really listening. He said the wheels were obviously crooked and they needed new ones. Dina lowered her hand and went back to her laptop."
+   ],
+   [
+    "🔧😤",
+    "For a whole week, the team rebuilt the wheel system. They stayed late after school, tightening bolts and replacing motors. When they tested the robot, it still spun in circles to the left. Yassin threw down his screwdriver in frustration. The room went silent."
+   ],
+   [
+    "🌙🤔",
+    "That night, Yassin could not sleep. He remembered how Dina had tried to speak and how quickly he had cut her off. He realized a good captain listens before deciding. He also realized he had wasted a week because of his pride. In the morning, he decided to apologize."
+   ],
+   [
+    "🙏💬",
+    "At practice, Yassin walked over to Dina’s desk. He said he was sorry for ignoring her idea and asked her to explain it. Dina was surprised but pleased. She showed him a line of code where the left motor was set to spin backward instead of forward. One small minus sign was causing the whole problem."
+   ],
+   [
+    "⌨️✅",
+    "Dina deleted the minus sign and uploaded the new code. The team held their breath as the robot rolled forward. Then it turned left in a smooth, perfect curve. Everyone cheered and gave Dina high fives. Yassin laughed and said a minus sign had beaten them for a week."
+   ],
+   [
+    "📋🤝",
+    "After that day, Yassin changed how the team worked. At each meeting, everyone shared ideas before the team chose a plan. They tested small fixes before making big changes. Ahmed, who loved drawing, designed a better arm for picking up blocks. The team was faster and happier than ever."
+   ],
+   [
+    "🏟️🏅",
+    "At the regional competition, the robot completed every task. It turned, lifted blocks, and parked in the corner with seconds to spare. The team did not win first place, but they earned second place and a special award for teamwork. The judges said they had rarely seen students listen to each other so well. Yassin was prouder of that award than of any trophy."
+   ],
+   [
+    "💡🌱",
+    "On the bus ride home, Yassin thought about what he had learned. Being a leader did not mean having all the answers. It meant helping every person’s ideas be heard, especially the quiet ones. Dina sat beside him, already sketching plans for next year’s robot. Yassin listened carefully to every word she said."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What was causing the robot to spin in circles?",
+    "opts": [
+     "A minus sign in the code",
+     "Crooked wheels",
+     "A dead battery"
+    ]
+   },
+   {
+    "p": "Why did Yassin apologize to Dina?",
+    "opts": [
+     "He realized he had ignored a good idea",
+     "The teacher made him",
+     "He wanted to borrow her laptop"
+    ]
+   },
+   {
+    "p": "What is the main lesson of the story?",
+    "opts": [
+     "Good leaders listen to everyone’s ideas",
+     "Always rebuild from scratch",
+     "Winning first place is all that matters"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-24",
+  "t": "All Roads Lead to Rome",
+  "c": "🛣️",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "🐺🏛️",
+    "According to legend, the city of Rome was founded in 753 BCE on seven hills beside the Tiber River in Italy. It began as a small town of farmers. Over centuries, it grew into one of the largest empires in history. At its height, the Roman Empire stretched from Britain to Egypt and from Spain to Syria. Two of Rome’s greatest gifts to the world were its roads and its laws."
+   ],
+   [
+    "🗳️👥",
+    "In 509 BCE, the Romans set up a republic, a government in which citizens elect leaders. Each year, they elected two consuls to lead the state, so that no single person held all the power. A council of experienced men called the Senate gave advice and controlled money. Ordinary citizens, called plebeians, struggled for many years to gain more rights. Eventually they won their own officials, called tribunes, to protect them."
+   ],
+   [
+    "📜🔟",
+    "The plebeians demanded that the laws be written down so judges could not twist them. Around 450 BCE, the laws were written on twelve tablets and displayed in the Forum, Rome’s main public square. These Twelve Tables covered property, family, and crime. Roman children were said to memorize them at school. Written laws meant everyone could know the rules."
+   ],
+   [
+    "⚖️🧑‍⚖️",
+    "Over time, Roman legal experts developed important ideas. One was that the person who accuses someone must prove it. This idea helped grow into the modern principle that a person is innocent until proven guilty. Romans also wrote laws about contracts and property that still influence legal systems in Europe and beyond. Many legal words in English, such as justice and jury, come from Latin."
+   ],
+   [
+    "👑🌾",
+    "In 27 BCE, Augustus became the first Roman emperor, and the republic gave way to the empire. A few years earlier, in 30 BCE, Egypt had become part of Rome after the death of Queen Cleopatra. Egypt’s rich wheat fields fed the people of Rome. Ships carried grain from Alexandria across the sea every year. Egypt became one of the most valuable provinces in the empire."
+   ],
+   [
+    "🛣️🪨",
+    "To connect their huge territory, the Romans built an amazing network of roads. The first great road, the Appian Way, was begun in 312 BCE. Engineers dug a deep trench and filled it with layers of large stones, gravel, and sand. On top, they fitted flat paving stones, curved slightly so rainwater drained to the sides. Some Roman roads are still used today, more than two thousand years later."
+   ],
+   [
+    "🪖🐴",
+    "Roads let Roman armies march quickly to any part of the empire. Messengers on horseback could carry news across great distances in days. Stone markers called milestones showed how far travelers were from the next city. Traders used the roads to carry olive oil, pottery, and cloth. Altogether, the Romans built tens of thousands of kilometers of paved roads."
+   ],
+   [
+    "🌉💧",
+    "Romans were also skilled builders in other ways. They built aqueducts, long channels that carried fresh water into cities using gentle downhill slopes. They used concrete to make strong buildings, bridges, and domes. The Pantheon in Rome still has the largest unreinforced concrete dome in the world. Their language, Latin, became the root of Italian, French, Spanish, and many English words."
+   ],
+   [
+    "🗺️🌟",
+    "People still say that all roads lead to Rome, meaning there are many ways to reach the same goal. The saying comes from the time when Roman roads connected the whole empire to its capital. Today, some modern highways still follow old Roman routes. Our courts, our calendar, and even our alphabet carry Rome’s influence. The Roman Empire ended long ago, but its roads and laws still guide the world."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What were the Twelve Tables?",
+    "opts": [
+     "Rome’s first written laws",
+     "Twelve roads to Rome",
+     "Dining tables in the Forum"
+    ]
+   },
+   {
+    "p": "Why were Roman roads curved slightly on top?",
+    "opts": [
+     "So rainwater would drain off",
+     "To slow down chariots",
+     "To make them look beautiful"
+    ]
+   },
+   {
+    "p": "What is the main idea of the story?",
+    "opts": [
+     "Roman roads and laws still influence the world today",
+     "Rome stayed a small farming town",
+     "Romans never traveled"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-25",
+  "t": "The Whitewashed Fence",
+  "c": "🖌️",
+  "topic": "Story",
+  "pages": [
+   [
+    "☀️🏡",
+    "It was a bright Saturday morning in the little river town of St. Petersburg, Missouri. The air was sweet, birds were singing, and every boy was free to play. Every boy except Tom Sawyer. His Aunt Polly had handed him a bucket of whitewash and a long-handled brush. Tom’s job was to paint a board fence thirty yards long and nine feet high."
+   ],
+   [
+    "😩🪣",
+    "Tom looked at the endless fence and sighed deeply. He dipped his brush, made one stripe, and compared it to the huge wall still unpainted. Soon the other boys would pass by on their way to swim and fish. They would laugh at him for working on a Saturday. Tom searched his pockets for things to trade for a little freedom, but he had only a few small toys."
+   ],
+   [
+    "💡🖌️",
+    "Just then, Tom had what Mark Twain calls a great, magnificent inspiration. He picked up his brush and went quietly to work, as if nothing in the world were more interesting. Soon Ben Rogers came along, eating a juicy apple. Ben was pretending to be a steamboat, puffing and ringing his bell. He stopped to tease Tom about having to work."
+   ],
+   [
+    "🤨🍎",
+    "Tom did not even look up. He stepped back, studied his stroke like an artist, and added a careful touch. Ben asked if Tom wouldn’t rather go swimming. Tom answered that he did not see why he should, because a boy doesn’t get a chance to whitewash a fence every day. Suddenly, the work looked different to Ben."
+   ],
+   [
+    "🙏🖌️",
+    "Ben stopped nibbling his apple and watched every stroke closely. Then he asked if he could try a little. Tom pretended to refuse. He said Aunt Polly was very particular about this fence, and hardly one boy in a thousand could do it properly. That made Ben want it even more, and he offered Tom his apple for a turn."
+   ],
+   [
+    "🎨🍏",
+    "Tom handed over the brush with pretend unwillingness, but he was glad inside. While Ben worked and sweated in the sun, Tom sat in the shade, munching the apple. More boys came by to laugh, but they stayed to whitewash. Billy Fisher traded a kite for his turn. Johnny Miller paid with a dead rat and a string to swing it with."
+   ],
+   [
+    "💰🐈",
+    "By the middle of the afternoon, Tom was rich in boy treasures. He had twelve marbles, a piece of blue bottle glass, a key that would not unlock anything, and a piece of chalk. He also had a tin soldier, a kitten with only one eye, a brass doorknob, and a dog collar without a dog. The fence had three coats of whitewash. If he had not run out of whitewash, he might have collected every treasure in town."
+   ],
+   [
+    "😲👵",
+    "Tom went to Aunt Polly and told her the work was done. She did not believe him at first and went to look for herself. When she saw the whole fence gleaming white, she could hardly speak. She praised Tom and gave him a fine apple as a reward. Tom did not explain how the fence had been painted."
+   ],
+   [
+    "📖🤔",
+    "Mark Twain published The Adventures of Tom Sawyer in 1876. In this famous scene, Twain explains that work is whatever a person is obliged to do, and play is whatever a person is not obliged to do. Tom discovered that if you want someone to desire something, you only need to make it seem hard to get. The scene is funny, but it also shows how attitude changes the way we see a task. Readers may also wonder whether tricking his friends was fair."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Ben Rogers give Tom for a turn at painting?",
+    "opts": [
+     "His apple",
+     "A kite",
+     "Twelve marbles"
+    ]
+   },
+   {
+    "p": "Why did the boys suddenly want to paint the fence?",
+    "opts": [
+     "Tom made the work seem rare and special",
+     "Aunt Polly paid them",
+     "They had nothing else to do"
+    ]
+   },
+   {
+    "p": "What idea about work and play does the story show?",
+    "opts": [
+     "How we see a task can change whether it feels like work",
+     "Work is always boring",
+     "Play is only for weekends"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-26",
+  "t": "The Beach Cleanup Data",
+  "c": "♻️",
+  "topic": "Science",
+  "pages": [
+   [
+    "🏖️🧤",
+    "Mariam’s class traveled to the Red Sea coast for a beach cleanup. Their science teacher, Mr. Sherif, gave each team gloves, bags, and a clipboard. Their job was not only to collect trash but also to record what they found. Scientists call this collecting data. Data would help them understand how humans affect the environment."
+   ],
+   [
+    "🧴📋",
+    "After two hours, the teams sorted their trash into piles. There were plastic bottles, bottle caps, straws, food wrappers, and fishing lines. Mariam’s team counted 240 pieces in total, and 180 of them were plastic. That meant 75 percent of their trash was plastic. The class was shocked at how much they had found on one small beach."
+   ],
+   [
+    "🐢🌊",
+    "Mr. Sherif explained that millions of tons of plastic enter the oceans every year. Sea turtles can mistake floating plastic bags for jellyfish, one of their foods. Over time, sunlight and waves break plastic into tiny pieces called microplastics. Fish eat these pieces, and they can move up the food chain. Plastic can last for hundreds of years before it breaks down."
+   ],
+   [
+    "🐠🌡️",
+    "Next, they snorkeled near a coral reef with a local guide. The reef was full of colorful fish, but some coral looked pale and white. The guide said this was coral bleaching. When ocean water becomes too warm, corals lose the tiny algae living inside them that give them color and food. If the water stays warm for too long, the coral can die."
+   ],
+   [
+    "🏭💨",
+    "Why is the ocean getting warmer? Mr. Sherif explained that burning fossil fuels such as coal, oil, and natural gas releases carbon dioxide into the air. Carbon dioxide traps heat in the atmosphere, like a blanket around Earth. This is causing global temperatures to rise, a change known as climate change. Cutting down forests makes the problem worse, because trees absorb carbon dioxide."
+   ],
+   [
+    "🎣📉",
+    "Humans affect the environment in other ways too. When too many fish are caught, populations cannot recover, which is called overfishing. Building on coastlines can destroy habitats where animals live and breed. Pollution from farms and factories can flow into rivers and seas. Every human activity has some impact, so our choices matter."
+   ],
+   [
+    "🌞🛡️",
+    "The good news is that people are finding solutions. In 1983, Egypt created Ras Mohammed National Park in South Sinai to protect its reefs and wildlife. In 2019, the Red Sea Governorate banned single-use plastic bags and other disposable plastics. Near Aswan, the Benban Solar Park uses sunlight to make clean electricity. Solar and wind power produce electricity without burning fossil fuels."
+   ],
+   [
+    "♻️🧒",
+    "Students can help too. Mariam’s class made a list of actions: carry a reusable water bottle, say no to plastic straws, recycle, and turn off lights. They also planned to share their data with the school. Mr. Sherif said that data turns opinions into evidence. When people see real numbers, they are more likely to change."
+   ],
+   [
+    "📊🌍",
+    "Back at school, Mariam’s team made a bar graph of the trash they had collected. They presented it at morning assembly and challenged every class to use less plastic for one month. The next semester, the school cafeteria stopped selling drinks in plastic bottles. Mariam realized that human impact can be harmful or helpful. Each person’s choices add up to change the planet."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What percent of Mariam’s team’s trash was plastic?",
+    "opts": [
+     "75 percent",
+     "50 percent",
+     "25 percent"
+    ]
+   },
+   {
+    "p": "Why does cutting down forests make climate change worse?",
+    "opts": [
+     "Trees absorb carbon dioxide",
+     "Trees make the air hotter",
+     "Forests block sunlight"
+    ]
+   },
+   {
+    "p": "What is the author’s main message?",
+    "opts": [
+     "Human choices can harm or help the environment",
+     "Beaches are always clean",
+     "Only scientists can protect nature"
+    ]
+   }
+  ]
+ }
+]

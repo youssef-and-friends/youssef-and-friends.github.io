@@ -1,0 +1,65 @@
+// Merge story parts, validate everything, write publishable files to out/data/.
+const fs = require('fs'), path = require('path');
+const dir = path.join(__dirname, 'data'), out = path.join(__dirname, 'out', 'data');
+fs.mkdirSync(out, { recursive: true });
+const errs = [], warn = [];
+const BAN = /تصالح|reconciliation/i;
+let stories = 0, topicsN = 0, qsN = 0;
+const seenIds = new Set(), seenTitles = new Set();
+function checkQ(q, where) {
+  if (!q || typeof q.p !== 'string' || !q.p.trim()) errs.push(where + ': empty question');
+  if (!Array.isArray(q.opts) || q.opts.length !== 3) errs.push(where + ': opts must be 3');
+  else {
+    if (q.opts.some(o => typeof o !== 'string' || !o.trim())) errs.push(where + ': bad opt');
+    if (new Set(q.opts.map(o => String(o).trim().toLowerCase())).size !== 3) errs.push(where + ': duplicate opts');
+  }
+}
+for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
+  let list = [];
+  for (const p of [1, 2]) {
+    const tk = path.join(__dirname, 'data-tk', `stories-g${g}-${L}-${p}.json`);
+    if (L === 'ar' && !fs.existsSync(tk)) warn.push('no tashkeel yet ' + tk);
+    const f = L === 'ar' && fs.existsSync(tk) ? tk : path.join(dir, `stories-g${g}-${L}-${p}.json`);
+    if (!fs.existsSync(f)) { errs.push('missing ' + f); continue; }
+    try { list = list.concat(JSON.parse(fs.readFileSync(f, 'utf8'))); } catch (e) { errs.push('parse ' + f + ' ' + e.message); }
+  }
+  list.forEach((s, i) => {
+    const w = `g${g}-${L}#${i} ${s.t}`;
+    if (!s.id || seenIds.has(s.id)) errs.push(w + ': id missing/dup ' + s.id); seenIds.add(s.id);
+    const tk = L + '|' + String(s.t).trim(); if (seenTitles.has(tk)) warn.push('dup title ' + tk); seenTitles.add(tk);
+    if (!s.c || !s.t) errs.push(w + ': no cover/title');
+    if (!Array.isArray(s.pages) || s.pages.length < 4) errs.push(w + ': pages<4');
+    else s.pages.forEach((pg, k) => {
+      if (!Array.isArray(pg) || pg.length !== 2 || !pg[1]) errs.push(w + ' p' + k + ': bad page');
+      else if (pg[1].includes('"')) errs.push(w + ' p' + k + ': ascii quote');
+    });
+    const qs = Array.isArray(s.q) ? s.q : [s.q];
+    if (!qs.length) errs.push(w + ': no q');
+    qs.forEach((q, k) => checkQ(q, w + ' q' + k));
+    if (BAN.test(JSON.stringify(s))) errs.push(w + ': banned word');
+    if (L === 'ar' && /[a-z]{4,}/i.test(s.pages.map(p => p[1]).join(' '))) warn.push(w + ': latin text in arabic story');
+  });
+  stories += list.length;
+  if (list.length !== 26) warn.push(`g${g}-${L}: ${list.length} stories`);
+  fs.writeFileSync(path.join(out, `stories-g${g}-${L}.json`), JSON.stringify(list));
+}
+for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
+  const f = path.join(dir, `curr-${subj}-g${g}.json`);
+  if (!fs.existsSync(f)) { errs.push('missing ' + f); continue; }
+  let a; try { a = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { errs.push('parse ' + f + ' ' + e.message); continue; }
+  if (a.length !== 6) warn.push(`${subj} g${g}: ${a.length} topics`);
+  a.forEach((tp, i) => {
+    const w = `${subj}-g${g}#${i} ${tp.t}`;
+    if (!tp.t || !tp.i) errs.push(w + ': no title/icon');
+    if (!Array.isArray(tp.lesson) || tp.lesson.length < 3) errs.push(w + ': lesson');
+    else tp.lesson.forEach((l, k) => { if (!Array.isArray(l) || l.length !== 2) errs.push(w + ' lesson' + k); });
+    if (!Array.isArray(tp.qs) || tp.qs.length < 10) errs.push(w + ': qs<10');
+    else tp.qs.forEach((q, k) => checkQ(q, w + ' q' + k));
+    topicsN++; qsN += (tp.qs || []).length;
+    if (BAN.test(JSON.stringify(tp))) errs.push(w + ': banned word');
+  });
+  fs.writeFileSync(path.join(out, `curr-${subj}-g${g}.json`), JSON.stringify(a));
+}
+console.log({ stories, topicsN, qsN, errors: errs.length, warnings: warn.length });
+errs.slice(0, 60).forEach(e => console.log('ERR', e));
+warn.slice(0, 40).forEach(e => console.log('WARN', e));

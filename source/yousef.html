@@ -1,0 +1,1167 @@
+<title>Youssef & Friends</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Baloo+2:wght@500;700;800&family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<style>
+/* Layout: a playroom — sticky header with stars, big chunky tiles, one subject color per room */
+:root{
+  --bg:#EEF6FF; --bg2:#FFF7E6; --ink:#1D2B4F; --muted:#5B6B8C; --card:#FFFFFF; --line:#D5E2F5;
+  --drop:rgba(29,43,79,.16);
+  --ar:#FF6B4A; --is:#11A57F; --en:#3D6BFF; --so:#E8930A; --sc:#8B5CF6; --ma:#EC4899; --st:#0891B2;
+  --ok:#16A34A; --okbg:#DCFCE7; --bad:#EF4444; --badbg:#FEE2E2; --sun:#FFC83D; --hi:#FFE58A;
+  --f-main:'Baloo 2','Baloo Bhaijaan 2','Segoe UI',Tahoma,system-ui,sans-serif;
+  --f-ar:'Baloo Bhaijaan 2','Baloo 2','Segoe UI',Tahoma,sans-serif;
+  --f-q:'Amiri','Traditional Arabic','Times New Roman',serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0F1730; --bg2:#1A1F3A; --ink:#EEF3FF; --muted:#A7B4D3; --card:#1A2547; --line:#2B3A6B;
+  --drop:rgba(0,0,0,.45); --okbg:#12391F; --badbg:#3D1717; --hi:#5B4A10; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0F1730; --bg2:#1A1F3A; --ink:#EEF3FF; --muted:#A7B4D3; --card:#1A2547; --line:#2B3A6B;
+  --drop:rgba(0,0,0,.45); --okbg:#12391F; --badbg:#3D1717; --hi:#5B4A10; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-main);font-size:18px;
+  background-image:radial-gradient(circle at 10% 0%, var(--bg2) 0, transparent 40%),radial-gradient(circle at 100% 100%, var(--bg2) 0, transparent 35%);
+  min-height:100vh;-webkit-tap-highlight-color:transparent}
+[dir=rtl]{font-family:var(--f-ar)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible{outline:4px solid var(--en);outline-offset:3px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:3px solid var(--line);
+  padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top-in{max-width:980px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-ar);font-weight:800;font-size:28px;line-height:1}
+.brand-t{display:flex;flex-direction:column;align-items:flex-start;line-height:1}.brand-t b{font-family:var(--f-main);font-size:22px}.brand-t small{font-size:14px;color:var(--muted);font-family:var(--f-ar)}
+.brand .logo{width:42px;height:42px;border-radius:14px;background:var(--sun);display:grid;place-items:center;font-size:24px;box-shadow:0 4px 0 var(--drop)}
+.stars{display:flex;align-items:center;gap:6px;background:var(--sun);color:#3A2A00;font-weight:800;font-size:22px;padding:4px 16px;border-radius:999px;box-shadow:0 4px 0 var(--drop)}
+.stars.bump{animation:bump .5s}
+main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* home */
+.hero{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:6px 0 22px}
+.hero-name{font-family:var(--f-ar);font-weight:800;font-size:clamp(64px,16vw,120px);line-height:.95;display:flex;direction:rtl}
+.hero-name span{display:inline-block;animation:float 3s ease-in-out infinite}
+.hero-name span:nth-child(1){color:var(--ar)} .hero-name span:nth-child(2){color:var(--en);animation-delay:.3s}
+.hero-name span:nth-child(3){color:var(--is);animation-delay:.6s} .hero-name span:nth-child(4){color:var(--ma);animation-delay:.9s}
+.hero-txt{min-width:0;flex:1 1 220px}
+.hero-txt h1{margin:0;font-size:clamp(24px,5vw,34px);line-height:1.1;text-wrap:balance}
+.hero-txt .hero-ar{font-size:24px;font-weight:800;color:var(--ink);margin:2px 0 0}
+.hero-txt p{margin:4px 0 0;color:var(--muted);font-family:var(--f-ar);font-size:20px}
+.hello{margin-top:10px;display:inline-flex;align-items:center;gap:8px;background:var(--card);border:3px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(2,1fr);gap:12px}}
+.tile{--c:var(--en);position:relative;overflow:hidden;background:var(--c);color:#fff;border-radius:28px;padding:18px 14px 16px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 8px 0 var(--drop);transition:transform .15s;min-height:170px;justify-content:center}
+.tile::after{content:"";position:absolute;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.14);top:-50px;right:-40px}
+.tile:hover{transform:translateY(-4px) rotate(-1deg)} .tile:active{transform:translateY(4px);box-shadow:0 3px 0 var(--drop)}
+.tile-ico{font-size:58px;line-height:1.1;filter:drop-shadow(0 3px 0 rgba(0,0,0,.15))}
+.tile-name{font-size:28px;font-weight:800;line-height:1.1}
+.tile-sub{font-family:var(--f-ar);font-size:18px;opacity:.92;font-weight:700}
+.tip{margin-top:22px;background:var(--card);border:3px dashed var(--line);border-radius:20px;padding:12px 16px;font-family:var(--f-ar);color:var(--muted);font-size:16px;direction:rtl}
+
+/* section bar */
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.back{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:6px 16px;font-weight:800;font-size:20px;box-shadow:0 4px 0 var(--drop);flex:none}
+.back:active{transform:translateY(3px);box-shadow:none}
+.bar h2{margin:0;font-size:clamp(24px,5vw,34px);line-height:1.1;min-width:0;text-wrap:balance}
+.room{--c:var(--en)}
+.room .bar h2{color:var(--c)}
+
+/* activity list */
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+@media (max-width:480px){.acts{grid-template-columns:1fr 1fr;gap:10px}}
+.act{background:var(--card);border:4px solid var(--c);border-radius:24px;padding:16px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;
+  box-shadow:0 7px 0 var(--drop);transition:transform .15s;text-align:center}
+.act:hover{transform:translateY(-3px)} .act:active{transform:translateY(4px);box-shadow:0 2px 0 var(--drop)}
+.act-ico{font-size:46px;line-height:1.15}
+.act-t{font-weight:800;font-size:21px;line-height:1.15}
+.act-k{font-size:14px;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 10px}
+
+/* cards */
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.pill{background:var(--c);color:#fff;border-radius:999px;padding:8px 18px;font-weight:800;font-size:19px;box-shadow:0 5px 0 var(--drop)}
+.pill.ghost{background:var(--card);color:var(--ink);border:3px solid var(--line)}
+.pill:active{transform:translateY(3px);box-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+@media (max-width:480px){.cards{grid-template-columns:repeat(2,1fr);gap:10px}}
+.cards.wide{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+@media (max-width:480px){.cards.wide{grid-template-columns:1fr}}
+.card{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:12px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  box-shadow:0 6px 0 var(--drop);min-height:150px;text-align:center;transition:transform .12s,border-color .12s}
+.card:active{transform:translateY(4px);box-shadow:0 2px 0 var(--drop)}
+.card.on{border-color:var(--c);background:var(--hi)}
+.card .n{font-size:15px;font-weight:800;color:#fff;background:var(--c);border-radius:999px;min-width:30px;padding:0 8px}
+.card .e{font-size:44px;line-height:1.15}
+.card .b{font-size:52px;font-weight:800;line-height:1.05;color:var(--c)}
+.card .b.long{font-size:26px;line-height:1.2}
+.card .s{font-size:19px;font-weight:700;line-height:1.3}
+.card .x{font-size:15px;color:var(--muted);line-height:1.35}
+.card .d{font-family:var(--f-q);font-size:22px;line-height:1.7;font-weight:700}
+.card svg{width:74px;height:74px}
+.swatch{width:64px;height:64px;border-radius:50%;border:4px solid var(--line);display:block}
+
+/* quiz */
+.dots{display:flex;gap:6px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--line)}
+.dot.done{background:var(--ok)} .dot.now{background:var(--c);transform:scale(1.3)}
+.prompt{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto 10px;max-width:720px}
+.prompt h3{margin:0;font-size:clamp(24px,5.5vw,34px);line-height:1.2;text-align:center;text-wrap:balance;min-width:0}
+.say{flex:none;width:60px;height:60px;border-radius:50%;background:var(--c);color:#fff;font-size:28px;box-shadow:0 5px 0 var(--drop);display:grid;place-items:center}
+.say:active{transform:translateY(3px);box-shadow:none}
+.say.talk{animation:pulse 1s infinite}
+.visual{background:var(--card);border:3px solid var(--line);border-radius:26px;padding:16px;margin:0 auto 16px;max-width:720px;text-align:center;font-size:54px;line-height:1.2}
+.visual .w{font-size:30px;font-weight:800;display:block}
+.objs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;font-size:40px;line-height:1.1}
+.objs .xo{position:relative;opacity:.45}
+.objs .xo::after{content:"";position:absolute;left:-2px;right:-2px;top:50%;height:5px;background:var(--bad);transform:rotate(-30deg);border-radius:3px}
+.eq{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.eq b{font-size:44px;color:var(--c)}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:720px;margin:0 auto}
+.opts.n3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:480px){.opts.n3{grid-template-columns:1fr}}
+.opt{background:var(--card);border:4px solid var(--line);border-radius:24px;padding:12px 8px;min-height:108px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  box-shadow:0 7px 0 var(--drop);transition:transform .12s}
+.opt:active{transform:translateY(4px);box-shadow:0 2px 0 var(--drop)}
+.opt .oe{font-size:48px;line-height:1.1}
+.opt .ot{font-size:24px;font-weight:800;line-height:1.2}
+.opt .ot.big{font-size:52px;line-height:1}
+.opt svg{width:70px;height:70px}
+.opt .objs{font-size:30px}
+.opt.right{border-color:var(--ok);background:var(--okbg);animation:bump .5s}
+.opt.wrong{border-color:var(--bad);background:var(--badbg);animation:shake .4s}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:16px;font-weight:700;
+  z-index:30;max-width:calc(100% - 32px);text-align:center;font-family:var(--f-ar)}
+.finish{text-align:center;background:var(--card);border:4px solid var(--c);border-radius:32px;padding:26px 16px;max-width:560px;margin:10px auto}
+.finish .big{font-size:84px;line-height:1}
+.finish h3{font-size:34px;margin:6px 0}
+.finish .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.starrow{font-size:30px;letter-spacing:2px;word-break:break-all}
+
+/* reading */
+.reader{background:var(--card);border:4px solid var(--c);border-radius:30px;padding:20px 16px;text-align:center;max-width:760px;margin:0 auto}
+.reader .pic{font-size:80px;line-height:1.1}
+.sentence{font-size:clamp(32px,8vw,52px);font-weight:800;line-height:1.5;margin:10px 0 14px;word-spacing:6px}
+.sentence .wd{display:inline-block;border-radius:12px;padding:0 6px;transition:background .15s,transform .15s;cursor:pointer}
+.sentence .wd.lit{background:var(--hi);color:var(--ink);transform:scale(1.12)}
+.reader .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.count{color:var(--muted);font-weight:700;margin-top:10px}
+
+/* quran */
+.surahs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+@media (max-width:480px){.surahs{grid-template-columns:1fr 1fr}}
+.sura-btn{background:var(--card);border:4px solid var(--c);border-radius:22px;padding:14px 8px;box-shadow:0 6px 0 var(--drop);text-align:center}
+.sura-btn b{display:block;font-family:var(--f-q);font-size:30px;color:var(--c)}
+.sura-btn span{color:var(--muted);font-size:16px}
+.mushaf{background:var(--card);border:4px double var(--c);border-radius:26px;padding:18px 16px;max-width:760px;margin:0 auto;text-align:center}
+.basmala{font-family:var(--f-q);font-size:clamp(26px,6vw,36px);color:var(--c);margin-bottom:8px}
+.ayah{display:block;width:100%;font-family:var(--f-q);font-size:clamp(28px,6.6vw,40px);line-height:1.9;padding:4px 10px;border-radius:16px;text-align:center}
+.ayah.lit{background:var(--hi)}
+.ayah .num{color:var(--c);font-size:.8em}
+.note{color:var(--muted);font-size:16px;margin-top:12px;font-family:var(--f-ar)}
+.note a{color:var(--c);font-weight:800}
+
+/* story corner */
+.story-tile{width:100%;display:flex;align-items:center;gap:16px;direction:rtl;text-align:right;color:#fff;border-radius:30px;padding:18px 20px;margin-bottom:16px;
+  background:linear-gradient(115deg,var(--st) 0%,var(--sc) 100%);box-shadow:0 9px 0 var(--drop);position:relative;overflow:hidden;transition:transform .15s}
+.story-tile::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12);left:-60px;top:-90px}
+.story-tile:hover{transform:translateY(-4px)} .story-tile:active{transform:translateY(4px);box-shadow:0 3px 0 var(--drop)}
+.st-books{font-size:clamp(64px,14vw,92px);line-height:1;animation:float 3s ease-in-out infinite;flex:none}
+.st-txt{display:flex;flex-direction:column;min-width:0;flex:1}
+.st-txt b{font-family:var(--f-ar);font-size:clamp(30px,7vw,44px);line-height:1.1}
+.st-txt span{font-size:22px;font-weight:800;opacity:.95}
+.st-txt small{font-family:var(--f-ar);font-size:16px;opacity:.9}
+.st-go{flex:none;width:56px;height:56px;border-radius:50%;background:#fff;color:var(--st);display:grid;place-items:center;font-size:24px;transform:scaleX(-1)}
+.shelf{margin-bottom:26px}
+.shelf-h{font-size:clamp(24px,5vw,30px);margin:0 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.shelf-h span{font-size:16px;color:var(--muted);font-weight:700}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+@media (max-width:480px){.books{grid-template-columns:1fr 1fr;gap:10px}}
+.book{position:relative;background:var(--bk);color:#fff;border-radius:10px 22px 22px 10px;border-left:12px solid rgba(0,0,0,.22);padding:14px 10px 12px;min-height:190px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;box-shadow:0 7px 0 var(--drop);transition:transform .15s}
+[dir=rtl] .book{border-radius:22px 10px 10px 22px;border-left:0;border-right:12px solid rgba(0,0,0,.22)}
+.book:hover{transform:translateY(-4px) rotate(-1deg)} .book:active{transform:translateY(4px);box-shadow:0 2px 0 var(--drop)}
+.book .cover{font-size:62px;line-height:1.1;background:rgba(255,255,255,.2);border-radius:50%;width:92px;height:92px;display:grid;place-items:center}
+.book .bt{font-weight:800;font-size:19px;line-height:1.2;text-wrap:balance}
+.book .bp{font-size:14px;opacity:.9;font-weight:700}
+.book .done{position:absolute;top:6px;inset-inline-end:8px;font-size:22px}
+.story{background:var(--card);border:4px solid var(--c);border-radius:30px;padding:18px 16px;text-align:center;max-width:780px;margin:0 auto}
+.scene{font-size:clamp(70px,18vw,110px);line-height:1.15;margin-bottom:6px;letter-spacing:4px}
+.stext{font-size:clamp(24px,5.6vw,34px);font-weight:700;line-height:1.75;margin:6px 0 16px;text-align:start}
+.stext .sn{border-radius:12px;transition:background .15s;padding:2px 0}
+.stext .sn.lit{background:var(--hi)}
+.stext .wd{cursor:pointer;border-radius:8px}
+.stext .wd.lit{background:var(--sun);color:#3A2A00}
+.story .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pill.alt{background:var(--sun);color:#3A2A00}
+.pill:disabled{opacity:.4;cursor:default}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.pnum{font-weight:800;color:var(--muted)}
+.pdots{display:flex;gap:6px;justify-content:center;margin-top:12px;align-items:center;font-size:12px}
+
+.gtabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin-bottom:12px;scrollbar-width:thin}
+.gtab{flex:none;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:6px 14px;font-weight:800;font-size:17px;display:flex;flex-direction:column;align-items:center;line-height:1.15}
+.gtab small{font-size:13px;color:var(--muted);font-family:var(--f-main)}
+.gtab.on{background:var(--c);border-color:var(--c);color:#fff}
+.gtab.on small{color:#fff;opacity:.9}
+.sec-h{font-size:24px;margin:6px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec-h span{font-size:15px;color:var(--muted);font-weight:700}
+.acts + .sec-h{margin-top:26px}
+.loading{grid-column:1/-1;padding:18px;text-align:center;color:var(--muted);font-weight:700;font-family:var(--f-ar)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chip{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:3px 14px;font-weight:700;font-size:16px}
+.chip.on{background:var(--c);border-color:var(--c);color:#fff}
+.card .p{font-size:20px;line-height:1.45;font-weight:600}
+.std{color:var(--muted);font-size:14px;font-weight:700;margin:-8px 0 12px}
+.stext.long{font-size:clamp(20px,4.6vw,27px);line-height:1.7}
+[dir=rtl] .stext,[dir=rtl] .sentence{line-height:2.15}
+[dir=rtl] .card .s,[dir=rtl] .card .b.long,[dir=rtl] .opt .ot,[dir=rtl] .prompt h3,[dir=rtl] .act-t,[dir=rtl] .book .bt{line-height:1.75}
+
+#fx{position:fixed;inset:0;pointer-events:none;z-index:40;width:100%;height:100%}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes bump{40%{transform:scale(1.12)}}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+@keyframes pulse{50%{transform:scale(1.1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header class="top"><div class="top-in">
+  <button class="brand" id="homeBtn" aria-label="Home"><span class="logo">🏠</span><span class="brand-t"><b>Youssef &amp; Friends</b><small>يُوسُفُ وَأَصْحَابُهُ</small></span></button>
+  <div class="stars" id="stars" title="Stars">⭐ <span id="starN">0</span></div>
+</div></header>
+<main id="view"></main>
+<canvas id="fx"></canvas>
+
+<script>
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const view = $('#view');
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const others = (arr, item, n) => shuffle(arr.filter(x => x !== item)).slice(0, n);
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const AR_DIG = '٠١٢٣٤٥٦٧٨٩';
+const arNum = n => String(n).replace(/\d/g, d => AR_DIG[d]);
+
+/* ---------- stars ---------- */
+let stars = 0;
+try { stars = parseInt(localStorage.getItem('yousef_stars') || '0', 10) || 0; } catch (e) {}
+function paintStars() { $('#starN').textContent = stars; }
+function addStar() {
+  stars++; paintStars();
+  try { localStorage.setItem('yousef_stars', String(stars)); } catch (e) {}
+  const s = $('#stars'); s.classList.remove('bump'); void s.offsetWidth; s.classList.add('bump');
+}
+paintStars();
+
+/* ---------- voice ---------- */
+const hasTTS = 'speechSynthesis' in window;
+let voices = [];
+function loadVoices() { if (hasTTS) voices = speechSynthesis.getVoices(); }
+loadVoices();
+if (hasTTS) speechSynthesis.onvoiceschanged = loadVoices;
+const NICE = /natural|online|google|neural|samantha|salma|hoda|maged|zariyah|shakir|tarik|aria|jenny/i;
+function voiceFor(lang) {
+  if (!voices.length) loadVoices();
+  let list = voices.filter(v => lang === 'ar' ? /^ar/i.test(v.lang) : /^en[-_]US/i.test(v.lang));
+  if (!list.length && lang === 'en') list = voices.filter(v => /^en/i.test(v.lang));
+  return list.find(v => NICE.test(v.name)) || list[0] || null;
+}
+let warned = false;
+function toast(msg, ms = 4500) {
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), ms);
+}
+function speak(text, lang = 'en', rate = 0.85) {
+  return new Promise(res => {
+    if (!hasTTS || !text) return res();
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = voiceFor(lang);
+    u.lang = lang === 'ar' ? 'ar-EG' : 'en-US';
+    if (v) { u.voice = v; u.lang = v.lang; }
+    else if (lang === 'ar' && !warned && voices.length) { warned = true; toast('الجهاز ده مفيهوش صوت عربي — نزّلي «العربية» من إعدادات تحويل النص لكلام'); }
+    u.rate = rate; u.pitch = 1.08;
+    let done = false;
+    const fin = () => { if (!done) { done = true; clearTimeout(tm); res(); } };
+    u.onend = fin; u.onerror = fin;
+    const tm = setTimeout(fin, 1800 + text.length * 150);
+    setTimeout(() => speechSynthesis.speak(u), 40);
+  });
+}
+function hush() { if (hasTTS) speechSynthesis.cancel(); }
+
+/* ---------- sound effects ---------- */
+let ac = null;
+function tone(freqs, type = 'sine', len = 0.14, vol = 0.18) {
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    freqs.forEach((f, i) => {
+      const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + i * len;
+      o.type = type; o.frequency.value = f;
+      g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + len * 1.6);
+      o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len * 1.7);
+    });
+  } catch (e) {}
+}
+const ding = () => tone([660, 880, 1320], 'triangle', 0.11);
+const buzz = () => tone([220, 180], 'square', 0.13, 0.08);
+const pop = () => tone([520], 'sine', 0.06, 0.1);
+
+/* ---------- confetti ---------- */
+function confetti() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = $('#fx'), x = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#FF6B4A', '#3D6BFF', '#11A57F', '#FFC83D', '#8B5CF6', '#EC4899'];
+  const ps = Array.from({ length: 140 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, r: 5 + Math.random() * 6,
+    vx: -2 + Math.random() * 4, vy: 3 + Math.random() * 4, a: Math.random() * 6, col: pick(cols) }));
+  let f = 0;
+  (function step() {
+    x.clearRect(0, 0, c.width, c.height);
+    ps.forEach(p => { p.x += p.vx; p.y += p.vy; p.a += .1; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.col; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); });
+    if (++f < 180) requestAnimationFrame(step); else x.clearRect(0, 0, c.width, c.height);
+  })();
+}
+
+/* ---------- shapes ---------- */
+const SHAPE = {
+  circle: '<circle cx="50" cy="50" r="40"/>',
+  square: '<rect x="12" y="12" width="76" height="76" rx="4"/>',
+  triangle: '<polygon points="50,10 92,88 8,88"/>',
+  rectangle: '<rect x="5" y="27" width="90" height="46" rx="4"/>',
+  star: '<polygon points="50,6 61,38 95,38 67,58 78,92 50,72 22,92 33,58 5,38 39,38"/>',
+  heart: '<path d="M50 88 C20 66 6 50 6 32 C6 18 17 8 30 8 C40 8 47 14 50 21 C53 14 60 8 70 8 C83 8 94 18 94 32 C94 50 80 66 50 88Z"/>',
+  oval: '<ellipse cx="50" cy="50" rx="44" ry="28"/>',
+  diamond: '<polygon points="50,6 90,50 50,94 10,50"/>'
+};
+const SHAPE_COL = { circle: '#FF6B4A', square: '#3D6BFF', triangle: '#11A57F', rectangle: '#E8930A', star: '#FFC83D', heart: '#EC4899', oval: '#8B5CF6', diamond: '#06B6D4' };
+const shapeSVG = k => `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="${SHAPE_COL[k]}">${SHAPE[k]}</g></svg>`;
+const objs = (e, n, crossFrom = 99) => `<div class="objs">${Array.from({ length: n }, (_, i) => `<span class="${i >= crossFrom ? 'xo' : ''}">${e}</span>`).join('')}</div>`;
+
+/* ========== DATA ========== */
+const AR_LETTERS = [
+  ['ا','ألف','أَرْنَبٌ','🐰'],['ب','باء','بَطَّةٌ','🦆'],['ت','تاء','تُفَّاحَةٌ','🍎'],['ث','ثاء','ثَعْلَبٌ','🦊'],['ج','جيم','جَمَلٌ','🐫'],
+  ['ح','حاء','حِصَانٌ','🐴'],['خ','خاء','خَرُوفٌ','🐑'],['د','دال','دُبٌّ','🐻'],['ذ','ذال','ذُرَةٌ','🌽'],['ر','راء','رِيشَةٌ','🪶'],
+  ['ز','زاي','زَرَافَةٌ','🦒'],['س','سين','سَمَكَةٌ','🐟'],['ش','شين','شَمْسٌ','☀️'],['ص','صاد','صَارُوخٌ','🚀'],['ض','ضاد','ضِفْدَعٌ','🐸'],
+  ['ط','طاء','طَائِرَةٌ','✈️'],['ظ','ظاء','ظَرْفٌ','✉️'],['ع','عين','عِنَبٌ','🍇'],['غ','غين','غَزَالٌ','🦌'],['ف','فاء','فِيلٌ','🐘'],
+  ['ق','قاف','قِطَّةٌ','🐱'],['ك','كاف','كَلْبٌ','🐶'],['ل','لام','لَيْمُونٌ','🍋'],['م','ميم','مَوْزٌ','🍌'],['ن','نون','نَحْلَةٌ','🐝'],
+  ['ه','هاء','هَدِيَّةٌ','🎁'],['و','واو','وَرْدَةٌ','🌹'],['ي','ياء','يَدٌ','✋']
+].map(([l, name, word, e]) => ({ l, name, word, e }));
+const AR_NUMS = ['صِفْرٌ','وَاحِدٌ','اثْنَانِ','ثَلَاثَةٌ','أَرْبَعَةٌ','خَمْسَةٌ','سِتَّةٌ','سَبْعَةٌ','ثَمَانِيَةٌ','تِسْعَةٌ','عَشَرَةٌ'];
+const AR_SENT = [
+  ['هَذَا بَيْتٌ كَبِيرٌ.', '🏠'], ['أُحِبُّ أُمِّي وَأَبِي.', '❤️'], ['الشَّمْسُ جَمِيلَةٌ.', '☀️'],
+  ['يُوسُفُ يَقْرَأُ كِتَابًا.', '📖'], ['الْقِطَّةُ تَشْرَبُ الْحَلِيبَ.', '🐱'], ['أَنَا أَلْعَبُ بِالْكُرَةِ.', '⚽'],
+  ['السَّمَاءُ زَرْقَاءُ.', '🌤️'], ['أَغْسِلُ يَدَيَّ قَبْلَ الْأَكْلِ.', '🧼'], ['السَّمَكَةُ فِي الْمَاءِ.', '🐟'], ['الْوَرْدَةُ حَمْرَاءُ.', '🌹']
+];
+
+const SURAHS = [
+  { n: 1, name: 'الْفَاتِحَةُ', g: 'الْفَاتِحَةِ', basmalaIsAyah: true, ayat: [
+    'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ','الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ','الرَّحْمَٰنِ الرَّحِيمِ','مَالِكِ يَوْمِ الدِّينِ',
+    'إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ','اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ','صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ'] },
+  { n: 112, name: 'الْإِخْلَاصُ', g: 'الْإِخْلَاصِ', ayat: ['قُلْ هُوَ اللَّهُ أَحَدٌ','اللَّهُ الصَّمَدُ','لَمْ يَلِدْ وَلَمْ يُولَدْ','وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ'] },
+  { n: 113, name: 'الْفَلَقُ', g: 'الْفَلَقِ', ayat: ['قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ','مِن شَرِّ مَا خَلَقَ','وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ','وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ','وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ'] },
+  { n: 114, name: 'النَّاسُ', g: 'النَّاسِ', ayat: ['قُلْ أَعُوذُ بِرَبِّ النَّاسِ','مَلِكِ النَّاسِ','إِلَٰهِ النَّاسِ','مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ','الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ','مِنَ الْجِنَّةِ وَالنَّاسِ'] },
+  { n: 108, name: 'الْكَوْثَرُ', g: 'الْكَوْثَرِ', ayat: ['إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ','فَصَلِّ لِرَبِّكَ وَانْحَرْ','إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ'] },
+  { n: 103, name: 'الْعَصْرُ', g: 'الْعَصْرِ', ayat: ['وَالْعَصْرِ','إِنَّ الْإِنسَانَ لَفِي خُسْرٍ','إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ'] }
+];
+const PILLARS = [
+  ['الشَّهَادَتَانِ', 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ', '☝️'],
+  ['الصَّلَاةُ', 'نُصَلِّي خَمْسَ صَلَوَاتٍ كُلَّ يَوْمٍ', '🕌'],
+  ['الزَّكَاةُ', 'نُعْطِي جُزْءًا مِنَ الْمَالِ لِلْفُقَرَاءِ', '🤲'],
+  ['صَوْمُ رَمَضَانَ', 'نَصُومُ شَهْرَ رَمَضَانَ', '🌙'],
+  ['الْحَجُّ', 'حَجُّ بَيْتِ اللَّهِ الْحَرَامِ لِمَنِ اسْتَطَاعَ', '🕋']
+];
+const IMAN = [
+  ['الْإِيمَانُ بِاللَّهِ', '🤍'], ['الْإِيمَانُ بِالْمَلَائِكَةِ', '✨'], ['الْإِيمَانُ بِالْكُتُبِ', '📖'],
+  ['الْإِيمَانُ بِالرُّسُلِ', '🌟'], ['الْإِيمَانُ بِالْيَوْمِ الْآخِرِ', '🌅'], ['الْإِيمَانُ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ', '💫']
+];
+const PRAYERS = [['الْفَجْرُ', 2, '🌅', 'الْفَجْرِ'], ['الظُّهْرُ', 4, '☀️', 'الظُّهْرِ'], ['الْعَصْرُ', 4, '🌤️', 'الْعَصْرِ'], ['الْمَغْرِبُ', 3, '🌇', 'الْمَغْرِبِ'], ['الْعِشَاءُ', 4, '🌙', 'الْعِشَاءِ']];
+const RAKA = { 2: 'رَكْعَتَانِ', 3: 'ثَلَاثُ رَكَعَاتٍ', 4: 'أَرْبَعُ رَكَعَاتٍ' };
+const WUDU = [
+  ['النِّيَّةُ وَالتَّسْمِيَةُ', 'نَقُولُ: بِسْمِ اللَّهِ', '💭'], ['غَسْلُ الْكَفَّيْنِ', 'ثَلَاثَ مَرَّاتٍ', '👐'], ['الْمَضْمَضَةُ', 'ثَلَاثَ مَرَّاتٍ', '💧'],
+  ['الِاسْتِنْشَاقُ', 'ثَلَاثَ مَرَّاتٍ', '👃'], ['غَسْلُ الْوَجْهِ', 'ثَلَاثَ مَرَّاتٍ', '😊'], ['غَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ', 'الْيُمْنَى ثُمَّ الْيُسْرَى', '💪'],
+  ['مَسْحُ الرَّأْسِ', 'مَرَّةً وَاحِدَةً', '🧑'], ['مَسْحُ الْأُذُنَيْنِ', 'مَرَّةً وَاحِدَةً', '👂'], ['غَسْلُ الرِّجْلَيْنِ إِلَى الْكَعْبَيْنِ', 'الْيُمْنَى ثُمَّ الْيُسْرَى', '🦶']
+];
+const DUAS = [
+  ['قَبْلَ الْأَكْلِ', 'بِسْمِ اللَّهِ', '🍽️'],
+  ['بَعْدَ الْأَكْلِ', 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ', '😋'],
+  ['قَبْلَ النَّوْمِ', 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا', '🛏️'],
+  ['عِنْدَ الِاسْتِيقَاظِ', 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ', '🌞'],
+  ['قَبْلَ دُخُولِ الْخَلَاءِ', 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ', '🚪'],
+  ['بَعْدَ الْخُرُوجِ مِنَ الْخَلَاءِ', 'غُفْرَانَكَ', '🚪'],
+  ['عِنْدَ الْعُطَاسِ', 'الْحَمْدُ لِلَّهِ', '🤧'],
+  ['التَّحِيَّةُ', 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ', '👋']
+];
+
+const ABC = [['A','Apple','🍎'],['B','Ball','⚽'],['C','Cat','🐱'],['D','Dog','🐶'],['E','Egg','🥚'],['F','Fish','🐟'],['G','Grapes','🍇'],
+  ['H','Hat','🎩'],['I','Ice cream','🍦'],['J','Juice','🧃'],['K','Kite','🪁'],['L','Lion','🦁'],['M','Moon','🌙'],['N','Nose','👃'],
+  ['O','Orange','🍊'],['P','Pig','🐷'],['Q','Queen','👸'],['R','Rabbit','🐰'],['S','Sun','☀️'],['T','Tree','🌳'],['U','Umbrella','☂️'],
+  ['V','Violin','🎻'],['W','Watermelon','🍉'],['X','Box','📦'],['Y','Yo-yo','🪀'],['Z','Zebra','🦓']].map(([l, w, e]) => ({ l, w, e }));
+const SIGHT = ['the','and','a','to','I','you','it','in','is','said','for','up','look','go','we','little','down','can','see','not',
+  'one','my','me','big','come','blue','red','where','jump','away','here','help','make','yellow','two','play','run','find','three','funny'];
+const EN_SENT = [['I see a big red ball.','🔴'],['The cat can jump.','🐱'],['We like to play.','🧒'],['My dog is little.','🐶'],
+  ['Look at the yellow sun.','☀️'],['I can run fast.','🏃'],['The fish is in the water.','🐟'],['Youssef reads a book.','📖'],
+  ['I have two blue cars.','🚙'],['Come and help me.','🤝']];
+const COLORS = [['red','#EF4444'],['blue','#3B82F6'],['yellow','#FACC15'],['green','#22C55E'],['orange','#F97316'],['purple','#A855F7'],
+  ['pink','#F472B6'],['brown','#92400E'],['black','#111111'],['white','#FFFFFF']];
+
+const HELPERS = [['Doctor','🧑‍⚕️','A doctor helps sick people get better.','Who helps sick people get better?'],
+  ['Firefighter','🧑‍🚒','A firefighter puts out fires.','Who puts out fires?'],
+  ['Police Officer','👮','A police officer keeps us safe.','Who keeps us safe on the street?'],
+  ['Teacher','🧑‍🏫','A teacher helps us learn.','Who helps us learn at school?'],
+  ['Farmer','🧑‍🌾','A farmer grows our food.','Who grows our food?'],
+  ['Mail Carrier','📬','A mail carrier brings letters to our homes.','Who brings letters to our homes?'],
+  ['Chef','🧑‍🍳','A chef cooks food.','Who cooks food in a restaurant?'],
+  ['Pilot','🧑‍✈️','A pilot flies airplanes.','Who flies airplanes?'],
+  ['Dentist','🦷','A dentist takes care of our teeth.','Who takes care of our teeth?'],
+  ['Builder','👷','A builder builds houses.','Who builds houses?']];
+const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MONTH_E = ['⛄','💝','🌱','🌧️','🌷','🏖️','☀️','🍉','🎒','🎃','🍂','❄️'];
+const TRANS = [['car','🚗','land'],['bus','🚌','land'],['train','🚆','land'],['bike','🚲','land'],['truck','🚚','land'],
+  ['boat','⛵','water'],['ship','🚢','water'],['airplane','✈️','air'],['helicopter','🚁','air'],['rocket','🚀','air']];
+const PLACES = { land: ['Land','🛣️'], water: ['Water','🌊'], air: ['Air','☁️'] };
+const NEEDS = [['food','🍎','need'],['water','💧','need'],['a home','🏠','need'],['clothes','👕','need'],
+  ['a toy','🧸','want'],['candy','🍬','want'],['a video game','🎮','want'],['a balloon','🎈','want']];
+const CONTINENTS = [['Africa','🌍','Egypt is in Africa.'],['Asia','🌏','Asia is the biggest continent.'],['Europe','🌍','Europe is north of Africa.'],
+  ['North America','🌎','The United States is in North America.'],['South America','🌎','Brazil is in South America.'],
+  ['Australia','🦘','Kangaroos live in Australia.'],['Antarctica','🐧','Antarctica is the coldest continent.']];
+
+const SENSES = [['Eyes','👀','see','I see with my eyes.'],['Ears','👂','hear','I hear with my ears.'],['Nose','👃','smell','I smell with my nose.'],
+  ['Tongue','👅','taste','I taste with my tongue.'],['Hands','✋','touch','I touch with my hands.']];
+const LIVING = [['dog','🐶',1],['tree','🌳',1],['flower','🌻',1],['fish','🐟',1],['bird','🐦',1],['child','🧒',1],['butterfly','🦋',1],
+  ['rock','🪨',0],['chair','🪑',0],['car','🚗',0],['ball','⚽',0],['cup','☕',0],['pencil','✏️',0],['shoe','👟',0]];
+const WEATHER = [['sunny','☀️'],['rainy','🌧️'],['cloudy','☁️'],['snowy','❄️'],['windy','💨'],['stormy','⛈️']];
+const PLANT = [['Roots','🥕','Roots take water from the soil.','Which part takes water from the soil?'],
+  ['Stem','🌿','The stem holds the plant up.','Which part holds the plant up?'],
+  ['Leaves','🍃','Leaves make food from sunlight.','Which part makes food from sunlight?'],
+  ['Flower','🌸','The flower makes seeds.','Which part makes seeds?'],
+  ['Seed','🌱','A seed grows into a new plant.','What grows into a new plant?']];
+const MATTER = [['ice','🧊','solid'],['a rock','🪨','solid'],['a book','📕','solid'],['an apple','🍎','solid'],
+  ['water','💧','liquid'],['milk','🥛','liquid'],['juice','🧃','liquid'],['steam','♨️','gas'],['the air in a balloon','🎈','gas']];
+const BABIES = [['cat','🐱','kitten'],['dog','🐶','puppy'],['cow','🐮','calf'],['sheep','🐑','lamb'],['horse','🐴','foal'],
+  ['chicken','🐔','chick'],['duck','🦆','duckling'],['frog','🐸','tadpole']];
+
+const EN_NUM = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+const THINGS = ['🍎','⭐','🐟','🚗','🎈','🍓','🐥','⚽','🍪','🌸','🦋','🍩'];
+
+/* ========== QUESTION MAKERS (first option is the right one) ========== */
+const numOpts = (n, lo, hi, k = 3) => { const s = new Set([n]); while (s.size < k) s.add(rnd(Math.max(lo, n - 3), Math.min(hi, n + 3))); return [...s].map(x => ({ t: String(x) })); };
+const fixOrder = (opts) => opts; // first = correct; quiz shuffles
+
+const SUBJECTS = [
+{ key: 'ar', name: 'عربي', sub: 'Arabic', icon: 'أ ب', lang: 'ar', dir: 'rtl', say: 'يلا نتعلم عربي',
+  acts: [
+  { t: 'الْحُرُوفُ', i: '🔤', k: 'اسمع', type: 'cards', cards: () => AR_LETTERS.map(L => ({ b: L.l, e: L.e, s: L.word, say: `${L.name}. ${L.l} ${L.word}` })) },
+  { t: 'اسْمَعْ وَاخْتَرِ الْحَرْفَ', i: '👂', k: 'العب', type: 'quiz', gen: () => { const L = pick(AR_LETTERS);
+      return { p: 'اسْمَعْ وَاخْتَرِ الْحَرْفَ', say: `فين حرف ال${L.name}؟`, opts: [L, ...others(AR_LETTERS, L, 3)].map(x => ({ t: x.l })) }; } },
+  { t: 'الْحَرْفُ الْأَوَّلُ', i: '🅰️', k: 'العب', type: 'quiz', gen: () => { const L = pick(AR_LETTERS);
+      return { p: `بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «${L.word}»؟`, say: `بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ${L.word}؟`, v: `${L.e}<span class="w">${L.word}</span>`,
+        opts: [L, ...others(AR_LETTERS, L, 2)].map(x => ({ t: x.l })) }; } },
+  { t: 'اسْمَعْ وَاخْتَرِ الصُّورَةَ', i: '🖼️', k: 'العب', type: 'quiz', gen: () => { const L = pick(AR_LETTERS);
+      return { p: 'اسْمَعْ وَاخْتَرِ الصُّورَةَ', say: L.word, opts: [L, ...others(AR_LETTERS, L, 3)].map(x => ({ e: x.e, t: x.word })) }; } },
+  { t: 'اقْرَأْ مَعِي', i: '📖', k: 'اقرأ', type: 'read', items: AR_SENT },
+  { t: 'الْأَرْقَامُ', i: '🔢', k: 'اسمع', type: 'cards', cards: () => AR_NUMS.slice(1).map((w, i) => ({ b: arNum(i + 1), s: w, x: String(i + 1), say: w })) },
+  { t: 'عُدَّ بِالْعَرَبِيَّةِ', i: '🧮', k: 'العب', type: 'quiz', gen: () => { const n = rnd(1, 10), e = pick(THINGS);
+      const s = new Set([n]); while (s.size < 3) s.add(rnd(1, 10));
+      return { p: 'كَمْ عَدَدُهَا؟', say: 'عُدَّ مَعِي. كَمْ عَدَدُهَا؟', v: objs(e, n), opts: [...s].map(x => ({ t: arNum(x) })), right: arNum(n) }; } }
+  ] },
+
+{ key: 'is', name: 'دين', sub: 'التربية الإسلامية', icon: '🕌', lang: 'ar', dir: 'rtl', say: 'يلا نتعلم التربية الإسلامية',
+  acts: [
+  { t: 'قِصَارُ السُّوَرِ', i: '📗', k: 'احفظ', type: 'surahs' },
+  { t: 'أَرْكَانُ الْإِسْلَامِ', i: '🕋', k: 'اسمع', type: 'cards', wide: true, cards: () => PILLARS.map((p, i) => ({ n: arNum(i + 1), e: p[2], b: p[0], s: p[1], say: `${p[0]}. ${p[1]}` })) },
+  { t: 'أَرْكَانُ الْإِيمَانِ', i: '💚', k: 'اسمع', type: 'cards', wide: true, cards: () => IMAN.map((p, i) => ({ n: arNum(i + 1), e: p[1], b: p[0], say: p[0] })) },
+  { t: 'الصَّلَوَاتُ الْخَمْسُ', i: '🧎', k: 'اسمع', type: 'cards', cards: () => PRAYERS.map(p => ({ e: p[2], b: p[0], s: RAKA[p[1]], say: `صَلَاةُ ${p[3]}، ${RAKA[p[1]]}` })) },
+  { t: 'خُطُوَاتُ الْوُضُوءِ', i: '💧', k: 'اسمع', type: 'cards', wide: true, cards: () => WUDU.map((w, i) => ({ n: arNum(i + 1), e: w[2], b: w[0], s: w[1], say: `${w[0]}، ${w[1]}` })) },
+  { t: 'أَدْعِيَةٌ يَوْمِيَّةٌ', i: '🤲', k: 'احفظ', type: 'cards', wide: true, cards: () => DUAS.map(d => ({ e: d[2], s: d[0], d: d[1], say: d[1] })) },
+  { t: 'مُسَابَقَةٌ إِسْلَامِيَّةٌ', i: '🏆', k: 'العب', type: 'quiz', bank: () => [
+      { p: 'كَمْ رُكْنًا لِلْإِسْلَامِ؟', opts: [{ t: '٥' }, { t: '٣' }, { t: '٧' }] },
+      { p: 'كَمْ رُكْنًا لِلْإِيمَانِ؟', opts: [{ t: '٦' }, { t: '٤' }, { t: '٥' }] },
+      { p: 'كَمْ صَلَاةً نُصَلِّي فِي الْيَوْمِ؟', opts: [{ t: '٥' }, { t: '٢' }, { t: '١٠' }] },
+      { p: 'صَلَاةُ الْفَجْرِ كَمْ رَكْعَةً؟', opts: [{ t: '٢' }, { t: '٤' }, { t: '٣' }] },
+      { p: 'صَلَاةُ الْمَغْرِبِ كَمْ رَكْعَةً؟', opts: [{ t: '٣' }, { t: '٢' }, { t: '٤' }] },
+      { p: 'مَاذَا نَقُولُ قَبْلَ الْأَكْلِ؟', opts: [{ t: 'بِسْمِ اللَّهِ' }, { t: 'غُفْرَانَكَ' }, { t: 'السَّلَامُ عَلَيْكُمْ' }] },
+      { p: 'مَاذَا نَقُولُ عِنْدَمَا نَعْطِسُ؟', opts: [{ t: 'الْحَمْدُ لِلَّهِ' }, { t: 'بِسْمِ اللَّهِ' }, { t: 'غُفْرَانَكَ' }] },
+      { p: 'مَاذَا نَقُولُ عِنْدَمَا نُقَابِلُ أَحَدًا؟', opts: [{ t: 'السَّلَامُ عَلَيْكُمْ' }, { t: 'الْحَمْدُ لِلَّهِ' }, { t: 'غُفْرَانَكَ' }] },
+      { p: 'فِي أَيِّ شَهْرٍ نَصُومُ؟', opts: [{ t: 'رَمَضَانَ', e: '🌙' }, { t: 'شَعْبَانَ' }, { t: 'رَجَبٍ' }] },
+      { p: 'أَيْنَ الْكَعْبَةُ؟', opts: [{ t: 'فِي مَكَّةَ الْمُكَرَّمَةِ', e: '🕋' }, { t: 'فِي الْقَاهِرَةِ' }, { t: 'فِي دُبَيّ' }] },
+      { p: 'مَا كِتَابُ الْمُسْلِمِينَ؟', opts: [{ t: 'الْقُرْآنُ الْكَرِيمُ', e: '📗' }, { t: 'كِتَابُ الْقِصَصِ' }, { t: 'كِتَابُ الرَّسْمِ' }] },
+      { p: 'مَنْ خَاتَمُ الْأَنْبِيَاءِ؟', opts: [{ t: 'مُحَمَّدٌ ﷺ' }, { t: 'نُوحٌ عَلَيْهِ السَّلَامُ' }, { t: 'إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ' }] },
+      { p: 'مَاذَا نَغْسِلُ أَوَّلًا فِي الْوُضُوءِ؟', opts: [{ t: 'الْكَفَّيْنِ', e: '👐' }, { t: 'الرِّجْلَيْنِ', e: '🦶' }, { t: 'الْوَجْهَ', e: '😊' }] },
+      { p: 'كَمْ آيَةً فِي سُورَةِ الْفَاتِحَةِ؟', opts: [{ t: '٧' }, { t: '٥' }, { t: '١٠' }] },
+      { p: 'مَاذَا نَقُولُ بَعْدَ الْخُرُوجِ مِنَ الْخَلَاءِ؟', opts: [{ t: 'غُفْرَانَكَ' }, { t: 'بِسْمِ اللَّهِ' }, { t: 'اللَّهُ أَكْبَرُ' }] }
+    ] }
+  ] },
+
+{ key: 'en', name: 'English', sub: 'إنجليزي', icon: '🔠', lang: 'en', dir: 'ltr', say: "Let's learn English!",
+  acts: [
+  { t: 'ABC', i: '🍎', k: 'Listen', type: 'cards', cards: () => ABC.map(a => ({ b: a.l + a.l.toLowerCase(), e: a.e, s: a.w,
+      say: a.l === 'X' ? 'X. Box ends with X.' : `${a.l}. ${a.l} is for ${a.w}.` })) },
+  { t: 'Find the Letter', i: '👂', k: 'Play', type: 'quiz', gen: () => { const a = pick(ABC);
+      return { p: 'Listen and find the letter', say: `Find the letter ${a.l}.`, opts: [a, ...others(ABC, a, 3)].map(x => ({ t: x.l + x.l.toLowerCase() })) }; } },
+  { t: 'First Sound', i: '🔤', k: 'Play', type: 'quiz', gen: () => { const pool = ABC.filter(a => a.l !== 'X'); const a = pick(pool);
+      return { p: `What letter does "${a.w}" start with?`, say: `What letter does ${a.w} start with?`, v: `${a.e}<span class="w">${a.w}</span>`,
+        opts: [a, ...others(pool, a, 2)].map(x => ({ t: x.l })) }; } },
+  { t: 'Sight Words', i: '👀', k: 'Listen', type: 'cards', cards: () => SIGHT.map(w => ({ b: w, say: w, small: true })) },
+  { t: 'Word Hunt', i: '🔎', k: 'Play', type: 'quiz', gen: () => { const w = pick(SIGHT);
+      return { p: 'Listen and tap the word', say: `Find the word: ${w}.`, opts: [w, ...others(SIGHT, w, 3)].map(x => ({ t: x })) }; } },
+  { t: 'Read Along', i: '📖', k: 'Read', type: 'read', items: EN_SENT },
+  { t: 'Colors', i: '🎨', k: 'Play', type: 'quiz', gen: () => { const c = pick(COLORS);
+      return { p: `Find ${c[0]}`, say: `Can you find ${c[0]}?`, opts: [c, ...others(COLORS, c, 3)].map(x => ({ h: `<span class="swatch" style="background:${x[1]}"></span>`, t: x[0] })) }; } }
+  ] },
+
+{ key: 'so', name: 'Social Studies', sub: 'دراسات', icon: '🌍', lang: 'en', dir: 'ltr', say: "Let's learn Social Studies!",
+  acts: [
+  { t: 'Community Helpers', i: '🧑‍🚒', k: 'Listen', type: 'cards', cards: () => HELPERS.map(h => ({ e: h[1], s: h[0], say: h[2] })) },
+  { t: 'Who Helps?', i: '🙋', k: 'Play', type: 'quiz', gen: () => { const h = pick(HELPERS);
+      return { p: h[3], opts: [h, ...others(HELPERS, h, 2)].map(x => ({ e: x[1], t: x[0] })) }; } },
+  { t: 'Days of the Week', i: '📅', k: 'Listen', type: 'cards', cards: () => DAYS.map((d, i) => ({ n: String(i + 1), b: d.slice(0, 3), s: d, say: d })) },
+  { t: 'What Day Is Next?', i: '➡️', k: 'Play', type: 'quiz', gen: () => { const i = rnd(0, 6), nx = DAYS[(i + 1) % 7];
+      return { p: `What day comes after ${DAYS[i]}?`, opts: [nx, ...others(DAYS, nx, 2)].map(x => ({ t: x })) }; } },
+  { t: 'Months', i: '🗓️', k: 'Listen', type: 'cards', cards: () => MONTHS.map((m, i) => ({ n: String(i + 1), e: MONTH_E[i], s: m, say: m })) },
+  { t: 'Land, Water, Air', i: '🚢', k: 'Play', type: 'quiz', gen: () => { const t = pick(TRANS);
+      return { p: `Where does a ${t[0]} go?`, v: t[1], opts: [t[2], ...Object.keys(PLACES).filter(k => k !== t[2])].map(k => ({ e: PLACES[k][1], t: PLACES[k][0] })) }; } },
+  { t: 'Needs & Wants', i: '🏠', k: 'Play', type: 'quiz', gen: () => { const n = pick(NEEDS);
+      const opts = n[2] === 'need' ? [{ t: 'Need' }, { t: 'Want' }] : [{ t: 'Want' }, { t: 'Need' }];
+      return { p: `Is ${n[0]} a need or a want?`, v: n[1], opts }; } },
+  { t: 'Continents', i: '🗺️', k: 'Listen', type: 'cards', cards: () => CONTINENTS.map(c => ({ e: c[1], s: c[0], x: c[2], say: `${c[0]}. ${c[2]}` })) },
+  { t: 'World Quiz', i: '🌎', k: 'Play', type: 'quiz', bank: () => [
+      { p: 'Egypt is in which continent?', opts: [{ t: 'Africa' }, { t: 'Europe' }, { t: 'Asia' }] },
+      { p: 'The United States is in which continent?', opts: [{ t: 'North America' }, { t: 'Africa' }, { t: 'Australia' }] },
+      { p: 'Which continent is the coldest?', opts: [{ t: 'Antarctica', e: '🐧' }, { t: 'Africa' }, { t: 'South America' }] },
+      { p: 'Which continent is the biggest?', opts: [{ t: 'Asia' }, { t: 'Europe' }, { t: 'Australia' }] },
+      { p: 'Kangaroos live in which continent?', opts: [{ t: 'Australia', e: '🦘' }, { t: 'Antarctica' }, { t: 'Europe' }] },
+      { p: 'How many continents are there?', opts: [{ t: '7' }, { t: '5' }, { t: '10' }] },
+      { p: 'How many days are in a week?', opts: [{ t: '7' }, { t: '5' }, { t: '12' }] },
+      { p: 'How many months are in a year?', opts: [{ t: '12' }, { t: '7' }, { t: '10' }] }
+    ] }
+  ] },
+
+{ key: 'sc', name: 'Science', sub: 'علوم', icon: '🔬', lang: 'en', dir: 'ltr', say: "Let's learn Science!",
+  acts: [
+  { t: 'Five Senses', i: '👀', k: 'Listen', type: 'cards', cards: () => SENSES.map(s => ({ e: s[1], s: s[0], x: `I ${s[2]}`, say: s[3] })) },
+  { t: 'Senses Quiz', i: '👃', k: 'Play', type: 'quiz', bank: () => [
+      { p: 'I smell a flower with my…', v: '🌸', opts: [{ e: '👃', t: 'Nose' }, { e: '👂', t: 'Ears' }, { e: '✋', t: 'Hands' }] },
+      { p: 'I hear music with my…', v: '🎵', opts: [{ e: '👂', t: 'Ears' }, { e: '👀', t: 'Eyes' }, { e: '👅', t: 'Tongue' }] },
+      { p: 'I see a rainbow with my…', v: '🌈', opts: [{ e: '👀', t: 'Eyes' }, { e: '👃', t: 'Nose' }, { e: '👂', t: 'Ears' }] },
+      { p: 'I taste ice cream with my…', v: '🍦', opts: [{ e: '👅', t: 'Tongue' }, { e: '✋', t: 'Hands' }, { e: '👀', t: 'Eyes' }] },
+      { p: 'I feel a soft cat with my…', v: '🐱', opts: [{ e: '✋', t: 'Hands' }, { e: '👂', t: 'Ears' }, { e: '👃', t: 'Nose' }] },
+      { p: 'I hear a bell with my…', v: '🔔', opts: [{ e: '👂', t: 'Ears' }, { e: '👅', t: 'Tongue' }, { e: '👀', t: 'Eyes' }] },
+      { p: 'I see the moon with my…', v: '🌙', opts: [{ e: '👀', t: 'Eyes' }, { e: '✋', t: 'Hands' }, { e: '👃', t: 'Nose' }] },
+      { p: 'I smell cookies with my…', v: '🍪', opts: [{ e: '👃', t: 'Nose' }, { e: '👂', t: 'Ears' }, { e: '👀', t: 'Eyes' }] }
+    ] },
+  { t: 'Living or Not?', i: '🌱', k: 'Play', type: 'quiz', gen: () => { const l = pick(LIVING);
+      const opts = l[2] ? [{ e: '💚', t: 'Living' }, { e: '🪨', t: 'Non-living' }] : [{ e: '🪨', t: 'Non-living' }, { e: '💚', t: 'Living' }];
+      return { p: `Is a ${l[0]} living or non-living?`, v: l[1], opts }; } },
+  { t: 'Weather', i: '🌦️', k: 'Play', type: 'quiz', gen: () => { const w = pick(WEATHER);
+      return { p: `Which one is ${w[0]}?`, opts: [w, ...others(WEATHER, w, 3)].map(x => ({ e: x[1], t: x[0] })) }; } },
+  { t: 'Parts of a Plant', i: '🌻', k: 'Listen', type: 'cards', cards: () => PLANT.map(p => ({ e: p[1], s: p[0], x: p[2], say: p[2] })) },
+  { t: 'Plant Quiz', i: '🌿', k: 'Play', type: 'quiz', gen: () => { const p = pick(PLANT);
+      return { p: p[3], opts: [p, ...others(PLANT, p, 2)].map(x => ({ e: x[1], t: x[0] })) }; } },
+  { t: 'Solid, Liquid, Gas', i: '🧊', k: 'Play', type: 'quiz', gen: () => { const m = pick(MATTER);
+      const all = { solid: '🧊', liquid: '💧', gas: '♨️' };
+      return { p: `Is ${m[0]} a solid, a liquid, or a gas?`, v: m[1], opts: [m[2], ...Object.keys(all).filter(k => k !== m[2])].map(k => ({ e: all[k], t: k[0].toUpperCase() + k.slice(1) })) }; } },
+  { t: 'Animal Babies', i: '🐣', k: 'Play', type: 'quiz', gen: () => { const b = pick(BABIES);
+      return { p: `A baby ${b[0]} is called a…`, v: b[1], opts: [b, ...others(BABIES, b, 2)].map(x => ({ t: x[2] })) }; } }
+  ] },
+
+{ key: 'ma', name: 'Math', sub: 'رياضيات', icon: '➕', lang: 'en', dir: 'ltr', say: "Let's do Math!",
+  acts: [
+  { t: 'Numbers 1–20', i: '🔢', k: 'Listen', type: 'cards', cards: () => EN_NUM.slice(1).map((w, i) => ({ b: String(i + 1), s: w, say: w })) },
+  { t: 'Count It', i: '🍎', k: 'Play', type: 'quiz', gen: () => { const n = rnd(1, 10), e = pick(THINGS);
+      return { p: 'How many?', say: 'Count with me. How many are there?', v: objs(e, n), opts: numOpts(n, 1, 10) }; } },
+  { t: 'Hear the Number', i: '👂', k: 'Play', type: 'quiz', gen: () => { const n = rnd(0, 20);
+      return { p: 'Listen and find the number', say: `Find the number ${n}.`, opts: numOpts(n, 0, 20, 4) }; } },
+  { t: 'Add It Up', i: '➕', k: 'Play', type: 'quiz', gen: () => { const a = rnd(1, 6), b = rnd(1, 10 - a), e = pick(THINGS);
+      return { p: `${a} + ${b} = ?`, say: `What is ${a} plus ${b}?`, v: `<div class="eq">${objs(e, a)}<b>+</b>${objs(e, b)}</div>`, opts: numOpts(a + b, 1, 10) }; } },
+  { t: 'Take Away', i: '➖', k: 'Play', type: 'quiz', gen: () => { const a = rnd(3, 10), b = rnd(1, a - 1), e = pick(THINGS);
+      return { p: `${a} − ${b} = ?`, say: `What is ${a} take away ${b}?`, v: objs(e, a, a - b), opts: numOpts(a - b, 0, 10) }; } },
+  { t: 'Shapes', i: '🔺', k: 'Listen', type: 'cards', cards: () => Object.keys(SHAPE).map(k => ({ h: shapeSVG(k), s: k[0].toUpperCase() + k.slice(1), say: `This is a ${k}.` })) },
+  { t: 'Find the Shape', i: '⭐', k: 'Play', type: 'quiz', gen: () => { const keys = Object.keys(SHAPE), k = pick(keys);
+      return { p: `Find the ${k}`, say: `Can you find the ${k}?`, opts: [k, ...others(keys, k, 3)].map(x => ({ h: shapeSVG(x) })) }; } },
+  { t: 'More or Less', i: '⚖️', k: 'Play', type: 'quiz', gen: () => {
+      if (Math.random() < .5) { const a = rnd(2, 9); let b = rnd(1, 9); while (b === a) b = rnd(1, 9); const e = pick(THINGS);
+        return { p: 'Which group has more?', opts: [{ h: objs(e, Math.max(a, b)) }, { h: objs(e, Math.min(a, b)) }] }; }
+      const a = rnd(1, 20); let b = rnd(1, 20); while (b === a) b = rnd(1, 20);
+      return { p: 'Which number is bigger?', opts: [{ t: String(Math.max(a, b)) }, { t: String(Math.min(a, b)) }] }; } },
+  { t: 'Patterns', i: '🔁', k: 'Play', type: 'quiz', gen: () => {
+      const unit = shuffle(THINGS).slice(0, rnd(2, 3)); const len = unit.length * 2 + 1;
+      const seq = Array.from({ length: len }, (_, i) => unit[i % unit.length]); const ans = unit[len % unit.length];
+      const wrong = shuffle(THINGS.filter(x => x !== ans)).slice(0, 2);
+      return { p: 'What comes next?', v: `<div class="objs">${seq.map(x => `<span>${x}</span>`).join('')}<span>❓</span></div>`, opts: [ans, ...wrong].map(x => ({ e: x })) }; } }
+  ] }
+];
+
+/* ========== STORIES (q.opts: first = right answer) ========== */
+const STORIES_AR = [
+{ id: 'ar-dove', t: 'الْحَمَامَةُ وَالنَّمْلَةُ', c: '🕊️', topic: 'حكاية', pages: [
+  ['🐜💧', 'كَانَتْ نَمْلَةٌ صَغِيرَةٌ تَشْرَبُ مِنَ النَّهْرِ، فَوَقَعَتْ فِي الْمَاءِ.'],
+  ['🕊️🍃', 'رَأَتْهَا حَمَامَةٌ طَيِّبَةٌ، فَرَمَتْ لَهَا وَرَقَةَ شَجَرٍ.'],
+  ['🐜🍃', 'صَعِدَتِ النَّمْلَةُ عَلَى الْوَرَقَةِ وَوَصَلَتْ إِلَى الشَّاطِئِ. قَالَتْ: شُكْرًا يَا حَمَامَةُ!'],
+  ['🏹', 'وَفِي يَوْمٍ آخَرَ، جَاءَ صَيَّادٌ يُرِيدُ أَنْ يَصْطَادَ الْحَمَامَةَ.'],
+  ['🐜🦶', 'قَرَصَتِ النَّمْلَةُ رِجْلَ الصَّيَّادِ، فَصَرَخَ، وَطَارَتِ الْحَمَامَةُ بَعِيدًا.'],
+  ['🕊️❤️🐜', 'صَارَتِ الْحَمَامَةُ وَالنَّمْلَةُ صَدِيقَتَيْنِ. مَنْ يُسَاعِدْ غَيْرَهُ يَجِدْ مَنْ يُسَاعِدُهُ.']],
+  q: { p: 'كَيْفَ سَاعَدَتِ الْحَمَامَةُ النَّمْلَةَ؟', opts: [{ t: 'رَمَتْ لَهَا وَرَقَةَ شَجَرٍ', e: '🍃' }, { t: 'أَعْطَتْهَا طَعَامًا', e: '🍞' }, { t: 'غَنَّتْ لَهَا', e: '🎵' }] } },
+{ id: 'ar-fox', t: 'الثَّعْلَبُ وَالْعِنَبُ', c: '🦊', topic: 'حكاية', pages: [
+  ['🦊😋', 'كَانَ ثَعْلَبٌ جَائِعٌ يَمْشِي فِي الْبُسْتَانِ.'],
+  ['🍇', 'رَأَى عُنْقُودَ عِنَبٍ كَبِيرًا مُعَلَّقًا فِي مَكَانٍ عَالٍ.'],
+  ['🦊⬆️', 'قَفَزَ الثَّعْلَبُ مَرَّةً، وَمَرَّتَيْنِ، وَثَلَاثَ مَرَّاتٍ، وَلَمْ يَصِلْ إِلَى الْعِنَبِ.'],
+  ['🦊😒', 'قَالَ الثَّعْلَبُ: هَذَا الْعِنَبُ حَامِضٌ، لَا أُرِيدُهُ! وَمَشَى بَعِيدًا.'],
+  ['💡', 'لَكِنَّ الْعِنَبَ كَانَ حُلْوًا! الثَّعْلَبُ لَمْ يَصِلْ إِلَيْهِ، فَقَالَ إِنَّهُ حَامِضٌ.']],
+  q: { p: 'مَاذَا قَالَ الثَّعْلَبُ عَنِ الْعِنَبِ؟', opts: [{ t: 'حَامِضٌ' }, { t: 'حُلْوٌ' }, { t: 'صَغِيرٌ' }] } },
+{ id: 'ar-tree', t: 'يُوسُفُ وَالشَّجَرَةُ', c: '🌳', topic: 'أخلاق', pages: [
+  ['👦🌱', 'أَعْطَتِ الْمُعَلِّمَةُ يُوسُفَ بِذْرَةً صَغِيرَةً.'],
+  ['🪴', 'وَضَعَ يُوسُفُ الْبِذْرَةَ فِي أَصِيصٍ فِيهِ تُرَابٌ.'],
+  ['💧', 'وَكُلَّ يَوْمٍ كَانَ يُوسُفُ يَسْقِي الْبِذْرَةَ بِالْمَاءِ.'],
+  ['☀️🌱', 'وَضَعَهَا فِي الشَّمْسِ، فَخَرَجَتْ مِنْهَا نَبْتَةٌ خَضْرَاءُ صَغِيرَةٌ.'],
+  ['🌳😊', 'كَبِرَتِ النَّبْتَةُ وَصَارَتْ شَجَرَةً جَمِيلَةً. فَرِحَ يُوسُفُ وَقَالَ: الْحَمْدُ لِلَّهِ!']],
+  q: { p: 'مَاذَا كَانَ يُوسُفُ يُعْطِي الْبِذْرَةَ كُلَّ يَوْمٍ؟', opts: [{ t: 'مَاءً', e: '💧' }, { t: 'حَلْوَى', e: '🍬' }, { t: 'لُعْبَةً', e: '🧸' }] } },
+{ id: 'ar-cat', t: 'لُولُو تَقُولُ الْحَقِيقَةَ', c: '🐱', topic: 'أخلاق', pages: [
+  ['🐱', 'كَانَتِ الْقِطَّةُ لُولُو تَلْعَبُ فِي الْمَطْبَخِ.'],
+  ['🥛💥', 'قَفَزَتْ عَلَى الطَّاوِلَةِ، فَوَقَعَ الْكُوبُ وَانْكَسَرَ!'],
+  ['🐱😟', 'خَافَتْ لُولُو كَثِيرًا. هَلْ تَخْتَبِئُ، أَمْ تَقُولُ الْحَقِيقَةَ؟'],
+  ['🐱👩', 'ذَهَبَتْ إِلَى أُمِّهَا وَقَالَتْ: أَنَا كَسَرْتُ الْكُوبَ، أَنَا آسِفَةٌ.'],
+  ['🤗', 'حَضَنَتْهَا أُمُّهَا وَقَالَتْ: أَحْسَنْتِ لِأَنَّكِ قُلْتِ الْحَقِيقَةَ. الصِّدْقُ شَيْءٌ جَمِيلٌ.']],
+  q: { p: 'مَاذَا فَعَلَتْ لُولُو؟', opts: [{ t: 'قَالَتِ الْحَقِيقَةَ', e: '😊' }, { t: 'اخْتَبَأَتْ', e: '🙈' }, { t: 'نَامَتْ', e: '😴' }] } },
+{ id: 'ar-bird', t: 'الْعُصْفُورُ الصَّغِيرُ يَطِيرُ', c: '🐦', topic: 'أخلاق', pages: [
+  ['🪺🐦', 'فِي عُشٍّ فَوْقَ الشَّجَرَةِ، كَانَ يَعِيشُ عُصْفُورٌ صَغِيرٌ.'],
+  ['🐦😨', 'قَالَتِ الْأُمُّ: هَيَّا نَتَعَلَّمِ الطَّيَرَانَ! قَالَ الْعُصْفُورُ: أَنَا خَائِفٌ.'],
+  ['🐦🪽', 'قَالَتِ الْأُمُّ: حَرِّكْ جَنَاحَيْكَ هَكَذَا، وَحَاوِلْ مَرَّةً وَاحِدَةً.'],
+  ['🐦🌿', 'حَاوَلَ الْعُصْفُورُ، فَوَقَعَ عَلَى غُصْنٍ قَرِيبٍ. لَكِنَّهُ لَمْ يَسْتَسْلِمْ.'],
+  ['🐦☁️', 'حَاوَلَ مَرَّةً أُخْرَى وَأُخْرَى، حَتَّى طَارَ عَالِيًا فِي السَّمَاءِ! الْمُحَاوَلَةُ تَصْنَعُ النَّجَاحَ.']],
+  q: { p: 'مَاذَا تَعَلَّمَ الْعُصْفُورُ؟', opts: [{ t: 'الطَّيَرَانَ', e: '🪽' }, { t: 'السِّبَاحَةَ', e: '🏊' }, { t: 'الْغِنَاءَ', e: '🎵' }] } },
+{ id: 'ar-grandma', t: 'يُوسُفُ يُسَاعِدُ جَدَّتَهُ', c: '👵', topic: 'أخلاق', pages: [
+  ['👵🛍️', 'زَارَتِ الْجَدَّةُ بَيْتَ يُوسُفَ، وَمَعَهَا أَكْيَاسٌ كَثِيرَةٌ.'],
+  ['👦💪', 'قَالَ يُوسُفُ: أَنَا أُسَاعِدُكِ يَا جَدَّتِي! وَحَمَلَ كِيسًا صَغِيرًا.'],
+  ['🥛', 'ثُمَّ أَحْضَرَ لَهَا كُوبًا مِنَ الْمَاءِ لِتَشْرَبَ.'],
+  ['👵📖', 'جَلَسَتِ الْجَدَّةُ وَحَكَتْ لِيُوسُفَ حِكَايَةً جَمِيلَةً.'],
+  ['🤲', 'قَالَتِ الْجَدَّةُ: حَفِظَكَ اللَّهُ يَا يُوسُفُ. وَفَرِحَ يُوسُفُ لِأَنَّهُ سَاعَدَ جَدَّتَهُ.']],
+  q: { p: 'مَاذَا أَحْضَرَ يُوسُفُ لِجَدَّتِهِ؟', opts: [{ t: 'كُوبَ مَاءٍ', e: '🥛' }, { t: 'كُرَةً', e: '⚽' }, { t: 'قَلَمًا', e: '✏️' }] } },
+{ id: 'ar-camel', t: 'الْجَمَلُ الصَّبُورُ', c: '🐫', topic: 'علوم', pages: [
+  ['🐫🏜️', 'فِي الصَّحْرَاءِ الْكَبِيرَةِ، كَانَ يَعِيشُ جَمَلٌ اسْمُهُ صَابِرٌ.'],
+  ['☀️', 'كَانَتِ الشَّمْسُ حَارَّةً جِدًّا، وَالطَّرِيقُ طَوِيلًا.'],
+  ['🐫🎒', 'حَمَلَ صَابِرٌ الْأَمْتِعَةَ، وَمَشَى أَيَّامًا كَثِيرَةً دُونَ أَنْ يَتْعَبَ.'],
+  ['🌴💧', 'وَأَخِيرًا وَصَلَتِ الْقَافِلَةُ إِلَى وَاحَةٍ فِيهَا نَخِيلٌ وَمَاءٌ.'],
+  ['🐫😊', 'شَرِبَ صَابِرٌ الْمَاءَ وَارْتَاحَ. الْجَمَلُ يَصْبِرُ عَلَى الْعَطَشِ أَيَّامًا طَوِيلَةً.']],
+  q: { p: 'أَيْنَ يَعِيشُ الْجَمَلُ صَابِرٌ؟', opts: [{ t: 'فِي الصَّحْرَاءِ', e: '🏜️' }, { t: 'فِي الْبَحْرِ', e: '🌊' }, { t: 'فِي الثَّلْجِ', e: '❄️' }] } },
+{ id: 'ar-wallet', t: 'الْمِحْفَظَةُ الضَّائِعَةُ', c: '👛', topic: 'أخلاق', pages: [
+  ['🧒🏫', 'كَانَ عُمَرُ يَمْشِي إِلَى الْمَدْرَسَةِ.'],
+  ['👛', 'وَجَدَ عَلَى الْأَرْضِ مِحْفَظَةً فِيهَا نُقُودٌ.'],
+  ['🤔', 'فَكَّرَ عُمَرُ: هَذِهِ لَيْسَتْ لِي، يَجِبُ أَنْ أُعِيدَهَا لِصَاحِبِهَا.'],
+  ['🧑‍🏫', 'أَعْطَى عُمَرُ الْمِحْفَظَةَ لِلْمُعَلِّمِ، فَبَحَثَ الْمُعَلِّمُ عَنْ صَاحِبِهَا وَوَجَدَهُ.'],
+  ['👴😊', 'شَكَرَ الرَّجُلُ عُمَرَ كَثِيرًا. وَقَالَ الْمُعَلِّمُ: عُمَرُ وَلَدٌ أَمِينٌ.']],
+  q: { p: 'مَاذَا فَعَلَ عُمَرُ بِالْمِحْفَظَةِ؟', opts: [{ t: 'أَعْطَاهَا لِلْمُعَلِّمِ', e: '🧑‍🏫' }, { t: 'أَخَذَهَا لِنَفْسِهِ', e: '🙊' }, { t: 'رَمَاهَا', e: '🗑️' }] } },
+{ id: 'ar-fish', t: 'السَّمَكَةُ نُونُو', c: '🐟', topic: 'أخلاق', pages: [
+  ['🐟', 'كَانَتْ سَمَكَةٌ صَغِيرَةٌ اسْمُهَا نُونُو تَعِيشُ مَعَ أُمِّهَا فِي الْبَحْرِ.'],
+  ['🐠🐟', 'قَالَتِ الْأُمُّ: لَا تَبْتَعِدِي عَنِّي يَا نُونُو.'],
+  ['🐟🐚', 'رَأَتْ نُونُو صَدَفَةً جَمِيلَةً، فَسَبَحَتْ بَعِيدًا، بَعِيدًا.'],
+  ['🦈', 'فَجْأَةً جَاءَتْ سَمَكَةٌ كَبِيرَةٌ! خَافَتْ نُونُو كَثِيرًا.'],
+  ['🐟❤️', 'سَبَحَتْ نُونُو بِسُرْعَةٍ إِلَى أُمِّهَا، وَقَالَتْ: سَأَسْمَعُ كَلَامَكِ دَائِمًا يَا أُمِّي.']],
+  q: { p: 'لِمَاذَا خَافَتْ نُونُو؟', opts: [{ t: 'جَاءَتْ سَمَكَةٌ كَبِيرَةٌ', e: '🦈' }, { t: 'كَانَ الْمَاءُ بَارِدًا', e: '🧊' }, { t: 'ضَاعَتِ الصَّدَفَةُ', e: '🐚' }] } },
+{ id: 'ar-sun', t: 'الشَّمْسُ وَالرِّيحُ', c: '☀️', topic: 'حكاية', pages: [
+  ['💨', 'قَالَتِ الرِّيحُ لِلشَّمْسِ: أَنَا أَقْوَى مِنْكِ!'],
+  ['☀️🚶', 'قَالَتِ الشَّمْسُ: لِنَرَ مَنْ تَسْتَطِيعُ أَنْ تَجْعَلَ هَذَا الرَّجُلَ يَخْلَعُ مِعْطَفَهُ.'],
+  ['💨🧥', 'نَفَخَتِ الرِّيحُ بِقُوَّةٍ، لَكِنَّ الرَّجُلَ أَمْسَكَ مِعْطَفَهُ أَكْثَرَ وَأَكْثَرَ.'],
+  ['☀️😊', 'ثُمَّ أَرْسَلَتِ الشَّمْسُ أَشِعَّتَهَا الدَّافِئَةَ بِهُدُوءٍ.'],
+  ['🚶😅', 'شَعَرَ الرَّجُلُ بِالْحَرِّ، فَخَلَعَ مِعْطَفَهُ. اللُّطْفُ أَقْوَى مِنَ الْقَسْوَةِ.']],
+  q: { p: 'مَنْ جَعَلَتِ الرَّجُلَ يَخْلَعُ مِعْطَفَهُ؟', opts: [{ t: 'الشَّمْسُ', e: '☀️' }, { t: 'الرِّيحُ', e: '💨' }, { t: 'الْمَطَرُ', e: '🌧️' }] } },
+{ id: 'ar-bee', t: 'النَّحْلَةُ زُوزُو', c: '🐝', topic: 'علوم', pages: [
+  ['🐝🌸', 'كَانَتِ النَّحْلَةُ زُوزُو تَطِيرُ مِنْ زَهْرَةٍ إِلَى زَهْرَةٍ.'],
+  ['🌼', 'كَانَتْ تَجْمَعُ رَحِيقَ الْأَزْهَارِ طُوَالَ الْيَوْمِ.'],
+  ['🦋', 'قَالَتِ الْفَرَاشَةُ: تَعَالَيْ نَلْعَبْ! قَالَتْ زُوزُو: بَعْدَ أَنْ أُنْهِيَ عَمَلِي.'],
+  ['🍯', 'صَنَعَ النَّحْلُ مِنَ الرَّحِيقِ عَسَلًا لَذِيذًا.'],
+  ['🐝🦋', 'أَنْهَتْ زُوزُو عَمَلَهَا، ثُمَّ لَعِبَتْ مَعَ الْفَرَاشَةِ. الْعَمَلُ أَوَّلًا، ثُمَّ اللَّعِبُ.']],
+  q: { p: 'مَاذَا يَصْنَعُ النَّحْلُ؟', opts: [{ t: 'عَسَلًا', e: '🍯' }, { t: 'حَلِيبًا', e: '🥛' }, { t: 'خُبْزًا', e: '🍞' }] } },
+{ id: 'ar-ramadan', t: 'يُوسُفُ فِي رَمَضَانَ', c: '🌙', topic: 'آداب إسلامية', pages: [
+  ['🌙', 'جَاءَ شَهْرُ رَمَضَانَ، وَفَرِحَ يُوسُفُ كَثِيرًا.'],
+  ['🏮', 'عَلَّقَ يُوسُفُ الْفَانُوسَ الْمُلَوَّنَ فِي الْبَيْتِ.'],
+  ['🍽️', 'عِنْدَ الْمَغْرِبِ، جَلَسَتِ الْعَائِلَةُ لِتُفْطِرَ مَعًا. قَالَ يُوسُفُ: بِسْمِ اللَّهِ.'],
+  ['🍲🤲', 'أَخَذَ يُوسُفُ مَعَ أَبِيهِ طَعَامًا لِجِيرَانِهِمْ.'],
+  ['🕌😊', 'ثُمَّ ذَهَبَ يُوسُفُ مَعَ أَبِيهِ إِلَى الْمَسْجِدِ. رَمَضَانُ شَهْرُ الْخَيْرِ وَالْمُشَارَكَةِ.']],
+  q: { p: 'مَاذَا عَلَّقَ يُوسُفُ فِي الْبَيْتِ؟', opts: [{ t: 'فَانُوسًا', e: '🏮' }, { t: 'كُرَةً', e: '⚽' }, { t: 'سَاعَةً', e: '⏰' }] } }
+];
+const STORIES_EN = [
+{ id: 'en-lion', t: 'The Lion and the Mouse', c: '🦁', pages: [
+  ['🦁😴', 'A big lion was sleeping under a tree. A little mouse ran over his nose.'],
+  ['🦁🐭', 'The lion woke up and caught the mouse. “Please let me go,” said the mouse. “One day I will help you.”'],
+  ['😂', 'The lion laughed. “How can a little mouse help me?” But he let the mouse go.'],
+  ['🕸️🦁', 'One day, the lion was caught in a hunter’s net. He roared and roared.'],
+  ['🐭', 'The little mouse came. She bit the net with her sharp teeth, and the lion was free!'],
+  ['🦁❤️🐭', '“Thank you, little friend,” said the lion. Little friends can be great friends.']],
+  q: { p: 'Who helped the lion?', opts: [{ t: 'The mouse', e: '🐭' }, { t: 'A bird', e: '🐦' }, { t: 'A cat', e: '🐱' }] } },
+{ id: 'en-race', t: 'The Tortoise and the Hare', c: '🐢', pages: [
+  ['🐇💨', 'Hare was very fast. He liked to laugh at slow Tortoise.'],
+  ['🐢🐇', '“Let’s have a race,” said Tortoise. Hare laughed. “I will win!”'],
+  ['🏁', 'The race started. Hare ran far ahead. Tortoise walked slowly, step by step.'],
+  ['🐇😴🌳', 'Hare thought, “I have lots of time.” He lay under a tree and fell asleep.'],
+  ['🐢🏆', 'Tortoise did not stop. Step by step, he walked past Hare and won the race!'],
+  ['🐇😮', 'Hare woke up too late. Slow and steady wins the race.']],
+  q: { p: 'Who won the race?', opts: [{ t: 'Tortoise', e: '🐢' }, { t: 'Hare', e: '🐇' }, { t: 'Fox', e: '🦊' }] } },
+{ id: 'en-ant', t: 'The Ant and the Grasshopper', c: '🐜', pages: [
+  ['☀️🦗', 'It was summer. Grasshopper sang and played all day.'],
+  ['🐜🌾', 'Ant worked hard. She carried food to her home, one piece at a time.'],
+  ['🦗🎵', '“Come and play!” said Grasshopper. “I am saving food for winter,” said Ant.'],
+  ['❄️🦗', 'Winter came. It was cold, and Grasshopper had no food.'],
+  ['🐜🦗', 'Ant shared some food with him. “Next summer, I will work too,” said Grasshopper.']],
+  q: { p: 'What did Ant save for winter?', opts: [{ t: 'Food', e: '🌾' }, { t: 'Toys', e: '🧸' }, { t: 'Hats', e: '🎩' }] } },
+{ id: 'en-crow', t: 'The Clever Crow', c: '🐦', pages: [
+  ['🐦☀️', 'A crow was very thirsty. It was a hot, hot day.'],
+  ['🏺', 'He found a jar with a little water at the bottom. His beak could not reach it.'],
+  ['🤔', 'The crow did not give up. He had an idea!'],
+  ['🪨🏺', 'He picked up small stones and dropped them into the jar, one by one.'],
+  ['💧🐦', 'The water came up, up, up. The crow drank and drank. Thinking helps us solve problems!']],
+  q: { p: 'What did the crow drop into the jar?', opts: [{ t: 'Stones', e: '🪨' }, { t: 'Leaves', e: '🍃' }, { t: 'Apples', e: '🍎' }] } },
+{ id: 'en-wolf', t: 'The Boy Who Cried Wolf', c: '🐺', pages: [
+  ['👦🐑', 'A boy watched the sheep on a hill. He felt bored.'],
+  ['📣', '“Wolf! Wolf!” he shouted. The people ran up the hill to help. But there was no wolf.'],
+  ['😠', 'The boy laughed. He did it again the next day. The people were angry.'],
+  ['🐺🐑', 'Then a real wolf came! “Wolf! Wolf!” cried the boy. Nobody came.'],
+  ['💬', 'The people did not believe him anymore. Always tell the truth.']],
+  q: { p: 'What is the lesson of the story?', opts: [{ t: 'Always tell the truth', e: '😊' }, { t: 'Run very fast', e: '🏃' }, { t: 'Go to sleep early', e: '😴' }] } },
+{ id: 'en-hen', t: 'The Little Red Hen', c: '🐔', pages: [
+  ['🐔🌾', 'Little Red Hen found some wheat seeds. “Who will help me plant them?” she asked.'],
+  ['🐶🐱🦆', '“Not I,” said the dog. “Not I,” said the cat. “Not I,” said the duck. So she planted them herself.'],
+  ['🌾', 'The wheat grew tall. “Who will help me cut it?” “Not I,” they said. So she did it herself.'],
+  ['🍞', 'She made the wheat into flour and baked a warm loaf of bread.'],
+  ['🐔😊', '“Who will help me eat the bread?” “I will!” said everyone. “I did all the work,” said the hen. Next time, everyone helped.']],
+  q: { p: 'What did the hen bake?', opts: [{ t: 'Bread', e: '🍞' }, { t: 'Cake', e: '🎂' }, { t: 'Pizza', e: '🍕' }] } },
+{ id: 'en-dog', t: 'The Dog and His Bone', c: '🐕', pages: [
+  ['🐕🦴', 'A dog found a big bone. He was very happy.'],
+  ['🌉', 'He walked over a bridge and looked down into the water.'],
+  ['🐕💧', 'He saw another dog with a bone! But it was only his own reflection.'],
+  ['🐕😮', '“I want that bone too!” He opened his mouth to bark. Splash! His bone fell into the water.'],
+  ['🐕😢', 'Now he had no bone at all. Be happy with what you have.']],
+  q: { p: 'What did the dog see in the water?', opts: [{ t: 'His reflection', e: '🪞' }, { t: 'A fish', e: '🐟' }, { t: 'A cat', e: '🐱' }] } },
+{ id: 'en-kite', t: 'Youssef and the Kite', c: '🪁', pages: [
+  ['🪁👦', 'Youssef had a new red kite. He went to the park with Dad.'],
+  ['💨', 'The wind was strong. Youssef ran and ran. Up went the kite!'],
+  ['🌳🪁', 'Oh no! The kite got stuck in a tall tree. Youssef felt sad.'],
+  ['👨🧒', 'Dad said, “Let’s not give up.” They pulled the string very gently.'],
+  ['🪁☁️', 'The kite came free and flew high in the sky. Youssef smiled. Trying again works!']],
+  q: { p: 'Where did the kite get stuck?', opts: [{ t: 'In a tree', e: '🌳' }, { t: 'On a car', e: '🚗' }, { t: 'In a house', e: '🏠' }] } },
+{ id: 'en-seed', t: 'Sam the Little Seed', c: '🌱', pages: [
+  ['🌰', 'Sam was a tiny seed. He slept in the dark, soft soil.'],
+  ['🌧️', 'The rain gave Sam water. Drip, drop, drip!'],
+  ['☀️', 'The sun gave Sam warm light. Sam began to grow.'],
+  ['🌱', 'First, roots grew down. Then a little green stem grew up.'],
+  ['🌻', 'Sam grew leaves and a big yellow flower. Plants need water, sun, and soil!']],
+  q: { p: 'What do plants need to grow?', opts: [{ t: 'Water and sun', e: '💧' }, { t: 'Candy', e: '🍬' }, { t: 'Toys', e: '🧸' }] } },
+{ id: 'en-puppy', t: 'The Lost Puppy', c: '🐶', pages: [
+  ['🐶', 'A little puppy was lost in the park. He could not find his home.'],
+  ['👧', 'A girl named Mia saw him. “Are you lost?” she asked.'],
+  ['🏷️', 'Mia looked at his collar. It said: Buddy, Blue House, Park Street.'],
+  ['🏠', 'Mia and her mom walked Buddy to the blue house.'],
+  ['👵🐶', 'An old lady opened the door. “Buddy! Thank you!” she said. Helping others feels good.']],
+  q: { p: 'What color was Buddy’s house?', opts: [{ t: 'Blue', e: '🔵' }, { t: 'Red', e: '🔴' }, { t: 'Green', e: '🟢' }] } },
+{ id: 'en-teeth', t: 'Max Brushes His Teeth', c: '🦷', pages: [
+  ['🐻🍯', 'Max the bear loved honey. He ate honey every day.'],
+  ['😴', 'One night, Max went to bed without brushing his teeth.'],
+  ['😣', 'In the morning, his tooth hurt. “Ouch!” said Max.'],
+  ['🦷', 'The dentist said, “Brush your teeth two times every day.”'],
+  ['🪥😁', 'Now Max brushes every morning and every night. His teeth are clean and strong!']],
+  q: { p: 'How many times a day should we brush our teeth?', opts: [{ t: 'Two', e: '🪥' }, { t: 'Zero', e: '🚫' }, { t: 'Ten', e: '🔟' }] } },
+{ id: 'en-rain', t: 'Lily’s Rainy Day', c: '☔', pages: [
+  ['🌧️👧', 'It was raining. Lily could not play outside. She felt sad.'],
+  ['👩', 'Mom said, “Let’s find fun things to do inside!”'],
+  ['🏰', 'They built a big fort with pillows and blankets.'],
+  ['📚', 'They read books inside the fort with a flashlight.'],
+  ['🌈', 'Then the rain stopped, and a rainbow came out. Rainy days can be fun too!']],
+  q: { p: 'What came out after the rain?', opts: [{ t: 'A rainbow', e: '🌈' }, { t: 'The moon', e: '🌙' }, { t: 'Snow', e: '❄️' }] } }
+];
+const BOOK_COL = ['#FF6B4A', '#3D6BFF', '#11A57F', '#E8930A', '#8B5CF6', '#EC4899', '#0891B2', '#65A30D'];
+let readSet = {};
+try { readSet = JSON.parse(localStorage.getItem('yousef_read') || '{}') || {}; } catch (e) {}
+function markRead(id) { readSet[id] = 1; try { localStorage.setItem('yousef_read', JSON.stringify(readSet)); } catch (e) {} }
+
+/* ========== UI ========== */
+const L10N = {
+  ar: { back: '→ رجوع', all: '🔊 اسمعهم كلهم', stop: '⏹ وقف', read: '🔊 اقرأ لي', next: 'اللي بعده ←', prev: '→ اللي قبله', again: '🔁 العب تاني', menu: 'القائمة',
+        done: 'برافو يا يوسف!', of: 'من', praise: ['برافو يا يوسف!', 'ممتاز!', 'شاطر يا يوسف!', 'أحسنت!', 'هايل!'], retry: 'حاول تاني', yourTurn: 'دورك! اقرأها بصوت عالي 🎤' },
+  en: { back: '← Back', all: '🔊 Hear them all', stop: '⏹ Stop', read: '🔊 Read to me', next: 'Next →', prev: '← Back', again: '🔁 Play again', menu: 'Menu',
+        done: 'Great job, Youssef!', of: 'of', praise: ['Great job, Youssef!', 'Awesome!', 'You got it!', 'Super star!', 'Well done!'], retry: 'Try again!', yourTurn: 'Your turn! Read it out loud 🎤' }
+};
+let navId = 0;
+function go(fn) { navId++; hush(); window.scrollTo(0, 0); fn(); }
+function bar(s, title, backFn) {
+  const T = L10N[s.lang];
+  setTimeout(() => { const b = $('#back'); if (b) b.onclick = () => { pop(); go(backFn); }; });
+  return `<div class="bar"><button class="back" id="back">${T.back}</button><h2>${title}</h2></div>`;
+}
+function room(s, inner) { view.innerHTML = `<section class="room" dir="${s.dir}" style="--c:var(--${s.key})">${inner}</section>`; }
+
+function renderHome() {
+  view.innerHTML = `
+  <section class="hero">
+    <div class="hero-name" aria-label="يوسف"><span>ي</span><span>و</span><span>س</span><span>ف</span></div>
+    <div class="hero-txt">
+      <h1>Youssef &amp; Friends 👋</h1><p class="hero-ar">يُوسُفُ وَأَصْحَابُهُ</p>
+      <p>اختار مادة، اسمع، اقرأ، والعب واجمع نجوم ⭐</p>
+      <button class="hello" id="hello">🔊 قول أهلًا</button>
+    </div>
+  </section>
+  <button class="story-tile" id="storyTile">
+    <span class="st-books">📚</span>
+    <span class="st-txt"><b>ركن القصص</b><span>Story Corner</span><small>+٣٠٠ قصة عربي وEnglish من الصف الأول للسادس 🔊</small></span>
+    <span class="st-go">▶</span>
+  </button>
+  <div class="tiles">${SUBJECTS.map((s, i) => `
+    <button class="tile" data-i="${i}" style="--c:var(--${s.key})">
+      <span class="tile-ico">${s.icon}</span><span class="tile-name">${s.name}</span><span class="tile-sub">${s.sub}</span>
+    </button>`).join('')}</div>
+  <div class="tip">💡 للأم: الصوت بيشتغل من الجهاز نفسه. لو الصوت العربي مش شغال، نزّلي اللغة العربية من إعدادات «تحويل النص إلى كلام» في الموبايل أو التابلت.</div>`;
+  view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); speak(s.say, s.lang); go(() => renderSubject(s)); });
+  $('#storyTile').onclick = () => { pop(); speak('يلا نقرأ قصة', 'ar'); go(renderLibrary); };
+  $('#hello').onclick = async () => { await speak('أهلًا يا يوسف! يلا نتعلم ونلعب', 'ar'); speak("Hello Youssef! Let's learn and play!", 'en'); };
+}
+
+function renderSubject(s) {
+  const curr = CURR_KEY[s.key];
+  room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
+    ${curr ? `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies' }[curr]}</span></h3>
+      ${gradeTabs('en')}<div class="acts" id="currActs"><div class="loading">⏳ Loading...</div></div>
+      <h3 class="sec-h">🎮 Fun Games</h3>` : ''}
+    <div class="acts">${s.acts.map((a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`).join('')}</div>`);
+  view.querySelectorAll('.act').forEach(b => b.onclick = () => {
+    const a = s.acts[b.dataset.i]; pop(); speak(a.t, s.lang);
+    go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs })[a.type](s, a));
+  });
+  if (curr) { bindGradeTabs(() => renderSubject(s)); fillCurriculum(s); }
+}
+
+/* ----- cards ----- */
+function cardHTML(c, i) {
+  const longB = c.b && c.b.length > 3;
+  return `<button class="card" data-i="${i}">
+    ${c.n ? `<span class="n">${c.n}</span>` : ''}${c.e ? `<span class="e">${c.e}</span>` : ''}${c.h || ''}
+    ${c.b ? `<span class="b ${longB || c.small ? 'long' : ''}">${c.b}</span>` : ''}${c.s ? `<span class="s">${c.s}</span>` : ''}
+    ${c.d ? `<span class="d">${c.d}</span>` : ''}${c.p ? `<span class="p">${c.p}</span>` : ''}${c.x ? `<span class="x">${c.x}</span>` : ''}</button>`;
+}
+function renderCards(s, a) {
+  const T = L10N[s.lang], cards = a.cards();
+  room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+    ${a.std ? `<p class="std">📐 ${a.std}</p>` : ''}
+    <div class="tools"><button class="pill" id="all">${T.all}</button><button class="pill ghost" id="stop">${T.stop}</button>
+      ${a.after ? `<button class="pill alt" id="after">${a.after.label}</button>` : ''}</div>
+    <div class="cards ${a.wide ? 'wide' : ''}">${cards.map(cardHTML).join('')}</div>
+    ${a.after ? `<div class="tools" style="justify-content:center;margin-top:16px"><button class="pill alt" id="after2">${a.after.label}</button></div>` : ''}`);
+  if (a.after) ['#after', '#after2'].forEach(id => $(id).onclick = () => { pop(); go(a.after.fn); });
+  const els = [...view.querySelectorAll('.card')];
+  const lite = i => els.forEach((e, k) => e.classList.toggle('on', k === i));
+  let run = 0;
+  els.forEach((el, i) => el.onclick = () => { run++; lite(i); speak(cards[i].say, s.lang); });
+  $('#all').onclick = async () => {
+    const my = ++run, nav = navId;
+    for (let i = 0; i < cards.length; i++) {
+      if (my !== run || nav !== navId) return;
+      lite(i); els[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      await speak(cards[i].say, s.lang); await wait(250);
+    }
+    if (my === run) lite(-1);
+  };
+  $('#stop').onclick = () => { run++; hush(); lite(-1); };
+}
+
+/* ----- quiz ----- */
+function optHTML(o) {
+  if (o.h) return `${o.h}${o.t ? `<span class="ot">${o.t}</span>` : ''}`;
+  return `${o.e ? `<span class="oe">${o.e}</span>` : ''}${o.t ? `<span class="ot ${o.t.length <= 2 ? 'big' : ''}">${o.t}</span>` : ''}`;
+}
+function makeRound(a) {
+  if (a.bank) return shuffle(a.bank()).slice(0, 10);
+  const out = [], seen = new Set();
+  for (let tries = 0; out.length < 10 && tries < 200; tries++) {
+    const q = a.gen(), key = q.p + '|' + (q.say || '') + '|' + (q.v || '');
+    if (seen.has(key) && tries < 150) continue;
+    seen.add(key); out.push(q);
+  }
+  return out;
+}
+function renderQuiz(s, a) {
+  const T = L10N[s.lang], qs = makeRound(a);
+  let i = 0, score = 0;
+  const show = () => {
+    const q = qs[i], nav = navId;
+    // first option is right, unless q.right names the right label
+    const opts = shuffle(q.opts.map((o, k) => ({ ...o, ok: q.right ? o.t === q.right : k === 0 })));
+    let tried = false, locked = false;
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="dots">${qs.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+      <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>${q.p}</h3></div>
+      ${q.v ? `<div class="visual">${q.v}</div>` : ''}
+      <div class="opts ${opts.length === 3 ? 'n3' : ''}">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>`);
+    const sayBtn = $('#say');
+    const ask = () => { sayBtn.classList.add('talk'); speak(q.say || q.p.replace(/[«»"…]/g, ''), s.lang).then(() => sayBtn.classList.remove('talk')); };
+    sayBtn.onclick = ask; ask();
+    view.querySelectorAll('.opt').forEach(b => b.onclick = async () => {
+      if (locked) return;
+      const o = opts[b.dataset.k];
+      if (o.ok) {
+        locked = true; b.classList.add('right'); ding();
+        if (!tried) { score++; addStar(); }
+        await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
+        if (nav !== navId) return;
+        i++; i < qs.length ? show() : finish();
+      } else {
+        tried = true; b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong'); buzz();
+        speak(T.retry, s.lang);
+      }
+    });
+  };
+  const finish = () => {
+    confetti();
+    const msg = s.lang === 'ar' ? `جمعت ${arNum(score)} نجوم من ${arNum(qs.length)}` : `You got ${score} stars out of ${qs.length}!`;
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="finish"><div class="big">${score >= qs.length * .8 ? '🏆' : score >= qs.length / 2 ? '🌟' : '💪'}</div>
+        <h3>${T.done}</h3><p class="starrow">${'⭐'.repeat(score)}</p><p>${msg}</p>
+        <div class="row"><button class="pill" id="again">${T.again}</button><button class="pill ghost" id="menu">${T.menu}</button></div></div>`);
+    speak(`${T.done} ${msg}`, s.lang);
+    $('#again').onclick = () => go(() => renderQuiz(s, a));
+    $('#menu').onclick = () => go(() => renderSubject(s));
+  };
+  show();
+}
+
+/* ----- read along ----- */
+function renderRead(s, a) {
+  const T = L10N[s.lang]; let i = 0, run = 0;
+  const show = () => {
+    run++;
+    const [text, pic] = a.items[i], words = text.split(' ');
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="reader"><div class="pic">${pic}</div>
+        <p class="sentence">${words.map((w, k) => `<span class="wd" data-k="${k}">${w}</span>`).join(' ')}</p>
+        <div class="row"><button class="pill" id="readBtn">${T.read}</button></div>
+        <p class="note">${T.yourTurn}</p>
+        <div class="row"><button class="pill ghost" id="prev">${T.prev}</button><button class="pill ghost" id="next">${T.next}</button></div>
+        <div class="count">${s.lang === 'ar' ? arNum(i + 1) : i + 1} / ${s.lang === 'ar' ? arNum(a.items.length) : a.items.length}</div></div>`);
+    const ws = [...view.querySelectorAll('.wd')];
+    const lite = k => ws.forEach((w, j) => w.classList.toggle('lit', j === k));
+    const clean = w => w.replace(/[.,!?؟،]/g, '');
+    ws.forEach((w, k) => w.onclick = () => { run++; lite(k); speak(clean(words[k]), s.lang, 0.75).then(() => lite(-1)); });
+    $('#readBtn').onclick = async () => {
+      const my = ++run, nav = navId;
+      for (let k = 0; k < words.length; k++) {
+        if (my !== run || nav !== navId) return;
+        lite(k); await speak(clean(words[k]), s.lang, 0.7); await wait(120);
+      }
+      if (my !== run || nav !== navId) return;
+      lite(-1); await wait(300); ws.forEach(w => w.classList.add('lit'));
+      await speak(text, s.lang, 0.85); if (my === run) lite(-1);
+    };
+    $('#prev').onclick = () => { hush(); pop(); i = (i - 1 + a.items.length) % a.items.length; show(); };
+    $('#next').onclick = () => { hush(); pop(); if (i === a.items.length - 1) { addStar(); confetti(); } i = (i + 1) % a.items.length; show(); };
+  };
+  show();
+}
+
+/* ----- quran ----- */
+function renderSurahs(s, a) {
+  room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+    <div class="surahs">${SURAHS.map((x, i) => `<button class="sura-btn" data-i="${i}"><b>${x.name}</b><span>${arNum(x.ayat.length)} آيَاتٍ</span></button>`).join('')}</div>`);
+  view.querySelectorAll('.sura-btn').forEach(b => b.onclick = () => { pop(); go(() => renderSurah(s, a, SURAHS[b.dataset.i])); });
+}
+function renderSurah(s, a, su) {
+  const T = L10N.ar; let run = 0;
+  const basm = su.basmalaIsAyah ? '' : `<div class="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>`;
+  room(s, `${bar(s, `سُورَةُ ${su.g}`, () => renderSurahs(s, a))}
+    <div class="tools"><button class="pill" id="all">🔊 اسمع السورة</button><button class="pill ghost" id="stop">${T.stop}</button></div>
+    <div class="mushaf">${basm}${su.ayat.map((t, k) => `<button class="ayah" data-k="${k}">${t} <span class="num">﴿${arNum(k + 1)}﴾</span></button>`).join('')}
+      <p class="note">اضغط على أي آية عشان تسمعها وتكررها. الصوت هنا صوت الجهاز للمساعدة في الحفظ، ولسماع القراءة الصحيحة بصوت قارئ:
+        <a href="https://quran.com/${su.n}" target="_blank" rel="noopener">اسمع سُورَةَ ${su.g} على Quran.com</a></p></div>`);
+  const els = [...view.querySelectorAll('.ayah')];
+  const lite = k => els.forEach((e, j) => e.classList.toggle('lit', j === k));
+  els.forEach((e, k) => e.onclick = () => { run++; lite(k); speak(su.ayat[k], 'ar', 0.7).then(() => lite(-1)); });
+  $('#all').onclick = async () => {
+    const my = ++run, nav = navId;
+    for (let k = 0; k < su.ayat.length; k++) {
+      if (my !== run || nav !== navId) return;
+      lite(k); await speak(su.ayat[k], 'ar', 0.7); await wait(400);
+    }
+    if (my === run) { lite(-1); addStar(); }
+  };
+  $('#stop').onclick = () => { run++; hush(); lite(-1); };
+}
+
+/* ----- grades + data loading ----- */
+const GRADES = [1, 2, 3, 4, 5, 6];
+const AR_ORD = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس'];
+let grade = 1;
+try { grade = parseInt(localStorage.getItem('yousef_grade') || '1', 10) || 1; } catch (e) {}
+if (!GRADES.includes(grade)) grade = 1;
+function setGrade(g) { grade = g; try { localStorage.setItem('yousef_grade', String(g)); } catch (e) {} }
+function gradeTabs(mode) {
+  return `<div class="gtabs">${GRADES.map(g => `<button class="gtab ${g === grade ? 'on' : ''}" data-g="${g}">${
+    mode === 'en' ? `Grade ${g}` : `<b>الصف ${AR_ORD[g]}</b><small>Grade ${g}</small>`}</button>`).join('')}</div>`;
+}
+function bindGradeTabs(rerender) {
+  view.querySelectorAll('.gtab').forEach(b => b.onclick = () => { setGrade(parseInt(b.dataset.g, 10)); pop(); go(rerender); });
+}
+const jsonCache = {};
+function loadJSON(name) {
+  if (!jsonCache[name]) jsonCache[name] = fetch(name).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .catch(e => { delete jsonCache[name]; throw e; });
+  return jsonCache[name];
+}
+const LOAD_ERR = '<div class="loading">⚠️ مش قادر أحمّل المحتوى. اتأكدي إن النت شغال وافتحي الصفحة تاني.</div>';
+const normQ = st => (Array.isArray(st.q) ? st.q : [st.q]).map(q => ({ p: q.p, opts: q.opts.map(o => typeof o === 'string' ? { t: o } : o) }));
+
+/* ----- curriculum (Math / Science / Social Studies) ----- */
+const CURR_KEY = { ma: 'math', sc: 'science', so: 'social' };
+function fillCurriculum(s) {
+  const box = $('#currActs'); if (!box) return;
+  const nav = navId;
+  loadJSON(`data/curr-${CURR_KEY[s.key]}-g${grade}.json`).then(topics => {
+    if (nav !== navId) return;
+    box.innerHTML = topics.map((tp, i) => `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">Lesson + Quiz</span></button>`).join('');
+    box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); speak(tp.t, 'en'); go(() => renderLesson(s, tp)); });
+  }).catch(() => { if (nav === navId) box.innerHTML = LOAD_ERR; });
+}
+function renderLesson(s, tp) {
+  renderCards(s, {
+    t: tp.t, i: tp.i, wide: true, std: tp.std,
+    cards: () => tp.lesson.map(([e, txt]) => ({ e, p: txt, say: txt })),
+    after: { label: '🏆 Start the Quiz', fn: () => renderQuiz(s, { t: tp.t, i: tp.i,
+      bank: () => tp.qs.map(q => ({ p: q.p, v: q.v, opts: q.opts.map(t => ({ t })) })) }) }
+  });
+}
+
+/* ----- story corner ----- */
+const ST = { ar: { key: 'st', lang: 'ar', dir: 'rtl' }, en: { key: 'st', lang: 'en', dir: 'ltr' } };
+const STORY_T = {
+  ar: { readPage: '🔊 اقرأ الصفحة', readAll: '▶️ اقرأ لي القصة كلها', stop: '⏹ وقف', pages: 'صفحات', end: 'انتهت القصة!', q: 'سؤال',
+        again: '🔁 اقراها تاني', lib: '📚 القصص', nextStory: 'القصة اللي بعدها ←', page: 'صفحة', all: 'الكل' },
+  en: { readPage: '🔊 Read this page', readAll: '▶️ Read me the whole story', stop: '⏹ Stop', pages: 'pages', end: 'The End!', q: 'Question',
+        again: '🔁 Read again', lib: '📚 Stories', nextStory: 'Next story →', page: 'Page', all: 'All' }
+};
+let libLists = { ar: [], en: [] };
+function bookHTML(st, L, i) {
+  const n = L === 'ar' ? arNum(st.pages.length) : st.pages.length;
+  return `<button class="book" data-l="${L}" data-i="${i}" data-topic="${st.topic || ''}" style="--bk:${BOOK_COL[i % BOOK_COL.length]}">
+    ${readSet[st.id] ? '<span class="done">⭐</span>' : ''}<span class="cover">${st.c}</span>
+    <span class="bt">${st.t}</span><span class="bp">${st.topic ? st.topic + ' · ' : ''}${n} ${STORY_T[L].pages}</span></button>`;
+}
+function shelfHTML(L, list) {
+  const topics = [...new Set(list.map(s => s.topic).filter(Boolean))];
+  const T = STORY_T[L];
+  return `${topics.length > 1 ? `<div class="chips"><button class="chip on" data-f="">${T.all}</button>${topics.map(t => `<button class="chip" data-f="${t}">${t}</button>`).join('')}</div>` : ''}
+    <div class="books">${list.map((s, i) => bookHTML(s, L, i)).join('')}</div>`;
+}
+function renderLibrary() {
+  const g = grade;
+  view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--st)">
+    ${bar(ST.ar, '📚 ركن القصص · Story Corner', renderHome)}
+    ${gradeTabs('both')}
+    <div class="shelf"><h3 class="shelf-h">📖 قصص عربي <span id="cntAr"></span></h3><div id="shelfAr"><div class="loading">⏳ ...</div></div></div>
+    <div class="shelf" dir="ltr"><h3 class="shelf-h">📘 English Stories <span id="cntEn"></span></h3><div id="shelfEn"><div class="loading">⏳ ...</div></div></div>
+  </section>`;
+  bindGradeTabs(renderLibrary);
+  const nav = navId;
+  const fill = (L, list) => {
+    if (nav !== navId) return;
+    libLists[L] = list;
+    const box = $(L === 'ar' ? '#shelfAr' : '#shelfEn');
+    $(L === 'ar' ? '#cntAr' : '#cntEn').textContent = L === 'ar' ? `${arNum(list.length)} قصة` : `${list.length} stories`;
+    box.innerHTML = shelfHTML(L, list);
+    box.querySelectorAll('.book').forEach(b => b.onclick = () => { pop(); go(() => renderStory(L, libLists[L][b.dataset.i], libLists[L])); });
+    box.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+      pop(); box.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c));
+      box.querySelectorAll('.book').forEach(b => { b.hidden = !!c.dataset.f && b.dataset.topic !== c.dataset.f; });
+    });
+  };
+  ['ar', 'en'].forEach(L => {
+    const starter = g === 1 ? (L === 'ar' ? STORIES_AR : STORIES_EN) : [];
+    loadJSON(`data/stories-g${g}-${L}.json`).then(list => fill(L, starter.concat(list)))
+      .catch(() => { if (starter.length) fill(L, starter); else if (nav === navId) $(L === 'ar' ? '#shelfAr' : '#shelfEn').innerHTML = LOAD_ERR; });
+  });
+}
+function renderStory(L, st, list) {
+  const S = ST[L], T = L10N[L], ST2 = STORY_T[L], qs = normQ(st);
+  list = list || [st];
+  let page = 0, auto = false, run = 0, earned = 0;
+  const nav0 = navId;
+  const num = n => L === 'ar' ? arNum(n) : String(n);
+  const show = () => {
+    run++; hush();
+    if (page >= st.pages.length) return showQuiz(0);
+    const [scene, text] = st.pages[page];
+    const sents = (text.match(/[^.!?؟]+[.!?؟]*[”"]?/g) || [text]).map(x => x.trim()).filter(Boolean);
+    room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary)}
+      <div class="story">
+        <div class="scene">${scene}</div>
+        <p class="stext ${text.length > 170 ? 'long' : ''}">${sents.map((sn, k) => `<span class="sn" data-s="${k}">${sn.split(' ').map(w => `<span class="wd">${w}</span>`).join(' ')}</span>`).join(' ')}</p>
+        <div class="row"><button class="pill" id="readPg">${ST2.readPage}</button>
+          <button class="pill ${auto ? 'ghost' : 'alt'}" id="auto">${auto ? ST2.stop : ST2.readAll}</button></div>
+        <div class="pager"><button class="pill ghost" id="prev" ${page === 0 ? 'disabled' : ''}>${T.prev}</button>
+          <span class="pnum">${ST2.page} ${num(page + 1)} / ${num(st.pages.length)}</span>
+          <button class="pill ghost" id="next">${T.next}</button></div>
+        <div class="pdots">${st.pages.map((_, k) => `<span class="dot ${k < page ? 'done' : k === page ? 'now' : ''}"></span>`).join('')}<span>❓</span></div>
+      </div>`);
+    const sEls = [...view.querySelectorAll('.sn')];
+    const lite = k => sEls.forEach((e, j) => e.classList.toggle('lit', j === k));
+    const readPage = async () => {
+      const my = ++run, nav = navId;
+      for (let k = 0; k < sents.length; k++) {
+        if (my !== run || nav !== navId) return false;
+        lite(k); sEls[k].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        await speak(sents[k].replace(/[“”"]/g, ''), L, 0.85); await wait(250);
+      }
+      if (my !== run || nav !== navId) return false;
+      lite(-1); return true;
+    };
+    view.querySelectorAll('.wd').forEach(w => w.onclick = () => {
+      auto = false; run++; const b = $('#auto'); if (b) { b.textContent = ST2.readAll; b.className = 'pill alt'; }
+      view.querySelectorAll('.wd.lit').forEach(x => x.classList.remove('lit')); w.classList.add('lit');
+      speak(w.textContent.replace(/[.,!?؟،:;“”"]/g, '').replace(/’/g, "'"), L, 0.75).then(() => w.classList.remove('lit'));
+    });
+    $('#readPg').onclick = () => { auto = false; readPage(); };
+    $('#auto').onclick = () => { auto = !auto; if (!auto) { run++; hush(); } show(); };
+    $('#prev').onclick = () => { if (page > 0) { pop(); page--; show(); } };
+    $('#next').onclick = () => { pop(); page++; show(); };
+    if (auto) readPage().then(async ok => { if (ok && auto) { await wait(700); if (auto && navId === nav0) { page++; show(); } } });
+  };
+  const showQuiz = (qi) => {
+    auto = false;
+    const q = qs[qi], opts = shuffle(q.opts.map((o, k) => ({ ...o, ok: k === 0 })));
+    let tried = false, locked = false;
+    room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary)}
+      <div class="dots">${qs.map((_, k) => `<span class="dot ${k < qi ? 'done' : k === qi ? 'now' : ''}"></span>`).join('')}</div>
+      <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>❓ ${q.p}</h3></div>
+      <div class="opts n3">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>
+      <div class="pager" style="margin-top:16px"><button class="pill ghost" id="prev">${T.prev}</button>
+        <span class="pnum">${ST2.q} ${num(qi + 1)} / ${num(qs.length)}</span><span></span></div>`);
+    const ask = () => speak(q.p, L);
+    $('#say').onclick = ask; ask();
+    $('#prev').onclick = () => { pop(); if (qi > 0) showQuiz(qi - 1); else { page = st.pages.length - 1; show(); } };
+    view.querySelectorAll('.opt').forEach(b => b.onclick = async () => {
+      if (locked) return;
+      const o = opts[b.dataset.k];
+      if (!o.ok) { tried = true; b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong'); buzz(); speak(T.retry, L); return; }
+      locked = true; b.classList.add('right'); ding();
+      if (!tried) { addStar(); earned++; }
+      await Promise.all([speak(pick(T.praise), L), wait(900)]);
+      if (nav0 !== navId) return;
+      if (qi + 1 < qs.length) showQuiz(qi + 1); else { markRead(st.id); finish(); }
+    });
+  };
+  const finish = () => {
+    confetti();
+    const idx = list.indexOf(st), nextSt = list[(idx + 1) % list.length];
+    room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary)}
+      <div class="finish"><div class="big">${st.c}📚</div><h3>${ST2.end}</h3><p class="starrow">${'⭐'.repeat(earned) || '💪'}</p>
+        <div class="row"><button class="pill" id="nextSt">${ST2.nextStory}</button><button class="pill ghost" id="again">${ST2.again}</button>
+        <button class="pill ghost" id="lib">${ST2.lib}</button></div></div>`);
+    speak(`${ST2.end} ${T.done}`, L);
+    $('#nextSt').onclick = () => go(() => renderStory(L, nextSt, list));
+    $('#again').onclick = () => go(() => renderStory(L, st, list));
+    $('#lib').onclick = () => go(renderLibrary);
+  };
+  show();
+}
+
+$('#homeBtn').onclick = () => { pop(); go(renderHome); };
+renderHome();
+</script>

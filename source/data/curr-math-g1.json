@@ -1,0 +1,768 @@
+[
+ {
+  "t": "Adding Within 20",
+  "i": "➕",
+  "std": "1.OA.A.1, 1.OA.C.6",
+  "lesson": [
+   [
+    "🍎",
+    "Adding means putting groups together. 3 apples and 2 apples make 5 apples, so 3 + 2 = 5."
+   ],
+   [
+    "👆",
+    "Count on from the bigger number. For 9 + 3, start at 9 and say 10, 11, 12. So 9 + 3 = 12."
+   ],
+   [
+    "🔟",
+    "Make a ten to add fast. For 8 + 5, move 2 from the 5 to the 8. Now you have 10 + 3, which is 13."
+   ],
+   [
+    "🔄",
+    "You can add in any order. 4 + 6 is 10, and 6 + 4 is 10 too."
+   ],
+   [
+    "🎯",
+    "Doubles help. 6 + 6 = 12, so 6 + 7 is one more, which is 13."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is 3 + 4?",
+    "v": "🍎🍎🍎 + 🍎🍎🍎🍎",
+    "opts": [
+     "7",
+     "6",
+     "8"
+    ]
+   },
+   {
+    "p": "What is 5 + 5?",
+    "opts": [
+     "10",
+     "9",
+     "55"
+    ]
+   },
+   {
+    "p": "What is 8 + 6?",
+    "opts": [
+     "14",
+     "13",
+     "15"
+    ]
+   },
+   {
+    "p": "What is 9 + 4?",
+    "opts": [
+     "13",
+     "12",
+     "14"
+    ]
+   },
+   {
+    "p": "What is 7 + 7?",
+    "opts": [
+     "14",
+     "15",
+     "12"
+    ]
+   },
+   {
+    "p": "What is 6 + 0?",
+    "opts": [
+     "6",
+     "0",
+     "7"
+    ]
+   },
+   {
+    "p": "Mia has 5 stickers. She gets 8 more. How many stickers does she have now?",
+    "opts": [
+     "13",
+     "12",
+     "3"
+    ]
+   },
+   {
+    "p": "There are 7 ducks in a pond. 6 more ducks come. How many ducks are there now?",
+    "v": "🦆 7 + 🦆 6",
+    "opts": [
+     "13",
+     "1",
+     "14"
+    ]
+   },
+   {
+    "p": "What number makes this true? 4 + ? = 10",
+    "v": "4 + ? = 10",
+    "opts": [
+     "6",
+     "4",
+     "14"
+    ]
+   },
+   {
+    "p": "Which is the same as 8 + 5?",
+    "opts": [
+     "10 + 3",
+     "10 + 5",
+     "8 + 3"
+    ]
+   },
+   {
+    "p": "What is 2 + 3 + 5?",
+    "opts": [
+     "10",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "p": "Sam has 9 red cars and 9 blue cars. How many cars does he have in all?",
+    "opts": [
+     "18",
+     "19",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Subtracting Within 20",
+  "i": "➖",
+  "std": "1.OA.A.1, 1.OA.B.4, 1.OA.C.6",
+  "lesson": [
+   [
+    "🍪",
+    "Subtracting means taking away. You have 6 cookies and eat 2. Now 4 are left, so 6 − 2 = 4."
+   ],
+   [
+    "🔙",
+    "Count back to subtract a small number. For 11 − 3, start at 11 and say 10, 9, 8. The answer is 8."
+   ],
+   [
+    "🔗",
+    "Think addition to subtract. For 13 − 5, ask: 5 plus what makes 13? 5 + 8 = 13, so 13 − 5 = 8."
+   ],
+   [
+    "🔟",
+    "Go down through ten. For 14 − 6, take away 4 to get to 10, then 2 more to get to 8."
+   ],
+   [
+    "0️⃣",
+    "Taking away zero changes nothing. 9 − 0 = 9."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What is 9 − 4?",
+    "opts": [
+     "5",
+     "13",
+     "4"
+    ]
+   },
+   {
+    "p": "What is 12 − 5?",
+    "opts": [
+     "7",
+     "8",
+     "17"
+    ]
+   },
+   {
+    "p": "What is 15 − 7?",
+    "opts": [
+     "8",
+     "9",
+     "7"
+    ]
+   },
+   {
+    "p": "What is 10 − 3?",
+    "opts": [
+     "7",
+     "13",
+     "6"
+    ]
+   },
+   {
+    "p": "What is 16 − 8?",
+    "opts": [
+     "8",
+     "9",
+     "24"
+    ]
+   },
+   {
+    "p": "What is 11 − 0?",
+    "opts": [
+     "11",
+     "0",
+     "10"
+    ]
+   },
+   {
+    "p": "Leo has 14 balloons. 6 balloons pop. How many balloons are left?",
+    "v": "🎈 14 − 6",
+    "opts": [
+     "8",
+     "20",
+     "7"
+    ]
+   },
+   {
+    "p": "There are 13 birds in a tree. 4 fly away. How many birds are still in the tree?",
+    "opts": [
+     "9",
+     "17",
+     "8"
+    ]
+   },
+   {
+    "p": "What number makes this true? 17 − ? = 10",
+    "v": "17 − ? = 10",
+    "opts": [
+     "7",
+     "10",
+     "27"
+    ]
+   },
+   {
+    "p": "Which addition fact helps you solve 15 − 6?",
+    "opts": [
+     "6 + 9 = 15",
+     "6 + 15 = 21",
+     "5 + 6 = 11"
+    ]
+   },
+   {
+    "p": "Ava had some shells. She found 5 more. Now she has 12. How many shells did she have at first?",
+    "opts": [
+     "7",
+     "17",
+     "5"
+    ]
+   },
+   {
+    "p": "What is 18 − 9?",
+    "opts": [
+     "9",
+     "8",
+     "27"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Tens and Ones",
+  "i": "🔟",
+  "std": "1.NBT.B.2, 1.NBT.C.4, 1.NBT.C.5",
+  "lesson": [
+   [
+    "🔟",
+    "A ten is a bundle of 10 ones. 10 ones make 1 ten."
+   ],
+   [
+    "🧱",
+    "In 34, the 3 means 3 tens, which is 30. The 4 means 4 ones. So 34 = 30 + 4."
+   ],
+   [
+    "📦",
+    "2 tens and 5 ones make the number 25."
+   ],
+   [
+    "➕",
+    "Add tens like ones. 3 tens and 2 tens make 5 tens, so 30 + 20 = 50."
+   ],
+   [
+    "⬆️",
+    "10 more than a number adds 1 to the tens. 10 more than 36 is 46."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "How many tens are in 47?",
+    "opts": [
+     "4",
+     "7",
+     "47"
+    ]
+   },
+   {
+    "p": "How many ones are in 47?",
+    "opts": [
+     "7",
+     "4",
+     "40"
+    ]
+   },
+   {
+    "p": "What number is 6 tens and 2 ones?",
+    "opts": [
+     "62",
+     "26",
+     "8"
+    ]
+   },
+   {
+    "p": "What number is 3 tens and 0 ones?",
+    "opts": [
+     "30",
+     "3",
+     "13"
+    ]
+   },
+   {
+    "p": "Which is the same as 58?",
+    "opts": [
+     "50 + 8",
+     "5 + 8",
+     "80 + 5"
+    ]
+   },
+   {
+    "p": "Each 🔟 is a ten and each dot is a one. What number is shown?",
+    "v": "🔟🔟🔟 ● ●",
+    "opts": [
+     "32",
+     "23",
+     "5"
+    ]
+   },
+   {
+    "p": "What is 40 + 30?",
+    "opts": [
+     "70",
+     "7",
+     "43"
+    ]
+   },
+   {
+    "p": "What is 50 + 20?",
+    "opts": [
+     "70",
+     "52",
+     "7"
+    ]
+   },
+   {
+    "p": "What is 10 more than 36?",
+    "opts": [
+     "46",
+     "37",
+     "26"
+    ]
+   },
+   {
+    "p": "What is 10 less than 81?",
+    "opts": [
+     "71",
+     "80",
+     "91"
+    ]
+   },
+   {
+    "p": "What is 23 + 5?",
+    "opts": [
+     "28",
+     "73",
+     "27"
+    ]
+   },
+   {
+    "p": "What is 34 + 20?",
+    "opts": [
+     "54",
+     "36",
+     "74"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Comparing Numbers",
+  "i": "⚖️",
+  "std": "1.NBT.B.3, 1.NBT.A.1",
+  "lesson": [
+   [
+    "⚖️",
+    "To compare two numbers, look at the tens first. 52 has 5 tens and 38 has 3 tens, so 52 is greater."
+   ],
+   [
+    "🐊",
+    "The sign > means greater than, and < means less than. The open side always faces the bigger number, like 9 > 4."
+   ],
+   [
+    "🔍",
+    "If the tens are the same, look at the ones. 46 and 43 both have 4 tens, but 6 ones is more than 3 ones, so 46 > 43."
+   ],
+   [
+    "🟰",
+    "The sign = means the two numbers are the same, like 20 = 20."
+   ],
+   [
+    "📏",
+    "To put numbers in order, find the smallest first: 12, 21, 30."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "Which number is greater, 45 or 54?",
+    "opts": [
+     "54",
+     "45",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Which number is less, 71 or 17?",
+    "opts": [
+     "17",
+     "71",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Which sign makes this true? 38 ? 83",
+    "v": "38 ? 83",
+    "opts": [
+     "<",
+     ">",
+     "="
+    ]
+   },
+   {
+    "p": "Which sign makes this true? 66 ? 62",
+    "v": "66 ? 62",
+    "opts": [
+     ">",
+     "<",
+     "="
+    ]
+   },
+   {
+    "p": "Which sign makes this true? 50 ? 50",
+    "v": "50 ? 50",
+    "opts": [
+     "=",
+     "<",
+     ">"
+    ]
+   },
+   {
+    "p": "Which number is the greatest?",
+    "v": "29   92   59",
+    "opts": [
+     "92",
+     "29",
+     "59"
+    ]
+   },
+   {
+    "p": "Which number is the smallest?",
+    "v": "40   14   41",
+    "opts": [
+     "14",
+     "40",
+     "41"
+    ]
+   },
+   {
+    "p": "Which list goes from smallest to greatest?",
+    "opts": [
+     "15, 51, 55",
+     "51, 15, 55",
+     "55, 51, 15"
+    ]
+   },
+   {
+    "p": "Is 87 greater than or less than 78?",
+    "opts": [
+     "greater than",
+     "less than",
+     "equal to"
+    ]
+   },
+   {
+    "p": "Kim has 23 marbles. Joe has 32 marbles. Who has more marbles?",
+    "opts": [
+     "Joe",
+     "Kim",
+     "they have the same"
+    ]
+   },
+   {
+    "p": "What number is one more than 99?",
+    "opts": [
+     "100",
+     "98",
+     "910"
+    ]
+   },
+   {
+    "p": "Which number comes between 68 and 70?",
+    "opts": [
+     "69",
+     "67",
+     "71"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Length and Time",
+  "i": "🕒",
+  "std": "1.MD.A.1, 1.MD.A.2, 1.MD.B.3",
+  "lesson": [
+   [
+    "📏",
+    "To measure length, line up small units end to end with no gaps. If 6 paper clips fit along a pencil, the pencil is 6 paper clips long."
+   ],
+   [
+    "🐍",
+    "Line up the ends to compare. The one that sticks out farther is longer."
+   ],
+   [
+    "🕐",
+    "A clock has a short hand for the hour and a long hand for the minutes."
+   ],
+   [
+    "🕒",
+    "When the long hand points to 12, it is o'clock. If the short hand points to 3, it is 3 o'clock, written 3:00."
+   ],
+   [
+    "🕞",
+    "When the long hand points to 6, it is half past. Half past 3 is written 3:30."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "What time does this clock show?",
+    "v": "🕓",
+    "opts": [
+     "4 o'clock",
+     "4:30",
+     "12 o'clock"
+    ]
+   },
+   {
+    "p": "What time does this clock show?",
+    "v": "🕡",
+    "opts": [
+     "6:30",
+     "6 o'clock",
+     "12:30"
+    ]
+   },
+   {
+    "p": "What time does this clock show?",
+    "v": "🕘",
+    "opts": [
+     "9 o'clock",
+     "9:30",
+     "3 o'clock"
+    ]
+   },
+   {
+    "p": "What time does this clock show?",
+    "v": "🕦",
+    "opts": [
+     "11:30",
+     "11 o'clock",
+     "6:11"
+    ]
+   },
+   {
+    "p": "At 7 o'clock, where does the long hand point?",
+    "opts": [
+     "to the 12",
+     "to the 7",
+     "to the 6"
+    ]
+   },
+   {
+    "p": "At half past 2, where does the long hand point?",
+    "opts": [
+     "to the 6",
+     "to the 12",
+     "to the 2"
+    ]
+   },
+   {
+    "p": "Half past 8 is the same as which time?",
+    "opts": [
+     "8:30",
+     "8:00",
+     "9:30"
+    ]
+   },
+   {
+    "p": "A crayon is 4 cubes long. A marker is 6 cubes long. Which is longer?",
+    "opts": [
+     "the marker",
+     "the crayon",
+     "they are the same"
+    ]
+   },
+   {
+    "p": "A book is 9 paper clips long. A pen is 5 paper clips long. How many paper clips longer is the book?",
+    "opts": [
+     "4",
+     "14",
+     "5"
+    ]
+   },
+   {
+    "p": "When you measure with cubes, what should you NOT do?",
+    "opts": [
+     "leave gaps between the cubes",
+     "line up the ends",
+     "use cubes of the same size"
+    ]
+   },
+   {
+    "p": "A red ribbon is longer than a blue ribbon. The blue ribbon is longer than a green ribbon. Which ribbon is the longest?",
+    "opts": [
+     "red",
+     "blue",
+     "green"
+    ]
+   },
+   {
+    "p": "One shoe is 8 tiles long. Two of the same shoes are put end to end. How many tiles long are they?",
+    "opts": [
+     "16",
+     "10",
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Shapes and Equal Parts",
+  "i": "🔺",
+  "std": "1.G.A.1, 1.G.A.2, 1.G.A.3",
+  "lesson": [
+   [
+    "🔺",
+    "A triangle has 3 sides and 3 corners."
+   ],
+   [
+    "🟥",
+    "A square has 4 sides that are all the same length and 4 corners. A rectangle also has 4 sides and 4 corners."
+   ],
+   [
+    "⚪",
+    "A circle is round. It has no sides and no corners."
+   ],
+   [
+    "🍕",
+    "Halves are 2 equal parts of a whole. Fourths, also called quarters, are 4 equal parts."
+   ],
+   [
+    "🍰",
+    "More equal parts means smaller parts. One fourth of a cake is smaller than one half of the same cake."
+   ]
+  ],
+  "qs": [
+   {
+    "p": "How many sides does a triangle have?",
+    "opts": [
+     "3",
+     "4",
+     "0"
+    ]
+   },
+   {
+    "p": "How many corners does a rectangle have?",
+    "opts": [
+     "4",
+     "3",
+     "2"
+    ]
+   },
+   {
+    "p": "Which shape has no corners?",
+    "opts": [
+     "circle",
+     "square",
+     "triangle"
+    ]
+   },
+   {
+    "p": "Which shape has 4 sides that are all the same length?",
+    "opts": [
+     "square",
+     "triangle",
+     "circle"
+    ]
+   },
+   {
+    "p": "A pizza is cut into 2 equal parts. What is each part called?",
+    "opts": [
+     "one half",
+     "one fourth",
+     "one third"
+    ]
+   },
+   {
+    "p": "A sandwich is cut into 4 equal parts. What is each part called?",
+    "opts": [
+     "one fourth",
+     "one half",
+     "one whole"
+    ]
+   },
+   {
+    "p": "Which piece is bigger: one half or one fourth of the same pie?",
+    "opts": [
+     "one half",
+     "one fourth",
+     "they are the same"
+    ]
+   },
+   {
+    "p": "How many fourths make one whole?",
+    "opts": [
+     "4",
+     "2",
+     "1"
+    ]
+   },
+   {
+    "p": "How many halves make one whole?",
+    "opts": [
+     "2",
+     "4",
+     "1"
+    ]
+   },
+   {
+    "p": "Which object is shaped like a sphere?",
+    "opts": [
+     "a ball",
+     "a box",
+     "a can"
+    ]
+   },
+   {
+    "p": "Which object is shaped like a cylinder?",
+    "opts": [
+     "a can",
+     "a ball",
+     "a book"
+    ]
+   },
+   {
+    "p": "Count all the sides of one square and one triangle. How many sides in all?",
+    "v": "🟥 🔺",
+    "opts": [
+     "7",
+     "6",
+     "8"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,131 @@
+[
+{"id":"g1-en-14","t":"The Enormous Turnip","c":"🥕","topic":"Story","pages":[
+["👴🌱","Grandpa planted a turnip seed. It grew and grew until it was enormous!"],
+["👴💪","Grandpa pulled and pulled. The turnip did not come out."],
+["👵👴","Grandma pulled Grandpa, and Grandpa pulled the turnip. It still did not come out."],
+["👧🐕","The girl came, and then the dog came. They all pulled. It still did not come out!"],
+["🐈🐭","Then the cat came, and a little mouse came too. Everyone pulled together."],
+["🥕🎉","Pop! Out came the enormous turnip. When we work together, big jobs get done!"]],
+"q":[{"p":"Who came last to help pull?","opts":["A little mouse","A big horse","A cow"]},
+{"p":"What is the lesson?","opts":["Working together gets big jobs done","Turnips are small","Never plant seeds"]}]},
+
+{"id":"g1-en-15","t":"Babies and Their Parents","c":"🐣","topic":"Science","pages":[
+["🐦🐣","Baby birds chirp loudly in the nest. Their parents bring them food."],
+["🦆🐥","Ducklings walk in a line behind their mother. She leads them to the water."],
+["🦘👶","A baby kangaroo is called a joey. It rides in its mother’s pouch."],
+["🐄🐮","A calf drinks milk from its mother. The milk helps it grow strong."],
+["🐧🥚","A father penguin keeps the egg warm on his feet."],
+["❤️🐾","Animal parents feed, keep warm, and protect their young."]],
+"q":[{"p":"Where does a baby kangaroo ride?","opts":["In its mother’s pouch","On a tree","In a nest"]},
+{"p":"What do baby birds do when they want food?","opts":["They chirp","They swim","They sleep"]}]},
+
+{"id":"g1-en-16","t":"Needs and Wants","c":"🛒","topic":"Social Studies","pages":[
+["🛒👨‍👧","Leila went to the store with Dad. She saw a shiny toy car."],
+["🚗🙏","“Can we buy it, please?” asked Leila."],
+["🍞💧","“First we buy what we need,” said Dad. “We need food and water to live.”"],
+["🏠🧥","“We also need a home and clothes to keep us safe and warm.”"],
+["🧸🍭","“Toys and candy are wants,” said Dad. “They are nice, but we can live without them.”"],
+["🐷🪙","Leila decided to save her coins. Next month she can buy the toy car herself!"]],
+"q":[{"p":"Which one is a need?","opts":["Food","A toy car","Candy"]},
+{"p":"What did Leila decide to do?","opts":["Save her coins","Cry at the store","Buy candy"]}]},
+
+{"id":"g1-en-17","t":"Stone Soup","c":"🍲","topic":"Story","pages":[
+["🚶🏘️","A hungry traveler came to a village. He had only a pot and a smooth stone."],
+["🍲🪨","He filled the pot with water and put the stone inside. “I am making stone soup,” he said."],
+["🥕👩","A woman said, “I can add a carrot.” She put it in the pot."],
+["🥔🧅","A man added potatoes. A girl added an onion. A boy added some beans."],
+["🍲😋","Soon the pot was full of good soup. Everyone sat and ate together."],
+["🤝❤️","Each person gave a little, and together they made a lot!"]],
+"q":[{"p":"What did the traveler put in the pot first?","opts":["A stone","A fish","Rice"]},
+{"p":"How did the soup get so good?","opts":["Everyone shared a little","The stone was magic","It rained in the pot"]}]},
+
+{"id":"g1-en-18","t":"How Long Is It?","c":"📎","topic":"Math","pages":[
+["📎✏️","Sami wanted to measure his pencil. He used paper clips."],
+["📎📎","He lined up the clips end to end, with no gaps. The pencil was 6 paper clips long."],
+["📘📎","Then he measured his book. The book was 10 paper clips long."],
+["🤔🔢","“Which is longer?” asked Sami. 10 is more than 6, so the book is longer."],
+["➖📏","He counted on from 6 to 10. The book is 4 paper clips longer than the pencil!"],
+["😃📎","“Clips must touch and not overlap,” said Sami. “That makes my measuring right.”"]],
+"q":[{"p":"How long was the pencil?","opts":["6 paper clips","10 paper clips","4 paper clips"]},
+{"p":"How many paper clips longer is the book than the pencil?","opts":["4","16","6"]}]},
+
+{"id":"g1-en-19","t":"Sun, Moon, and Stars","c":"🌙","topic":"Science","pages":[
+["🌅🏠","Every morning, the sun rises in the east. Every evening, it sets in the west."],
+["🌙✨","At night, Ella looked up and saw the moon. It looked like a thin smile."],
+["🌗🌕","Each night the moon looked a little different. After about two weeks, it was full and round!"],
+["🔁🌙","The moon’s shapes follow the same pattern again and again, about every month."],
+["⭐🌃","Ella saw many stars too. We can see most stars only at night."],
+["☀️⭐","“The sun is a star too,” said Dad. “It is the star closest to Earth.”"]],
+"q":[{"p":"Where does the sun rise?","opts":["In the east","In the west","Under the sea"]},
+{"p":"What is the sun?","opts":["A star","A planet","A cloud"]}]},
+
+{"id":"g1-en-20","t":"Helpers in Our Town","c":"👩‍🚒","topic":"Social Studies","pages":[
+["🏘️🧒","Our town has many helpers. They are called community workers."],
+["👩‍🚒🚒","A firefighter puts out fires and helps keep people safe."],
+["👨‍⚕️🩺","A doctor helps us when we are sick. A nurse helps too."],
+["👮🚦","A police officer helps people and keeps our streets safe."],
+["📬👩‍🏫","A mail carrier brings letters. A teacher helps children learn."],
+["🙏😊","We say thank you to the workers who help our community!"]],
+"q":[{"p":"Who puts out fires?","opts":["A firefighter","A mail carrier","A baker"]},
+{"p":"Who helps children learn?","opts":["A teacher","A firefighter","A pilot"]}]},
+
+{"id":"g1-en-21","t":"The Ugly Duckling","c":"🦢","topic":"Story","pages":[
+["🥚🦆","A mother duck had five eggs. Four ducklings were small and yellow."],
+["🐣😢","The last one was big and gray. The others said, “You do not look like us.”"],
+["🚶❄️","The gray bird felt sad and lonely. He went away and lived by a lake all winter."],
+["🌸💧","When spring came, he looked into the water. He saw a beautiful white bird!"],
+["🦢🦢","He was not a duck at all. He was a swan!"],
+["🦢❤️","Other swans swam to him and said, “Come with us.” He was happy at last."]],
+"q":[{"p":"What did the gray bird grow up to be?","opts":["A swan","A chicken","A duck"]},
+{"p":"How did the gray bird feel when others said he looked different?","opts":["Sad","Proud","Sleepy"]}]},
+
+{"id":"g1-en-22","t":"Four Seasons, Long and Short Days","c":"🍂","topic":"Science","pages":[
+["🌸🌱","In spring, flowers bloom and leaves grow on the trees."],
+["☀️🏖️","In summer, it is warm. The days are long, and it is still light at dinner time."],
+["🍂🍁","In fall, many leaves change color and drop to the ground."],
+["❄️🧣","In winter, it is cold in many places. The days are short, and it gets dark early."],
+["🔁📅","Every year, the seasons come in the same order: spring, summer, fall, winter."],
+["🌞⏰","Summer has the most hours of daylight. Winter has the fewest."]],
+"q":[{"p":"Which season has the longest days?","opts":["Summer","Winter","Fall"]},
+{"p":"Which season comes after fall?","opts":["Winter","Spring","Summer"]}]},
+
+{"id":"g1-en-23","t":"Tick Tock, What Time Is It?","c":"🕖","topic":"Math","pages":[
+["🕖🛏️","Adam wakes up at 7 o’clock. The short hand points to 7, and the long hand points to 12."],
+["🕗🚌","At 8 o’clock, he gets on the bus. The long hand points to 12 again."],
+["🕧🥪","At half past 12, he eats lunch. The long hand points to 6."],
+["⏰🔢","“Half past means 30 minutes after the hour,” says his teacher."],
+["🕒🏠","At 3 o’clock, Adam goes home."],
+["🕣😴","At half past 8, he goes to bed. Good night, Adam!"]],
+"q":[{"p":"At half past 12, where is the long hand?","opts":["On the 6","On the 12","On the 3"]},
+{"p":"What time does Adam wake up?","opts":["7 o’clock","3 o’clock","Half past 8"]}]},
+
+{"id":"g1-en-24","t":"Symbols of America","c":"🗽","topic":"Social Studies","pages":[
+["🏫⭐","At school, Youssef learned about symbols of the United States. A symbol stands for something."],
+["⭐🟥","The American flag is red, white, and blue. It has 50 stars, one for each state."],
+["🟥⬜","The flag has 13 stripes. They stand for the first 13 colonies."],
+["🦅🌲","The bald eagle is a big bird with a white head. It is a symbol of the United States."],
+["🗽🔥","The Statue of Liberty stands in New York Harbor. She holds a torch high in her hand."],
+["🎁🗽","The statue was a gift from the people of France. It stands for freedom."]],
+"q":[{"p":"How many stars are on the American flag?","opts":["50","13","100"]},
+{"p":"Where does the Statue of Liberty stand?","opts":["In New York Harbor","In Cairo","On the moon"]}]},
+
+{"id":"g1-en-25","t":"Belling the Cat","c":"🔔","topic":"Story","pages":[
+["🐭🐭","The mice had a problem. A big cat kept chasing them."],
+["🐭💡","A young mouse said, “Let us tie a bell on the cat. When we hear it ring, we can hide!”"],
+["🐭🎉","All the mice cheered. “What a great idea!”"],
+["👴🐭","Then a wise old mouse asked, “But who will tie the bell on the cat?”"],
+["🐭😶","The mice looked at each other. No one said a word."],
+["🔔💭","An idea is only good if someone can really do it."]],
+"q":[{"p":"What did the young mouse want to tie on the cat?","opts":["A bell","A hat","A ribbon"]},
+{"p":"What did the wise old mouse ask?","opts":["Who will tie the bell on the cat?","What is for lunch?","Where is the cheese?"]}]},
+
+{"id":"g1-en-26","t":"The Milkmaid and Her Pail","c":"🥛","topic":"Story","pages":[
+["👧🥛","Molly walked to the market with a pail of milk on her head."],
+["💭🥚","She thought, “I will sell the milk and buy some eggs.”"],
+["💭🐔","“The eggs will hatch into hens. Then I will sell the hens and buy a new dress!”"],
+["👧💃","She was so happy that she gave a little skip."],
+["🥛💦","Oh no! The pail fell, and all the milk spilled on the ground."],
+["👧💭","Molly learned not to count her chickens before they hatch."]],
+"q":[{"p":"What did Molly carry to the market?","opts":["A pail of milk","A basket of eggs","A new dress"]},
+{"p":"What happened when Molly skipped?","opts":["The milk spilled","She found a hen","She got a dress"]}]}
+]

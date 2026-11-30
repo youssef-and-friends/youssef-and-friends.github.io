@@ -1,0 +1,131 @@
+[
+{"id":"g1-en-01","t":"The Town Mouse and the Country Mouse","c":"🐭","topic":"Story","pages":[
+["🐭🌾","Country Mouse lived in a quiet field. He ate seeds and corn."],
+["🐭🏙️","One day, his cousin Town Mouse came to visit. “Come to the town with me,” she said."],
+["🧀🍰","In the town, they found cheese and cake. Country Mouse was so happy!"],
+["🐱😮","Then a big cat came into the room. The two mice ran and hid."],
+["🐭🏃","“The food is good here, but I like my calm field,” said Country Mouse."],
+["🐭🌾","He went home to his seeds and corn. A calm home with simple food made him happy."]],
+"q":[{"p":"Why did Country Mouse go home?","opts":["He liked his calm field","He did not like cheese","He was too big"]},
+{"p":"What came into the room in the town?","opts":["A big cat","A dog","A bird"]}]},
+
+{"id":"g1-en-02","t":"Where Did My Shadow Go?","c":"🔦","topic":"Science","pages":[
+["☀️🧒","Omar played outside on a sunny day. A dark shape followed him."],
+["🧒👤","“That is your shadow,” said Mom. “Your body blocks the sunlight.”"],
+["🌅🧒","In the morning, Omar’s shadow was long. At noon, it was short."],
+["☁️🧒","Then a cloud covered the sun. Omar’s shadow was hard to see!"],
+["🔦🧸","At night, Omar shined a flashlight on his teddy bear. The bear made a shadow on the wall."],
+["💡😃","“A shadow needs light,” said Omar. “And something to block it!”"]],
+"q":[{"p":"What makes a shadow?","opts":["Something blocks the light","Rain falls down","A loud sound"]},
+{"p":"When was Omar’s shadow short?","opts":["At noon","In the morning","At night with no light"]}]},
+
+{"id":"g1-en-03","t":"Rules Keep Us Safe","c":"📏","topic":"Social Studies","pages":[
+["🏫🧒","Ms. Lee asked the class, “Why do we have rules?”"],
+["🚶🏫","“We walk in the hall so we do not fall,” said Adam."],
+["✋🗣️","“We raise our hand so everyone can talk,” said Nora."],
+["🏠🧸","At home, Adam has rules too. He puts his toys away after he plays."],
+["🚗🤝","When he crosses the street, he holds Dad’s hand."],
+["😊📏","Rules help us stay safe and be fair. Rules help us live together."]],
+"q":[{"p":"Why do we walk in the hall?","opts":["So we do not fall","So we can be late","So we can shout"]},
+{"p":"What does Adam do after he plays?","opts":["He puts his toys away","He leaves toys on the floor","He goes to sleep"]}]},
+
+{"id":"g1-en-04","t":"Mia Picks Apples","c":"🍎","topic":"Math","pages":[
+["🍎🧺","Mia went to pick apples with Grandpa. She picked 7 red apples."],
+["🍏🧺","Then she picked 5 green apples. She put them all in her basket."],
+["🧮🍎","“How many apples do I have?” asked Mia. She counted. 7 and 5 make 12!"],
+["👵🍎","Mia gave 4 apples to Grandma. Grandma said, “Thank you!”"],
+["🧺🔢","Mia had 12 apples. She gave away 4. Now she has 8 apples left."],
+["🥧😋","Grandma used the apples to bake a pie. Yum!"]],
+"q":[{"p":"Mia picked 7 red apples and 5 green apples. How many in all?","opts":["12","11","13"]},
+{"p":"Mia had 12 apples and gave away 4. How many were left?","opts":["8","6","16"]}]},
+
+{"id":"g1-en-05","t":"The Fox and the Stork","c":"🦊","topic":"Story","pages":[
+["🦊🍲","Fox asked Stork to come for dinner. He served soup in a flat plate."],
+["🦩😟","Stork had a long, thin beak. She could not drink the soup from the flat plate."],
+["🦊😏","Fox licked up all the soup. Stork went home hungry."],
+["🦩🏺","The next day, Stork asked Fox to dinner. She served food in a tall, thin jar."],
+["🦊😟","Fox could not reach the food. Stork ate it easily with her long beak."],
+["🦊🦩","Fox said, “I am sorry I was not kind.” Treat others the way you want to be treated."]],
+"q":[{"p":"Why could Stork not eat at Fox’s house?","opts":["The plate was flat","The soup was cold","She was not hungry"]},
+{"p":"What is the lesson of the story?","opts":["Treat others the way you want to be treated","Always eat soup","Foxes are fast"]}]},
+
+{"id":"g1-en-06","t":"The Drum Goes Boom","c":"🥁","topic":"Science","pages":[
+["🥁🧒","Sara hit her drum. Boom! Boom!"],
+["🍚🥁","Dad put some rice on top of the drum. Sara hit it again."],
+["🍚✨","The rice jumped up and down! “The drum is shaking,” said Sara."],
+["🔊🎸","“That shaking is called vibration,” said Dad. “Vibrations make sound.”"],
+["🎸🎵","Sara touched a guitar string. It moved fast and made a sound."],
+["🤫✋","When she held the string still, the sound stopped. No vibration, no sound!"]],
+"q":[{"p":"What makes sound?","opts":["Vibration","Light","Shadows"]},
+{"p":"Why did the rice jump?","opts":["The drum was shaking","The rice was hot","The wind blew it"]}]},
+
+{"id":"g1-en-07","t":"Grandpa’s Long Ago","c":"👴","topic":"Social Studies","pages":[
+["👴🧒","Ali sat with Grandpa. “What was it like when you were little?” he asked."],
+["📻🏠","“We had no TV at home,” said Grandpa. “We listened to stories on the radio.”"],
+["✉️📱","“We wrote letters to family. Now we can call them on a phone.”"],
+["🚲🚗","“I rode a bike to school. Now many children go by car or bus.”"],
+["⚽😃","“But some things are the same,” said Grandpa. “Children still love to play ball!”"],
+["❤️👨‍👩‍👦","Families then and now love each other and eat meals together."]],
+"q":[{"p":"What did Grandpa listen to long ago?","opts":["The radio","A tablet","A video game"]},
+{"p":"What is the same then and now?","opts":["Children love to play ball","Everyone writes letters","No one has a phone"]}]},
+
+{"id":"g1-en-08","t":"The Parts of a Plant","c":"🌻","topic":"Science","pages":[
+["🌻👧","Lina grew a sunflower in her garden. It was very tall!"],
+["🟤💧","Under the ground are the roots. Roots hold the plant and drink water from the soil."],
+["🌿⬆️","The stem stands up tall. It carries water up to the leaves."],
+["🍃☀️","The green leaves catch sunlight. Leaves use light to make food for the plant."],
+["🌼🐝","The flower is bright and pretty. Bees visit the flower."],
+["🌰🌻","The flower makes seeds. New sunflowers can grow from the seeds!"]],
+"q":[{"p":"Which part drinks water from the soil?","opts":["The roots","The flower","The seeds"]},
+{"p":"What do leaves use to make food?","opts":["Sunlight","Rocks","Sand"]}]},
+
+{"id":"g1-en-09","t":"The Elves and the Shoemaker","c":"👞","topic":"Story","pages":[
+["👴👞","A kind shoemaker had only enough leather for one pair of shoes. He cut it and went to bed."],
+["🌙✨","In the morning, the shoes were done! They were perfect."],
+["💰😊","A man bought the shoes for a good price. Now the shoemaker could buy more leather."],
+["🕯️👀","One night, he and his wife hid and watched. Two tiny elves came and made the shoes."],
+["🧵👕","“The elves have no clothes,” said his wife. “Let us make clothes for them.”"],
+["🧝🎉","The elves put on the clothes and danced with joy. Kindness was paid back with kindness."]],
+"q":[{"p":"Who made the shoes at night?","opts":["Two tiny elves","The shoemaker’s cat","The man who bought them"]},
+{"p":"What did the shoemaker and his wife make for the elves?","opts":["Clothes","A cake","Shoes for a horse"]}]},
+
+{"id":"g1-en-10","t":"Tens and Ones","c":"🖍️","topic":"Math","pages":[
+["🖍️🧒","Zain had lots of crayons on his desk. He wanted to count them fast."],
+["📦🔟","He put 10 crayons in a box. He filled another box with 10. Then a third box!"],
+["🖍️🖍️","He had 4 crayons left over. They did not fill a box."],
+["🔢📦","“3 boxes of ten is 30,” said Zain. “And 4 ones is 4.”"],
+["🎉🔢","“30 and 4 make 34. I have 34 crayons!”"],
+["👩‍🏫👍","His teacher smiled. “3 tens and 4 ones is 34. Great job!”"]],
+"q":[{"p":"How many crayons are in 3 tens and 4 ones?","opts":["34","43","7"]},
+{"p":"How many crayons fit in one box?","opts":["10","4","3"]}]},
+
+{"id":"g1-en-11","t":"Nadia’s Neighborhood Map","c":"🗺️","topic":"Social Studies","pages":[
+["🗺️✏️","Nadia drew a map of her neighborhood. A map is a drawing of a place from above."],
+["🏠🌳","She drew her house. Next to it, she drew a big tree."],
+["🏫➡️","She drew her school at the end of the street."],
+["🏥🏪","She drew a store across from the school, and a clinic near the park."],
+["🧭⬆️","She drew a compass rose. It shows north, south, east, and west."],
+["🧑‍🤝‍🧑🗺️","Her friend used the map to find the park. “Maps help us find our way!” said Nadia."]],
+"q":[{"p":"What is a map?","opts":["A drawing of a place from above","A kind of food","A song"]},
+{"p":"What does a compass rose show?","opts":["North, south, east, and west","The time","The weather"]}]},
+
+{"id":"g1-en-12","t":"Body Parts That Help","c":"🦒","topic":"Science","pages":[
+["🦒🌳","A giraffe has a long neck. It can reach leaves high in the trees."],
+["🐢🛡️","A turtle has a hard shell. The shell helps keep it safe."],
+["🦆💧","A duck has webbed feet. They help it paddle in the water."],
+["🐟🌊","A fish has gills. Gills help it breathe under water."],
+["🐘💧","An elephant has a long trunk. It uses its trunk to drink and to pick up food."],
+["🐾😃","Every animal has body parts that help it live and grow."]],
+"q":[{"p":"What helps a fish breathe under water?","opts":["Gills","A long neck","A shell"]},
+{"p":"Why does a giraffe have a long neck?","opts":["To reach high leaves","To swim fast","To dig holes"]}]},
+
+{"id":"g1-en-13","t":"Hana Is New","c":"🤝","topic":"Feelings","pages":[
+["🏫🧕","Hana was new at school. She sat alone at lunch and looked sad."],
+["🧒👀","Youssef saw Hana. He remembered how it felt to be new."],
+["🧒🗣️","He walked over and said, “Hi, I am Youssef. Do you want to sit with us?”"],
+["😊🥪","Hana smiled a big smile. She sat with Youssef and his friends."],
+["⚽🧒","After lunch, they played ball together. Hana laughed and ran."],
+["❤️😊","A kind word can turn a sad day into a happy one."]],
+"q":[{"p":"How did Hana feel at first?","opts":["Sad","Silly","Angry"]},
+{"p":"What did Youssef do?","opts":["He asked Hana to sit with them","He ran away","He ate her lunch"]}]}
+]

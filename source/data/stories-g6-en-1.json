@@ -1,0 +1,912 @@
+[
+ {
+  "id": "g6-en-01",
+  "t": "The Captain’s Sea Chest",
+  "c": "🗺️",
+  "topic": "Story",
+  "pages": [
+   [
+    "🏚️🌊",
+    "Long ago, a boy named Jim Hawkins lived at the Admiral Benbow Inn on the rocky coast of England. His parents ran the inn, and Jim helped by serving guests and sweeping floors. One stormy day, a tall, scarred sailor arrived dragging a heavy sea chest. He paid in gold coins and said he would stay a while. He told everyone to call him the captain."
+   ],
+   [
+    "👀⚓",
+    "The captain spent his days on the cliffs, watching the sea through a brass telescope. He paid Jim a silver coin each month to keep a lookout for a sailor with one leg. Jim had nightmares about this mysterious one-legged man. At night, the captain sang loud sea songs and told wild stories of pirates. The guests were frightened, yet they kept coming back to listen."
+   ],
+   [
+    "🦯🖤",
+    "One cold afternoon, a blind man tapped his way up the road with a stick. He gripped Jim’s arm and demanded to be led to the captain. He pressed a small paper into the captain’s hand and hurried away. The paper was a black spot, a pirate warning that meant his old crew was coming for him. The shock was too much for the old sailor, and he collapsed and died that very evening."
+   ],
+   [
+    "🗝️📦",
+    "Jim and his mother knew the captain owed them money for his room. Bravely, they opened his sea chest to take only what was fair. Under old clothes and seashells, Jim found a packet wrapped in oilskin. Just then they heard running feet and rough voices on the road. They slipped out the back and hid under a little bridge."
+   ],
+   [
+    "🌙🏃",
+    "From their hiding place, they watched a gang of pirates smash the inn’s door. The men searched every corner, shouting that the packet was gone. Before long, horses galloped up the road, and the pirates scattered into the dark. Jim realized the pirates had wanted the packet more than the gold. He decided he must show it to someone wise."
+   ],
+   [
+    "🩺🎩",
+    "Jim carried the packet to Dr. Livesey and Squire Trelawney. The doctor carefully cut the threads and unfolded the papers. Inside was a map of an island, with hills, bays, and three red crosses. Beside one cross were the words, Bulk of treasure here. The squire leaped from his chair with excitement."
+   ],
+   [
+    "🗺️💰",
+    "The map had belonged to Captain Flint, the most feared pirate on the seas. Flint had buried his treasure on the island years before. The squire declared that he would buy a ship and sail to find it. He invited Jim to come along as cabin boy. Dr. Livesey agreed to join them, but he warned the squire to keep the plan secret."
+   ],
+   [
+    "⛵🦜",
+    "The squire bought a fine ship called the Hispaniola in the port of Bristol. He hired a cheerful cook with one leg named Long John Silver, who kept a parrot on his shoulder. Jim remembered the captain’s warning about a one-legged sailor, but Silver seemed kind and clever. Captain Smollett, the ship’s master, was unhappy because everyone in town seemed to know about the treasure. The squire had not kept the secret at all."
+   ],
+   [
+    "🌅📖",
+    "On a bright morning, the Hispaniola sailed out toward the open sea. Jim stood on deck, feeling the wind and dreaming of the island. He did not yet know which of his shipmates could be trusted. This is how Robert Louis Stevenson begins Treasure Island, a novel published in 1883. The adventure that follows teaches readers that people are not always what they seem."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Jim find inside the captain’s sea chest?",
+    "opts": [
+     "A packet with a treasure map",
+     "A bag of diamonds",
+     "A pirate flag"
+    ]
+   },
+   {
+    "p": "Why was Captain Smollett unhappy before the voyage?",
+    "opts": [
+     "Too many people knew about the treasure",
+     "The ship was too small",
+     "He did not like the parrot"
+    ]
+   },
+   {
+    "p": "What lesson does the story hint at?",
+    "opts": [
+     "People are not always what they seem",
+     "Gold makes everyone happy",
+     "Never leave your home"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-02",
+  "t": "The Smallest Builders",
+  "c": "🔬",
+  "topic": "Science",
+  "pages": [
+   [
+    "🔬🧒",
+    "Layla pressed her eye to the microscope in her sixth-grade science lab. On the glass slide was a paper-thin layer of onion skin stained with iodine. Suddenly, she saw rows of tiny boxes fitted together like bricks in a wall. Ms. Carter smiled and said those boxes were cells. Every living thing, she explained, is made of one or more cells."
+   ],
+   [
+    "📜🧫",
+    "In 1665, an English scientist named Robert Hooke looked at a thin slice of cork. He saw tiny empty chambers and named them cells, after the small rooms where monks lived. Later, scientists discovered that cells are the basic units of life. This idea is called the cell theory. It says that all living things are made of cells, and all cells come from other cells."
+   ],
+   [
+    "🧱🟩",
+    "Layla noticed that each onion cell had a firm outline. Ms. Carter explained that plant cells have a cell wall, a stiff layer that gives support. Inside the wall is the cell membrane, which controls what enters and leaves the cell. The membrane works like a security gate, letting in water and nutrients while keeping out harmful things. Animal cells have a membrane but no cell wall."
+   ],
+   [
+    "🎯🧠",
+    "In the middle of each cell, Layla spotted a darker dot. This was the nucleus, the control center of the cell. The nucleus holds DNA, the instructions for how the cell grows and works. Ms. Carter compared DNA to a cookbook full of recipes. The cell reads the recipes to build the proteins it needs."
+   ],
+   [
+    "⚡🔋",
+    "Next, the class learned about mitochondria. These tiny parts release energy from food through a process called cellular respiration. Ms. Carter called them the power plants of the cell. Muscle cells have many mitochondria because they need lots of energy. Layla thought about how her legs felt after running laps."
+   ],
+   [
+    "🌿☀️",
+    "Plant cells have something animal cells do not have, called chloroplasts. Chloroplasts are green because they contain chlorophyll. They capture sunlight and use it to make sugar from water and carbon dioxide. This process is called photosynthesis. Almost all the food on Earth depends on it."
+   ],
+   [
+    "👅🧪",
+    "Then the students gently scraped the inside of their cheeks with clean cotton swabs. They placed the cells on slides and added a drop of blue stain. Under the microscope, the cheek cells looked round and uneven, not like neat bricks. Layla realized that was because animal cells lack a stiff cell wall. Each cheek cell still had a clear nucleus."
+   ],
+   [
+    "🦠🐘",
+    "Ms. Carter explained that some living things, like bacteria, are made of just one cell. Others, like elephants and people, are made of trillions of cells. In large organisms, cells specialize, which means they take on different jobs. Nerve cells carry messages, red blood cells carry oxygen, and muscle cells help us move. Groups of similar cells form tissues, tissues form organs, and organs form systems."
+   ],
+   [
+    "✏️🌟",
+    "That night, Layla drew a plant cell and an animal cell side by side in her notebook. She labeled the membrane, nucleus, mitochondria, cell wall, and chloroplasts. She wrote one sentence at the bottom of the page in big letters. All life is built from cells. She could hardly wait to look through the microscope again."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Which part controls what enters and leaves a cell?",
+    "opts": [
+     "The cell membrane",
+     "The chloroplast",
+     "The cell wall"
+    ]
+   },
+   {
+    "p": "Why did the cheek cells look round and uneven?",
+    "opts": [
+     "Animal cells have no cell wall",
+     "They were too old",
+     "The stain changed their shape"
+    ]
+   },
+   {
+    "p": "What is the main idea of this story?",
+    "opts": [
+     "All living things are made of cells",
+     "Onions are healthy food",
+     "Microscopes are expensive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-03",
+  "t": "Marks on Clay",
+  "c": "🏺",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "🏞️🌾",
+    "More than five thousand years ago, people farmed the land between two great rivers, the Tigris and the Euphrates. The Greeks later called this region Mesopotamia, which means the land between the rivers. Today most of it lies in Iraq. The rivers flooded and left rich soil, so farmers grew barley and wheat. With extra food, villages grew into some of the world’s first cities, such as Uruk and Ur in a land called Sumer."
+   ],
+   [
+    "🧒🏛️",
+    "Imagine a boy named Ennu walking to school in the city of Ur. His school was called the tablet house. Only a few children studied there, because training to be a scribe took many years. Ennu’s teacher was strict, and lessons began at sunrise. Each student carried a reed stylus and a lump of damp clay."
+   ],
+   [
+    "🐑🔢",
+    "Why did Sumer need writing at all? As cities grew, temples and traders had to keep track of grain, sheep, and oil. At first, people used small clay tokens to count goods. Over time, they began pressing signs into clay tablets instead. Experts believe this happened around 3200 BCE, making it one of the earliest writing systems in the world."
+   ],
+   [
+    "✍️🔺",
+    "Ennu pressed the end of his reed into the clay to make wedge-shaped marks. This writing is called cuneiform, from a Latin word meaning wedge. Early signs looked like pictures of the things they stood for. Later, the signs became simpler and could stand for sounds and ideas. Scribes learned hundreds of signs by copying them again and again."
+   ],
+   [
+    "☀️🧱",
+    "When a tablet was finished, it was left in the sun to harden. Important tablets were sometimes baked in an oven to last longer. That is why archaeologists have found hundreds of thousands of clay tablets. Some are receipts, some are letters, and some are school exercises full of mistakes. Ennu might have smiled to know his homework could survive for thousands of years."
+   ],
+   [
+    "🏯🙏",
+    "Above the city of Ur rose a giant stepped tower called a ziggurat. It was built of mud bricks and had a temple at the top. Sumerians believed in many gods and brought offerings to the temples. Priests and scribes kept careful records of everything the temples owned. Writing helped the city stay organized."
+   ],
+   [
+    "⚖️📜",
+    "Hundreds of years later, a king named Hammurabi ruled the city of Babylon. Around 1754 BCE, he had nearly three hundred laws carved onto a tall stone pillar. The laws covered trade, property, family matters, and punishments. Because the laws were written down, people could know the rules ahead of time. The pillar can be seen today in a museum in Paris."
+   ],
+   [
+    "📚⏰",
+    "Writing also let people save stories. The Epic of Gilgamesh, about a king searching for the secret of living forever, is one of the oldest stories ever written. Mesopotamians also used the wheel and studied the stars carefully. Their number system was based on sixty. We still use it every time we count sixty minutes in an hour."
+   ],
+   [
+    "🌟🖊️",
+    "Ennu’s fingers ached from pressing wedges into clay all day. Still, he knew that scribes were respected because they held knowledge others could not. Every message, law, and story depended on people like him. Writing began in Mesopotamia as a way to count sheep and grain. It grew into a tool that let humans share ideas across time."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What tool did Sumerian scribes use to write?",
+    "opts": [
+     "A reed stylus",
+     "A metal pen",
+     "A paintbrush"
+    ]
+   },
+   {
+    "p": "Why have so many clay tablets survived?",
+    "opts": [
+     "Hardened clay lasts a very long time",
+     "They were kept in glass boxes",
+     "They were made of gold"
+    ]
+   },
+   {
+    "p": "What is the author’s main purpose?",
+    "opts": [
+     "To explain how and why writing began in Mesopotamia",
+     "To teach how to bake bread",
+     "To describe modern Iraq"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-04",
+  "t": "The Juice Stand Ratio",
+  "c": "🥭",
+  "topic": "Math",
+  "pages": [
+   [
+    "🥭🧃",
+    "Adam and his sister Mona decided to run a juice stand at their school’s spring fair. Their grandmother’s mango juice recipe used 2 cups of mango pulp for every 3 cups of water. Mona wrote it as a ratio: 2 to 3. She explained that a ratio compares two amounts. It can also be written as 2:3 or as the fraction two thirds."
+   ],
+   [
+    "📋🤔",
+    "Their teacher said they would need much more juice for the whole fair. Adam wondered how to make a bigger batch that tasted exactly the same. Mona said they must keep the ratio equal. If they doubled the mango to 4 cups, they had to double the water to 6 cups. The ratios 2:3 and 4:6 are called equivalent ratios."
+   ],
+   [
+    "📊✖️",
+    "Mona drew a ratio table to plan. The first row showed mango: 2, 4, 6, 8. The second row showed water: 3, 6, 9, 12. Each column was the recipe multiplied by the same number. With 8 cups of mango, they needed 12 cups of water."
+   ],
+   [
+    "🛒🍊",
+    "Next, they had to buy oranges for a second drink. Shop A sold 12 oranges for 30 pounds. Shop B sold 8 oranges for 24 pounds. Adam was not sure which was cheaper, because the bags were different sizes. Mona said they should find the unit rate, the price for just one orange."
+   ],
+   [
+    "➗💡",
+    "To find a unit rate, you divide to get the amount for one unit. At Shop A, 30 divided by 12 equals 2.5, so each orange cost 2.50 pounds. At Shop B, 24 divided by 8 equals 3, so each orange cost 3 pounds. Shop A was the better deal. Adam was amazed that one division answered the question so quickly."
+   ],
+   [
+    "💰🏷️",
+    "Now they needed to choose a price for their juice. They decided to sell 4 cups for 20 pounds as a family deal. Mona calculated the unit rate: 20 divided by 4 equals 5 pounds per cup. That meant a single cup should also cost 5 pounds to be fair. They wrote both prices clearly on their sign."
+   ],
+   [
+    "⏱️🥤",
+    "On fair day, the line grew long very quickly. In the first 10 minutes, they sold 30 cups. Adam figured out their selling rate: 30 cups in 10 minutes is 3 cups per minute. At that rate, he predicted they would sell 90 cups in 30 minutes. Mona checked that they had enough juice ready."
+   ],
+   [
+    "😅🧮",
+    "Halfway through, a younger student asked why the juice from the second jug tasted watery. Adam realized he had mixed 4 cups of mango with 9 cups of water by mistake. The ratio 4:9 is not equivalent to 2:3. They quickly added 2 more cups of mango to make 6:9, which is equivalent. The juice tasted perfect again."
+   ],
+   [
+    "🏆😊",
+    "By the end of the fair, the twins had sold every cup. They gave their profits to the school library. Mona said ratios had saved their recipe, and unit rates had saved their money. Adam laughed and said math tasted better than he expected. Their grandmother was proud that her recipe worked on such a big scale."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Which shop sold oranges at the lower unit price?",
+    "opts": [
+     "Shop A, at 2.50 pounds each",
+     "Shop B, at 3 pounds each",
+     "Both cost the same"
+    ]
+   },
+   {
+    "p": "Using the 2:3 recipe, how much water goes with 10 cups of mango?",
+    "opts": [
+     "15 cups",
+     "13 cups",
+     "20 cups"
+    ]
+   },
+   {
+    "p": "Why did the second jug taste watery?",
+    "opts": [
+     "The mango-to-water ratio was not equivalent",
+     "The mangoes were rotten",
+     "They forgot the sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-05",
+  "t": "Phileas Fogg’s Wager",
+  "c": "⏰",
+  "topic": "Story",
+  "pages": [
+   [
+    "🎩🃏",
+    "In 1872, an English gentleman named Phileas Fogg lived by the clock. He ate, walked, and read the newspaper at exactly the same times each day. At his club in London, the members argued about a newspaper article. It claimed that, thanks to new railways and steamships, a person could travel around the world in eighty days. Fogg calmly said he would do it himself."
+   ],
+   [
+    "💷🤝",
+    "His friends laughed and said delays were sure to happen. Fogg bet them twenty thousand pounds that he would return to the club in eighty days. He would leave that very evening and must be back by a quarter to nine on the twenty-first of December. He went home and told his new servant, Passepartout, to pack one small bag. The surprised Frenchman had hoped for a quiet job."
+   ],
+   [
+    "🚂🌍",
+    "Fogg and Passepartout crossed to France and took trains to Italy. Then they boarded a steamship heading east across the Mediterranean Sea. Their ship sailed through the Suez Canal in Egypt, which had opened only three years before. The canal saved ships the long voyage around Africa. Fogg did not even go ashore to look, because he preferred to play cards and check his schedule."
+   ],
+   [
+    "🕵️❓",
+    "In the Egyptian port of Suez, a detective named Fix was watching travelers. A thief had just robbed the Bank of England, and Fix believed Fogg matched the description. Fogg’s sudden trip and his bag full of money made Fix suspicious. Fix decided to follow Fogg around the world until he could arrest him. Fogg had no idea he was being watched."
+   ],
+   [
+    "🐘🌴",
+    "In India, the travelers discovered that the railway was not finished. A gap of about fifty miles stood between them and the next station. Fogg calmly bought an elephant for a huge price and hired a guide. They rode through the forest and caught the train on the other side. Along the way, they bravely helped a young woman named Aouda escape from danger, and she joined their journey."
+   ],
+   [
+    "🚢🌊",
+    "From Calcutta they sailed to Hong Kong, but storms slowed the ship. In Hong Kong, Fix tricked Passepartout, and the servant failed to tell his master about the early departure for Japan. Fogg had to hire a small boat to chase the ship. Passepartout reached Yokohama alone, without any money. Thankfully, the friends found one another again and crossed the Pacific Ocean to San Francisco."
+   ],
+   [
+    "🚆🏜️",
+    "A train carried them across America, through deserts, mountains, and snowy plains. They faced a weak bridge, a huge herd of bison blocking the tracks, and other delays. When they missed their steamship in New York, Fogg bought a small cargo ship. When the coal ran out, he had the wooden parts of the ship burned for fuel. At last they reached Liverpool in England."
+   ],
+   [
+    "⛓️😞",
+    "In Liverpool, Detective Fix finally arrested Fogg. Hours later, Fix learned the real thief had been caught days before. Fogg was set free, but he reached London five minutes too late. Believing he had lost the bet and almost all his fortune, he went home in silence. He did not complain or blame anyone."
+   ],
+   [
+    "📅🎉",
+    "The next day, Passepartout went out on an errand and learned the true date. Traveling east, they had crossed time zones and gained a full day without noticing. It was still the day of the deadline! Fogg rushed to the club and walked in just as the clock struck a quarter to nine. Jules Verne’s novel shows that the world is round, time is tricky, and calm courage can win the race."
+   ]
+  ],
+  "q": [
+   {
+    "p": "How did Fogg cross the unfinished railway in India?",
+    "opts": [
+     "He rode an elephant",
+     "He took a balloon",
+     "He walked alone"
+    ]
+   },
+   {
+    "p": "Why did Fogg gain a day on his journey?",
+    "opts": [
+     "He traveled east across time zones",
+     "The calendar was printed wrong",
+     "He did not sleep"
+    ]
+   },
+   {
+    "p": "Which trait helped Fogg most?",
+    "opts": [
+     "Staying calm and determined",
+     "Being lucky with the weather",
+     "Being rude to others"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-06",
+  "t": "The Big Game Inside",
+  "c": "🫀",
+  "topic": "Science",
+  "pages": [
+   [
+    "⚽🏃",
+    "The whistle blew, and Karim sprinted down the soccer field. To him, it felt like one simple action: running. Inside his body, though, many systems were working together like a well-trained team. Each system is a group of organs that do a job. No system can do its job alone."
+   ],
+   [
+    "🦴💪",
+    "Karim’s skeletal system gave his body its shape and protected organs like his heart and lungs. His bones met at joints, such as knees and ankles, which let him bend and turn. But bones cannot move by themselves. His muscular system pulled on the bones to move them. Muscles are attached to bones by strong cords called tendons."
+   ],
+   [
+    "🧠⚡",
+    "When Karim saw the ball, his eyes sent signals to his brain. His nervous system, made of the brain, spinal cord, and nerves, carried these messages faster than he could blink. The brain decided to kick, and nerves told the leg muscles to contract. All of this happened in a fraction of a second. The nervous system is the body’s communication network."
+   ],
+   [
+    "🫁💨",
+    "As Karim ran, his muscles needed more oxygen. His respiratory system went to work. He breathed faster and deeper, pulling air into his lungs. In tiny air sacs called alveoli, oxygen passed into his blood and carbon dioxide passed out to be breathed away."
+   ],
+   [
+    "🫀🩸",
+    "Next, the circulatory system took over. Karim’s heart pumped harder, pushing oxygen-rich blood through arteries to his muscles. Veins carried blood back to the heart and lungs to pick up more oxygen. During hard exercise, a heart can beat more than twice as fast as it does at rest. Karim could feel his pulse pounding in his neck."
+   ],
+   [
+    "🍌🍽️",
+    "Where did the energy for running come from? It came from the breakfast Karim had eaten that morning. His digestive system broke the food into nutrients, such as sugars, that passed into his blood. His cells used oxygen to release energy from those sugars. This process makes carbon dioxide and water as waste."
+   ],
+   [
+    "💦🌡️",
+    "Halfway through the game, Karim was sweating. Working muscles produce heat, and his body needed to cool down. His skin released sweat, which cooled him as it evaporated. His kidneys, part of the excretory system, saved water when he was low on fluids. That is why the coach reminded everyone to drink water at half-time."
+   ],
+   [
+    "🥅🎯",
+    "In the last minute, Karim saw an open space near the goal. His eyes, brain, nerves, muscles, bones, lungs, and heart all worked at once. He kicked, and the ball flew into the net. His teammates cheered and lifted him up. Not one of his body systems could have scored that goal alone."
+   ],
+   [
+    "😴🌙",
+    "That night, Karim fell asleep quickly. While he rested, his body kept working, repairing muscles and storing energy. His breathing and heartbeat slowed down to a calm pace. The next day, his science teacher asked for an example of body systems working together. Karim smiled and raised his hand first."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Which tiny sacs in the lungs exchange oxygen and carbon dioxide?",
+    "opts": [
+     "Alveoli",
+     "Tendons",
+     "Arteries"
+    ]
+   },
+   {
+    "p": "Why did Karim breathe faster as he ran?",
+    "opts": [
+     "His muscles needed more oxygen",
+     "He was nervous about the coach",
+     "The air was too cold"
+    ]
+   },
+   {
+    "p": "What is the main idea of the story?",
+    "opts": [
+     "Body systems work together to keep us moving",
+     "Soccer is the best sport",
+     "Bones can move by themselves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-07",
+  "t": "Gift of the Nile",
+  "c": "🏜️",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "🌊🌾",
+    "Every summer in ancient Egypt, the Nile River rose and spread over its banks. When the water went down, it left behind a layer of rich black mud. Egyptians called their land Kemet, which means the black land, because of this fertile soil. Beyond the river valley lay the dry red desert. The Greek historian Herodotus later called Egypt the gift of the Nile."
+   ],
+   [
+    "🧑‍🌾📅",
+    "Farmers planned their whole year around the river. There were three seasons: the flood, the growing season, and the harvest. To track the seasons, Egyptians created a calendar of 365 days. They used a tool called a shaduf, a bucket on a long pole, to lift water into their fields. Wheat and barley grew well, giving Egypt plenty of bread."
+   ],
+   [
+    "👑🤝",
+    "At first, Egypt was divided into two kingdoms, Upper Egypt in the south and Lower Egypt in the north. Around 3100 BCE, a king often called Narmer or Menes united them. The ruler of Egypt became known as the pharaoh. Egyptians believed the pharaoh was a link between the gods and the people. He was responsible for keeping order, called maat, throughout the land."
+   ],
+   [
+    "🔺🪨",
+    "Pharaohs built huge tombs to prepare for life after death. The Great Pyramid at Giza was built for King Khufu about 4,500 years ago. It contains more than two million stone blocks. It was built by organized teams of paid, skilled workers, not by slaves, as many once believed. For thousands of years, it was the tallest human-made structure on Earth."
+   ],
+   [
+    "🧂🏺",
+    "Egyptians believed the body was needed in the afterlife, so they preserved it as a mummy. Embalmers removed the internal organs and placed some of them in special containers called canopic jars. They covered the body in a salt called natron to dry it out. The whole process took about seventy days. Finally, the body was wrapped in hundreds of meters of linen."
+   ],
+   [
+    "👁️✍️",
+    "Egyptian scribes wrote with pictures called hieroglyphs. There were hundreds of signs, standing for objects, sounds, or ideas. Scribes carved them on walls and wrote on papyrus, a paper made from reeds that grew along the Nile. For everyday writing, they used a faster script called hieratic. Being a scribe was an honored job, and few people learned to read."
+   ],
+   [
+    "🗿🔍",
+    "After ancient times, people forgot how to read hieroglyphs. In 1799, French soldiers found a stone near the town of Rashid, known in English as Rosetta. The Rosetta Stone had the same message written in hieroglyphs, another Egyptian script called demotic, and ancient Greek. Scholars could read the Greek, so they used it as a key. In 1822, a Frenchman named Jean-François Champollion announced that he had cracked the code."
+   ],
+   [
+    "🚣🛕",
+    "The Nile was also Egypt’s great highway. Boats carried stone, grain, and people up and down the river. The current flowed north, and the wind usually blew south, so sailing both ways was possible. Temples like Karnak in Luxor rose along its banks. Life, farming, travel, and faith all centered on the river."
+   ],
+   [
+    "🏙️💧",
+    "Today, more than one hundred million Egyptians still live mostly near the Nile and its delta. The Aswan High Dam, finished in 1970, now controls the yearly flood. Visitors from around the world come to see the pyramids and temples. When you drink a glass of water in Cairo, it likely came from the same river that fed the pharaohs. The Nile remains Egypt’s greatest gift."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did the Rosetta Stone help scholars do?",
+    "opts": [
+     "Read hieroglyphs",
+     "Build pyramids",
+     "Measure the flood"
+    ]
+   },
+   {
+    "p": "Why did Egyptians call their land the black land?",
+    "opts": [
+     "The flood left rich black soil",
+     "The nights were very dark",
+     "The pyramids were black"
+    ]
+   },
+   {
+    "p": "What is the main idea of the story?",
+    "opts": [
+     "The Nile shaped every part of ancient Egyptian life",
+     "Pharaohs liked to travel",
+     "Papyrus is a kind of fish"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-08",
+  "t": "Percent at the Book Fair",
+  "c": "📚",
+  "topic": "Math",
+  "pages": [
+   [
+    "📚🎪",
+    "The school book fair opened on Monday, and Salma had saved 100 pounds. A sign above the tables said: Everything 25 percent off! Salma knew the word percent meant per hundred. So 25 percent means 25 out of every 100. That is the same as the fraction one quarter."
+   ],
+   [
+    "📖🏷️",
+    "Salma picked up an adventure novel priced at 80 pounds. To find the discount, she found 25 percent of 80. One quarter of 80 is 20, so the discount was 20 pounds. The sale price was 80 minus 20, which equals 60 pounds. She would still have 40 pounds left to spend."
+   ],
+   [
+    "🧮✨",
+    "Her friend Hana showed her another way. If a book is 25 percent off, you pay 75 percent of the price. Seventy-five percent of 80 is 0.75 times 80, which is 60. Both methods gave the same answer. Salma liked having two ways to check her work."
+   ],
+   [
+    "📊🙋",
+    "Ms. Rivera’s class was taking a survey about favorite kinds of books. Of the 30 students, 12 chose mysteries. To find the percent, Salma wrote the fraction 12 over 30. She simplified it to 2 over 5, which equals 40 over 100. So 40 percent of the class liked mysteries best."
+   ],
+   [
+    "🎯💵",
+    "The class had a goal to raise 200 pounds for new library books. By Wednesday, they had raised 150 pounds. Salma divided 150 by 200 and got 0.75. That means they had reached 75 percent of their goal. They needed 25 percent more, which was 50 pounds."
+   ],
+   [
+    "🔍📦",
+    "The librarian, Mr. Adel, said that 40 books in the fair were science books. He added that these were 20 percent of all the books. Salma wanted to know the total number of books. If 20 percent is 40, then 10 percent is 20, and 100 percent is ten times 20. There were 200 books at the fair."
+   ],
+   [
+    "⚠️🤨",
+    "On Thursday, a new sign said: Extra 10 percent off the sale price! Hana thought that meant 35 percent off the original price. Salma tested it with the 80-pound book. The sale price was 60, and 10 percent of 60 is 6, so the new price was 54 pounds. That is a discount of 26 pounds, which is only 32.5 percent off, not 35 percent."
+   ],
+   [
+    "🎉📈",
+    "On Friday, the class counted their money. They had raised 220 pounds, more than their goal of 200. Salma found that 220 is 110 percent of 200. Hana was surprised that a percent could be greater than 100. Salma explained that it simply meant they went past the whole goal."
+   ],
+   [
+    "📕😊",
+    "Salma went home with her adventure novel and 40 pounds still in her pocket. She realized percents were everywhere: in sales, surveys, test scores, and goals. Understanding them helped her spend wisely and spot tricky signs. She wrote in her journal that percent means per hundred. Then she opened her new novel and began to read."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What is the sale price of an 80-pound book at 25 percent off?",
+    "opts": [
+     "60 pounds",
+     "55 pounds",
+     "20 pounds"
+    ]
+   },
+   {
+    "p": "If 20 percent of a number is 40, what is the number?",
+    "opts": [
+     "200",
+     "80",
+     "400"
+    ]
+   },
+   {
+    "p": "Why was the extra 10 percent not the same as 35 percent off?",
+    "opts": [
+     "It was taken from the lower sale price",
+     "The sign was a joke",
+     "Percents can never be added"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-09",
+  "t": "The Key in the Earth",
+  "c": "🗝️",
+  "topic": "Story",
+  "pages": [
+   [
+    "🏰🌫️",
+    "Mary Lennox was ten years old when she arrived at Misselthwaite Manor, a huge gloomy house on the moors of Yorkshire, England. She had grown up in India, where servants did everything for her. After her parents died, she was sent to live with an uncle she had never met. Mary was thin, pale, and very cross. No one, she felt, had ever really liked her, and she did not like anyone either."
+   ],
+   [
+    "🧹🗣️",
+    "A cheerful maid named Martha brought Mary her breakfast. Martha spoke in the strong Yorkshire way and laughed easily. She told Mary to go outside and play in the gardens. She also mentioned a garden that had been locked for ten years. Mary’s uncle had buried the key and allowed no one to enter."
+   ],
+   [
+    "🌬️🌿",
+    "Mary wandered along the paths in the cold wind. She met an old gardener named Ben Weatherstaff, who was grumpy just like her. Ben whistled, and a little robin with a red breast flew down beside him. To her own surprise, Mary felt interested in something for the first time. She wanted the robin to be her friend."
+   ],
+   [
+    "🐦🔑",
+    "Day after day, Mary walked outdoors, and her cheeks grew pink. One afternoon, the robin hopped onto a pile of freshly turned earth. Something rusty stuck out of the soil. Mary picked it up and gasped. It was an old key."
+   ],
+   [
+    "🍃🚪",
+    "Mary wondered whether it was the key to the secret garden. She searched the long wall covered in thick ivy but found no door. Then a gust of wind lifted the hanging ivy. Underneath was a round doorknob. Mary turned the key with both hands, and the door slowly opened."
+   ],
+   [
+    "🥀🌱",
+    "Inside, everything looked gray and tangled. Climbing roses had grown wild over the walls and trees. Mary wondered if the whole garden was dead. Then she knelt and saw tiny green points pushing up through the earth. The garden was still alive, and it only needed care."
+   ],
+   [
+    "🧒🦊",
+    "Martha’s younger brother, Dickon, came to help. He was a boy who could charm animals, and a crow and a fox cub followed him. Mary trusted him with her secret. Together they cleared away dead branches and dug around the young plants. Dickon showed her which stems were still wick, his word for alive."
+   ],
+   [
+    "🌸☀️",
+    "As spring arrived, the garden burst into color. Mary worked so hard that she grew stronger and hungrier. She stopped ordering people around and began to laugh. Martha said Mary was hardly the same sour girl who had arrived. Mary realized that caring for something alive had changed her too."
+   ],
+   [
+    "📖💚",
+    "Frances Hodgson Burnett published The Secret Garden in 1911. Later in the book, the garden helps heal Mary’s sickly cousin, Colin, as well. The story shows that fresh air, friendship, and hard work can bring people back to life. Like the hidden bulbs under the soil, Mary had good things inside her all along. They only needed a little sunlight to grow."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Who helped Mary find the key?",
+    "opts": [
+     "A robin",
+     "Martha",
+     "Her uncle"
+    ]
+   },
+   {
+    "p": "Why did Mary’s cheeks grow pink?",
+    "opts": [
+     "She spent more time outdoors",
+     "She was embarrassed",
+     "She was ill"
+    ]
+   },
+   {
+    "p": "What is a theme of the story?",
+    "opts": [
+     "Caring for something can change us for the better",
+     "Secrets should always be kept",
+     "Gardens are dangerous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-10",
+  "t": "When Air Masses Meet",
+  "c": "⛈️",
+  "topic": "Science",
+  "pages": [
+   [
+    "☀️🌊",
+    "On a hot afternoon, Nour stood on the beach in Alexandria and watched the sun shine on the Mediterranean Sea. Her aunt Dalia explained that the sun’s energy was warming the water at the surface. Some water molecules moved fast enough to escape into the air as an invisible gas called water vapor. This change from liquid to gas is called evaporation. It is one important step in the water cycle."
+   ],
+   [
+    "☁️❄️",
+    "The water vapor rose higher, carried by warm air. The higher it went, the cooler the air became. Eventually, the vapor cooled enough to turn back into tiny liquid droplets around specks of dust. This is called condensation. Billions of these droplets together formed a cloud."
+   ],
+   [
+    "🌧️🏞️",
+    "Inside the cloud, droplets bumped together and grew heavier. When they became too heavy to float, they fell as rain. Rain, snow, sleet, and hail are all called precipitation. Some rain ran across the ground into rivers, which is called runoff. Some soaked into the soil to become groundwater, and some was taken up by plants and released again through their leaves, a process called transpiration."
+   ],
+   [
+    "👩‍🔬📺",
+    "Aunt Dalia was a meteorologist, a scientist who studies weather. She explained that weather depends on air masses, huge bodies of air with similar temperature and humidity. A cold, dry air mass might come from the north, while a warm, moist one might come from the sea. The boundary where two different air masses meet is called a front. Fronts are where much of our weather happens."
+   ],
+   [
+    "🔵⛈️",
+    "At a cold front, a cold air mass pushes into a warm one. Cold air is denser, so it slides under the warm air and forces it upward quickly. The rising warm air cools fast and forms tall, towering clouds. These can bring heavy rain, strong winds, and even thunderstorms. After a cold front passes, the temperature usually drops and the sky often clears."
+   ],
+   [
+    "🔴🌦️",
+    "At a warm front, a warm air mass moves into a region of colder air. The warm air gently slides up and over the cold air. Because it rises slowly, it forms wide, flat layers of clouds. Warm fronts often bring long periods of light, steady rain. Afterward, the weather becomes warmer and more humid."
+   ],
+   [
+    "🗺️🔺",
+    "Aunt Dalia showed Nour a weather map. A cold front was drawn as a blue line with triangles pointing in the direction it moved. A warm front was a red line with half circles. When neither air mass is strong enough to move the other, it is called a stationary front, and it can bring days of cloudy, wet weather. Meteorologists use these maps to predict the weather."
+   ],
+   [
+    "🌬️🏖️",
+    "In winter, cold fronts often move across the Mediterranean toward Egypt’s northern coast. That is why Alexandria gets more rain than Cairo, and much more than Aswan in the south. Strong winds can make the sea rough for fishing boats. Nour remembered a stormy January day when her school in Alexandria closed early. Now she understood that a cold front had caused it."
+   ],
+   [
+    "🔄📓",
+    "Back home, Nour drew the water cycle in her notebook as a big circle. Water evaporates from the sea, condenses into clouds, falls as rain, and flows back through rivers and canals to the sea. The cycle has no beginning or end, and it is powered by energy from the sun. Fronts help decide when and where much of that rain falls. Nour realized that the weather outside her window was part of one giant, connected system."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What happens at a cold front?",
+    "opts": [
+     "Cold air pushes warm air up quickly",
+     "Warm air slides gently over cold air",
+     "The air stops moving"
+    ]
+   },
+   {
+    "p": "Why does Alexandria get more rain than Aswan?",
+    "opts": [
+     "Cold fronts from the Mediterranean reach the north coast",
+     "Aswan is closer to the sea",
+     "Alexandria has more trees"
+    ]
+   },
+   {
+    "p": "What powers the water cycle?",
+    "opts": [
+     "Energy from the sun",
+     "The moon",
+     "Wind turbines"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-11",
+  "t": "Cities by the Indus",
+  "c": "🐘",
+  "topic": "Social Studies",
+  "pages": [
+   [
+    "🏞️🧱",
+    "About 4,500 years ago, great cities rose along the Indus River in what is now Pakistan and northwest India. Two of the largest were Harappa and Mohenjo-daro. Historians call this the Indus Valley Civilization. Like Egypt and Mesopotamia, it grew beside a river that flooded and left rich soil. Farmers grew wheat, barley, and cotton."
+   ],
+   [
+    "🏙️📐",
+    "The Indus cities were carefully planned. Streets were laid out in straight lines that crossed in a grid. Houses were built of baked bricks made in similar sizes. Many homes had their own wells and bathrooms. Covered drains ran along the streets to carry away dirty water, a system more advanced than many cities had thousands of years later."
+   ],
+   [
+    "🛁🔣",
+    "In Mohenjo-daro, archaeologists found a large brick pool now called the Great Bath. It was sealed with a natural tar to hold water. Traders used small stone seals carved with animals and short lines of symbols. No one has yet been able to read the Indus script. Its meaning remains one of history’s great puzzles."
+   ],
+   [
+    "📿📜",
+    "After the Indus cities declined, new communities grew along the Ganges River. Their sacred hymns, called the Vedas, were composed in an ancient language called Sanskrit. For centuries, these hymns were memorized and passed on by speaking, not writing. Society became divided into groups based on birth and work, a system later known as caste. Around 2,500 years ago, a teacher named Siddhartha Gautama, later called the Buddha, taught about ending suffering."
+   ],
+   [
+    "👑🛤️",
+    "Around 321 BCE, Chandragupta Maurya founded the Maurya Empire, which grew to cover most of the Indian subcontinent. His grandson, Ashoka, fought a terrible war to conquer a region called Kalinga. Afterward, Ashoka was filled with sorrow at the suffering it caused. He turned to the teachings of Buddhism and promised to rule with kindness. He built roads, planted shade trees, and set up resting places for travelers."
+   ],
+   [
+    "🦁🪨",
+    "Ashoka had his messages carved on rocks and tall stone pillars across his empire. They told people to respect others, be kind to animals, and treat different beliefs with tolerance. The top of one pillar, carved with four lions, is now the national emblem of India. Ashoka’s edicts are some of the oldest readable writings in India. They show how a ruler tried to change after war."
+   ],
+   [
+    "🔢✨",
+    "Later, the Gupta Empire, which began around 320 CE, brought a golden age of learning. Indian mathematicians developed a place-value system with nine digits and a symbol for zero. The astronomer Aryabhata, born in 476 CE, calculated the value of pi very accurately. He also explained that Earth spins on its axis. Doctors of the time wrote about surgery and medicine."
+   ],
+   [
+    "🕌🌍",
+    "Centuries later, scholars in Baghdad learned the Indian number system. The mathematician al-Khwarizmi wrote about it, and it spread through the Arab world to Europe. Europeans called the digits Arabic numerals, though they began in India. Every time you write the number 2026, you use this ancient invention. Ideas, like trade goods, travel across the world."
+   ],
+   [
+    "♟️🌟",
+    "India also gave the world an early form of chess, called chaturanga, as well as fine cotton cloth and many spices. Its book of animal fables, the Panchatantra, was translated into Persian and then into Arabic as Kalila wa Dimna. Ancient India was a place of planned cities, great empires, and powerful ideas. Its influence still reaches classrooms everywhere. Even the zero in your math homework has a history there."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What was special about Indus Valley cities?",
+    "opts": [
+     "They had grid streets and covered drains",
+     "They were built on mountaintops",
+     "They had no houses"
+    ]
+   },
+   {
+    "p": "Why did Ashoka change how he ruled?",
+    "opts": [
+     "He felt sorrow at the suffering of war",
+     "He lost all his money",
+     "His army refused to fight"
+    ]
+   },
+   {
+    "p": "What link does the author draw between ancient India and math today?",
+    "opts": [
+     "Our digits and zero came from India",
+     "India invented the calculator",
+     "Ancient India had no math"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-12",
+  "t": "The Goose and the Blue Jewel",
+  "c": "🔍",
+  "topic": "Story",
+  "pages": [
+   [
+    "🎄🎩",
+    "Two days after Christmas, Dr. Watson visited his friend Sherlock Holmes at 221B Baker Street in London. Holmes was studying a battered old hat with a magnifying glass. A doorman named Peterson had found it in the street, along with a fat Christmas goose. A man had dropped both while running from some rough youths. A small tag on the goose said it was for Mrs. Henry Baker."
+   ],
+   [
+    "🔎🧠",
+    "Holmes said the hat could tell him a great deal about its owner. The hat was large, so the man had a large head. It was of fine quality but old and never replaced, which suggested the man had once been well off but had fallen on hard times. Bits of candle wax showed he lit his way upstairs with a candle instead of gas. Watson laughed, but he admitted the reasoning made sense."
+   ],
+   [
+    "💎😲",
+    "Suddenly, Peterson burst into the room. His wife had been preparing the goose and found a brilliant blue stone inside it! Holmes recognized it at once as the famous blue carbuncle, a jewel stolen from a countess at the Hotel Cosmopolitan. A plumber named John Horner had already been arrested for the theft. Holmes now had a goose, a hat, and a jewel, but no explanation."
+   ],
+   [
+    "📰🧔",
+    "Holmes placed an advertisement in the newspapers, asking Henry Baker to collect his hat and goose. Baker arrived that evening, a large man with a large head, just as Holmes had predicted. Holmes offered him a fresh goose in place of the lost one, and Baker happily accepted. He showed no interest at all in the old bird. Holmes was sure Baker knew nothing about the jewel."
+   ],
+   [
+    "🍻📍",
+    "Baker explained that he had received the goose through a goose club at the Alpha Inn. Holmes and Watson walked through the frosty night to the inn. The innkeeper told them he had bought the geese from a seller named Breckinridge at Covent Garden market. Holmes wanted to follow the goose back to where it came from. Step by step, the trail led toward the thief."
+   ],
+   [
+    "📒😠",
+    "Breckinridge was angry and refused to answer questions. Holmes cleverly pretended to make a bet about where the geese came from. Proud of his records, Breckinridge opened his ledger to prove Holmes wrong. The book showed the geese came from a Mrs. Oakshott in Brixton Road. As they left, Holmes and Watson heard a nervous little man asking Breckinridge about the very same geese."
+   ],
+   [
+    "😰🗝️",
+    "Holmes introduced himself to the nervous man and invited him back to Baker Street. The man was James Ryder, an attendant at the Hotel Cosmopolitan. When Holmes showed him the blue stone, Ryder sank into a chair. He admitted that he had stolen the jewel and let the plumber take the blame. He had hidden it by feeding it to a goose at his sister’s house, but he had later taken the wrong bird."
+   ],
+   [
+    "🕊️🚪",
+    "Ryder begged for mercy, trembling with fear. Holmes thought for a long time in silence. Then he flung open the door and told Ryder to leave. Holmes explained that Horner would be freed because the case against him would collapse. He said Ryder was too frightened to ever steal again, and it was the season of forgiveness."
+   ],
+   [
+    "🔍📖",
+    "Arthur Conan Doyle published The Adventure of the Blue Carbuncle in 1892. The story shows Holmes using careful observation and logical reasoning to connect small clues. A hat, a goose, and a ledger led him to the truth. It also shows that justice can include mercy. Holmes smiled and told Watson it was time for dinner, with a bird as the main dish."
+   ]
+  ],
+  "q": [
+   {
+    "p": "Where was the blue jewel found?",
+    "opts": [
+     "Inside a Christmas goose",
+     "In Henry Baker’s hat",
+     "In Breckinridge’s ledger"
+    ]
+   },
+   {
+    "p": "How did Holmes know Henry Baker was innocent?",
+    "opts": [
+     "Baker showed no interest in the lost goose",
+     "Baker had a big head",
+     "Baker was rich"
+    ]
+   },
+   {
+    "p": "What does Holmes’s choice at the end show?",
+    "opts": [
+     "Justice can include mercy",
+     "Thieves always win",
+     "Clues do not matter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g6-en-13",
+  "t": "Two Languages, One Me",
+  "c": "🪞",
+  "topic": "Feelings",
+  "pages": [
+   [
+    "🏫🌍",
+    "Ziad was eleven, and he lived in two worlds every day. At his American school in Cairo, he spoke English in every class except Arabic and Islamic studies. At home, his family spoke Arabic around the dinner table. Most days, switching between the two felt as easy as switching on a light. Lately, though, he had started to wonder which world was really his."
+   ],
+   [
+    "👨‍👩‍👦🍲",
+    "At a family lunch on Friday, his cousin Hazem laughed when Ziad could not remember an Arabic word. Hazem said Ziad sounded like a foreigner. Everyone smiled, but Ziad’s face burned. He pushed his rice around his plate and stopped talking. Inside, he felt like he did not fully belong anywhere."
+   ],
+   [
+    "📝😟",
+    "On Monday, his English teacher, Mr. Brooks, gave an assignment. Each student would write a poem called Where I Am From. Ziad stared at the blank page. Should he write about school, books, and the English stories he loved? Or should he write about Arabic, the mosque, and his grandmother’s kitchen?"
+   ],
+   [
+    "👵☕",
+    "That evening, he visited his grandmother, Teta Samira. She was making tea with fresh mint, as she always did. Ziad told her about Hazem’s joke and the difficult poem. Teta listened without interrupting. Then she put down the teapot and held his hand."
+   ],
+   [
+    "🌳🌿",
+    "Teta told him that a tree has many roots reaching in different directions. The roots do not fight one another, because together they hold the tree steady. She said his Arabic, his faith, his English, and his friends were all roots. Each one helped him stand tall. Losing any of them would make him weaker, not stronger."
+   ],
+   [
+    "📖💬",
+    "She also reminded him that learning never stops. If he forgot an Arabic word, he could ask, read, and practice, just as he did in English. She handed him a small book of Arabic poems by Ahmed Shawqi from her shelf. They read one together, and Ziad found it beautiful. He realized he wanted his Arabic to grow, not because of Hazem, but because it belonged to him."
+   ],
+   [
+    "✍️💡",
+    "That night, Ziad wrote his poem. He wrote that he was from the call to prayer at dawn and the school bell at eight. He was from mint tea and science labs, from his grandmother’s stories and his favorite English novels. He was from a family that prays together and a class that debates together. Every line felt true."
+   ],
+   [
+    "🎤👏",
+    "On Friday, Mr. Brooks asked students to read their poems aloud. Ziad’s hands shook as he stood up. His voice grew steadier with each line. When he finished, the class was quiet, and then they clapped. A classmate from Korea told him she felt exactly the same way about her two languages."
+   ],
+   [
+    "🪞😊",
+    "At the next family lunch, Ziad asked Hazem to help him with a hard Arabic word. Hazem was surprised and happily explained it. Ziad no longer felt split into two pieces. He knew he could be proudly Egyptian, Muslim, and a great English reader all at once. Being more than one thing did not make him less himself; it made him more."
+   ]
+  ],
+  "q": [
+   {
+    "p": "What did Teta compare Ziad’s languages and faith to?",
+    "opts": [
+     "The roots of a tree",
+     "Two rivers",
+     "A broken plate"
+    ]
+   },
+   {
+    "p": "Why did Ziad ask Hazem for help at the end?",
+    "opts": [
+     "He felt confident and wanted to grow",
+     "He wanted to embarrass Hazem",
+     "He had forgotten English"
+    ]
+   },
+   {
+    "p": "What is the main message of the story?",
+    "opts": [
+     "Having many parts of your identity makes you stronger",
+     "You must choose only one language",
+     "Poems should be short"
+    ]
+   }
+  ]
+ }
+]
