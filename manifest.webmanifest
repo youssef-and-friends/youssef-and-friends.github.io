@@ -1,0 +1,33 @@
+{
+  "name": "Youssef & Friends",
+  "short_name": "Youssef",
+  "description": "Learn Arabic, Islamic studies, English, Math, Science and Social Studies, with 336 read-aloud stories.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EEF6FF",
+  "theme_color": "#3D6BFF",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
