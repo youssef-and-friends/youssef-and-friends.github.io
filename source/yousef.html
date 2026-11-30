@@ -218,6 +218,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 [dir=rtl] .stext,[dir=rtl] .sentence{line-height:2.15}
 [dir=rtl] .card .s,[dir=rtl] .card .b.long,[dir=rtl] .opt .ot,[dir=rtl] .prompt h3,[dir=rtl] .act-t,[dir=rtl] .book .bt{line-height:1.75}
 
+.lib-total{margin:-6px 0 10px;font-weight:800;color:var(--muted);font-size:17px}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:40;width:100%;height:100%}
 @keyframes float{50%{transform:translateY(-8px)}}
 @keyframes bump{40%{transform:scale(1.12)}}
@@ -274,7 +275,9 @@ function toast(msg, ms = 4500) {
   const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
   document.body.appendChild(t); setTimeout(() => t.remove(), ms);
 }
+let speakSeq = 0; // only the newest request may talk; older ones are dropped
 function speak(text, lang = 'en', rate = 0.85) {
+  const my = ++speakSeq;
   return new Promise(res => {
     if (!hasTTS || !text) return res();
     speechSynthesis.cancel();
@@ -287,11 +290,15 @@ function speak(text, lang = 'en', rate = 0.85) {
     let done = false;
     const fin = () => { if (!done) { done = true; clearTimeout(tm); res(); } };
     u.onend = fin; u.onerror = fin;
-    const tm = setTimeout(fin, 1800 + text.length * 150);
-    setTimeout(() => speechSynthesis.speak(u), 40);
+    const tm = setTimeout(fin, 2500 + text.length * 200);
+    setTimeout(() => {
+      if (my !== speakSeq) return fin();      // a newer request or a stop came in: stay silent
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }, 60);
   });
 }
-function hush() { if (hasTTS) speechSynthesis.cancel(); }
+function hush() { speakSeq++; if (hasTTS) speechSynthesis.cancel(); }
 
 /* ---------- sound effects ---------- */
 let ac = null;
@@ -813,8 +820,8 @@ function renderHome() {
       <span class="tile-ico">${s.icon}</span><span class="tile-name">${s.name}</span><span class="tile-sub">${s.sub}</span>
     </button>`).join('')}</div>
   <div class="tip">💡 للأم: الصوت بيشتغل من الجهاز نفسه. لو الصوت العربي مش شغال، نزّلي اللغة العربية من إعدادات «تحويل النص إلى كلام» في الموبايل أو التابلت.</div>`;
-  view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); speak(s.say, s.lang); go(() => renderSubject(s)); });
-  $('#storyTile').onclick = () => { pop(); speak('يلا نقرأ قصة', 'ar'); go(renderLibrary); };
+  view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); go(() => renderSubject(s)); speak(s.say, s.lang); });
+  $('#storyTile').onclick = () => { pop(); go(renderLibrary); speak('يلا نقرأ قصة', 'ar'); };
   $('#hello').onclick = async () => { await speak('أهلًا يا يوسف! يلا نتعلم ونلعب', 'ar'); speak("Hello Youssef! Let's learn and play!", 'en'); };
 }
 
@@ -826,8 +833,9 @@ function renderSubject(s) {
       <h3 class="sec-h">🎮 Fun Games</h3>` : ''}
     <div class="acts">${s.acts.map((a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`).join('')}</div>`);
   view.querySelectorAll('.act').forEach(b => b.onclick = () => {
-    const a = s.acts[b.dataset.i]; pop(); speak(a.t, s.lang);
+    const a = s.acts[b.dataset.i]; pop();
     go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs })[a.type](s, a));
+    if (a.type !== 'quiz') speak(a.t, s.lang); // a quiz reads its own first question
   });
   if (curr) { bindGradeTabs(() => renderSubject(s)); fillCurriculum(s); }
 }
@@ -1017,7 +1025,7 @@ function fillCurriculum(s) {
   loadJSON(`data/curr-${CURR_KEY[s.key]}-g${grade}.json`).then(topics => {
     if (nav !== navId) return;
     box.innerHTML = topics.map((tp, i) => `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">Lesson + Quiz</span></button>`).join('');
-    box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); speak(tp.t, 'en'); go(() => renderLesson(s, tp)); });
+    box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); go(() => renderLesson(s, tp)); speak(tp.t, 'en'); });
   }).catch(() => { if (nav === navId) box.innerHTML = LOAD_ERR; });
 }
 function renderLesson(s, tp) {
@@ -1054,6 +1062,7 @@ function renderLibrary() {
   const g = grade;
   view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--st)">
     ${bar(ST.ar, '📚 ركن القصص · Story Corner', renderHome)}
+    <p class="lib-total">📚 ٣٣٦ قصة في ٦ صفوف · اختار الصف ⬇️</p>
     ${gradeTabs('both')}
     <div class="shelf"><h3 class="shelf-h">📖 قصص عربي <span id="cntAr"></span></h3><div id="shelfAr"><div class="loading">⏳ ...</div></div></div>
     <div class="shelf" dir="ltr"><h3 class="shelf-h">📘 English Stories <span id="cntEn"></span></h3><div id="shelfEn"><div class="loading">⏳ ...</div></div></div>

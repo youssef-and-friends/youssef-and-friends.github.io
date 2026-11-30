@@ -23,7 +23,7 @@ const head = `<!doctype html>
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Youssef">
+<meta name="apple-mobile-web-app-title" content="Youssef &amp; Friends">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
 :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -45,7 +45,7 @@ fs.writeFileSync(path.join(out, 'index.html'), head + page + tail);
 
 const manifest = {
   name: 'Youssef & Friends',
-  short_name: 'Youssef',
+  short_name: 'Youssef & Friends',
   description: 'Learn Arabic, Islamic studies, English, Math, Science and Social Studies, with 336 read-aloud stories.',
   start_url: './',
   scope: './',
