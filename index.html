@@ -238,6 +238,16 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 [dir=rtl] .card .s,[dir=rtl] .card .b.long,[dir=rtl] .opt .ot,[dir=rtl] .prompt h3,[dir=rtl] .act-t,[dir=rtl] .book .bt{line-height:1.75}
 
 .lib-total{margin:-6px 0 10px;font-weight:800;color:var(--muted);font-size:17px}
+.top-r{display:flex;align-items:center;gap:8px}
+.vbtn{width:44px;height:44px;border-radius:50%;background:var(--card);border:3px solid var(--line);font-size:20px;display:grid;place-items:center}
+.vnote{color:var(--muted);font-weight:700;margin:-4px 0 12px}
+.vbox{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:12px 14px;margin-bottom:14px}
+.vrow{display:flex;align-items:center;gap:8px;justify-content:space-between;padding:6px 4px;border-radius:14px;flex-wrap:wrap}
+.vrow.on{background:var(--hi)}
+.vpick{text-align:start;flex:1 1 200px;min-width:0;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:16px}
+.vpick small{color:var(--muted)}
+.vwarn{background:var(--badbg);border-radius:14px;padding:10px;font-weight:800}
+.vhelp p{margin:6px 0;line-height:1.7}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:40;width:100%;height:100%}
 @keyframes float{50%{transform:translateY(-8px)}}
 @keyframes bump{40%{transform:scale(1.12)}}
@@ -248,7 +258,8 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 
 <header class="top"><div class="top-in">
   <button class="brand" id="homeBtn" aria-label="Home"><span class="logo">🏠</span><span class="brand-t"><b>Youssef &amp; Friends</b><small>يُوسُفُ وَأَصْحَابُهُ</small></span></button>
-  <div class="stars" id="stars" title="Stars">⭐ <span id="starN">0</span></div>
+  <div class="top-r"><button class="vbtn" id="voiceBtn" aria-label="إعدادات الصوت">🔊</button>
+  <div class="stars" id="stars" title="Stars">⭐ <span id="starN">0</span></div></div>
 </div></header>
 <main id="view"></main>
 <canvas id="fx"></canvas>
@@ -282,12 +293,31 @@ let voices = [];
 function loadVoices() { if (hasTTS) voices = speechSynthesis.getVoices(); }
 loadVoices();
 if (hasTTS) speechSynthesis.onvoiceschanged = loadVoices;
-const NICE = /natural|online|google|neural|samantha|salma|hoda|maged|zariyah|shakir|tarik|aria|jenny/i;
-function voiceFor(lang) {
+// voice settings chosen by the parent (kept on this device)
+let vpref = { ar: '', en: '', speed: 1 };
+try { vpref = Object.assign(vpref, JSON.parse(localStorage.getItem('yousef_voice') || '{}')); } catch (e) {}
+function saveVpref() { try { localStorage.setItem('yousef_voice', JSON.stringify(vpref)); } catch (e) {} }
+function voicesFor(lang) {
   if (!voices.length) loadVoices();
   let list = voices.filter(v => lang === 'ar' ? /^ar/i.test(v.lang) : /^en[-_]US/i.test(v.lang));
   if (!list.length && lang === 'en') list = voices.filter(v => /^en/i.test(v.lang));
-  return list.find(v => NICE.test(v.name)) || list[0] || null;
+  return list;
+}
+// higher score = cleaner voice
+function voiceScore(v, lang) {
+  let s = 0;
+  if (/natural|neural|enhanced|premium|online/i.test(v.name)) s += 50;
+  if (/google/i.test(v.name)) s += 30;
+  if (!v.localService) s += 5;
+  if (lang === 'ar' && /ar[-_](EG|SA)/i.test(v.lang)) s += 10;
+  if (/espeak|compact/i.test(v.name)) s -= 40;
+  return s;
+}
+function voiceFor(lang) {
+  const list = voicesFor(lang);
+  const chosen = vpref[lang] && list.find(v => v.name === vpref[lang]);
+  if (chosen) return chosen;
+  return list.slice().sort((a, b) => voiceScore(b, lang) - voiceScore(a, lang))[0] || null;
 }
 let warned = false;
 function toast(msg, ms = 4500) {
@@ -304,8 +334,8 @@ function speak(text, lang = 'en', rate = 0.85) {
     const v = voiceFor(lang);
     u.lang = lang === 'ar' ? 'ar-EG' : 'en-US';
     if (v) { u.voice = v; u.lang = v.lang; }
-    else if (lang === 'ar' && !warned && voices.length) { warned = true; toast('الجهاز ده مفيهوش صوت عربي — نزّلي «العربية» من إعدادات تحويل النص لكلام'); }
-    u.rate = rate; u.pitch = 1.08;
+    else if (lang === 'ar' && !warned && voices.length) { warned = true; toast('الجهاز ده مفيهوش صوت عربي، فالعربي هيتقري غلط. اضغطي 🔊 فوق وشوفي إزاي تنزّليه.', 7000); }
+    u.rate = Math.max(0.5, Math.min(1.3, rate * (vpref.speed || 1))); u.pitch = 1;
     let done = false;
     const fin = () => { if (!done) { done = true; clearTimeout(tm); res(); } };
     u.onend = fin; u.onerror = fin;
@@ -1190,6 +1220,39 @@ function renderStory(L, st, list) {
   show();
 }
 
+/* ----- voice settings (for the parent) ----- */
+const VOICE_SAMPLE = { ar: 'مَرْحَبًا يَا يُوسُفُ! هَيَّا نَقْرَأُ قِصَّةً جَمِيلَةً مَعًا.', en: 'Hello Youssef! Let’s read a fun story together.' };
+function renderVoice() {
+  const S = { key: 'en', lang: 'ar', dir: 'rtl' };
+  const row = (lang) => {
+    const list = voicesFor(lang).slice().sort((a, b) => voiceScore(b, lang) - voiceScore(a, lang));
+    const cur = voiceFor(lang);
+    if (!list.length) return `<div class="vwarn">⚠️ ${lang === 'ar' ? 'الجهاز ده مفيهوش صوت عربي، فالعربي هيتقري غلط.' : 'No English voice on this device.'}</div>`;
+    return list.map((v, i) => `<div class="vrow ${cur && v.name === cur.name ? 'on' : ''}">
+      <button class="vpick" data-l="${lang}" data-i="${i}">${cur && v.name === cur.name ? '✅' : '⚪'} <b dir="ltr">${v.name}</b> <small dir="ltr">${v.lang}${/natural|neural|enhanced|premium|online|google/i.test(v.name) ? ' · ⭐' : ''}</small></button>
+      <button class="pill ghost vtest" data-l="${lang}" data-i="${i}">▶️ جرّب</button></div>`).join('');
+  };
+  room(S, `${bar(S, '🔊 إعدادات الصوت', renderHome)}
+    <p class="vnote">الصوت بييجي من الجهاز نفسه. اختاري أنضف صوت، والأصوات اللي جنبها ⭐ عادةً هي الأحسن.</p>
+    <div class="vbox"><h3 class="sec-h">الصوت العربي</h3>${row('ar')}</div>
+    <div class="vbox"><h3 class="sec-h">الصوت الإنجليزي</h3>${row('en')}</div>
+    <div class="vbox"><h3 class="sec-h">سرعة القراءة</h3><div class="tools">
+      ${[[0.8, '🐢 أبطأ'], [1, 'عادي'], [1.15, '🐇 أسرع']].map(([sp, l]) => `<button class="pill ${vpref.speed === sp ? '' : 'ghost'} vspeed" data-s="${sp}">${l}</button>`).join('')}</div></div>
+    <div class="vbox vhelp"><h3 class="sec-h">لو مفيش صوت عربي نضيف</h3>
+      <p><b>موبايل أو تابلت أندرويد:</b> الإعدادات ← الإدارة العامة أو النظام ← اللغة والإدخال ← تحويل النص إلى كلام ← اختاري «خدمات Google للكلام» ← اضغطي ⚙️ ← تثبيت بيانات الصوت ← العربية ← نزّلي الصوت.</p>
+      <p><b>آيباد أو آيفون:</b> الإعدادات ← تسهيلات الاستخدام ← المحتوى المنطوق ← الأصوات ← العربية ← نزّلي «مجد (مُحسّن)».</p>
+      <p><b>كمبيوتر ويندوز:</b> افتحي التطبيق من متصفح Microsoft Edge، فيه أصوات عربي وإنجليزي طبيعية جدًا (Salma وShakir وAva وAndrew).</p>
+      <p>بعد ما تنزّلي الصوت، اقفلي التطبيق وافتحيه تاني، وارجعي للصفحة دي واختاريه.</p></div>`);
+  const lists = { ar: voicesFor('ar').slice().sort((a, b) => voiceScore(b, 'ar') - voiceScore(a, 'ar')), en: voicesFor('en').slice().sort((a, b) => voiceScore(b, 'en') - voiceScore(a, 'en')) };
+  view.querySelectorAll('.vpick').forEach(b => b.onclick = () => { const v = lists[b.dataset.l][b.dataset.i]; vpref[b.dataset.l] = v.name; saveVpref(); pop(); renderVoice(); speak(VOICE_SAMPLE[b.dataset.l], b.dataset.l); });
+  view.querySelectorAll('.vtest').forEach(b => b.onclick = () => {
+    const v = lists[b.dataset.l][b.dataset.i], keep = vpref[b.dataset.l];
+    vpref[b.dataset.l] = v.name; speak(VOICE_SAMPLE[b.dataset.l], b.dataset.l); vpref[b.dataset.l] = keep;
+  });
+  view.querySelectorAll('.vspeed').forEach(b => b.onclick = () => { vpref.speed = parseFloat(b.dataset.s); saveVpref(); pop(); renderVoice(); speak(VOICE_SAMPLE.ar, 'ar'); });
+}
+if (hasTTS) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { if ($('.vbox')) renderVoice(); });
+$('#voiceBtn').onclick = () => { pop(); go(renderVoice); };
 $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
