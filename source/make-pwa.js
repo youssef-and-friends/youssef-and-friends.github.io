@@ -69,7 +69,7 @@ const manifest = {
 fs.writeFileSync(path.join(out, 'manifest.webmanifest'), JSON.stringify(manifest, null, 2));
 
 const precache = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png']
-  .concat(dataFiles.map(f => 'data/' + f));
+  .concat(dataFiles.filter(f => f.startsWith('curr-') || /g1-/.test(f)).map(f => 'data/' + f));
 const sw = `// Youssef & Friends offline cache
 const CACHE = '${version}';
 const PRECACHE = ${JSON.stringify(precache)};

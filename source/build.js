@@ -4,8 +4,13 @@ const dir = path.join(__dirname, 'data'), out = path.join(__dirname, 'out', 'dat
 fs.mkdirSync(out, { recursive: true });
 const errs = [], warn = [];
 const BAN = /تصالح|reconciliation/i;
+const counts = {};
 let stories = 0, topicsN = 0, qsN = 0;
-const seenIds = new Set(), seenTitles = new Set();
+const seenIds = new Set(), seenTitles = new Set(), seenNorm = new Set(), dropped = [];
+const STARTER = ['الحمامة والنملة','الثعلب والعنب','يوسف والشجرة','لولو تقول الحقيقة','العصفور الصغير يطير','يوسف يساعد جدته','الجمل الصبور','المحفظة الضائعة','السمكة نونو','الشمس والريح','النحلة زوزو','يوسف في رمضان'];
+const STARTER_EN = ['The Lion and the Mouse','The Tortoise and the Hare','The Ant and the Grasshopper','The Clever Crow','The Boy Who Cried Wolf','The Little Red Hen','The Dog and His Bone','Youssef and the Kite','Sam the Little Seed','The Lost Puppy','Max Brushes His Teeth','Lily’s Rainy Day'];
+function normTitle(t) { return String(t).replace(/[ً-ْٰ]/g, '').toLowerCase().replace(/[’'.,!?؟،:]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').split(/\s+/).filter(w => w && !['the','a','an'].includes(w)).map(w => w.replace(/^(و|ف)?(ال)/, '').replace(/s$/, '')).sort().join(' '); }
+STARTER.forEach(t => seenNorm.add('ar|' + normTitle(t))); STARTER_EN.forEach(t => seenNorm.add('en|' + normTitle(t)));
 function checkQ(q, where) {
   if (!q || typeof q.p !== 'string' || !q.p.trim()) errs.push(where + ': empty question');
   if (!Array.isArray(q.opts) || q.opts.length !== 3) errs.push(where + ': opts must be 3');
@@ -16,13 +21,14 @@ function checkQ(q, where) {
 }
 for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
   let list = [];
-  for (const p of [1, 2]) {
+  for (const p of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
     const tk = path.join(__dirname, 'data-tk', `stories-g${g}-${L}-${p}.json`);
-    if (L === 'ar' && !fs.existsSync(tk)) warn.push('no tashkeel yet ' + tk);
+    if (L === 'ar' && p <= 2 && !fs.existsSync(tk)) warn.push('no tashkeel yet ' + tk);
     const f = L === 'ar' && fs.existsSync(tk) ? tk : path.join(dir, `stories-g${g}-${L}-${p}.json`);
-    if (!fs.existsSync(f)) { errs.push('missing ' + f); continue; }
+    if (!fs.existsSync(f)) { if (p <= 2) errs.push('missing ' + f); continue; }
     try { list = list.concat(JSON.parse(fs.readFileSync(f, 'utf8'))); } catch (e) { errs.push('parse ' + f + ' ' + e.message); }
   }
+  list = list.filter(s => { const k = L + '|' + normTitle(s.t); if (seenNorm.has(k)) { dropped.push(s.id + ' ' + s.t); return false; } seenNorm.add(k); return true; });
   list.forEach((s, i) => {
     const w = `g${g}-${L}#${i} ${s.t}`;
     if (!s.id || seenIds.has(s.id)) errs.push(w + ': id missing/dup ' + s.id); seenIds.add(s.id);
@@ -40,7 +46,7 @@ for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
     if (L === 'ar' && /[a-z]{4,}/i.test(s.pages.map(p => p[1]).join(' '))) warn.push(w + ': latin text in arabic story');
   });
   stories += list.length;
-  if (list.length !== 26) warn.push(`g${g}-${L}: ${list.length} stories`);
+  counts[`g${g}-${L}`] = list.length;
   fs.writeFileSync(path.join(out, `stories-g${g}-${L}.json`), JSON.stringify(list));
 }
 for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
@@ -60,6 +66,6 @@ for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
   });
   fs.writeFileSync(path.join(out, `curr-${subj}-g${g}.json`), JSON.stringify(a));
 }
-console.log({ stories, topicsN, qsN, errors: errs.length, warnings: warn.length });
+console.log({ stories, topicsN, qsN, errors: errs.length, warnings: warn.length, dropped: dropped.length }); console.log(JSON.stringify(counts)); fs.writeFileSync(path.join(__dirname, 'dropped.txt'), dropped.join('\n'));
 errs.slice(0, 60).forEach(e => console.log('ERR', e));
 warn.slice(0, 40).forEach(e => console.log('WARN', e));

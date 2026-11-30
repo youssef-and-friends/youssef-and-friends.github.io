@@ -315,8 +315,43 @@ function toast(msg, ms = 4500) {
   document.body.appendChild(t); setTimeout(() => t.remove(), ms);
 }
 let speakSeq = 0; // only the newest request may talk; older ones are dropped
-function speak(text, lang = 'en', rate = 0.85) {
+
+/* recorded natural voice (Salma for Arabic, Ana for English); device voice is only a fallback */
+function audioKey(lang, text) {
+  const s = lang + '|' + String(text).trim();
+  let h1 = 0x811c9dc5, h2 = 0x5bd1e995;
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    h1 ^= c; h1 = Math.imul(h1, 0x01000193);
+    h2 ^= c; h2 = Math.imul(h2, 0x5bd1e995); h2 ^= h2 >>> 15;
+  }
+  return (h1 >>> 0).toString(16).padStart(8, '0') + (h2 >>> 0).toString(16).padStart(8, '0');
+}
+let audioIdx = null, curAudio = null;
+fetch('audio/index.json').then(r => r.ok ? r.json() : []).then(a => { audioIdx = new Set(a); }).catch(() => { audioIdx = new Set(); });
+function stopAudio() { if (curAudio) { try { curAudio.pause(); } catch (e) {} curAudio = null; } }
+function playRec(key, rate) {
+  return new Promise(res => {
+    const a = new Audio(`audio/${key.slice(0, 2)}/${key}.mp3`);
+    curAudio = a;
+    a.playbackRate = Math.max(0.6, Math.min(1.4, (rate / 0.85) * (vpref.speed || 1)));
+    let done = false;
+    const fin = ok => { if (!done) { done = true; res(ok); } };
+    a.onended = () => fin(true); a.onerror = () => fin(false);
+    a.play().catch(() => fin(false));
+  });
+}
+function speak(text, lang = 'en', rate = 0.85, noRec = false) {
   const my = ++speakSeq;
+  stopAudio();
+  const key = !noRec && text && vpref.rec !== false && audioIdx && audioIdx.has(audioKey(lang, text)) ? audioKey(lang, text) : null;
+  if (key) return (async () => {
+    if (hasTTS) speechSynthesis.cancel();
+    await wait(30);
+    if (my !== speakSeq) return;
+    const ok = await playRec(key, rate);
+    if (!ok && my === speakSeq) { speakSeq--; return speak(text, lang, rate, true); } // file missing: use device voice
+  })();
   return new Promise(res => {
     if (!hasTTS || !text) return res();
     speechSynthesis.cancel();
@@ -337,7 +372,7 @@ function speak(text, lang = 'en', rate = 0.85) {
     }, 60);
   });
 }
-function hush() { speakSeq++; if (hasTTS) speechSynthesis.cancel(); }
+function hush() { speakSeq++; stopAudio(); if (hasTTS) speechSynthesis.cancel(); }
 
 /* ---------- sound effects ---------- */
 let ac = null;
@@ -851,7 +886,7 @@ function renderHome() {
   </section>
   <button class="story-tile" id="storyTile">
     <span class="st-books">📚</span>
-    <span class="st-txt"><b>ركن القصص</b><span>Story Corner</span><small>+٣٠٠ قصة عربي وEnglish من الصف الأول للسادس 🔊</small></span>
+    <span class="st-txt"><b>ركن القصص</b><span>Story Corner</span><small>+١٦٠٠ قصة عربي وEnglish من الصف الأول للسادس 🔊</small></span>
     <span class="st-go">▶</span>
   </button>
   <div class="tiles">${SUBJECTS.map((s, i) => `
@@ -1136,7 +1171,7 @@ function renderLibrary() {
   const g = grade;
   view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--st)">
     ${bar(ST.ar, '📚 ركن القصص · Story Corner', renderHome)}
-    <p class="lib-total">📚 ٣٣٦ قصة في ٦ صفوف · اختار الصف ⬇️</p>
+    <p class="lib-total">📚 +١٦٠٠ قصة في ٦ صفوف · اختار الصف ⬇️</p>
     ${gradeTabs('both')}
     <div class="shelf"><h3 class="shelf-h">📖 قصص عربي <span id="cntAr"></span></h3><div id="shelfAr"><div class="loading">⏳ ...</div></div></div>
     <div class="shelf" dir="ltr"><h3 class="shelf-h">📘 English Stories <span id="cntEn"></span></h3><div id="shelfEn"><div class="loading">⏳ ...</div></div></div>
@@ -1259,6 +1294,7 @@ function renderVoice() {
   };
   room(S, `${bar(S, '🔊 إعدادات الصوت', renderHome)}
     <p class="vnote">الصوت بييجي من الجهاز نفسه. اختاري أنضف صوت، والأصوات اللي جنبها ⭐ عادةً هي الأحسن.</p>
+    <div class="vbox"><h3 class="sec-h">🎙️ الصوت المسجّل</h3><div class="tools"><button class="pill ${vpref.rec !== false ? '' : 'ghost'} vrec" data-r="1">صوت طبيعي مسجّل (الأنضف)</button><button class="pill ${vpref.rec === false ? '' : 'ghost'} vrec" data-r="0">صوت الجهاز</button></div><p class="vnote" style="margin:8px 0 0">العربي بصوت «سلمى» والإنجليزي بصوت الطفلة «آنا». الجمل اللي لسه ماتسجّلتش بتتقري بصوت الجهاز اللي تحت.</p></div>
     <div class="vbox"><h3 class="sec-h">نوع الصوت</h3><div class="tools"><button class="pill ${vpref.child ? '' : 'ghost'} vkind" data-c="1">👦 صوت طفل</button><button class="pill ${vpref.child ? 'ghost' : ''} vkind" data-c="0">🧑 صوت عادي</button></div><p class="vnote" style="margin:8px 0 0">صوت الطفل بيتعمل من صوت الجهاز بطبقة أعلى. على متصفح Edge فيه صوت طفلة إنجليزي حقيقي اسمه Ana.</p></div>
     <div class="vbox"><h3 class="sec-h">الصوت العربي</h3>${row('ar')}</div>
     <div class="vbox"><h3 class="sec-h">الصوت الإنجليزي</h3>${row('en')}</div>
@@ -1275,6 +1311,7 @@ function renderVoice() {
     const v = lists[b.dataset.l][b.dataset.i], keep = vpref[b.dataset.l];
     vpref[b.dataset.l] = v.name; speak(VOICE_SAMPLE[b.dataset.l], b.dataset.l); vpref[b.dataset.l] = keep;
   });
+  view.querySelectorAll('.vrec').forEach(b => b.onclick = () => { vpref.rec = b.dataset.r === '1'; saveVpref(); pop(); renderVoice(); speak(VOICE_SAMPLE.ar, 'ar'); });
   view.querySelectorAll('.vkind').forEach(b => b.onclick = () => { vpref.child = b.dataset.c === '1'; vpref.ar = ''; vpref.en = ''; saveVpref(); pop(); renderVoice(); speak(VOICE_SAMPLE.ar, 'ar'); });
   view.querySelectorAll('.vspeed').forEach(b => b.onclick = () => { vpref.speed = parseFloat(b.dataset.s); saveVpref(); pop(); renderVoice(); speak(VOICE_SAMPLE.ar, 'ar'); });
 }
