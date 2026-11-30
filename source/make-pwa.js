@@ -34,9 +34,13 @@ body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}
 <body>
 `;
 const tail = `
+<script>document.getElementById('ver').textContent = 'Version ${new Date().toISOString().slice(0,16).replace('T',' ')}';</script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
+  // a new version took over: reload once so the child always sees the latest
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller) { reloaded = true; location.reload(); } });
 }
 </script>
 </body>

@@ -253,6 +253,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 .slide-txt .sn{border-radius:10px;padding:0 2px;transition:background .15s}
 .slide-txt .sn.lit{background:var(--hi)}
 .slide .say{position:absolute;top:14px;inset-inline-end:14px;width:52px;height:52px;font-size:24px}
+.ver{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 18px}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:40;width:100%;height:100%}
 @keyframes float{50%{transform:translateY(-8px)}}
 @keyframes bump{40%{transform:scale(1.12)}}
@@ -261,12 +262,13 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
 
-<header class="top"><div class="top-in">
+<header class="top notranslate" translate="no"><div class="top-in">
   <button class="brand notranslate" translate="no" id="homeBtn" aria-label="Home"><span class="logo">🏠</span><span class="brand-t"><b>Youssef &amp; Friends</b><small>يُوسُفُ وَأَصْحَابُهُ</small></span></button>
   <div class="top-r"><button class="vbtn" id="voiceBtn" aria-label="إعدادات الصوت">🔊</button>
   <div class="stars" id="stars" title="Stars">⭐ <span id="starN">0</span></div></div>
 </div></header>
-<main id="view"></main>
+<main id="view" class="notranslate" translate="no"></main>
+<footer class="ver notranslate" translate="no" id="ver"></footer>
 <canvas id="fx"></canvas>
 
 <script>
@@ -1302,9 +1304,13 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
+<script>document.getElementById('ver').textContent = 'Version 2026-11-30 19:35';</script>
 <script>
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
+  // a new version took over: reload once so the child always sees the latest
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller) { reloaded = true; location.reload(); } });
 }
 </script>
 </body>
