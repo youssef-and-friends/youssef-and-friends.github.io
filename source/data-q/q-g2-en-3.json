@@ -1,0 +1,202 @@
+{
+"g2-en-044": [
+{"p":"Who owns the bead shop?","opts":["Aunt Rana","Grandma","Ms. Amani"]},
+{"p":"Who came to help count the beads?","opts":["Sara","Lina","Mona"]},
+{"p":"How many beads are in one big box?","opts":["One hundred","Ten","Five"]},
+{"p":"How many boxes of one hundred did Sara find?","opts":["2","3","5"]},
+{"p":"How many beads are 3 strings of ten?","opts":["30","3","300"]},
+{"p":"Where were the single beads kept?","opts":["In a tiny dish","In a big box","On a string"]},
+{"p":"In 235, which digit is in the tens place?","opts":["3","2","5"]},
+{"p":"What did Sara make to celebrate?","opts":["A necklace with 10 beads","A cake","A bracelet with 100 beads"]}
+],
+"g2-en-045": [
+{"p":"When did the boat race happen?","opts":["After a rainy morning","On a snowy night","On a windy evening"]},
+{"p":"What happened to Salma’s first boat?","opts":["It got soggy and sank","It won the race","It flew away"]},
+{"p":"What happened to Jake’s first boat?","opts":["It tipped over","It won the race","It turned blue"]},
+{"p":"How did the friends feel after the first try?","opts":["Disappointed","Excited","Sleepy"]},
+{"p":"Why did Salma make the bottom wider and flatter?","opts":["So the boat would not tip","So it would sink","So it would look pretty"]},
+{"p":"What does wax do?","opts":["Keeps water out","Makes paper soggy","Makes boats heavy"]},
+{"p":"How far did the waxy boats float?","opts":["To the end of the street","Only a little bit","Across the ocean"]},
+{"p":"What did the friends do at the end?","opts":["Cheered for each other","Argued about who won","Went home sad"]}
+],
+"g2-en-046": [
+{"p":"Where did the monarch lay its egg?","opts":["On a milkweed leaf","On a rock","In the water"]},
+{"p":"How small was the egg?","opts":["As small as a pinhead","As big as an apple","As big as a hand"]},
+{"p":"What came out of the egg?","opts":["A tiny caterpillar","A butterfly","A bird"]},
+{"p":"Why did the caterpillar shed its skin?","opts":["It grew so fast","It was cold","It was sick"]},
+{"p":"What color was the chrysalis?","opts":["Green","Orange","Black"]},
+{"p":"How long did the butterfly stay in the chrysalis?","opts":["About ten days","About one hour","About one year"]},
+{"p":"What were the butterfly’s wings like when it came out?","opts":["Damp and folded","Dry and big","Broken"]},
+{"p":"What is the correct order of the life cycle?","opts":["Egg, caterpillar, chrysalis, butterfly","Butterfly, egg, chrysalis, caterpillar","Caterpillar, egg, butterfly, chrysalis"]}
+],
+"g2-en-047": [
+{"p":"Where did the friends build the treehouse?","opts":["In Grandpa Bill’s backyard","At school","In the park"]},
+{"p":"How many friends were in the club?","opts":["Four","Three","Six"]},
+{"p":"What did Ali want to play?","opts":["Pirates","Soccer","Tag"]},
+{"p":"What did Rami and Lucy argue about?","opts":["The window seat","The ladder","The comics"]},
+{"p":"Who said they needed rules?","opts":["Mei","Ali","Grandpa Bill"]},
+{"p":"What was rule three?","opts":["Climb the ladder one at a time","Vote on the game","Take turns on the window seat"]},
+{"p":"Which game won the first vote?","opts":["Pirates","Reading time","Hide and seek"]},
+{"p":"Where did they put the rules?","opts":["On the treehouse wall","In a box","Under the tree"]}
+],
+"g2-en-048": [
+{"p":"Where did Karim’s family drive?","opts":["Egypt’s Western Desert","The Sahara in Morocco","The beach"]},
+{"p":"What are sand dunes?","opts":["Huge hills of sand","Lakes in the desert","Big rocks"]},
+{"p":"When does the wind drop the sand?","opts":["When it slows down","When it speeds up","When it rains"]},
+{"p":"What did the ripples on the sand look like?","opts":["Little waves","Footprints","Stars"]},
+{"p":"How fast do dunes move?","opts":["Very slowly","Very fast","They never move"]},
+{"p":"What holds sand in place near roads?","opts":["The roots of grasses and trees","Rain clouds","Big rocks"]},
+{"p":"What colors did the dunes turn at sunset?","opts":["Gold and orange","Blue and green","Gray and white"]},
+{"p":"What did Karim do at sunset?","opts":["Took a picture","Went swimming","Built a sandcastle"]}
+],
+"g2-en-049": [
+{"p":"Who gave the family tree project?","opts":["Youssef’s teacher","Youssef’s mama","Teta Nabila"]},
+{"p":"Whose names did Youssef write at the bottom?","opts":["His and Mariam’s","His grandparents’","His cousins’"]},
+{"p":"Who are Mama’s parents?","opts":["Teta Samia and Gedo Mahmoud","Teta Nabila and Gedo Hassan","Aunt Rana and Uncle Hamed"]},
+{"p":"Who are Baba’s parents?","opts":["Teta Nabila and Gedo Hassan","Teta Samia and Gedo Mahmoud","Grandpa Bill and Grandma"]},
+{"p":"What was Youssef’s great-grandfather’s job?","opts":["Farmer","Teacher","Doctor"]},
+{"p":"Where did the great-grandfather live?","opts":["Near Mansoura","In Canada","In Alexandria"]},
+{"p":"Where do some of Youssef’s cousins live?","opts":["Alexandria and Canada","Only in Cairo","On the moon"]},
+{"p":"What did Youssef learn about families?","opts":["Every family has its own special story","All families are the same","Families live in one place only"]}
+],
+"g2-en-051": [
+{"p":"Who asked how people bought things before money?","opts":["Lina","Omar","Ms. Amani"]},
+{"p":"What might a farmer trade extra wheat for?","opts":["A goat","A car","A book"]},
+{"p":"What does the fisher want in the example?","opts":["Baskets","Wheat","Shells"]},
+{"p":"Why can barter be hard?","opts":["The other person may not want what you have","It is too fast","Everyone has money"]},
+{"p":"What did people use as money long ago?","opts":["Shells, beads, and metal coins","Paper airplanes","Sand"]},
+{"p":"What did Lina trade at snack time?","opts":["Her apple","Her crackers","Her pencil"]},
+{"p":"What did Lina get from Omar?","opts":["Crackers","An apple","A basket"]},
+{"p":"What did everyone agree about?","opts":["Money is easier, but trading was fun","Trading is always better","Snacks are boring"]}
+],
+"g2-en-052": [
+{"p":"Who went fishing with Nour?","opts":["Grandpa","Her dad","Her brother"]},
+{"p":"Where did they go fishing?","opts":["Lake Qarun","The Nile","The Red Sea"]},
+{"p":"How was the water?","opts":["Calm and shiny","Rough and stormy","Frozen"]},
+{"p":"What did Grandpa show Nour?","opts":["How to put bait on the hook and cast the line","How to swim","How to sail a boat"]},
+{"p":"How did Nour feel while waiting?","opts":["Impatient","Scared","Angry"]},
+{"p":"What color was the fish?","opts":["Shiny silver","Bright red","Dark green"]},
+{"p":"What did they eat on the shore?","opts":["Cheese sandwiches","Fish and rice","Pizza"]},
+{"p":"What did Nour bring home?","opts":["A happy memory and a new skill","A big fish","A bucket of shells"]}
+],
+"g2-en-053": [
+{"p":"Where was the sandcastle contest?","opts":["At the beach in Ras El Bar","At the park","In the desert"]},
+{"p":"Who built the sandcastle with Yara?","opts":["Her brother Adam","Her friend Zoe","Her dad"]},
+{"p":"Why did the first castle crumble?","opts":["The dry sand would not stick","A dog ran on it","It rained"]},
+{"p":"What did Adam do in frustration?","opts":["Kicked the sand","Cried","Went home"]},
+{"p":"What did Yara notice?","opts":["Wet sand held its shape","Shells were heavy","The sun was hot"]},
+{"p":"What did they decorate the castle with?","opts":["Shells and seaweed","Flags and paint","Rocks and sticks"]},
+{"p":"What filled the moat?","opts":["A big wave","Rain","A bucket of sand"]},
+{"p":"Why did the judge give them a prize?","opts":["They never gave up","Their castle was the tallest","They finished first"]}
+],
+"g2-en-054": [
+{"p":"Where did Fatma’s family go?","opts":["A big park","The beach","A museum"]},
+{"p":"Who picked up the map?","opts":["Dad","Fatma","Mom"]},
+{"p":"Where was the map key?","opts":["In a box in the corner","In the middle","On the back"]},
+{"p":"What did a little tree mean?","opts":["A picnic area","A playground","Restrooms"]},
+{"p":"What did a small house mean?","opts":["Restrooms","A pond","A school"]},
+{"p":"What did a dotted line mean?","opts":["A walking path","A river","A fence"]},
+{"p":"What did Fatma see swimming in the pond?","opts":["Real ducks","Fish","Children"]},
+{"p":"What did Dad let Fatma do all day?","opts":["Hold the map","Eat ice cream","Ride a bike"]}
+],
+"g2-en-055": [
+{"p":"Why did Hamza get the hiccups?","opts":["He ate his lunch very fast","He ran too much","He laughed too much"]},
+{"p":"What did his friends do at first?","opts":["They giggled","They cried","They ran away"]},
+{"p":"Who explained the hiccups?","opts":["Ms. Leila","Ms. Clara","Mom"]},
+{"p":"Where is the diaphragm?","opts":["Under your lungs","In your head","In your foot"]},
+{"p":"What does the diaphragm help you do?","opts":["Breathe","See","Walk"]},
+{"p":"What did Zane say to do?","opts":["Drink water slowly","Jump up and down","Eat faster"]},
+{"p":"What did Maya say to do?","opts":["Hold your breath and count to ten","Drink fast","Shout loudly"]},
+{"p":"What did Ms. Leila say about hiccups?","opts":["They almost always go away on their own","They last forever","They are very dangerous"]}
+],
+"g2-en-056": [
+{"p":"What did Ruby make ice pops from?","opts":["Orange juice","Milk","Lemon water"]},
+{"p":"Where did Ruby put the molds?","opts":["In the freezer","In the oven","On the sunny steps"]},
+{"p":"What change happened in the freezer?","opts":["Liquid turned into solid","Solid turned into liquid","Juice turned into milk"]},
+{"p":"What made the ice pop melt?","opts":["Heat from the sun","The freezer","The wind"]},
+{"p":"What sound did the melting ice pop make?","opts":["Drip, drip, drip","Splash","Pop"]},
+{"p":"What did Ruby use to catch the drips?","opts":["A cup","A plate","Her hand"]},
+{"p":"What happened to the melted juice in the freezer?","opts":["It froze again","It stayed liquid","It disappeared"]},
+{"p":"What did Ruby do at the end?","opts":["Ate her ice pop fast","Threw it away","Gave it to her mom"]}
+],
+"g2-en-057": [
+{"p":"Where does this folk tale come from?","opts":["Malaysia in Southeast Asia","India","Ghana"]},
+{"p":"What kind of animal is Kancil?","opts":["A tiny mouse deer","A big crocodile","A monkey"]},
+{"p":"Why did Kancil want to cross the river?","opts":["To eat sweet fruit","To find his family","To go swimming"]},
+{"p":"What was in the river?","opts":["Hungry crocodiles","Friendly fish","Big boats"]},
+{"p":"What did Kancil say the king wanted?","opts":["To know how many crocodiles there were","To eat the crocodiles","To build a bridge"]},
+{"p":"Why did the crocodiles line up?","opts":["They were proud","They were sleepy","They were scared"]},
+{"p":"What did Kancil say when he reached the other side?","opts":["Thank you for the bridge!","I am the king!","Count again!"]},
+{"p":"How did the crocodiles feel at the end?","opts":["Tricked","Happy","Proud"]}
+],
+"g2-en-058": [
+{"p":"What did Jacob want to buy?","opts":["A book about dinosaurs","A toy car","A book about space"]},
+{"p":"How much did the book cost?","opts":["One dollar","Fifty cents","Two dollars"]},
+{"p":"Where did Jacob keep his coins?","opts":["In his piggy bank","In his shoe","In a jar at school"]},
+{"p":"How much is a dime worth?","opts":["10 cents","5 cents","25 cents"]},
+{"p":"How many dimes did Jacob add?","opts":["4","2","5"]},
+{"p":"How much did Jacob have after adding the nickel?","opts":["95 cents","90 cents","100 cents"]},
+{"p":"How many pennies did Jacob need at the end?","opts":["5","10","1"]},
+{"p":"What did the cashier say?","opts":["Exactly right!","Not enough!","Too much!"]}
+],
+"g2-en-059": [
+{"p":"How long had Mona’s tooth been wiggly?","opts":["A week","A year","One hour"]},
+{"p":"What was Mona eating when the tooth came out?","opts":["A crunchy apple","A sandwich","A cookie"]},
+{"p":"What did Mona wrap her tooth in?","opts":["A napkin","A sock","A leaf"]},
+{"p":"When did Mona lose the napkin?","opts":["At recess","At bedtime","On the bus"]},
+{"p":"How did Mona feel when the napkin was gone?","opts":["Sad","Happy","Angry"]},
+{"p":"What did the teacher call the tooth?","opts":["A baby tooth","A grown-up tooth","A wisdom tooth"]},
+{"p":"Where did Mona keep the tooth at home?","opts":["In a small box","Under her pillow","In her backpack"]},
+{"p":"What did Mona do that night?","opts":["Brushed carefully around the gap","Ate more apples","Lost her tooth again"]}
+],
+"g2-en-060": [
+{"p":"What is the Sahara Desert like?","opts":["Hot and dry","Cold and wet","Snowy"]},
+{"p":"How do a camel’s wide feet help it?","opts":["They help it walk on soft sand","They help it swim","They help it climb trees"]},
+{"p":"What keeps sand out of a camel’s eyes?","opts":["Long eyelashes","Big ears","Sunglasses"]},
+{"p":"Where does the fennec fox sleep during the day?","opts":["In a cool burrow","On top of a dune","In a tree"]},
+{"p":"How does the jerboa move?","opts":["It hops on long back legs","It flies","It swims"]},
+{"p":"When does the jerboa come out?","opts":["At night","At noon","Only in winter"]},
+{"p":"Where does the jerboa get water?","opts":["From seeds and plants it eats","From the ocean","From rain puddles every day"]},
+{"p":"What is under the ground at an oasis?","opts":["Water","Gold","Snow"]}
+],
+"g2-en-061": [
+{"p":"What game were Rami’s friends playing?","opts":["Soccer","Tag","Basketball"]},
+{"p":"Why could Rami not play?","opts":["The teams were already full","He was sick","It was raining"]},
+{"p":"Where did Rami stand?","opts":["By the fence","By the swings","In the classroom"]},
+{"p":"Who noticed Rami was sad?","opts":["Ms. Clara","Ms. Leila","Theo"]},
+{"p":"What did Ms. Clara say Rami could do?","opts":["Tell his friends or ask to join next time","Go home","Stop playing soccer"]},
+{"p":"What did Rami do at the next recess?","opts":["Walked up early and asked to play","Stayed inside","Played alone"]},
+{"p":"What position did Theo need?","opts":["A goalie","A referee","A coach"]},
+{"p":"Where was the new girl standing?","opts":["By the swings","By the fence","In the library"]}
+],
+"g2-en-062": [
+{"p":"When did Omar go to the market?","opts":["On Friday morning","On Monday night","On his birthday"]},
+{"p":"Who went with Omar?","opts":["His mom","His grandpa","His teacher"]},
+{"p":"What does Uncle Hamed grow?","opts":["Tomatoes","Apples","Wheat"]},
+{"p":"How many kilos of tomatoes did Mom buy?","opts":["Two","Five","Ten"]},
+{"p":"What is a consumer?","opts":["Someone who buys and uses goods","Someone who grows goods","Someone who sells cheese"]},
+{"p":"What did Uncle Hamed buy?","opts":["Cheese","Tomatoes","Bread"]},
+{"p":"Who was the producer of the cheese?","opts":["The cheese seller","Omar’s mom","Uncle Hamed"]},
+{"p":"What did Omar make at home?","opts":["A salad","A cake","Soup"]}
+],
+"g2-en-063": [
+{"p":"When did Leo find the snail?","opts":["After the rain","On a snowy day","At night"]},
+{"p":"Why did Leo name the snail Speedy?","opts":["As a joke, because it was slow","Because it was fast","Because it liked cars"]},
+{"p":"What did Leo put in the box?","opts":["Soil, lettuce, and water","Sand and rocks only","Toys"]},
+{"p":"What kind of places do snails like?","opts":["Damp places","Hot, dry places","Icy places"]},
+{"p":"What did Leo use to watch Speedy?","opts":["A magnifying glass","A telescope","A camera"]},
+{"p":"What does a snail leave behind as it moves?","opts":["A shiny trail of slime","Footprints","Feathers"]},
+{"p":"How far did Speedy move in one minute?","opts":["About five centimeters","About five meters","About one kilometer"]},
+{"p":"Where did Leo put Speedy at the end?","opts":["Back at the same bush","In a pond","In his school"]}
+],
+"g2-en-064": [
+{"p":"Who asked if plants really need water?","opts":["Ms. Dina","Ms. Rivera","Mr. Kim"]},
+{"p":"Where did the class put both plants?","opts":["On the same sunny window","In a dark closet","Outside in the rain"]},
+{"p":"How often did Ali water Plant A?","opts":["Every two days","Every hour","Never"]},
+{"p":"How did both plants look on day three?","opts":["Fine","Dead","Very tall"]},
+{"p":"What was Plant B’s soil like on day seven?","opts":["Dry and cracked","Wet and muddy","Full of flowers"]},
+{"p":"What did the class give Plant B?","opts":["A big drink of water","More sunlight","New soil"]},
+{"p":"What happened to Plant B by the next morning?","opts":["Its leaves lifted up again","It fell over","It grew flowers"]},
+{"p":"How did Ali feel at the end?","opts":["Amazed","Bored","Angry"]}
+]
+}

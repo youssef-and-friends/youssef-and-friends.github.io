@@ -1,0 +1,46 @@
+[
+{"t":"Multiplication Facts","steps":[
+{"e":"🍪","say":"You have 4 plates with 3 cookies each. Multiplication counts equal groups fast!","show":"🍪🍪🍪 ×4 plates\n= 12 cookies"},
+{"e":"✖️","say":"4 × 3 means 4 groups of 3. It is quick repeated adding.","show":"4 × 3 = 3+3+3+3 = 12","try":{"p":"5 × 2 means…","opts":["5 groups of 2","5 + 2","2 groups of 52"]}},
+{"e":"🟦","say":"An array shows multiplication in rows and columns.","show":"⬛⬛⬛⬛⬛\n⬛⬛⬛⬛⬛  2 × 5 = 10","try":{"p":"3 rows of 6 = ?","opts":["18","9","15"]}},
+{"e":"🔄","say":"You can turn the order around. The product stays the same.","show":"6 × 4 = 24\n4 × 6 = 24","try":{"p":"If 7 × 3 = 21, then 3 × 7 = ?","opts":["21","10","73"]}},
+{"e":"🧩","say":"Break a hard fact into easy ones.","show":"7 × 6 = 5×6 + 2×6\n= 30 + 12 = 42","try":{"p":"8 × 6 = ?","opts":["48","42","54"]}},
+{"e":"💡","say":"Tricks: × 1 stays the same, × 0 is zero, × 10 adds a zero.","show":"9 × 1 = 9   9 × 0 = 0\n9 × 10 = 90","try":{"p":"25 × 0 = ?","opts":["0","25","250"]}},
+{"e":"⭐","say":"Great! Equal groups, arrays and break-apart help you multiply.","show":"9 × 7 = 63 ✅"}]},
+{"t":"Division Facts","steps":[
+{"e":"🍕","say":"12 slices shared by 3 friends. Division means sharing equally!","show":"🍕×12 ÷ 3 friends\n= 4 each"},
+{"e":"➗","say":"Division splits a total into equal groups.","show":"15 ÷ 5 = 3\n5 groups of 3","try":{"p":"20 ÷ 4 = ?","opts":["5","4","16"]}},
+{"e":"🔗","say":"Division is the opposite of multiplication. Think of the times fact.","show":"6 × 7 = 42\n42 ÷ 7 = 6","try":{"p":"8 × 3 = 24, so 24 ÷ 3 = ?","opts":["8","3","21"]}},
+{"e":"👨‍👩‍👧","say":"One fact family has 4 facts from 3 numbers.","show":"3 × 5 = 15  5 × 3 = 15\n15 ÷ 3 = 5  15 ÷ 5 = 3","try":{"p":"Which belongs with 4, 9, 36?","opts":["36 ÷ 9 = 4","9 + 4 = 13","36 − 4 = 32"]}},
+{"e":"❓","say":"Find the missing number by thinking of multiplication.","show":"? × 6 = 54\n54 ÷ 6 = 9","try":{"p":"? × 5 = 35","opts":["7","6","30"]}},
+{"e":"⭐","say":"Wonderful! Share equally and use times facts to divide.","show":"56 ÷ 8 = 7 ✅"}]},
+{"t":"Understanding Fractions","steps":[
+{"e":"🍫","say":"When you share a chocolate bar equally, each piece is a fraction!","show":"🍫 → ▮▮▮▮ 4 equal parts"},
+{"e":"🔢","say":"The bottom number tells how many equal parts. The top tells how many we take.","show":"3/4 → 3 of 4 parts\n▮▮▮▯","try":{"p":"In 2/5, the 5 means…","opts":["5 equal parts","5 taken","5 pieces left"]}},
+{"e":"📏","say":"Fractions sit on a number line between 0 and 1.","show":"0 —¼—½—¾— 1","try":{"p":"Which fraction is halfway from 0 to 1?","opts":["1/2","1/4","3/4"]}},
+{"e":"🟰","say":"Some fractions are equal, like 1/2 and 2/4. Same size piece!","show":"▮▯ = ▮▮▯▯\n1/2 = 2/4","try":{"p":"Which equals 1/2?","opts":["3/6","1/3","2/3"]}},
+{"e":"⚖️","say":"Same top? More parts means smaller pieces. 1/8 is smaller than 1/4.","show":"1/4 > 1/8\n2/6 < 5/6","try":{"p":"Which is bigger: 1/3 or 1/6?","opts":["1/3","1/6","same"]}},
+{"e":"1️⃣","say":"When top and bottom match, it is one whole.","show":"4/4 = 1   3/1 = 3","try":{"p":"6/6 = ?","opts":["1","6","0"]}},
+{"e":"⭐","say":"Great! A fraction is equal parts of one whole.","show":"5/8 = 5 of 8 parts ✅"}]},
+{"t":"Area and Perimeter","steps":[
+{"e":"🏡","say":"A fence goes around a garden. Grass covers inside it. That is perimeter and area!","show":"🔲 fence = perimeter\n🟩 inside = area"},
+{"e":"🟩","say":"Area is how many unit squares cover a shape.","show":"▦ 3 rows of 4\n= 12 square units","try":{"p":"Area is measured in…","opts":["square units","units","liters"]}},
+{"e":"✖️","say":"For a rectangle, multiply length times width.","show":"5 cm × 3 cm\n= 15 sq cm","try":{"p":"Area of 6 by 4 rectangle?","opts":["24","20","10"]}},
+{"e":"🧩","say":"Split an L shape into two rectangles and add the areas.","show":"L = 4×2 + 3×2\n= 8 + 6 = 14","try":{"p":"Two parts: 10 and 6 sq units. Total?","opts":["16","60","4"]}},
+{"e":"🔲","say":"Perimeter is the distance around. Add all the sides.","show":"5 + 3 + 5 + 3\n= 16 cm","try":{"p":"Square with 4 cm sides. Perimeter?","opts":["16 cm","8 cm","16 sq cm"]}},
+{"e":"⭐","say":"Super! Area covers inside, perimeter goes around.","show":"area ✖  perimeter ➕ ✅"}]},
+{"t":"Rounding and Estimating","steps":[
+{"e":"🎯","say":"Sometimes about is good enough. Rounding gives a nearby easy number.","show":"48 ≈ 50"},
+{"e":"⛰️","say":"To round to the nearest ten, look at the ones digit. 5 or more goes up.","show":"67 → 70  (7 ≥ 5)\n63 → 60  (3 < 5)","try":{"p":"Round 34 to the nearest ten","opts":["30","40","35"]}},
+{"e":"💯","say":"To round to the nearest hundred, look at the tens digit.","show":"482 → 500 (8 ≥ 5)\n438 → 400","try":{"p":"Round 251 to the nearest hundred","opts":["300","200","250"]}},
+{"e":"🧮","say":"Estimate by rounding first, then do easy math.","show":"39 + 52\n≈ 40 + 50 = 90","try":{"p":"Estimate 61 + 28","opts":["90","80","100"]}},
+{"e":"✅","say":"Use your estimate to check if an answer makes sense.","show":"198 + 403 = 601\n≈ 200 + 400 = 600 ✔","try":{"p":"Is 312 + 289 = 900 reasonable?","opts":["No, about 600","Yes","No, about 100"]}},
+{"e":"⭐","say":"Great! Look at the next digit, round, then estimate.","show":"745 → 700 ✅"}]},
+{"t":"Time and Bar Graphs","steps":[
+{"e":"⏱️","say":"How long is recess? How many friends like pizza? Time and graphs tell us!","show":"🕙 → 🕥   📊"},
+{"e":"🕐","say":"Read time to the minute. Count by 5s, then count on by 1s.","show":"long hand 2 marks past 7\n= 37 min → 3:37","try":{"p":"Long hand at 9 plus 2 marks = … min","opts":["47","92","45"]}},
+{"e":"⏳","say":"Find elapsed time by jumping on a number line.","show":"2:15 → 3:00 → 3:20\n45 + 20 = 65 min","try":{"p":"From 4:00 to 4:35 is…","opts":["35 min","4 min","75 min"]}},
+{"e":"📊","say":"A bar graph shows amounts with bars. Read the scale on the side.","show":"🍕 ████ 8\n🍔 ██ 4","try":{"p":"How many more chose pizza than burgers?","opts":["4","12","8"]}},
+{"e":"🔑","say":"In a picture graph, one symbol can stand for more than one.","show":"⭐ = 2 kids\n⭐⭐⭐ = 6 kids","try":{"p":"⭐ = 5. ⭐⭐⭐⭐ = ?","opts":["20","4","9"]}},
+{"e":"⭐","say":"Well done! Count minutes, jump time, and read the scale.","show":"📊 + ⏱️ ✅"}]}
+]

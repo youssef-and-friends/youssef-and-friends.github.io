@@ -1,0 +1,242 @@
+{
+"g2-en-106": [
+{"p":"What was the weather like on the class trip?","opts":["Chilly","Hot","Rainy"]},
+{"p":"What did Ms. Nadia want to bring?","opts":["Warm cocoa","Cold juice","Ice cream"]},
+{"p":"How many cups did the class test?","opts":["Three","Two","Five"]},
+{"p":"How long did the class wait before checking?","opts":["20 minutes","2 minutes","2 hours"]},
+{"p":"Why was using a thermometer better than touching the cups?","opts":["It was fairer","It was faster","It was more fun"]},
+{"p":"Which cup got cool the fastest?","opts":["The metal cup","The foam cup","The plastic cup"]},
+{"p":"Why did the foam cup stay warm?","opts":["Foam does not let heat pass easily, and the lid kept heat in","Foam is very heavy","Foam is shiny"]},
+{"p":"What did everyone drink from on the trip?","opts":["Cups with lids","Metal cups","Glass bottles"]}
+],
+"g2-en-107": [
+{"p":"Who played Bigger Number Wins with Sami?","opts":["His sister Reem","His friend Omar","His dad"]},
+{"p":"What did each player make from cards?","opts":["A three-digit number","A word","A picture"]},
+{"p":"What number did Sami make in the first round?","opts":["352","325","196"]},
+{"p":"Who won the first round?","opts":["Sami","Reem","Nobody"]},
+{"p":"Which is true?","opts":["352 > 325","325 > 352","352 = 325"]},
+{"p":"What did Reem say the > symbol is like?","opts":["A hungry mouth","A bird","A door"]},
+{"p":"What number did Reem make in the second round?","opts":["610","196","352"]},
+{"p":"When did they stop playing?","opts":["When dinner was ready","At bedtime","After one round"]}
+],
+"g2-en-108": [
+{"p":"Where did Omar’s family go camping?","opts":["The White Desert of Egypt","The beach","A forest"]},
+{"p":"What did the tall white rocks look like?","opts":["Giant mushrooms","Tall trees","Big houses"]},
+{"p":"What did Dad cook over the fire?","opts":["Lentil soup","Fish","Pizza"]},
+{"p":"What happened to the air when the sun went down?","opts":["It got cool","It got very hot","It turned pink"]},
+{"p":"What did Dad call the three stars in a row?","opts":["Orion’s Belt","The Big Dipper","The Milky Way"]},
+{"p":"What did Mom say the cloudy stripe was?","opts":["The Milky Way","A rain cloud","Smoke"]},
+{"p":"Why do stars look tiny?","opts":["They are so far away","They are really small","They are very cold"]},
+{"p":"At what number did Omar give up counting?","opts":["Fifty","Ten","One thousand"]}
+],
+"g2-en-109": [
+{"p":"Where is the Arctic?","opts":["At the top of the Earth","In the middle of Africa","Under the ocean"]},
+{"p":"What color is a polar bear’s skin?","opts":["Black","White","Pink"]},
+{"p":"Why does the polar bear have black skin?","opts":["To soak up the sun’s heat","To hide at night","To scare seals"]},
+{"p":"Where does the Arctic fox have fur?","opts":["Even on the bottoms of its paws","Only on its tail","Only on its head"]},
+{"p":"Why are the Arctic fox’s small ears helpful?","opts":["They lose less heat","They hear better","They look pretty"]},
+{"p":"Which animals keep warm with blubber while swimming?","opts":["Seals and walruses","Snowy owls","Arctic foxes"]},
+{"p":"Where does the snowy owl have feathers?","opts":["All the way down to its toes","Only on its wings","Only on its head"]},
+{"p":"What does the snowy owl look like it is wearing?","opts":["Fluffy boots","A hat","Sunglasses"]}
+],
+"g2-en-110": [
+{"p":"What is the name of Kareem’s new sister?","opts":["Salma","Mariam","Reem"]},
+{"p":"Who brought gifts for the baby?","opts":["Grandma and the aunties","Kareem’s friends","The teacher"]},
+{"p":"Why was Mom always busy?","opts":["She was feeding the baby","She was at work","She was cooking"]},
+{"p":"What did Kareem say before running to his room?","opts":["Nobody cares about me anymore!","I love my sister!","I am hungry!"]},
+{"p":"What did Mom say about feeling jealous?","opts":["It is okay to feel jealous","It is bad","It never happens"]},
+{"p":"What did Kareem do for Salma?","opts":["Sang her a song","Gave her a toy","Read her a book"]},
+{"p":"What did Salma grab?","opts":["Kareem’s finger","Kareem’s hair","A toy"]},
+{"p":"What special time did Mom and Kareem have every night?","opts":["Reading time","Cooking time","Game time"]}
+],
+"g2-en-111": [
+{"p":"What color was the jay?","opts":["Blue","Green","Red"]},
+{"p":"Where did the peacocks walk?","opts":["In a palace garden","In a forest","On a beach"]},
+{"p":"What did the jay wish?","opts":["To look like the peacocks","To fly higher","To sing better"]},
+{"p":"Where did the jay find the peacock feathers?","opts":["On the ground","In a nest","In a shop"]},
+{"p":"How did the jay treat his old friends?","opts":["He did not say hello","He gave them gifts","He sang to them"]},
+{"p":"What did the peacocks do?","opts":["Pulled out the borrowed feathers","Welcomed him","Gave him more feathers"]},
+{"p":"How did the jay feel at the end?","opts":["Ashamed","Proud","Excited"]},
+{"p":"Who told this fable?","opts":["Aesop","The Brothers Grimm","The Jataka tales"]}
+],
+"g2-en-112": [
+{"p":"Where does Salma live?","opts":["In a village in the Nile Delta","In a big city","In the desert"]},
+{"p":"What is the land in the Delta like?","opts":["Flat, green, and full of farms","Rocky and dry","Snowy"]},
+{"p":"What does Salma’s family grow?","opts":["Rice and wheat","Apples and pears","Cotton only"]},
+{"p":"Why does Salma’s uncle grow clover?","opts":["To feed the cows and water buffalo","To sell at the beach","To make tea"]},
+{"p":"How often is there a big market?","opts":["Once a week","Every day","Once a year"]},
+{"p":"What do farmers sell at the market?","opts":["Vegetables, eggs, and cheese","Cars and bikes","Toys"]},
+{"p":"How does Salma get to school?","opts":["She walks with her cousins","She takes a plane","She rides a camel"]},
+{"p":"What do families do in the evening?","opts":["Sit outside and talk","Go to the cinema","Ride the metro"]}
+],
+"g2-en-113": [
+{"p":"Where did Bo live?","opts":["On top of Green Hill","In a cave by the sea","In the village"]},
+{"p":"How tall was Bo?","opts":["As tall as a tree","As tall as a child","As tall as a house cat"]},
+{"p":"What did the children think of Bo at first?","opts":["That he was scary","That he was funny","That he was small"]},
+{"p":"What did Bo do when no one was looking?","opts":["Watered the gardens","Ate the vegetables","Broke the fences"]},
+{"p":"What washed the bridge away?","opts":["A heavy rain","A big wind","A giant"]},
+{"p":"Who said Bo was not scary?","opts":["Lulu","Leen","Laila"]},
+{"p":"How did Bo smile?","opts":["Shyly","Angrily","Sadly"]},
+{"p":"How big was the cake for Bo?","opts":["As big as a wagon","As big as a cup","As big as a hill"]}
+],
+"g2-en-114": [
+{"p":"When was the puddle on the playground?","opts":["After a morning rain","At night","In winter"]},
+{"p":"What did Tarek draw around the puddle?","opts":["A chalk line","A circle of stones","A fence"]},
+{"p":"How did the puddle look at lunchtime?","opts":["Smaller","Bigger","The same"]},
+{"p":"What was left at the end of the day?","opts":["Only the chalk line","A bigger puddle","Ice"]},
+{"p":"What is water vapor?","opts":["Water as an invisible gas","Frozen water","Muddy water"]},
+{"p":"What forms when water vapor cools high in the sky?","opts":["Clouds","Rocks","Puddles"]},
+{"p":"What is it called when water turns into vapor?","opts":["Evaporation","Erosion","Pollination"]},
+{"p":"What other example of evaporation did Tarek remember?","opts":["Wet clothes drying on the line","Ice in the freezer","Rain falling"]}
+],
+"g2-en-115": [
+{"p":"Who asked what we get from nature?","opts":["Ms. Grace","Ms. Patel","Mr. Karim"]},
+{"p":"What is a natural resource?","opts":["Something from nature that people use","Something made in a factory","A kind of toy"]},
+{"p":"What is wood used for?","opts":["Houses and furniture","Drinking","Making clouds"]},
+{"p":"What is paper made from?","opts":["Trees","Rocks","Water"]},
+{"p":"What helps farmers grow food?","opts":["Soil","Paper","Stone"]},
+{"p":"What can give us energy?","opts":["The sun and wind","Paper and plastic","Rocks and soil"]},
+{"p":"What can happen if we use too much of a resource?","opts":["It can run out","It grows more","Nothing ever happens"]},
+{"p":"What did each student do with the promise poster?","opts":["Signed their name","Threw it away","Took it home"]}
+],
+"g2-en-116": [
+{"p":"What event was at Sami’s school?","opts":["A spelling bee","A soccer game","A science fair"]},
+{"p":"How did Sami feel about the spelling bee?","opts":["Nervous","Bored","Angry"]},
+{"p":"Who helped Sami practice?","opts":["His dad","His sister","His teacher"]},
+{"p":"What did Sami make for the hardest words?","opts":["Flash cards","A song","A poster"]},
+{"p":"What was Sami’s first word?","opts":["Garden","Friend","Beautiful"]},
+{"p":"Which word did Sami miss?","opts":["Beautiful","Garden","Friend"]},
+{"p":"How did Sami feel when he had to sit down?","opts":["Disappointed","Happy","Angry"]},
+{"p":"What did Sami learn?","opts":["Practice helps, even when you do not win","Spelling is impossible","Only winning matters"]}
+],
+"g2-en-117": [
+{"p":"When are most owls awake?","opts":["At night","In the morning","At noon"]},
+{"p":"What happened to Hoot when the moon came up?","opts":["He fell asleep","He woke up","He flew away"]},
+{"p":"How did Hoot feel during the day?","opts":["Lonely and different","Sleepy","Scared"]},
+{"p":"Who helped Hoot?","opts":["Grandma Owl","His teacher","A bat"]},
+{"p":"What did Grandma Owl tell Hoot to do in the afternoon?","opts":["Take a nap","Go swimming","Eat a big meal"]},
+{"p":"How did staying up feel each night?","opts":["A little easier","Harder","The same"]},
+{"p":"What helps an owl see in the dark?","opts":["Its big eyes","Its feathers","Its beak"]},
+{"p":"Where did Hoot sleep when the sun rose?","opts":["In the hollow tree","On the ground","In a cave"]}
+],
+"g2-en-118": [
+{"p":"What contest did Laila and Mai have?","opts":["A jump rope contest","A running race","A spelling bee"]},
+{"p":"How many times did Laila jump?","opts":["37","28","65"]},
+{"p":"How many times did Mai jump?","opts":["28","37","35"]},
+{"p":"Where did they sit to add?","opts":["On the bench","On the swings","In the library"]},
+{"p":"What number did they write in the ones place?","opts":["5","1","6"]},
+{"p":"How many tens did they get in all?","opts":["6 tens","5 tens","7 tens"]},
+{"p":"What is 37 + 30?","opts":["67","65","60"]},
+{"p":"How many more jumps do they need to reach 100?","opts":["35","25","45"]}
+],
+"g2-en-119": [
+{"p":"What did Ali’s grandma love?","opts":["Tea with fresh mint","Coffee with milk","Lemon juice"]},
+{"p":"What was the mint at the shop like?","opts":["Old and droopy","Fresh and green","Too expensive"]},
+{"p":"Who helped Ali plant the mint?","opts":["His dad","His grandma","His teacher"]},
+{"p":"Where did they put the pot?","opts":["By a sunny window","In a dark closet","On the roof"]},
+{"p":"How often did Ali water the mint?","opts":["Every other day","Once a month","Never"]},
+{"p":"How did Ali’s fingers smell after rubbing a leaf?","opts":["Fresh and cool","Like smoke","Like fish"]},
+{"p":"What did Dad say mint likes?","opts":["Lots of space","The dark","Cold water only"]},
+{"p":"What did Grandma say about the tea?","opts":["It was the best tea she ever had","It was too hot","It was bitter"]}
+],
+"g2-en-120": [
+{"p":"What can each wave carry away?","opts":["A little sand","Big rocks","Houses"]},
+{"p":"What can move lots of sand very fast?","opts":["Big storms","Small fish","Sea birds"]},
+{"p":"What is a sea wall made of?","opts":["Stone or concrete","Sand","Grass"]},
+{"p":"In which Egyptian city are there concrete blocks along the shore?","opts":["Alexandria","Aswan","Luxor"]},
+{"p":"What do the roots of beach grass hold?","opts":["The sand","The water","The fish"]},
+{"p":"What do sand fences slow?","opts":["The wind","The waves","The cars"]},
+{"p":"What piles up behind sand fences?","opts":["Sand","Snow","Shells"]},
+{"p":"Who tests ideas to see which work best?","opts":["Engineers","Fishermen","Bakers"]}
+],
+"g2-en-121": [
+{"p":"When was Clara Barton born?","opts":["1821","1881","1960"]},
+{"p":"What kind of girl was Clara?","opts":["Shy","Loud","Lazy"]},
+{"p":"How long did Clara care for her brother?","opts":["Two years","Two days","Ten years"]},
+{"p":"What job did Clara have when she grew up?","opts":["Teacher","Bus driver","Farmer"]},
+{"p":"What kind of school did Clara start?","opts":["A free school for children","A dance school","A cooking school"]},
+{"p":"What did Clara bring to hurt soldiers?","opts":["Bandages, food, and medicine","Toys and games","Books"]},
+{"p":"What did people call Clara?","opts":["The Angel of the Battlefield","Honest Clara","The Queen of Nurses"]},
+{"p":"When does the American Red Cross help people?","opts":["After floods, fires, and storms","Only on birthdays","Only at school"]}
+],
+"g2-en-122": [
+{"p":"What did Pingo watch?","opts":["Seagulls swooping across the sky","Fish swimming","Polar bears"]},
+{"p":"How did Pingo land after jumping off the rock?","opts":["Belly-first in the snow","On his feet","In the water"]},
+{"p":"What did the other penguins do when he fell?","opts":["Giggled","Cried","Clapped"]},
+{"p":"How did Pingo feel when he could not fly?","opts":["Sad","Angry","Sleepy"]},
+{"p":"Who asked Pingo to swim?","opts":["His friend Penny","His mom","A seagull"]},
+{"p":"What did Pingo’s wings work like underwater?","opts":["Flippers","Sails","Legs"]},
+{"p":"How fast did Pingo swim?","opts":["Faster than a fish","Very slowly","Slower than a snail"]},
+{"p":"What did Pingo say he could do?","opts":["Fly in the water","Fly in the sky","Run very fast"]}
+],
+"g2-en-123": [
+{"p":"When did Lucy get her magnifying glass?","opts":["For her birthday","At school","At the beach"]},
+{"p":"Where did Lucy go on her hunt?","opts":["Her backyard","The zoo","The park"]},
+{"p":"What did the lines on the leaf look like?","opts":["Little roads","Stars","Circles"]},
+{"p":"What do the lines on a leaf carry?","opts":["Water","Sand","Light"]},
+{"p":"What did the rock have up close?","opts":["Shiny sparkles and rough bumps","Tiny legs","Feathers"]},
+{"p":"What were the strands of the feather hooked together like?","opts":["A zipper","A rope","A button"]},
+{"p":"Why was Lucy careful with the glass near the ant?","opts":["She did not hold it in the sunlight on the ant","She was scared of ants","The glass was heavy"]},
+{"p":"Where did Lucy draw what she saw?","opts":["In her science notebook","On the wall","On a leaf"]}
+],
+"g2-en-124": [
+{"p":"What kind of tail did Bear have long ago?","opts":["A long, bushy tail","No tail","A curly tail"]},
+{"p":"When did Bear meet Fox?","opts":["One winter day","One summer night","In spring"]},
+{"p":"What was Fox carrying?","opts":["A string of fish","A basket of berries","A bag of nuts"]},
+{"p":"Why did Fox trick Bear?","opts":["He did not want to share his secret","He wanted to help","He was hungry"]},
+{"p":"What happened to the water around Bear’s tail?","opts":["It froze","It got hot","It dried up"]},
+{"p":"What was left of Bear’s tail?","opts":["A short stub","A long tail","Nothing changed"]},
+{"p":"How did Bear feel about Fox after that?","opts":["He never trusted his tricks again","He became best friends with Fox","He thanked Fox"]},
+{"p":"What is the lesson of the story?","opts":["Think before you believe everything you hear","Always fish in winter","Bears love ice"]}
+],
+"g2-en-125": [
+{"p":"Who is the teacher in this story?","opts":["Mr. Karim","Mr. Adel","Ms. Grace"]},
+{"p":"What did Yara do with the trash at the park?","opts":["Put it in the bin","Left it there","Took it home"]},
+{"p":"What does Omar wait for before crossing the street?","opts":["The green light","The red light","A bus"]},
+{"p":"Why do we have rules?","opts":["To keep everyone safe","To make people sad","To fill the day"]},
+{"p":"How did Sara help a younger student?","opts":["She helped pick up his books","She gave him lunch","She walked him home"]},
+{"p":"What did the class vote on?","opts":["A name for their new fish","A new teacher","Lunch food"]},
+{"p":"What did Mr. Karim give out?","opts":["Good Citizen stickers","Candy","Books"]},
+{"p":"What is the lesson of the story?","opts":["Small actions can make a big difference","Only adults can help","Rules are not needed"]}
+],
+"g2-en-126": [
+{"p":"Where are the coral reefs in this story?","opts":["Under the Red Sea in Egypt","In the Nile","In a lake"]},
+{"p":"What did Hana use to see the reef?","opts":["A snorkel mask","A telescope","A boat with a glass floor"]},
+{"p":"What colors did the reefs look like?","opts":["Pink, purple, and orange","Black and white","Gray and brown"]},
+{"p":"Where were the clownfish hiding?","opts":["In anemones","Under the sand","In a shell"]},
+{"p":"How do parrotfish eat coral?","opts":["With beak-like teeth","With their fins","With their tails"]},
+{"p":"What do parrotfish help make?","opts":["Soft white sand","Rocks","Seaweed"]},
+{"p":"Which animals live on reefs too?","opts":["Sea turtles, octopuses, and starfish","Camels and foxes","Bears and owls"]},
+{"p":"How fast does coral grow?","opts":["Very slowly","Very fast","It does not grow"]}
+],
+"g2-en-127": [
+{"p":"Who is the teacher in this story?","opts":["Mr. Adel","Mr. Karim","Mr. Ahmed"]},
+{"p":"What does a desk look like from above?","opts":["A rectangle","A circle","A triangle"]},
+{"p":"What does a round rug look like from above?","opts":["A circle","A square","A star"]},
+{"p":"How are maps drawn?","opts":["From a bird’s-eye view","From under the floor","From the side"]},
+{"p":"What did a small square mean on the class map?","opts":["A desk","A plant","A door"]},
+{"p":"What did the star on the map show?","opts":["Where the toy was hidden","Where the door was","Where the teacher sat"]},
+{"p":"Where was the hidden toy?","opts":["Behind the bookshelf","Under a desk","In the plant"]},
+{"p":"How did Youssef draw his bed?","opts":["As a long rectangle","As a circle","As a star"]}
+],
+"g2-en-128": [
+{"p":"How many cookies did Grandma bake?","opts":["52","17","35"]},
+{"p":"What were the cookies for?","opts":["The family party","A school trip","The bake sale"]},
+{"p":"Who did the cousins give cookies to?","opts":["The neighbors","The teacher","The bus driver"]},
+{"p":"How many cookies did the cousins give away?","opts":["17","35","52"]},
+{"p":"What did Youssef trade to get more ones?","opts":["1 ten for 10 ones","1 one for 10 tens","Nothing"]},
+{"p":"What is 12 − 7?","opts":["5","4","6"]},
+{"p":"How many cookies were left?","opts":["35","45","25"]},
+{"p":"What did Youssef get as a reward?","opts":["The first cookie","A toy","A sticker"]}
+],
+"g2-en-129": [
+{"p":"Whose toy train would not move?","opts":["Adam’s","Farah’s","Dad’s"]},
+{"p":"How did Adam feel when the train did not move?","opts":["He cried","He laughed","He was angry at Farah"]},
+{"p":"What did Farah say they should be?","opts":["Engineers","Doctors","Pirates"]},
+{"p":"What tool did Farah get from Dad’s toolbox?","opts":["A small screwdriver","A hammer","A saw"]},
+{"p":"What did they check first?","opts":["The batteries","The wheels","The track"]},
+{"p":"Did new batteries fix the train?","opts":["No","Yes","Only for a minute"]},
+{"p":"Who helped snip the hair away?","opts":["Dad","Adam","Mom"]},
+{"p":"What did Farah write on a note for next time?","opts":["Check the wheels","Buy a new train","Ask Mom"]}
+]
+}

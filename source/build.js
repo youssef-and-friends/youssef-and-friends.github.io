@@ -5,6 +5,10 @@ fs.mkdirSync(out, { recursive: true });
 const errs = [], warn = [];
 const BAN = /تصالح|reconciliation/i;
 const counts = {};
+// extra quiz questions (data-q) and step lessons (data-lessons)
+const XQ = {}; const qdir = path.join(__dirname, 'data-q');
+if (fs.existsSync(qdir)) for (const f of fs.readdirSync(qdir).filter(f => f.endsWith('.json'))) Object.assign(XQ, JSON.parse(fs.readFileSync(path.join(qdir, f), 'utf8')));
+const QN = { ar: 5, en: 10 };
 let stories = 0, topicsN = 0, qsN = 0;
 const seenIds = new Set(), seenTitles = new Set(), seenNorm = new Set(), dropped = [];
 const STARTER = ['الحمامة والنملة','الثعلب والعنب','يوسف والشجرة','لولو تقول الحقيقة','العصفور الصغير يطير','يوسف يساعد جدته','الجمل الصبور','المحفظة الضائعة','السمكة نونو','الشمس والريح','النحلة زوزو','يوسف في رمضان'];
@@ -21,7 +25,7 @@ function checkQ(q, where) {
 }
 for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
   let list = [];
-  for (const p of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]) {
+  for (const p of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]) {
     const tk = path.join(__dirname, 'data-tk', `stories-g${g}-${L}-${p}.json`);
     if (L === 'ar' && p <= 2 && !fs.existsSync(tk)) warn.push('no tashkeel yet ' + tk);
     const f = L === 'ar' && fs.existsSync(tk) ? tk : path.join(dir, `stories-g${g}-${L}-${p}.json`);
@@ -31,6 +35,8 @@ for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
   list = list.filter(s => { const k = L + '|' + normTitle(s.t); if (seenNorm.has(k)) { dropped.push(s.id + ' ' + s.t); return false; } seenNorm.add(k); return true; });
   list.forEach((s, i) => {
     const w = `g${g}-${L}#${i} ${s.t}`;
+    if (XQ[s.id]) s.q = (Array.isArray(s.q) ? s.q : [s.q]).concat(XQ[s.id]);
+    if ((Array.isArray(s.q) ? s.q : [s.q]).length !== QN[L]) warn.push(w + ': questions ' + (Array.isArray(s.q) ? s.q.length : 1));
     if (!s.id || seenIds.has(s.id)) errs.push(w + ': id missing/dup ' + s.id); seenIds.add(s.id);
     const tk = L + '|' + String(s.t).trim(); if (seenTitles.has(tk)) warn.push('dup title ' + tk); seenTitles.add(tk);
     if (!s.c || !s.t) errs.push(w + ': no cover/title');
@@ -64,8 +70,15 @@ for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
     topicsN++; qsN += (tp.qs || []).length;
     if (BAN.test(JSON.stringify(tp))) errs.push(w + ': banned word');
   });
+  const lf = path.join(__dirname, 'data-lessons', `curr-${subj}-g${g}.json`);
+  if (fs.existsSync(lf)) { try { const ls = JSON.parse(fs.readFileSync(lf, 'utf8')); a.forEach((tp, i) => { const m = ls.find(x => x.t === tp.t) || ls[i]; if (!m || !Array.isArray(m.steps) || m.steps.length < 3) { warn.push('no steps ' + subj + g + ' ' + tp.t); return; }
+    m.steps.forEach((st, k) => { if (!st.e || !st.say) errs.push(`steps ${subj}-g${g} ${tp.t} #${k} missing e/say`); if (st.try) checkQ(st.try, `steps ${subj}-g${g} ${tp.t} #${k}`); });
+    if (BAN.test(JSON.stringify(m))) errs.push('banned word in steps ' + tp.t); tp.steps = m.steps; }); } catch (e) { errs.push('parse ' + lf + ' ' + e.message); } } else warn.push('no lesson file ' + lf);
   fs.writeFileSync(path.join(out, `curr-${subj}-g${g}.json`), JSON.stringify(a));
 }
+{ const st = JSON.parse(fs.readFileSync(path.join(__dirname, 'starter-stories.json'), 'utf8')); const xo = {};
+  for (const L of ['ar', 'en']) st[L].forEach(s => { if (XQ[s.id]) xo[s.id] = XQ[s.id]; if ((Array.isArray(s.q) ? s.q.length : 1) + (XQ[s.id] || []).length !== QN[L]) warn.push('starter questions ' + s.id); });
+  fs.writeFileSync(path.join(out, 'extra-q.json'), JSON.stringify(xo)); }
 console.log({ stories, topicsN, qsN, errors: errs.length, warnings: warn.length, dropped: dropped.length }); console.log(JSON.stringify(counts)); fs.writeFileSync(path.join(__dirname, 'dropped.txt'), dropped.join('\n'));
 errs.slice(0, 60).forEach(e => console.log('ERR', e));
 warn.slice(0, 40).forEach(e => console.log('WARN', e));

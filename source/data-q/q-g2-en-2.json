@@ -1,0 +1,202 @@
+{
+"g2-en-21": [
+{"p":"Which river carved the Grand Canyon?","opts":["The Colorado River","The Nile River","The Mississippi River"]},
+{"p":"In which state is the Grand Canyon?","opts":["Arizona","Hawaii","Alaska"]},
+{"p":"How long did it take to make the Grand Canyon?","opts":["Millions of years","A few days","One hundred years"]},
+{"p":"What is erosion?","opts":["Wind and rain slowly wearing away rock","A volcano erupting","The ground shaking"]},
+{"p":"What happens when lava cools?","opts":["It becomes hard rock","It turns into water","It becomes sand"]},
+{"p":"Which place has new land made by lava?","opts":["Hawaii","Arizona","Egypt"]},
+{"p":"What can an earthquake do?","opts":["Crack roads and move land","Make it rain","Grow new trees"]},
+{"p":"What is a landslide?","opts":["Mud and rocks sliding down a hill","A slow river","A cold wind"]}
+],
+"g2-en-22": [
+{"p":"Who baked muffins with Huda?","opts":["Dad","Grandma","Mom"]},
+{"p":"What did Dad call muffins in rows?","opts":["An array","A pair","A pile"]},
+{"p":"How many muffins were in each row?","opts":["4","3","5"]},
+{"p":"How many pairs did Huda make from 12 muffins?","opts":["6 pairs","5 pairs","12 pairs"]},
+{"p":"How many muffins did the family eat?","opts":["5","7","3"]},
+{"p":"How many muffins were left after the family ate?","opts":["7","5","9"]},
+{"p":"Which number is even?","opts":["12","7","9"]},
+{"p":"Who got the last muffin?","opts":["Grandma","Dad","The dog"]}
+],
+"g2-en-23": [
+{"p":"Where is this folk tale from?","opts":["India","Ghana","Germany"]},
+{"p":"Where did the cap seller carry his caps?","opts":["On his head","In a cart","On a donkey"]},
+{"p":"Why did the cap seller sit under the tree?","opts":["To rest on a hot afternoon","To eat lunch","To hide from rain"]},
+{"p":"Who took the caps?","opts":["Monkeys","Birds","Children"]},
+{"p":"What did the monkeys do when he shook his fist?","opts":["They shook their fists too","They ran away","They threw bananas"]},
+{"p":"What did the cap seller throw on the ground?","opts":["His own cap","A stone","A banana"]},
+{"p":"What does copy mean?","opts":["Do the same thing","Do the opposite","Do nothing"]},
+{"p":"What is the lesson of the story?","opts":["A calm, clever idea is better than anger","Never take a nap","Monkeys are bad"]}
+],
+"g2-en-24": [
+{"p":"Where was George Washington Carver born?","opts":["Missouri","Alabama","Iowa"]},
+{"p":"What did George love even as a boy?","opts":["Plants","Trains","Music"]},
+{"p":"How did George get to school?","opts":["He walked many miles","He rode a bus","He flew a plane"]},
+{"p":"Where did he go to college?","opts":["Iowa","Egypt","Hawaii"]},
+{"p":"What did many farmers grow year after year?","opts":["Only cotton","Only apples","Only rice"]},
+{"p":"What happened to soil when farmers grew only cotton?","opts":["It got weak and tired","It got stronger","It turned blue"]},
+{"p":"What did Carver make from peanuts and sweet potatoes?","opts":["Dyes, paints, and foods","Cars and trains","Shoes and hats"]},
+{"p":"What did Carver show about learning?","opts":["Learning can change lives","Learning is boring","Learning is only for adults"]}
+],
+"g2-en-25": [
+{"p":"Why does Earth look blue from space?","opts":["Water covers most of it","The sky is painted blue","It is very cold"]},
+{"p":"Why can people not drink ocean water?","opts":["It is salty","It is too cold","It is too deep"]},
+{"p":"Which long river is in Egypt?","opts":["The Nile","The Mississippi","The Colorado"]},
+{"p":"What is a lake?","opts":["Water with land all around it","Water that flows across land","Frozen water"]},
+{"p":"Where is there a lot of ice?","opts":["Near the North and South Poles","In the desert","In the Nile"]},
+{"p":"Where is most of Earth’s fresh water?","opts":["Frozen as ice","In the oceans","In clouds"]},
+{"p":"What form is water in a river?","opts":["Liquid","Solid","Gas"]},
+{"p":"What can you do to save water?","opts":["Turn off the tap while brushing teeth","Leave the tap running","Take very long baths"]}
+],
+"g2-en-26": [
+{"p":"Where is this tale from?","opts":["India","Nigeria","Germany"]},
+{"p":"How many travelers went to meet the elephant?","opts":["Six","Three","Ten"]},
+{"p":"What did the man who touched the side say?","opts":["It is like a wall","It is like a rope","It is like a fan"]},
+{"p":"What did the man who held the trunk say?","opts":["It is like a snake","It is like a tree","It is like a spear"]},
+{"p":"What part felt like a tree trunk?","opts":["The leg","The ear","The tusk"]},
+{"p":"What part felt like a fan?","opts":["The big, flat ear","The tail","The side"]},
+{"p":"What did the six men do after touching the elephant?","opts":["They argued","They went to sleep","They sang a song"]},
+{"p":"What is the lesson of the story?","opts":["Listen to each other to see the whole picture","Elephants are like walls","Never touch an elephant"]}
+],
+"g2-en-028": [
+{"p":"Who put the basket on the table?","opts":["Ms. Rivera","Mr. Hassan","Mrs. Grant"]},
+{"p":"Which two objects felt hard?","opts":["The rock and the spoon","The sponge and the sock","The sock and the rubber band"]},
+{"p":"What could the sponge do?","opts":["Soak up water","Stretch long","Scoop soup"]},
+{"p":"Who pulled the rubber band?","opts":["Ben","Lina","Omar"]},
+{"p":"What happened when Ben let go of the rubber band?","opts":["It went back to its shape","It broke","It got harder"]},
+{"p":"What are soft things good for?","opts":["Cleaning and keeping feet warm","Building houses","Hammering nails"]},
+{"p":"What are stretchy things good for?","opts":["Holding things together","Scooping food","Soaking up water"]},
+{"p":"Why is a hammer hard?","opts":["So it can do its job","So it is pretty","So it can stretch"]}
+],
+"g2-en-029": [
+{"p":"Who showed the class a map?","opts":["Mr. Hassan","Ms. Rivera","Mr. Kim"]},
+{"p":"What was the map of?","opts":["The school yard","The city","The ocean"]},
+{"p":"What does N stand for?","opts":["North","Near","Noon"]},
+{"p":"Where does the sun set?","opts":["In the west","In the east","In the north"]},
+{"p":"Where did everyone walk when they took three steps north?","opts":["Toward the big tree","Toward the slide","Into the classroom"]},
+{"p":"Who went the wrong way?","opts":["Omar","Nora","Mr. Hassan"]},
+{"p":"How did Nora help Omar?","opts":["She helped him check the map","She carried him","She told him to stop playing"]},
+{"p":"What does Nora want to draw next?","opts":["A map of her home","A picture of the sun","A rocket"]}
+],
+"g2-en-031": [
+{"p":"What chore did Adam have?","opts":["Matching the socks","Washing dishes","Feeding the fish"]},
+{"p":"What is a pair?","opts":["A group of two","A group of ten","One single thing"]},
+{"p":"What does an even number mean in this story?","opts":["Every sock has a partner","One sock is left over","There are no socks"]},
+{"p":"Where did Adam find one more sock?","opts":["Under his pillow","In the kitchen","In his shoe"]},
+{"p":"What is 4 + 4?","opts":["8","9","10"]},
+{"p":"Who brought the missing partner sock?","opts":["The dog","Mom","His sister"]},
+{"p":"How many socks did Adam have at the end?","opts":["10","9","8"]},
+{"p":"How did Adam feel at the end?","opts":["Happy","Angry","Sad"]}
+],
+"g2-en-032": [
+{"p":"How did Youssef’s knees feel at first?","opts":["Wobbly","Strong","Itchy"]},
+{"p":"Who was Youssef’s coach?","opts":["Coach Salma","Coach Ben","Ms. Jones"]},
+{"p":"Where did the lesson start?","opts":["In the shallow end","In the deep end","At the beach"]},
+{"p":"What did Youssef do first?","opts":["Sat on the steps and kicked his feet","Jumped into the deep end","Swam across the pool"]},
+{"p":"How did the water feel?","opts":["Cool and fun","Hot and scary","Cold and icy"]},
+{"p":"What did Youssef blow in the water?","opts":["Bubbles","A whistle","A balloon"]},
+{"p":"What did everyone do when Youssef reached the wall?","opts":["They clapped","They laughed at him","They left"]},
+{"p":"What is the lesson of the story?","opts":["Trying new things gets easier one step at a time","Swimming is too hard","Never go near water"]}
+],
+"g2-en-033": [
+{"p":"What did Malak plant?","opts":["Bean seeds","Apple seeds","Sunflower seeds"]},
+{"p":"How many cups did Malak use?","opts":["Two","Three","One"]},
+{"p":"Where did Malak put the first cup?","opts":["On the sunny window","In the freezer","Under her bed"]},
+{"p":"What did Malak draw in her science journal?","opts":["Pictures of the plants","A map","A rocket"]},
+{"p":"Why was it a fair test?","opts":["Both plants got the same soil and water","One plant got more water","She used different seeds"]},
+{"p":"Which way did the window plant’s leaves turn?","opts":["Toward the sunlight","Toward the floor","Toward the door"]},
+{"p":"How long did Malak wait?","opts":["One week","One day","One year"]},
+{"p":"What did Malak do with the pale plant at the end?","opts":["Moved it to the window","Threw it away","Gave it to a friend"]}
+],
+"g2-en-034": [
+{"p":"Who walked with Nadia?","opts":["Her dad","Her grandma","Her teacher"]},
+{"p":"What goods did they see at the bakery?","opts":["Bread and cakes","Oranges and carrots","Shoes"]},
+{"p":"What did they see at the fruit stand?","opts":["Oranges and carrots","Bread and cakes","Letters"]},
+{"p":"What are services?","opts":["Jobs people do for others","Things you can touch and buy","Kinds of fruit"]},
+{"p":"Who takes people places?","opts":["A bus driver","A baker","A doctor"]},
+{"p":"Which shop had both goods and services?","opts":["The shoe shop","The bakery","The fruit stand"]},
+{"p":"What service does the shoe shop do?","opts":["Fixes broken shoes","Cuts hair","Brings letters"]},
+{"p":"What did Nadia make at home?","opts":["Two lists","A cake","A map"]}
+],
+"g2-en-035": [
+{"p":"What came inside the big box?","opts":["A new fridge","A new bike","A new TV"]},
+{"p":"Who helped Youssef cut a door and a window?","opts":["Dad","Mariam","Mom"]},
+{"p":"What colors did Youssef paint the box?","opts":["Silver and red","Blue and green","Black and yellow"]},
+{"p":"What did Youssef make the control panel from?","opts":["Bottle caps and paper","Rocks and sticks","Old shoes"]},
+{"p":"What did Mariam’s sign say?","opts":["Rocket One","Space Ship","Moon Trip"]},
+{"p":"What did Youssef use as a space helmet?","opts":["His bike helmet","A bowl","A box"]},
+{"p":"What true fact did Youssef tell Mariam?","opts":["The Earth looks blue from space","The moon is made of cheese","Saturn is very small"]},
+{"p":"What does Youssef dream of?","opts":["Building a real rocket","Becoming a chef","Living in a box"]}
+],
+"g2-en-036": [
+{"p":"Who went to the tide pools with Leila?","opts":["Her mom","Her dad","Her teacher"]},
+{"p":"What color was the sea star?","opts":["Orange","Purple","Green"]},
+{"p":"How does a sea star hold on to a rock?","opts":["With tiny tube feet","With claws","With glue"]},
+{"p":"What can a sea star grow back?","opts":["A lost arm","A shell","A tail"]},
+{"p":"What did the crab hide under?","opts":["A shell","A leaf","A boat"]},
+{"p":"How often does the tide come back in?","opts":["Twice a day","Once a year","Every hour"]},
+{"p":"How many kinds of living things did Leila count?","opts":["Seven","Three","Twelve"]},
+{"p":"What did Leila and her mom take home?","opts":["Nothing","A sea star","A crab"]}
+],
+"g2-en-037": [
+{"p":"In which city did this story happen?","opts":["Montgomery, Alabama","Cairo","New York"]},
+{"p":"What was Rosa Parks’s job?","opts":["Seamstress","Bus driver","Teacher"]},
+{"p":"When did Rosa Parks refuse to give up her seat?","opts":["December 1, 1955","July 4, 1776","January 1, 2000"]},
+{"p":"How did Rosa Parks say no?","opts":["Calmly","Loudly and angrily","By running away"]},
+{"p":"What happened to Rosa Parks because she did not move?","opts":["She was arrested","She got a prize","She drove the bus"]},
+{"p":"How long did the bus boycott last?","opts":["More than a year","One day","One week"]},
+{"p":"What did a court say in 1956?","opts":["The unfair bus rule had to end","Buses must stop running","Rosa must move"]},
+{"p":"What did Rosa Parks show?","opts":["One brave person can help change things","Buses are slow","Rules never change"]}
+],
+"g2-en-038": [
+{"p":"What part did Hana play in the class play?","opts":["The sun","The moon","A tree"]},
+{"p":"What did Hana feel in her tummy?","opts":["Fluttering butterflies","Hunger","Pain"]},
+{"p":"What was Hana afraid of?","opts":["Forgetting her words","Falling down","Losing her costume"]},
+{"p":"Who helped Hana?","opts":["Ms. Jones","Her brother","Coach Salma"]},
+{"p":"What did Ms. Jones tell Hana about nervous feelings?","opts":["They are normal","They are silly","They never go away"]},
+{"p":"Who did Hana look for in the crowd?","opts":["Her mom","Her dad","Her friend Zoe"]},
+{"p":"What did Hana say on stage?","opts":["I am the sun, and I keep the Earth warm","I am the moon","Good night, everyone"]},
+{"p":"How did Hana feel at the end?","opts":["Proud and happy","Scared and sad","Bored"]}
+],
+"g2-en-039": [
+{"p":"Which crayons went missing?","opts":["All the red crayons","All the blue crayons","All the crayons"]},
+{"p":"Who decided to be detectives?","opts":["Lucas and Amal","Kevin and Mr. Gomez","Lina and Max"]},
+{"p":"Where did the detectives write their clues?","opts":["In a notebook","On the board","On their hands"]},
+{"p":"Where did the red dots lead?","opts":["To the reading corner","To the playground","To the office"]},
+{"p":"What was the drawing of?","opts":["A big red fire truck","A red apple","A red house"]},
+{"p":"Who is Mr. Gomez?","opts":["The school custodian","The principal","Kevin’s dad"]},
+{"p":"What did Kevin do after Amal spoke?","opts":["Put the crayons back right away","Hid them again","Ran home"]},
+{"p":"Where did Mr. Gomez hang the pictures?","opts":["In his office","In the hallway","At his home"]}
+],
+"g2-en-040": [
+{"p":"What color was Kiwi?","opts":["Green","Red","Blue"]},
+{"p":"Who owned Kiwi?","opts":["Tarek’s aunt","Tarek’s teacher","Tarek’s dad"]},
+{"p":"Why did Tarek grumble?","opts":["He lost a game","He was hungry","He was sleepy"]},
+{"p":"When did Kiwi shout the silly words to everyone?","opts":["When friends came for tea","At bedtime","At breakfast"]},
+{"p":"How did Tarek feel when Kiwi shouted?","opts":["Embarrassed","Proud","Angry"]},
+{"p":"What does Kiwi learn?","opts":["The words she hears most","Only songs","Nothing at all"]},
+{"p":"What did Kiwi say when Tarek’s dad came?","opts":["Well done! Thank you!","This is silly!","Go away!"]},
+{"p":"What is the lesson of the story?","opts":["The words we say often are picked up by others","Parrots are noisy","Games are silly"]}
+],
+"g2-en-041": [
+{"p":"Who asked Zaid the science question?","opts":["Dad","Mom","His teacher"]},
+{"p":"Is milk a solid or a liquid?","opts":["A liquid","A solid","Neither"]},
+{"p":"What shape did the milk take in a bowl?","opts":["Bowl-shaped","Round like an apple","Square"]},
+{"p":"What does a solid do?","opts":["Keeps its own shape","Flows","Takes the shape of its container"]},
+{"p":"Why was honey tricky?","opts":["It moved so slowly","It was very hot","It was frozen"]},
+{"p":"Is honey a solid or a liquid?","opts":["A liquid","A solid","A gas"]},
+{"p":"What did Dad drop in his juice?","opts":["An ice cube","A grain of salt","An apple"]},
+{"p":"What happens when ice melts?","opts":["It becomes liquid water","It becomes salt","It becomes harder"]}
+],
+"g2-en-042": [
+{"p":"Who showed Leen the old photo book?","opts":["Grandpa Fathy","Grandma","Her teacher"]},
+{"p":"Which animals carried people long ago?","opts":["Horses, donkeys, and camels","Dogs and cats","Lions and tigers"]},
+{"p":"How long could a trip to the next city take long ago?","opts":["Days","Minutes","Seconds"]},
+{"p":"What pushed sailboats along?","opts":["The wind","An engine","Horses"]},
+{"p":"On which river have sailboats floated for thousands of years?","opts":["The Nile","The Mississippi","The Colorado"]},
+{"p":"What was invented about two hundred years ago?","opts":["Steam trains","Airplanes","Sailboats"]},
+{"p":"How does Leen travel in Cairo?","opts":["The metro","A camel","A sailboat"]},
+{"p":"What did Leen wonder at the end?","opts":["How people will travel in the future","Where Grandpa was born","What to eat for lunch"]}
+]
+}

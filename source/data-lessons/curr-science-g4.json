@@ -1,0 +1,45 @@
+[
+{"t":"Energy Transfer","steps":[
+{"e":"⚡","say":"A rolling ball can knock down blocks. That is energy moving from one thing to another!","show":"⚽ → 🧱💥"},
+{"e":"🏃","say":"Faster objects have more energy of motion.","show":"🐢 slow = less energy\n🚀 fast = more energy","try":{"p":"Which has more energy?","opts":["a fast car","a slow car","a parked car"]}},
+{"e":"💥","say":"In a collision, energy moves between objects and can become sound or heat.","show":"🚗 bump 🚙\n→ 🔊 + 🔥 + motion","try":{"p":"When two balls crash you may hear…","opts":["sound","nothing ever","light only"]}},
+{"e":"🔌","say":"Energy moves as light, heat, sound and electricity.","show":"🔋 → 💡 light + heat","try":{"p":"A battery makes a bulb glow by sending…","opts":["electricity","water","air"]}},
+{"e":"🛠️","say":"Engineers build devices that change energy from one form to another.","show":"☀️ → solar panel → 🔌","try":{"p":"A solar panel changes sunlight into…","opts":["electricity","rain","wind"]}},
+{"e":"⭐","say":"Great! Energy moves and changes form, but it never disappears.","show":"motion → sound → heat ✅"}]},
+{"t":"Waves","steps":[
+{"e":"🌊","say":"Drop a pebble in water and waves spread out. Waves carry energy!","show":"🪨 → ◯◯◯"},
+{"e":"〰️","say":"A wave has peaks and troughs. The height is the amplitude.","show":"  ⌒   ⌒  peak\n‿   ‿    trough","try":{"p":"The top of a wave is the…","opts":["peak","trough","bottom"]}},
+{"e":"↔️","say":"Wavelength is the distance from one peak to the next.","show":"⌒←——→⌒\nwavelength","try":{"p":"Distance from peak to peak is…","opts":["wavelength","amplitude","speed"]}},
+{"e":"🦆","say":"Waves move energy, not the water. A duck just bobs up and down.","show":"🦆 ↕ while wave →","try":{"p":"A wave carries…","opts":["energy","the water far away","the duck to shore"]}},
+{"e":"📡","say":"We send messages with patterns, like Morse code or wifi signals.","show":"··· ——— ···\n= SOS","try":{"p":"Morse code sends messages using…","opts":["patterns","colors only","smells"]}},
+{"e":"⭐","say":"Super! Waves have amplitude and wavelength, and they move energy.","show":"〰️ = energy → ✅"}]},
+{"t":"Light and Vision","steps":[
+{"e":"👁️","say":"How do your eyes see a red apple? Light makes it happen!","show":"☀️ → 🍎 → 👁️"},
+{"e":"💡","say":"Light travels in straight lines from a source, like the sun or a lamp.","show":"💡 ———→","try":{"p":"Light travels in…","opts":["straight lines","circles","zigzags only"]}},
+{"e":"🍎","say":"Light bounces off objects. This is reflection.","show":"☀️ → 🍎 ↩","try":{"p":"Light bouncing off things is…","opts":["reflection","melting","shadow"]}},
+{"e":"👁️","say":"We see when reflected light enters our eyes.","show":"☀️ → 📕 → 👁️ see!","try":{"p":"We see a book because light…","opts":["bounces into our eyes","comes from our eyes","stops at the book"]}},
+{"e":"🌑","say":"With no light, nothing reflects, so we see nothing.","show":"🌑 no light → ❓","try":{"p":"In a totally dark room you see…","opts":["nothing","colors","everything"]}},
+{"e":"⭐","say":"Great! Light reflects off objects into our eyes.","show":"source → object → eye ✅"}]},
+{"t":"Structures and Senses","steps":[
+{"e":"🦔","say":"A hedgehog has spikes, a rose has thorns. Body parts help living things survive!","show":"🦔 🌹 🦅"},
+{"e":"🛡️","say":"Outside structures protect: shells, thorns, scales and bark.","show":"🐢 shell  🌵 spines","try":{"p":"A turtle’s shell helps it…","opts":["stay protected","fly","see"]}},
+{"e":"🫀","say":"Inside structures keep you alive: heart pumps blood, lungs breathe, brain controls.","show":"🧠 controls\n🫀 pumps  🫁 breathes","try":{"p":"Which organ pumps blood?","opts":["heart","lungs","stomach"]}},
+{"e":"👂","say":"Senses take in information: eyes, ears, nose, tongue and skin.","show":"👀👂👃👅✋","try":{"p":"Which sense uses the nose?","opts":["smell","taste","hearing"]}},
+{"e":"🧠","say":"The brain uses sense information to decide what to do.","show":"🔥 hot! → ✋ → 🧠 → pull back","try":{"p":"Who decides how to respond?","opts":["the brain","the hair","the bones"]}},
+{"e":"⭐","say":"Awesome! Structures protect and support, and senses send information to the brain.","show":"👀 → 🧠 → 🏃 ✅"}]},
+{"t":"Rocks and Erosion","steps":[
+{"e":"🏜️","say":"How did the Grand Canyon form? Water and wind slowly shape Earth!","show":"🏞️ → 🏜️ canyon"},
+{"e":"🪨","say":"Rock layers form over time. Lower layers are usually older.","show":"🟫 new\n🟧 older\n🟥 oldest","try":{"p":"The bottom rock layer is usually…","opts":["oldest","newest","made today"]}},
+{"e":"💧","say":"Weathering breaks rock into pieces. Erosion carries pieces away.","show":"🪨 → 🔨 bits → 🌊 moved","try":{"p":"Moving bits of rock away is…","opts":["erosion","melting","growing"]}},
+{"e":"🌬️","say":"Water, ice, wind and plants all cause weathering and erosion.","show":"🌊 💨 🧊 🌱 → 🪨 breaks","try":{"p":"Roots can crack rocks. True?","opts":["yes","no","only plastic"]}},
+{"e":"🗺️","say":"Maps show patterns: mountains, volcanoes and earthquakes are often in lines.","show":"🗺️ 🌋🌋🌋 along edges","try":{"p":"Maps help find patterns of…","opts":["earthquakes","birthdays","cars"]}},
+{"e":"🛡️","say":"People reduce hazards with strong buildings and early warnings.","show":"🏢 earthquake-safe\n⚠️ alarm","try":{"p":"Which reduces earthquake harm?","opts":["strong buildings","glass towers only","no plan"]}},
+{"e":"⭐","say":"Great! Rock layers tell history, and water and wind reshape land.","show":"🪨🌊💨 ✅"}]},
+{"t":"Natural Resources and Energy","steps":[
+{"e":"🔋","say":"Lights, cars and phones need energy. Where does it come from?","show":"⚡ ← ☀️💨⛽"},
+{"e":"♻️","say":"Renewable resources come back: sun, wind, water.","show":"☀️ 💨 🌊\nnever run out","try":{"p":"Which is renewable?","opts":["wind","coal","oil"]}},
+{"e":"⛽","say":"Nonrenewable resources run out: coal, oil, natural gas.","show":"⛽ 🪨 coal\nmillions of years","try":{"p":"Which can run out?","opts":["oil","sunlight","wind"]}},
+{"e":"🏭","say":"Using resources can harm the environment, like dirty air from burning fuel.","show":"🏭 → 💨 smoke → 😷","try":{"p":"Burning oil can make the air…","opts":["dirty","cleaner","colder"]}},
+{"e":"💡","say":"We can save energy: switch off lights and use solar or wind power.","show":"🔌 off → 💚 Earth","try":{"p":"One way to save energy is…","opts":["turn off lights","leave TV on","open the fridge"]}},
+{"e":"⭐","say":"Super! Renewables come back, nonrenewables run out. Use energy wisely.","show":"☀️♻️  ⛽⏳ ✅"}]}
+]

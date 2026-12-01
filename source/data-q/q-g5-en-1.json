@@ -1,0 +1,173 @@
+{
+"g5-en-01": [
+{"p":"How long had Robinson been on the island when he found the footprint?","opts":["About fifteen years","About two months","About fifty years"]},
+{"p":"What did Robinson teach his parrot Poll to say?","opts":["His name","A song","The word help"]},
+{"p":"How did Robinson feel the night after he found the footprint?","opts":["Too worried to sleep","Happy and excited","Bored and sleepy"]},
+{"p":"Where did Robinson go to watch the sea calmly?","opts":["A high hill","A deep cave","A tall ship"]},
+{"p":"How did visitors sometimes reach the island?","opts":["By canoe","By airplane","By swimming across"]},
+{"p":"Why did Robinson name his new friend Friday?","opts":["They met on that day","It was his father’s name","Friday chose the name himself"]},
+{"p":"What does it mean that Robinson stopped letting fear “rule his days”?","opts":["Fear would no longer control his life","He made new laws for the island","He counted the days on a calendar"]}
+],
+"g5-en-02": [
+{"p":"Who was the teacher in Nadia’s class?","opts":["Ms. Reyes","Ms. Kim","Mr. Patel"]},
+{"p":"What did Sam predict would happen to the sugar?","opts":["It would disappear","It would turn blue","It would float on top"]},
+{"p":"How did the students know the sugar was still in the water?","opts":["The water tasted sweet","The water turned white","They saw crystals floating"]},
+{"p":"What was the mass of the bag of ice before it melted?","opts":["300 grams","250 grams","30 grams"]},
+{"p":"What happened when air was pumped into the flat ball?","opts":["It became a little heavier","It became lighter","Its mass stayed exactly the same"]},
+{"p":"In this story, what does dissolve mean?","opts":["To spread out in a liquid as tiny particles","To burn up completely","To freeze into ice"]},
+{"p":"What did Nadia tell her father about his tea?","opts":["The sugar particles were hiding between the water particles","Tea has no mass at all","The sugar had turned into air"]}
+],
+"g5-en-03": [
+{"p":"What was Beringia?","opts":["Land that connected Asia and North America","A large ocean","A city in Mexico"]},
+{"p":"Why were the oceans lower during the last Ice Age?","opts":["Much of the water was frozen in ice sheets","It never rained","People drank the water"]},
+{"p":"Which crops were called the Three Sisters?","opts":["Corn, beans, and squash","Wheat, rice, and oats","Apples, nuts, and berries"]},
+{"p":"Where did the Ancestral Puebloans build villages into cliffs?","opts":["Mesa Verde","Cape Cod","The Great Plains"]},
+{"p":"What were potlatches?","opts":["Great feasts for sharing gifts","Tall totem poles","Wooden canoes"]},
+{"p":"What were Haudenosaunee longhouses?","opts":["Long wooden homes shared by related families","Tents made of buffalo hide","Houses built into cliffs"]},
+{"p":"What changed for Plains peoples after Europeans brought horses?","opts":["Many became skilled riders","They stopped using the buffalo","They moved to the coast"]}
+],
+"g5-en-04": [
+{"p":"Who is Teta in the story?","opts":["Lina’s grandmother","Lina’s teacher","Lina’s sister"]},
+{"p":"Why were Lina and Teta baking cookies?","opts":["For the school fair","For a birthday party","For a neighbor"]},
+{"p":"What is the least common denominator of 2 and 3?","opts":["Six","Five","Twelve"]},
+{"p":"One half is equal to how many sixths?","opts":["Three sixths","Two sixths","One sixth"]},
+{"p":"When fractions have the same denominator, what do you add?","opts":["Only the numerators","Only the denominators","Both numerators and denominators"]},
+{"p":"How did Teta check the milk answer?","opts":["By estimating","By asking a neighbor","By using a calculator"]},
+{"p":"What is the least common denominator of 4 and 6?","opts":["Twelve","Ten","Twenty-four"]}
+],
+"g5-en-05": [
+{"p":"What was Gulliver’s job?","opts":["Ship’s doctor","Ship’s captain","Farmer"]},
+{"p":"What did Gulliver discover when he woke up on the shore?","opts":["He was tied down by threads","He was in a palace","He was floating at sea"]},
+{"p":"How many horses pulled Gulliver to the capital?","opts":["Fifteen hundred","Fifty","Six"]},
+{"p":"What did the officials think Gulliver’s watch might be?","opts":["A strange animal","A tiny house","A drum"]},
+{"p":"How did Gulliver help Lilliput against Blefuscu?","opts":["He pulled fifty enemy warships back to Lilliput","He fought the army with a sword","He built a tall wall"]},
+{"p":"Why did the people of Lilliput slowly begin to trust Gulliver?","opts":["He behaved gently","He gave them gold","He promised to leave"]},
+{"p":"Where did Gulliver go when officials plotted against him?","opts":["Blefuscu","A mountain cave","The emperor’s palace"]}
+],
+"g5-en-06": [
+{"p":"How much did the dried soil weigh at the start?","opts":["Two hundred pounds","Five pounds","One hundred sixty-nine pounds"]},
+{"p":"For how long did van Helmont give the tree only water?","opts":["Five years","Five months","Fifty years"]},
+{"p":"Why did van Helmont cover the pot?","opts":["So dust could not fall in","To keep the tree warm","To hide it from birds"]},
+{"p":"What did van Helmont conclude the tree was made from?","opts":["Water","Soil","Sunlight"]},
+{"p":"What gas do plants release when they make sugar?","opts":["Oxygen","Carbon dioxide","Smoke"]},
+{"p":"What does soil give to plants?","opts":["Small amounts of minerals and support for roots","Most of their mass","Carbon dioxide"]},
+{"p":"How does the author say science grows?","opts":["Like a tree, one ring at a time","All at once in one day","Only by lucky guesses"]}
+],
+"g5-en-07": [
+{"p":"What did European merchants want from Asia?","opts":["Spices, silk, and gold","Horses and cattle","Corn and potatoes"]},
+{"p":"Who paid for Columbus’s voyage?","opts":["Queen Isabella and King Ferdinand","King James","The Taíno people"]},
+{"p":"Why did Columbus call the people Indians?","opts":["He thought he had reached the Indies near Asia","The people told him that name","He had sailed from India"]},
+{"p":"Which food traveled from the Americas to the rest of the world?","opts":["Potatoes","Wheat","Sugarcane"]},
+{"p":"What does the name Pacific mean?","opts":["Peaceful","Stormy","Enormous"]},
+{"p":"Who led Magellan’s voyage after Magellan was killed?","opts":["Juan Sebastián Elcano","Christopher Columbus","King Ferdinand"]},
+{"p":"How many survivors returned to Spain on the Victoria?","opts":["Eighteen","Five hundred","Three"]}
+],
+"g5-en-08": [
+{"p":"Why was the class collecting books?","opts":["For a library in a nearby village","To sell at a fair","For their own classroom"]},
+{"p":"What is volume?","opts":["The number of unit cubes that fill a space","The distance around a box","The weight of a box"]},
+{"p":"What shortcut did Ben share?","opts":["Multiply length times width times height","Add up all the sides","Count only the top layer"]},
+{"p":"How many cubes were in one layer of Aisha’s box?","opts":["Twelve","Seven","Twenty-four"]},
+{"p":"What was the volume of Box B?","opts":["48,000 cubic centimeters","60,000 cubic centimeters","30,000 cubic centimeters"]},
+{"p":"What was surprising about Box B?","opts":["It looked longer but held less than Box A","It was the heaviest box","It had no bottom"]},
+{"p":"How many full boxes did the class pack by the end of the week?","opts":["Twelve","Three","Fifty"]}
+],
+"g5-en-09": [
+{"p":"Where does the story take place?","opts":["In the hills of India","In a desert in Egypt","On a snowy mountain"]},
+{"p":"Who chased the baby to the wolves’ cave?","opts":["Shere Khan the tiger","Bagheera the panther","Baloo the bear"]},
+{"p":"Why could Shere Khan not take the baby?","opts":["The cave was too narrow for him","The baby ran away","Akela chased him off"]},
+{"p":"What did Mother Wolf say the name Mowgli meant?","opts":["Little frog","Brave cub","Son of the moon"]},
+{"p":"How did the baby act when he first saw Father Wolf?","opts":["He laughed and was not afraid","He cried loudly","He ran back into the bushes"]},
+{"p":"Who led the Wolf Pack from his rock?","opts":["Akela","Shere Khan","Mother Wolf"]},
+{"p":"Why was Mowgli brought to the Council Rock?","opts":["The Law said every cub must be shown to the Pack","To be handed to the tiger","To learn to hunt"]}
+],
+"g5-en-10": [
+{"p":"Who was the ranger at the nature center?","opts":["Mr. Diaz","Ms. Kim","Tamir"]},
+{"p":"What are producers?","opts":["Living things that make their own food from sunlight","Animals that hunt other animals","Things that break down dead matter"]},
+{"p":"What were the snails and water insects eating?","opts":["Algae","Small fish","Herons"]},
+{"p":"What was the heron hunting for?","opts":["Fish and frogs","Algae","Mushrooms"]},
+{"p":"Why is it called a food web?","opts":["The arrows looked like a tangled spider web","Spiders built it","It was drawn on a fishing net"]},
+{"p":"What did the students find under the rotting log?","opts":["Mushrooms, worms, and pill bugs","Fish and frogs","A heron’s nest"]},
+{"p":"What did the class poster ask visitors to do?","opts":["Not throw trash into the pond","Feed the fish bread","Catch the frogs"]}
+],
+"g5-en-11": [
+{"p":"What did the Virginia Company want the colonists to do?","opts":["Find gold and earn a profit","Find a place to worship freely","Explore the Pacific Ocean"]},
+{"p":"Who was Wahunsenacah?","opts":["The leader the English called Chief Powhatan","An English sea captain","A tobacco farmer"]},
+{"p":"What rule did John Smith make?","opts":["Those who did not work would not eat","Everyone must return to England","No one could trade with the Powhatan"]},
+{"p":"What was the Starving Time?","opts":["The winter of 1609 to 1610 when most colonists died","A feast with the Powhatan","A long voyage across the sea"]},
+{"p":"Who began growing a sweeter kind of tobacco?","opts":["John Rolfe","John Smith","King James"]},
+{"p":"What was the House of Burgesses?","opts":["The first representative assembly in the English colonies","A fort on the James River","A large tobacco farm"]},
+{"p":"What does permanent mean in “the first permanent English settlement”?","opts":["Lasting","Short","Hidden"]}
+],
+"g5-en-12": [
+{"p":"What was Maya’s job this week?","opts":["Garden keeper","Class reader","Line leader"]},
+{"p":"Why did Maya forget to water the garden on Tuesday?","opts":["She played soccer and then the bell rang","She was sick at home","It was raining"]},
+{"p":"How did Maya feel when everyone looked at her badge?","opts":["Embarrassed, wanting to hide","Proud and happy","Angry at her friends"]},
+{"p":"What did Mr. Okafor do after Maya told the truth?","opts":["Thanked her for telling the truth","Sent her to the office","Took away her badge"]},
+{"p":"What did Maya make so the next keeper would never forget?","opts":["A checklist","A song","A soccer poster"]},
+{"p":"Did all the plants recover?","opts":["No, some were too damaged","Yes, every single plant","No, all of them died"]},
+{"p":"Which word from the story means drooping and dried out?","opts":["Wilted","Blooming","Planted"]}
+],
+"g5-en-13": [
+{"p":"What was Omar eating at lunch?","opts":["A cheese sandwich","An orange","Rice and beans"]},
+{"p":"Where does flour come from?","opts":["Wheat","Milk","Grass"]},
+{"p":"What did Omar draw on a napkin?","opts":["A food chain","A map of the school","A picture of the sky"]},
+{"p":"What is photosynthesis?","opts":["How plants use sunlight, water, and carbon dioxide to make sugar","How animals digest food","How cows make milk"]},
+{"p":"What does Omar’s body do with some of the energy from food?","opts":["Turns it into heat to keep him warm","Stores it as sunlight","Gives it back to plants"]},
+{"p":"What did Omar eat after school?","opts":["An orange","A cheese sandwich","A cookie"]},
+{"p":"What did the story mean by saying Omar was running on sunshine?","opts":["His energy came from food that got its energy from the sun","He only ran on sunny days","He ate pieces of the sun"]}
+],
+"g5-en-14": [
+{"p":"In which city did Sindbad live?","opts":["Baghdad","Cairo","London"]},
+{"p":"Why was Sindbad left behind on the island?","opts":["He fell asleep and the ship sailed away","He was pushed off the ship","He wanted to live there"]},
+{"p":"What was a roc?","opts":["A gigantic bird","A huge snake","A sea monster"]},
+{"p":"What did Sindbad use to tie himself to the roc’s leg?","opts":["His turban","A rope from the ship","Long vines"]},
+{"p":"What dangers did Sindbad face in the valley?","opts":["Great snakes and steep walls","Lions and wolves","Fire and smoke"]},
+{"p":"Why did merchants throw meat into the valley?","opts":["So diamonds would stick to it","To feed the snakes","To trap the roc"]},
+{"p":"What did Sindbad do when he returned to Baghdad?","opts":["Gave generously to the poor","Hid his diamonds in the sea","Promised never to travel again"]}
+],
+"g5-en-15": [
+{"p":"How many passengers were on the Mayflower?","opts":["One hundred and two","Fifty","Ninety"]},
+{"p":"Where did the Mayflower arrive in November?","opts":["Cape Cod","Jamestown","Florida"]},
+{"p":"Why was the village of Patuxet empty?","opts":["Disease from European sailors had killed most of its people","Its people had moved to Europe","A flood had destroyed it"]},
+{"p":"About how many passengers died during the first winter?","opts":["About half","None","All but two"]},
+{"p":"Who first walked into the settlement and greeted the settlers in English?","opts":["Samoset","Tisquantum","Massasoit"]},
+{"p":"How did Tisquantum teach the colonists to plant corn?","opts":["In small hills with fish to feed the soil","In long rows of sand","In pots inside their houses"]},
+{"p":"What did the Wampanoag men bring to the harvest celebration?","opts":["Five deer","Baskets of gold","Corn seeds"]}
+],
+"g5-en-16": [
+{"p":"What is the origin on Zain’s map?","opts":["The point zero, zero where the axes meet","The top corner of the map","The lemon tree"]},
+{"p":"Which axis goes across?","opts":["The x-axis","The y-axis","The origin"]},
+{"p":"What does the second number in an ordered pair tell you?","opts":["How far to go up","How far to go across","How far to go down"]},
+{"p":"Where was the first clue hidden?","opts":["Under a flowerpot at six, two","Behind the shed at five, three","In the lemon tree at three, five"]},
+{"p":"Where was the treasure buried?","opts":["At five, six","At eight, six","At eight, three"]},
+{"p":"What was inside the treasure box?","opts":["Candy and stickers","Gold coins","Toy cars"]},
+{"p":"What did Karim draw by connecting points?","opts":["A dinosaur","A lemon tree","A ship"]}
+],
+"g5-en-17": [
+{"p":"What is the geosphere?","opts":["Solid rock, soil, and sand","All the water on Earth","The air"]},
+{"p":"Who was Leila’s grandfather?","opts":["A retired geology teacher","A fisherman","A pilot"]},
+{"p":"What did the waves do to the cliffs?","opts":["Broke off tiny bits of rock","Made them taller","Painted them white"]},
+{"p":"How did the trees protect the geosphere?","opts":["Their roots held the soil in place","They blocked the rain","They stopped the waves"]},
+{"p":"What happened to the puddles when the sun came out?","opts":["The water evaporated into the air","They froze into ice","They turned into sand"]},
+{"p":"Which sphere includes water vapor?","opts":["The hydrosphere","The geosphere","The biosphere"]},
+{"p":"What did Leila notice about people?","opts":["They are part of the biosphere","They are part of the geosphere","They cannot affect the spheres"]}
+],
+"g5-en-18": [
+{"p":"Where did Baucis and Philemon live?","opts":["In a tiny cottage in Phrygia","In a palace by the sea","In the rich village"]},
+{"p":"How did the rich villagers treat the travelers?","opts":["They slammed their doors and laughed","They held a feast for them","They gave them money"]},
+{"p":"How did Baucis fix the table’s short leg?","opts":["She propped it up with a piece of broken pot","She cut the other legs","She used an old book"]},
+{"p":"Who were the travelers really?","opts":["Zeus and Hermes","Two rich merchants","The village leaders"]},
+{"p":"What happened to the cottage after the flood?","opts":["It changed into a shining temple","It burned down","It floated away"]},
+{"p":"What did the couple wish for?","opts":["To care for the temple together and never be parted","Gold and jewels","A bigger house in the village"]},
+{"p":"What did the couple become when they were very old?","opts":["An oak tree and a linden tree","Two white birds","Two marble columns"]}
+],
+"g5-en-19": [
+{"p":"What did Omar use to build his bridge?","opts":["Craft sticks","Steel bars","Paper straws"]},
+{"p":"At what weight did Omar’s first bridge snap?","opts":["Two and a half kilograms","Four kilograms","Five and a half kilograms"]},
+{"p":"How much weight did Mina’s triangle bridge hold?","opts":["Four kilograms","One kilogram","Six kilograms"]},
+{"p":"How did Omar feel when some students giggled?","opts":["Embarrassed","Proud","Sleepy"]},
+{"p":"What did Ms. Santos say engineers do all the time?","opts":["Break things on purpose to learn","Never make mistakes","Build only with steel"]},
+{"p":"Which real bridges did Omar’s new design look like?","opts":["The steel bridges over the Nile","Rope bridges in a jungle","Stone bridges in a castle"]},
+{"p":"Did Omar win first prize at the fair?","opts":["No, but he learned something better","Yes, easily","He did not enter the fair"]}
+]
+}

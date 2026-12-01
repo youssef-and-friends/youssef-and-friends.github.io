@@ -1,0 +1,46 @@
+[
+{"t":"Properties of Materials","steps":[
+{"e":"🧱","say":"Why are windows made of glass and not wood? Materials have different properties!","show":"🪟 glass  🪵 wood  🧸 cotton"},
+{"e":"🔍","say":"Properties are what a material is like: hard, soft, bendy, clear, or rough.","show":"🪨 hard  🧽 soft\n🥄 shiny","try":{"p":"Which word is a property?","opts":["bendy","tomorrow","happy"]}},
+{"e":"🗂️","say":"We can sort materials by their properties.","show":"floats: 🪵🦆\nsinks: 🪨🔑","try":{"p":"Which one sinks in water?","opts":["a rock","a leaf","a cork"]}},
+{"e":"🎯","say":"We pick materials that fit the job.","show":"☔ rain coat → waterproof\n🍳 pan → metal","try":{"p":"Best material for a rain boot?","opts":["rubber","paper","cotton"]}},
+{"e":"🏰","say":"Small pieces can build many big things. The same blocks make a house or a car.","show":"🧱🧱🧱 → 🏠 or 🚗","try":{"p":"Can the same blocks make different objects?","opts":["yes","no","only once"]}},
+{"e":"⭐","say":"Great! Properties tell us how to sort and use materials.","show":"hard 🪨 soft 🧸 ✅"}]},
+{"t":"Heating and Cooling","steps":[
+{"e":"🧊","say":"Ice melts in your hand. Heating and cooling can change things!","show":"🧊 + 🔥 → 💧"},
+{"e":"🔥","say":"Heating can melt solids into liquids.","show":"🧈 butter + heat\n→ melts","try":{"p":"Chocolate in the sun will…","opts":["melt","freeze","grow"]}},
+{"e":"❄️","say":"Cooling can freeze liquids into solids.","show":"💧 + cold → 🧊","try":{"p":"Juice in a freezer becomes…","opts":["a solid","a gas","sand"]}},
+{"e":"🔄","say":"Some changes can go back. Ice to water, then water back to ice.","show":"🧊 ⇄ 💧","try":{"p":"Can melted ice be frozen again?","opts":["yes","no","only once a year"]}},
+{"e":"🍳","say":"Some changes cannot go back. A cooked egg can’t become raw again.","show":"🥚 + 🔥 → 🍳 ✗ back","try":{"p":"Which change can’t be undone?","opts":["baking a cake","freezing water","melting ice"]}},
+{"e":"⭐","say":"Super! Heat and cold change materials, sometimes forever.","show":"🧊⇄💧  🥚→🍳 ✅"}]},
+{"t":"What Plants Need","steps":[
+{"e":"🪴","say":"Why does a plant wilt in a dark closet? Plants need special things to grow!","show":"🪴 + ☀️💧 = 🌿"},
+{"e":"☀️","say":"Plants need sunlight to make their food.","show":"☀️ → 🍃 food","try":{"p":"A plant in the dark will…","opts":["grow weak","grow faster","turn blue"]}},
+{"e":"💧","say":"Plants need water. Roots soak it up.","show":"💧 → 🌱 roots → 🌿","try":{"p":"Which part drinks water?","opts":["roots","petals","seeds"]}},
+{"e":"🧪","say":"Scientists test one thing at a time. Same plants, but one gets no water.","show":"🌿 water ✔ grows\n🥀 no water ✗","try":{"p":"In a fair test you change…","opts":["one thing","everything","nothing"]}},
+{"e":"🌬️","say":"Plants also need air and space to grow.","show":"☀️ 💧 🌬️ 🟫 = 🌳","try":{"p":"Which is NOT a plant need?","opts":["candy","water","light"]}},
+{"e":"⭐","say":"Great! Light and water help plants grow strong.","show":"☀️ + 💧 → 🌳 ✅"}]},
+{"t":"Seeds and Pollination","steps":[
+{"e":"🐝","say":"Bees buzz from flower to flower. They help plants make seeds!","show":"🐝 → 🌸 → 🌸"},
+{"e":"🌼","say":"Pollen is yellow dust in flowers. Plants need it moved to make seeds.","show":"🌼 pollen ✨","try":{"p":"What is pollen?","opts":["flower dust","a leaf","a root"]}},
+{"e":"🐝","say":"Bees and butterflies carry pollen from one flower to another. That is pollination.","show":"🌸 → 🐝 → 🌸\npollen moves","try":{"p":"Moving pollen between flowers is…","opts":["pollination","raining","melting"]}},
+{"e":"🌬️","say":"Seeds travel to new places. Wind blows them, animals carry them.","show":"🌬️ dandelion seeds\n🐿️ buries acorns","try":{"p":"How do dandelion seeds travel?","opts":["wind","swimming","walking"]}},
+{"e":"🧷","say":"Some seeds are sticky or hooked and ride on fur.","show":"🌰 hooks → 🐕 fur","try":{"p":"A burr sticks to a dog. This helps the seed…","opts":["travel","melt","sleep"]}},
+{"e":"⭐","say":"Awesome! Animals and wind help plants make and spread seeds.","show":"🐝🌸 → 🌰 → 🌱 ✅"}]},
+{"t":"Habitats","steps":[
+{"e":"🏞️","say":"Every living thing has a home called a habitat. Let’s visit some!","show":"🌊 🌵 🌲 🧊"},
+{"e":"🌊","say":"Ocean habitats have salty water. Fish and whales live there.","show":"🌊 🐟 🐋 🐙","try":{"p":"Where does a whale live?","opts":["ocean","desert","forest"]}},
+{"e":"🌵","say":"Deserts are dry and hot. Camels and cactus can save water.","show":"🌵 🐪 🦎 ☀️","try":{"p":"Which lives in a desert?","opts":["camel","penguin","fish"]}},
+{"e":"🌲","say":"Forests have many trees. Owls, deer and squirrels live there.","show":"🌲 🦉 🦌 🐿️","try":{"p":"Which habitat has many trees?","opts":["forest","ocean","desert"]}},
+{"e":"🧊","say":"Polar habitats are icy. Polar bears have thick fur to stay warm.","show":"🧊 🐻‍❄️ 🐧","try":{"p":"Why do polar bears have thick fur?","opts":["to stay warm","to swim fast","to hide food"]}},
+{"e":"🔢","say":"Each habitat has many kinds of plants and animals. We call this diversity.","show":"🌳 + 🐦🐿️🐛🦌 = many","try":{"p":"A rainforest has … kinds of living things","opts":["many","one","none"]}},
+{"e":"⭐","say":"Great! Different habitats hold different living things.","show":"🌊🌵🌲🧊 ✅"}]},
+{"t":"Earth Changes and Water","steps":[
+{"e":"🌋","say":"Earth changes! Some changes are fast, some take very long.","show":"🌋 fast  ⛰️ slow"},
+{"e":"⚡","say":"Fast changes happen in minutes or days, like volcanoes and earthquakes.","show":"🌋 eruption\n💥 earthquake","try":{"p":"Which is a fast change?","opts":["earthquake","canyon forming","mountain growing"]}},
+{"e":"🐢","say":"Slow changes take thousands of years, like a river carving a canyon.","show":"🏞️ river → 🏜️ canyon","try":{"p":"A canyon forms…","opts":["very slowly","in one day","in one hour"]}},
+{"e":"🧱","say":"People slow erosion with walls, plants and fences.","show":"🌊 → 🧱 wall → 🏠 safe","try":{"p":"Planting grass on a hill helps…","opts":["stop soil washing away","make rain","melt snow"]}},
+{"e":"🗺️","say":"Maps show land and water: oceans, rivers, lakes and mountains.","show":"🗺️ 🟦 water 🟩 land","try":{"p":"On a map, blue usually means…","opts":["water","mountains","roads"]}},
+{"e":"💧","say":"Water can be solid ice or liquid water. Oceans are salty, rivers are fresh.","show":"🧊 solid  💧 liquid\n🌊 salty","try":{"p":"Most of Earth’s water is in…","opts":["oceans","rivers","clouds"]}},
+{"e":"⭐","say":"Super! Earth changes fast and slow, and water is everywhere.","show":"🌋🏞️💧 ✅"}]}
+]

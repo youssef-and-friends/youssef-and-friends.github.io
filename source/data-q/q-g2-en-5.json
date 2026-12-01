@@ -1,0 +1,202 @@
+{
+"g2-en-085": [
+{"p":"Who built the ship with Noor?","opts":["Her cousin Ben","Her sister","Her dad"]},
+{"p":"What did they make the sail from?","opts":["An old sheet","A paper bag","A towel"]},
+{"p":"Who drew the treasure map?","opts":["Ben","Noor","Grandma"]},
+{"p":"Where did the X mark the spot?","opts":["Under the kitchen table","Behind the sofa","In the garden"]},
+{"p":"What did they pretend the carpet was?","opts":["A stormy sea","A desert","A forest"]},
+{"p":"What was the sofa in their game?","opts":["A sleepy island","A pirate ship","A mountain"]},
+{"p":"Who left the note in the box?","opts":["Grandma","Mom","The cat"]},
+{"p":"How did Noor and Ben share the cookies?","opts":["Equally","Noor took them all","They did not share"]}
+],
+"g2-en-086": [
+{"p":"What color was Hassan’s T-shirt?","opts":["White","Red","Blue"]},
+{"p":"Who told Hassan how T-shirts are made?","opts":["His uncle","His teacher","His mom"]},
+{"p":"Where did Hassan’s uncle work?","opts":["In a factory","On a farm","In a store"]},
+{"p":"What does the cotton plant make?","opts":["Soft, fluffy white balls","Red berries","Long green beans"]},
+{"p":"What do machines take out of the cotton?","opts":["The seeds","The color","The water"]},
+{"p":"What is the thread knitted into?","opts":["Cloth","Paper","Rope"]},
+{"p":"How do the shirts get to stores?","opts":["Trucks carry them","Boats carry them","Birds carry them"]},
+{"p":"What did Hassan say at the end?","opts":["It takes a whole team of producers","Shirts grow on trees","Only one person made my shirt"]}
+],
+"g2-en-087": [
+{"p":"What did Yusuf build?","opts":["A tall block tower","A sandcastle","A rocket"]},
+{"p":"Who bumped Yusuf’s tower?","opts":["Leo","His teacher","His sister"]},
+{"p":"How did Yusuf feel when the tower fell?","opts":["Hot and angry","Happy","Sleepy"]},
+{"p":"What was in the calm-down corner?","opts":["Soft pillows, a feelings chart, and a squishy ball","Toys and candy","A TV"]},
+{"p":"How did Yusuf breathe to calm down?","opts":["In like smelling a flower, out like blowing a candle","Very fast","He held his breath"]},
+{"p":"What helped the angry feeling shrink?","opts":["Naming the feeling","Shouting","Hiding"]},
+{"p":"What did Leo say?","opts":["Sorry, it was an accident","It was your fault","Go away"]},
+{"p":"What did Yusuf and Leo build together?","opts":["An even taller tower","A small house","A bridge"]}
+],
+"g2-en-089": [
+{"p":"How many blocks did Lily use?","opts":["30","10","100"]},
+{"p":"What did Lily’s castle have?","opts":["Two towers and a gate","A moat and a flag","Ten windows"]},
+{"p":"Who knocked the castle over?","opts":["Her puppy","Her brother","Dad"]},
+{"p":"What did Lily build after the rocket?","opts":["A bridge","A car","A tree"]},
+{"p":"What were the same in every object Lily built?","opts":["The pieces","The colors","The shapes"]},
+{"p":"What is a wooden table made from?","opts":["Boards and screws","Bricks","Plastic blocks"]},
+{"p":"Where did Lily write her science sentence?","opts":["In her notebook","On the wall","On the board"]},
+{"p":"What did Lily build for her puppy?","opts":["A doghouse","A bed","A ball"]}
+],
+"g2-en-090": [
+{"p":"Who makes school rules?","opts":["Teachers and the principal","The mayor","Police officers"]},
+{"p":"What is the leader of a town called?","opts":["A mayor","A principal","A coach"]},
+{"p":"What group helps the mayor make town rules?","opts":["The town council","The school club","The bakery"]},
+{"p":"What might a law say about cars near a school?","opts":["How fast they can drive","What color they must be","Who can buy them"]},
+{"p":"What did the kids write letters about?","opts":["A safer crosswalk","A new playground","More recess"]},
+{"p":"What did the council do?","opts":["Voted to paint a new crosswalk","Ignored the letters","Closed the school"]},
+{"p":"Who helps children cross the street?","opts":["Crossing guards","Bakers","Mail carriers"]},
+{"p":"What can citizens do when a law needs to change?","opts":["Speak up","Break the law","Move away"]}
+],
+"g2-en-091": [
+{"p":"Where did Pip live?","opts":["In the Cloud Mountains","In the ocean","In a city"]},
+{"p":"What could the other dragons breathe?","opts":["Warm puffs of smoke","Bubbles","Ice"]},
+{"p":"What did the other young dragons do at first?","opts":["Giggled","Cheered","Cried"]},
+{"p":"Where did Pip hide?","opts":["In his cave","In a tree","Under a rock"]},
+{"p":"Why were the valley flowers dusty and dry?","opts":["No rain had come","It was snowing","A dragon burned them"]},
+{"p":"What did the bubbles do over the valley?","opts":["Popped like soft rain","Turned into smoke","Flew to the moon"]},
+{"p":"What did the valley sparkle with?","opts":["Rainbows","Snow","Fire"]},
+{"p":"What is the lesson of the story?","opts":["Being different can be wonderful","Dragons should not sneeze","Bubbles are useless"]}
+],
+"g2-en-092": [
+{"p":"What did Dina find on the kitchen floor?","opts":["Muddy footprints","Spilled milk","A lost toy"]},
+{"p":"What did Dina put on?","opts":["Her detective hat","Her raincoat","Her glasses"]},
+{"p":"What shape were the prints?","opts":["Small and round","Long and thin","Square"]},
+{"p":"Where did the prints lead first?","opts":["To the back door","To the bathroom","Upstairs"]},
+{"p":"Why was the garden full of mud?","opts":["It had rained all morning","Someone spilled water","The dog dug holes"]},
+{"p":"Where did the prints stop?","opts":["At the sofa","At the fridge","At the front door"]},
+{"p":"What did Dina hear?","opts":["A soft snore","A loud bark","Music"]},
+{"p":"What did Dina and her brother do after solving the mystery?","opts":["Gave Coco a bath and mopped the floor","Took Coco for a walk","Went to sleep"]}
+],
+"g2-en-093": [
+{"p":"Whose farm did Ella visit?","opts":["Her uncle’s farm","Her grandma’s farm","Her teacher’s farm"]},
+{"p":"What is the uncle’s name?","opts":["Uncle Sam","Uncle Hamed","Uncle Joe"]},
+{"p":"How many baskets of apples were there?","opts":["7","5","10"]},
+{"p":"How many apples were there in all?","opts":["35","25","12"]},
+{"p":"How did Ella count the cow ears?","opts":["By twos","By fives","By tens"]},
+{"p":"How many ears do 6 cows have?","opts":["12","6","10"]},
+{"p":"How many fence posts did Ella count?","opts":["100","50","40"]},
+{"p":"Why is skip counting useful?","opts":["It is faster than counting one by one","It is slower","It uses letters"]}
+],
+"g2-en-094": [
+{"p":"In what year did Ruby start at the new school?","opts":["1960","1809","1955"]},
+{"p":"In which city did Ruby live?","opts":["New Orleans, Louisiana","Montgomery, Alabama","Cairo"]},
+{"p":"What was the name of Ruby’s new school?","opts":["William Frantz Elementary School","Tuskegee Institute","Lincoln School"]},
+{"p":"Who walked with Ruby to keep her safe?","opts":["Four United States marshals","Her teacher","Her classmates"]},
+{"p":"What did Ruby do when people shouted?","opts":["Held her head up and kept walking","Ran home","Shouted back"]},
+{"p":"Why was Ruby the only student in her class?","opts":["Many parents kept their children home","The school was empty","She came too early"]},
+{"p":"How many days of school did Ruby miss that year?","opts":["None","Ten","Half the year"]},
+{"p":"What did Ruby later speak to children about?","opts":["Kindness and treating all people equally","How to drive a bus","Building rockets"]}
+],
+"g2-en-095": [
+{"p":"Where did Leo plant the lemon seed?","opts":["In a pot on his balcony","In the school garden","At the park"]},
+{"p":"How long before the sprout appeared?","opts":["Two weeks","Two days","Two years"]},
+{"p":"What did Leo do for the plant every day?","opts":["Watered it and turned it toward the sun","Put it in the dark","Sang to it"]},
+{"p":"Who did Leo ask why it was taking so long?","opts":["His grandma","His teacher","His dad"]},
+{"p":"What color were the lemon flowers?","opts":["White","Yellow","Pink"]},
+{"p":"What did the flowers smell like?","opts":["Sweet like perfume","Like smoke","Like the sea"]},
+{"p":"What did Leo make with his first lemon?","opts":["Lemonade","Lemon cake","Lemon soup"]},
+{"p":"Who got the first glass of lemonade?","opts":["Grandma","Leo","His friend"]}
+],
+"g2-en-096": [
+{"p":"Where was the bare hill?","opts":["Behind Sara’s school","Next to the beach","In the desert"]},
+{"p":"What happened every time it rained?","opts":["Mud slid onto the playground","The hill grew flowers","The school closed"]},
+{"p":"Who explained erosion to the class?","opts":["Ms. Rania","Ms. Dina","Mr. Hassan"]},
+{"p":"What did the class pour water on?","opts":["Two trays of soil","Two plants","Two rocks"]},
+{"p":"Which tray lost its soil fast?","opts":["The bare soil","The soil with grass","Both trays the same"]},
+{"p":"What did the class plant on the hill?","opts":["Grass and small bushes","Big trees only","Watermelons"]},
+{"p":"What did the town build at the bottom of the hill?","opts":["A low stone wall","A pool","A slide"]},
+{"p":"How did Sara feel at the end?","opts":["Proud","Sad","Scared"]}
+],
+"g2-en-097": [
+{"p":"Where did the mother lark build her nest?","opts":["In a field of wheat","In a tall tree","On a roof"]},
+{"p":"Why could the babies not leave?","opts":["They could not fly yet","They were sleeping","They were too big"]},
+{"p":"Who did the farmer ask for help first?","opts":["His neighbors","His cousins","His sons"]},
+{"p":"How did the babies feel when they heard the farmer?","opts":["Worried","Happy","Sleepy"]},
+{"p":"Did the neighbors come to help?","opts":["No","Yes","Only one"]},
+{"p":"Who did the farmer ask second?","opts":["His cousins","His neighbors","The lark"]},
+{"p":"When did the mother lark move her babies?","opts":["That very night","The next week","Never"]},
+{"p":"Who wrote this fable?","opts":["Aesop","The Brothers Grimm","Anansi"]}
+],
+"g2-en-098": [
+{"p":"Where is Mr. Fouad’s bakery?","opts":["On the corner","At the beach","In a factory"]},
+{"p":"What does Mr. Fouad make every morning?","opts":["Fresh bread","Pizza","Ice cream"]},
+{"p":"Where do natural resources come from?","opts":["Nature","Factories","Stores"]},
+{"p":"Which is a natural resource?","opts":["Wheat","An oven","A helper"]},
+{"p":"How many helpers does Mr. Fouad have?","opts":["Two","Five","None"]},
+{"p":"What are capital resources?","opts":["Tools and machines made by people","Things from nature","People who work"]},
+{"p":"What did Mr. Fouad give the class?","opts":["Warm bread to taste","Cookies","A book"]},
+{"p":"How many kinds of resources does every business need?","opts":["Three","One","Ten"]}
+],
+"g2-en-099": [
+{"p":"Why is winter hard for animals?","opts":["Food is hard to find","It is too sunny","There is too much food"]},
+{"p":"What does a bear do in the fall?","opts":["Eats lots of food to get fat","Flies south","Grows white fur"]},
+{"p":"Where does a bear sleep in winter?","opts":["In a den","In a nest","In the water"]},
+{"p":"What does hibernate mean in the story?","opts":["Sleep deeply for most of the winter","Fly far away","Hide nuts"]},
+{"p":"Where do many birds fly in winter?","opts":["South to warmer places","North to the snow","Into caves"]},
+{"p":"What do squirrels hide?","opts":["Nuts and seeds","Fish","Leaves"]},
+{"p":"What color does the hare’s fur turn in spring?","opts":["Brown","White","Black"]},
+{"p":"What happens when spring comes?","opts":["Bears wake up and birds come back","Bears go to sleep","Birds fly away"]}
+],
+"g2-en-100": [
+{"p":"What was Mr. Joe’s job?","opts":["School bus driver","Teacher","Baker"]},
+{"p":"What did Mr. Joe say every morning?","opts":["Good morning, friends!","Hurry up!","Sit down!"]},
+{"p":"Who heard about Mr. Joe’s birthday?","opts":["Hala","Omar","Mr. Joe’s wife"]},
+{"p":"When was Mr. Joe’s birthday?","opts":["Friday","Monday","Sunday"]},
+{"p":"What did Omar write?","opts":["A poem about the bus wheels","A song","A story about cats"]},
+{"p":"What did the kids shout when the door opened?","opts":["Happy birthday!","Good night!","Surprise party!"]},
+{"p":"What did Mr. Joe say about his birthday?","opts":["It was the best he ever had","It was boring","He forgot it"]},
+{"p":"Where did Mr. Joe keep the cards?","opts":["Above his seat","In the trash","At home in a drawer"]}
+],
+"g2-en-101": [
+{"p":"What did Adam fill with water?","opts":["A tub","A cup","A pool"]},
+{"p":"Who helped Adam with the test?","opts":["His sister Lina","His friend Leo","His teacher"]},
+{"p":"What did Adam drop in first?","opts":["The rock","The cork","The apple"]},
+{"p":"What happened to the coin?","opts":["It sank","It floated","It broke"]},
+{"p":"What did the cork do?","opts":["It bobbed on top","It sank","It melted"]},
+{"p":"Why did Lina think the apple would sink?","opts":["Because it was big","Because it was red","Because it was soft"]},
+{"p":"Why can a big metal boat float?","opts":["It is shaped wide and hollow","It is very small","It is made of cork"]},
+{"p":"Where did Adam write his results?","opts":["In a chart","On his hand","On the tub"]}
+],
+"g2-en-102": [
+{"p":"Who did Sami write a letter to?","opts":["His cousin in Luxor","His teacher","His grandma in Aswan"]},
+{"p":"What kind of letter was it?","opts":["A birthday letter","A thank you letter","A school letter"]},
+{"p":"Where did Sami put the letter?","opts":["In a mailbox","Under a door","In a bottle"]},
+{"p":"Where did the truck take the letter?","opts":["To a big post office","To the airport","To Sami’s school"]},
+{"p":"How were the letters sorted?","opts":["By address","By color","By size"]},
+{"p":"How did the letter travel toward Luxor?","opts":["On a train","On a camel","By boat"]},
+{"p":"Which direction did the letter go?","opts":["South","North","West"]},
+{"p":"What did the cousin do when the letter came?","opts":["Opened it and smiled","Threw it away","Sent it back"]}
+],
+"g2-en-103": [
+{"p":"When did Hadi see the earthworms?","opts":["After the rain","At night","In winter"]},
+{"p":"What did Grandpa call worms?","opts":["The garden’s best helpers","Yucky pests","Snakes"]},
+{"p":"What do worms dig in the soil?","opts":["Tunnels","Holes for nests","Ponds"]},
+{"p":"What are castings?","opts":["What comes out of a worm","Worm eggs","Worm tunnels"]},
+{"p":"Do earthworms have eyes?","opts":["No, but they sense light","Yes, two big eyes","Yes, many eyes"]},
+{"p":"What helps worms move through dirt?","opts":["Tiny bristles","Legs","Wings"]},
+{"p":"Who is happy to see worms in their fields?","opts":["Farmers","Bakers","Bus drivers"]},
+{"p":"What did Hadi do with a worm on the path?","opts":["Moved it back onto the soil","Threw it away","Took it to school"]}
+],
+"g2-en-104": [
+{"p":"Who brought home the pizza?","opts":["Mom","Dad","Hana"]},
+{"p":"How many people were in the family?","opts":["Four","Three","Five"]},
+{"p":"What is each of 2 equal parts called?","opts":["A half","A fourth","A third"]},
+{"p":"What is another name for a fourth?","opts":["A quarter","A half","A third"]},
+{"p":"What are 3 equal parts called?","opts":["Thirds","Halves","Fourths"]},
+{"p":"Which piece is bigger?","opts":["One third","One fourth","They are the same"]},
+{"p":"How much pizza did each person get?","opts":["One fourth","One half","One third"]},
+{"p":"Why was the sharing fair?","opts":["All the pieces were the same size","Dad got the most","Hana cut it"]}
+],
+"g2-en-105": [
+{"p":"When did Rania get the umbrella?","opts":["For her birthday","For Eid","At school"]},
+{"p":"What colors were on the umbrella?","opts":["Every color of the rainbow","Only red","Black and white"]},
+{"p":"On what day did it rain?","opts":["Tuesday","Friday","Sunday"]},
+{"p":"How did Rania go to school?","opts":["She skipped","She ran","She rode a bike"]},
+{"p":"Who had no umbrella at the bus stop?","opts":["An old man","A little girl","A bus driver"]},
+{"p":"How was the old man feeling?","opts":["Wet and shivering","Warm and dry","Happy and dancing"]},
+{"p":"What did the old man say was brighter than the umbrella?","opts":["Rania’s kindness","The sun","The bus"]},
+{"p":"Why was Rania’s shoulder wet?","opts":["She shared her umbrella","She forgot her umbrella","She jumped in a puddle"]}
+]
+}

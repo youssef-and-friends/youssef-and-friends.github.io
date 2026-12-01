@@ -1,0 +1,50 @@
+[
+{"t":"Cells","steps":[
+{"e":"🔬","say":"Your body is built from trillions of tiny cells. Let’s zoom in!","show":"🧒 → 🔬 → 🟢 cells"},
+{"e":"🧱","say":"The cell is the basic unit of life. All living things are made of cells.","show":"🐜 🌳 🧒 = cells","try":{"p":"All living things are made of…","opts":["cells","rocks","plastic"]}},
+{"e":"🦠","say":"Some living things are one cell, like bacteria. Others have many cells.","show":"🦠 1 cell\n🐘 trillions","try":{"p":"Bacteria are…","opts":["single-celled","made of 10 cells","not alive"]}},
+{"e":"🟢","say":"The nucleus is the control center. The membrane controls what goes in and out.","show":"⭕ membrane\n🟣 nucleus = control","try":{"p":"The cell’s control center is the…","opts":["nucleus","membrane","wall"]}},
+{"e":"⚡","say":"Mitochondria release energy from food for the cell.","show":"🍬 → mitochondria → ⚡","try":{"p":"Which part gives the cell energy?","opts":["mitochondria","nucleus","vacuole"]}},
+{"e":"🌿","say":"Plant cells also have a cell wall and chloroplasts for photosynthesis.","show":"🌿 cell: wall ▢ + 🟩 chloroplasts","try":{"p":"Which do plant cells have but animal cells don’t?","opts":["chloroplasts","nucleus","membrane"]}},
+{"e":"⭐","say":"Great! Cells are tiny factories with parts that each do a job.","show":"🟢 = life’s building block ✅"}]},
+{"t":"Body Systems","steps":[
+{"e":"🏃","say":"When you run, many body systems work together as a team!","show":"🫁 + 🫀 + 💪 = 🏃"},
+{"e":"🧱","say":"Cells form tissues, tissues form organs, organs form systems.","show":"cell → tissue → organ → system","try":{"p":"Organs are made of…","opts":["tissues","systems","bones only"]}},
+{"e":"🫀","say":"The circulatory system pumps blood to carry oxygen and food.","show":"🫀 → 🩸 → whole body","try":{"p":"Which organ pumps blood?","opts":["heart","lungs","brain"]}},
+{"e":"🫁","say":"The respiratory system brings in oxygen and lets out carbon dioxide.","show":"🫁 O₂ in → CO₂ out","try":{"p":"Lungs belong to which system?","opts":["respiratory","digestive","skeletal"]}},
+{"e":"🧠","say":"The nervous system sends signals. Senses send messages to the brain.","show":"👀 → nerves → 🧠 → 💪","try":{"p":"What carries messages to the brain?","opts":["nerves","blood cells","bones"]}},
+{"e":"🤝","say":"Systems work together. When you exercise, you breathe faster and your heart beats faster.","show":"🏃 → 🫁⬆ 🫀⬆","try":{"p":"During exercise your heart beats…","opts":["faster","slower","stops"]}},
+{"e":"⭐","say":"Awesome! Cells build organs, and systems team up to keep you alive.","show":"🫀🫁🧠 teamwork ✅"}]},
+{"t":"Weather and Climate","steps":[
+{"e":"🌦️","say":"Why does it rain? The sun and Earth’s water team up to make weather!","show":"☀️ + 🌊 → ☁️ → 🌧️"},
+{"e":"💧","say":"The water cycle: evaporation, condensation, precipitation.","show":"🌊 → ☁️ → 🌧️ → 🌊","try":{"p":"Water turning to vapor is…","opts":["evaporation","precipitation","freezing"]}},
+{"e":"🌬️","say":"Air masses move. When warm and cold air meet, weather changes.","show":"🔥 warm + ❄️ cold\n→ ⛈️ front","try":{"p":"When air masses meet we often get…","opts":["storms","earthquakes","eclipses"]}},
+{"e":"☀️","say":"The sun heats Earth unevenly. This drives winds and ocean currents.","show":"equator 🔥  poles ❄️\n→ 💨 winds","try":{"p":"Uneven heating causes…","opts":["winds","tides","fossils"]}},
+{"e":"🌊","say":"Ocean currents move heat around the world and shape climate.","show":"🌊 warm current → mild coast","try":{"p":"Ocean currents carry…","opts":["heat","sand only","sound"]}},
+{"e":"🌍","say":"Climate is the long-term pattern of weather in a region.","show":"🏜️ Cairo hot, dry\n🌧️ London mild, wet","try":{"p":"Climate is weather over…","opts":["many years","one day","one hour"]}},
+{"e":"⭐","say":"Great! Sun, water and moving air make weather and climate.","show":"☀️💧💨 → 🌦️ ✅"}]},
+{"t":"Plate Tectonics","steps":[
+{"e":"🧩","say":"Earth’s surface is like a giant cracked eggshell. The pieces move!","show":"🌍 = 🧩 plates"},
+{"e":"🗺️","say":"Continents fit like puzzle pieces. Africa and South America once joined.","show":"🌎 + 🌍 fit together\nPangaea","try":{"p":"The old supercontinent is called…","opts":["Pangaea","Atlantis","Asia"]}},
+{"e":"🐌","say":"Plates move a few centimeters each year, about as fast as nails grow.","show":"plate → 2-5 cm/year","try":{"p":"Plates move about as fast as…","opts":["fingernails grow","cars drive","birds fly"]}},
+{"e":"🌋","say":"Where plates meet, we get earthquakes, volcanoes and mountains.","show":"plate → ← plate\n= 🏔️ 🌋 💥","try":{"p":"Mountains like the Himalayas form when plates…","opts":["collide","stop","melt away"]}},
+{"e":"🪨","say":"Rocks and fossils match across oceans. This is evidence plates moved.","show":"🦴 same fossil\n🌎 ~~~ 🌍","try":{"p":"Same fossils on two continents shows…","opts":["they were joined","birds carried them","it is random"]}},
+{"e":"⚠️","say":"Scientists map hazards to forecast and prepare for earthquakes.","show":"📍 maps + ⚠️ alarms","try":{"p":"Mapping earthquakes helps people…","opts":["prepare","stop plates","make volcanoes"]}},
+{"e":"⭐","say":"Super! Moving plates shape continents, mountains and earthquakes.","show":"🧩 → 🏔️🌋 ✅"}]},
+{"t":"Solar System and Gravity","steps":[
+{"e":"🪐","say":"Eight planets circle our sun. Gravity holds the whole system together!","show":"☀️ ☿ ♀ 🌍 ♂ ♃ ♄ ⛢ ♆"},
+{"e":"☀️","say":"The sun is the center. Planets orbit it on paths.","show":"🌍 ⟲ ☀️","try":{"p":"What is at the center of our solar system?","opts":["the sun","Earth","the moon"]}},
+{"e":"🪨","say":"Inner planets are rocky. Outer planets are giant and made mostly of gas or ice.","show":"rocky: ☿♀🌍♂\ngiants: ♃♄⛢♆","try":{"p":"Jupiter is a…","opts":["gas giant","rocky planet","star"]}},
+{"e":"🧲","say":"Gravity pulls objects together. Bigger mass means stronger pull.","show":"☀️ huge mass → strong pull","try":{"p":"Gravity is stronger with more…","opts":["mass","color","light"]}},
+{"e":"🌗","say":"The moon’s orbit makes phases and eclipses. Earth’s tilt makes seasons.","show":"🌍 tilt 23.5° → seasons","try":{"p":"Seasons are caused by Earth’s…","opts":["tilt","distance only","color"]}},
+{"e":"📏","say":"Space is huge. Scale models help us see the distances.","show":"☀️ ⚽ → 🌍 pinhead\n24 m away","try":{"p":"Scale models help show…","opts":["size and distance","weather","sound"]}},
+{"e":"⭐","say":"Great! Gravity keeps planets orbiting, and Earth’s tilt gives seasons.","show":"☀️ + gravity = orbits ✅"}]},
+{"t":"Energy and Human Impact","steps":[
+{"e":"🌡️","say":"A thermos keeps soup hot. How? By controlling heat energy!","show":"🍲 + 🧴 thermos = hot"},
+{"e":"🔥","say":"Heat moves from warm things to cooler things.","show":"☕ hot → 🖐️ cool","try":{"p":"Heat flows from…","opts":["hot to cold","cold to hot","nowhere"]}},
+{"e":"🧤","say":"Insulators slow heat flow. Conductors let it move fast.","show":"🧤 wool: slow\n🍳 metal: fast","try":{"p":"Best insulator for a cooler?","opts":["foam","metal","glass"]}},
+{"e":"⚖️","say":"More mass needs more energy to heat up.","show":"🫖 big pot = longer\n☕ cup = faster","try":{"p":"Which heats faster?","opts":["a cup of water","a full bathtub","a swimming pool"]}},
+{"e":"🏭","say":"Human activity changes Earth: pollution, cutting forests and burning fuel.","show":"🏭 → 💨 CO₂ → 🌡️ ⬆","try":{"p":"Burning fuels adds … to the air","opts":["carbon dioxide","pure oxygen","water only"]}},
+{"e":"🌱","say":"We can reduce impact: clean energy, recycling and planting trees.","show":"☀️💨 power  ♻️  🌳","try":{"p":"Which reduces human impact?","opts":["solar power","more litter","wasting water"]}},
+{"e":"⭐","say":"Awesome! Control heat with insulators, and protect our planet.","show":"🧤🌍 ✅"}]}
+]

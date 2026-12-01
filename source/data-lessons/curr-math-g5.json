@@ -1,0 +1,48 @@
+[
+{"t":"Adding Unlike Fractions","steps":[
+{"e":"🥧","say":"Half a pie plus a third of a pie. How much? Different bottoms need a trick!","show":"1/2 + 1/3 = ?"},
+{"e":"🔢","say":"Find a common denominator: a number both bottoms divide into.","show":"2 and 3 → 6","try":{"p":"Common denominator of 4 and 6?","opts":["12","10","24"]}},
+{"e":"🔄","say":"Rename each fraction with the new bottom.","show":"1/2 = 3/6\n1/3 = 2/6","try":{"p":"2/5 = ?/10","opts":["4","2","5"]}},
+{"e":"➕","say":"Now add the tops and keep the bottom.","show":"3/6 + 2/6 = 5/6","try":{"p":"1/4 + 1/2 = ?","opts":["3/4","2/6","2/4"]}},
+{"e":"➖","say":"Subtracting works the same way.","show":"3/4 − 1/3\n= 9/12 − 4/12 = 5/12","try":{"p":"1/2 − 1/5 = ?","opts":["3/10","0","1/3"]}},
+{"e":"🎯","say":"Check with benchmarks. 1/2 + 1/3 should be a bit less than 1.","show":"5/6 < 1 ✔","try":{"p":"Is 2/5 + 1/2 = 3/7 reasonable?","opts":["No, it is more than 1/2","Yes","No, it is over 2"]}},
+{"e":"⭐","say":"Great! Common bottom, rename, then add or subtract.","show":"2/3 + 1/4 = 11/12 ✅"}]},
+{"t":"Multiplying and Dividing Fractions","steps":[
+{"e":"🍫","say":"Half of three quarters of a chocolate bar. That is fraction multiplication!","show":"1/2 × 3/4 = ?"},
+{"e":"✖️","say":"Multiply tops together and bottoms together.","show":"1/2 × 3/4 = 3/8","try":{"p":"2/3 × 1/5 = ?","opts":["2/15","3/8","2/8"]}},
+{"e":"🔢","say":"A fraction of a whole number: multiply, then divide.","show":"2/3 × 12\n= 24/3 = 8","try":{"p":"3/4 × 8 = ?","opts":["6","24","11"]}},
+{"e":"📏","say":"Times a fraction less than 1 makes it smaller. Greater than 1 makes it bigger.","show":"10 × 1/2 = 5 ⬇\n10 × 3/2 = 15 ⬆","try":{"p":"9 × 2/3 is … than 9","opts":["smaller","bigger","equal"]}},
+{"e":"➗","say":"Whole ÷ unit fraction: how many pieces fit?","show":"3 ÷ 1/4 = 12\n12 quarters in 3","try":{"p":"2 ÷ 1/3 = ?","opts":["6","2/3","5"]}},
+{"e":"🍕","say":"Unit fraction ÷ whole: share the piece into parts.","show":"1/2 ÷ 4 = 1/8","try":{"p":"1/3 ÷ 2 = ?","opts":["1/6","2/3","6"]}},
+{"e":"⭐","say":"Super! Multiply straight across, and think pieces for dividing.","show":"4 ÷ 1/2 = 8 ✅"}]},
+{"t":"Decimals to Thousandths","steps":[
+{"e":"⏱️","say":"Race times like 9.583 seconds use thousandths. Let’s master decimals!","show":"9.583 s"},
+{"e":"🏠","say":"After the dot: tenths, hundredths, thousandths.","show":"0.347\n3 tenths 4 hundredths 7 thousandths","try":{"p":"In 2.618, the 8 is in the…","opts":["thousandths","tenths","hundredths"]}},
+{"e":"⚖️","say":"Compare place by place. Add zeros to line them up.","show":"0.45 vs 0.405\n0.450 > 0.405","try":{"p":"Which is bigger: 0.7 or 0.699?","opts":["0.7","0.699","same"]}},
+{"e":"🎯","say":"Round by looking at the next place to the right.","show":"3.468 → 3.47\n(8 ≥ 5 rounds up)","try":{"p":"Round 5.234 to tenths","opts":["5.2","5.3","5.23"]}},
+{"e":"➕","say":"Line up the dots to add or subtract.","show":"4.25 + 1.6\n= 4.25 + 1.60 = 5.85","try":{"p":"3.5 − 1.25 = ?","opts":["2.25","2.3","1.75"]}},
+{"e":"✖️","say":"To multiply, multiply like whole numbers, then count decimal places.","show":"0.3 × 0.2 = 0.06\n(2 places)","try":{"p":"1.2 × 3 = ?","opts":["3.6","36","0.36"]}},
+{"e":"⭐","say":"Great! Know the places, line up the dots, count the places.","show":"2.5 × 4 = 10 ✅"}]},
+{"t":"Powers of Ten and Order of Operations","steps":[
+{"e":"🔟","say":"Multiplying by 10 makes numbers 10 times bigger. And math has an order to follow!","show":"10, 100, 1,000"},
+{"e":"⬅️","say":"Each place is 10 times the place to its right.","show":"in 555: 500 = 10 × 50","try":{"p":"In 3,300, the first 3 is … the second","opts":["10 times","2 times","the same as"]}},
+{"e":"🔢","say":"An exponent tells how many tens to multiply.","show":"10³ = 10×10×10 = 1,000","try":{"p":"10² = ?","opts":["100","20","1,000"]}},
+{"e":"↔️","say":"× 10 moves the decimal right. ÷ 10 moves it left.","show":"4.7 × 100 = 470\n4.7 ÷ 10 = 0.47","try":{"p":"0.35 × 10 = ?","opts":["3.5","0.035","35"]}},
+{"e":"🪜","say":"Order: parentheses first, then × and ÷, then + and −.","show":"2 + 3 × 4 = 2 + 12 = 14\n(2 + 3) × 4 = 20","try":{"p":"10 − 2 × 3 = ?","opts":["4","24","6"]}},
+{"e":"🧱","say":"Write expressions with symbols. Double 5, then add 3.","show":"2 × 5 + 3","try":{"p":"Add 4 and 6, then times 2","opts":["(4 + 6) × 2","4 + 6 × 2","4 × 6 + 2"]}},
+{"e":"⭐","say":"Excellent! Move the dot with tens, and do parentheses first.","show":"3 × (4 + 1) = 15 ✅"}]},
+{"t":"Volume","steps":[
+{"e":"📦","say":"How many cubes fit in a box? That is volume, the space inside!","show":"📦 = 🧊🧊🧊…"},
+{"e":"🧊","say":"Volume is counted in unit cubes, like cubic centimeters.","show":"1 🧊 = 1 cubic unit","try":{"p":"Volume is measured in…","opts":["cubic units","square units","units"]}},
+{"e":"🟦","say":"Count one layer, then multiply by how many layers.","show":"layer 4 × 3 = 12\n× 2 layers = 24","try":{"p":"Layer of 10 cubes, 3 layers. Volume?","opts":["30","13","10"]}},
+{"e":"✖️","say":"Volume of a box = length × width × height.","show":"V = 5 × 3 × 2\n= 30 cu cm","try":{"p":"Box 4 × 2 × 3. Volume?","opts":["24","9","20"]}},
+{"e":"➕","say":"Two boxes stuck together? Find each volume and add.","show":"V = 20 + 12 = 32","try":{"p":"Parts of 18 and 15 cubic units. Total?","opts":["33","3","270"]}},
+{"e":"⭐","say":"Great! Length times width times height fills the box.","show":"6 × 2 × 5 = 60 ✅"}]},
+{"t":"The Coordinate Plane","steps":[
+{"e":"🗺️","say":"Treasure maps use grids to find spots. A coordinate plane does the same!","show":"🗺️ X marks (3, 4)"},
+{"e":"➕","say":"Two number lines cross at the origin (0, 0). The x-axis goes across, the y-axis goes up.","show":"y ↑\n  └→ x  (0,0)","try":{"p":"The point (0, 0) is called…","opts":["the origin","the axis","the end"]}},
+{"e":"👣","say":"In (3, 4), walk 3 across first, then 4 up.","show":"(3, 4)\n→3 then ↑4","try":{"p":"In (5, 2), go up how many?","opts":["2","5","7"]}},
+{"e":"📍","say":"Order matters! (2, 5) is a different spot from (5, 2).","show":"(2,5) ≠ (5,2)","try":{"p":"Point 1 across, 6 up is…","opts":["(1, 6)","(6, 1)","(1, 1)"]}},
+{"e":"📈","say":"Patterns make points. Rule add 2: x 0,1,2 gives y 0,2,4.","show":"(0,0) (1,2) (2,4)\na straight line","try":{"p":"Rule: y = x + 3. If x = 2, y = ?","opts":["5","6","3"]}},
+{"e":"⭐","say":"Awesome! Across first, then up, starting at the origin.","show":"(4, 7) → 4 →, 7 ↑ ✅"}]}
+]

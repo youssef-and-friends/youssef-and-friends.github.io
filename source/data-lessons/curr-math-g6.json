@@ -1,0 +1,47 @@
+[
+{"t":"Ratios and Rates","steps":[
+{"e":"🥤","say":"A recipe uses 2 cups juice for every 3 cups water. That is a ratio!","show":"🧃🧃 : 💧💧💧\n2 : 3"},
+{"e":"⚖️","say":"A ratio compares two amounts. Write it 2:3, 2 to 3, or 2/3.","show":"4 cats : 6 dogs\n= 4:6 = 2:3","try":{"p":"5 boys, 7 girls. Ratio boys to girls?","opts":["5:7","7:5","5:12"]}},
+{"e":"📋","say":"Equivalent ratios grow together. Use a table.","show":"2:3 → 4:6 → 6:9","try":{"p":"Which equals 3:4?","opts":["9:12","6:7","4:3"]}},
+{"e":"🚗","say":"A rate compares different units, like miles per hour.","show":"120 miles in 2 h\n= 60 mi per h","try":{"p":"$12 for 4 pens. Price per pen?","opts":["$3","$4","$48"]}},
+{"e":"1️⃣","say":"A unit rate is the amount for one. It helps compare deals.","show":"$6 for 3 = $2 each\n$10 for 4 = $2.50 each","try":{"p":"Better deal?","opts":["$6 for 3","$10 for 4","same"]}},
+{"e":"⭐","say":"Great! Ratios compare, rates use per, unit rate means per one.","show":"300 words in 5 min\n= 60 per min ✅"}]},
+{"t":"Percents","steps":[
+{"e":"🏷️","say":"A sign says 25% off! Percent means out of 100.","show":"25% = 25/100"},
+{"e":"💯","say":"Percent is a ratio out of 100.","show":"50% = 50/100 = 1/2\n10% = 0.1","try":{"p":"75% as a fraction","opts":["3/4","7/5","1/75"]}},
+{"e":"🔢","say":"Find 10% by dividing by 10. Build other percents from it.","show":"10% of 80 = 8\n30% of 80 = 24","try":{"p":"10% of 50 = ?","opts":["5","10","50"]}},
+{"e":"✖️","say":"Or change the percent to a decimal and multiply.","show":"25% of 60\n0.25 × 60 = 15","try":{"p":"50% of 46 = ?","opts":["23","50","92"]}},
+{"e":"🔍","say":"Find the whole from a part: if 20% is 8, then 100% is 40.","show":"20% = 8\n×5 → 100% = 40","try":{"p":"10% is 7. What is 100%?","opts":["70","17","700"]}},
+{"e":"⭐","say":"Super! Percent means per 100. Use 10% or decimals.","show":"20% of 150 = 30 ✅"}]},
+{"t":"Negative Numbers","steps":[
+{"e":"🌡️","say":"Cold days can be below zero. Numbers less than zero are negative!","show":"🌡️ −5°C"},
+{"e":"📏","say":"On a number line, negatives are left of zero.","show":"−3 −2 −1 0 1 2 3","try":{"p":"Which is further left: −4 or 2?","opts":["−4","2","same"]}},
+{"e":"🪞","say":"Opposites are the same distance from 0, on different sides.","show":"−6 and 6\nboth 6 from 0","try":{"p":"Opposite of −9?","opts":["9","−9","0"]}},
+{"e":"⚖️","say":"Farther left means smaller. So −8 is less than −2.","show":"−8 < −2","try":{"p":"Which is greater: −1 or −10?","opts":["−1","−10","same"]}},
+{"e":"📐","say":"Absolute value is distance from 0. It is never negative.","show":"|−7| = 7\n|7| = 7","try":{"p":"|−12| = ?","opts":["12","−12","0"]}},
+{"e":"🗺️","say":"Points can be in all four quadrants of the coordinate plane.","show":"(−3, 2) → 3 left, 2 up","try":{"p":"(4, −1) means…","opts":["4 right, 1 down","4 left, 1 up","1 right, 4 down"]}},
+{"e":"⭐","say":"Great! Left is less, opposites match, absolute value is distance.","show":"−5 < 0 < 5 ✅"}]},
+{"t":"Expressions and Equations","steps":[
+{"e":"📦","say":"A mystery box holds a number. Letters like x stand for unknowns!","show":"📦 + 3 = 10"},
+{"e":"🔤","say":"A variable is a letter for a number. 3n means 3 times n.","show":"n = 4\n3n + 2 = 14","try":{"p":"If x = 5, 2x = ?","opts":["10","25","7"]}},
+{"e":"✍️","say":"Turn words into expressions.","show":"5 more than y → y + 5\ntwice k → 2k","try":{"p":"7 less than m","opts":["m − 7","7 − m","7m"]}},
+{"e":"🧩","say":"Combine like terms and use the distributive property.","show":"3(x + 2) = 3x + 6\n2a + 5a = 7a","try":{"p":"4(y + 1) = ?","opts":["4y + 4","4y + 1","5y"]}},
+{"e":"⚖️","say":"An equation is balanced. Do the opposite to both sides to solve.","show":"x + 7 = 12\nx = 12 − 7 = 5","try":{"p":"Solve 4x = 20","opts":["x = 5","x = 16","x = 80"]}},
+{"e":"⭐","say":"Awesome! Variables stand for numbers, and equations stay balanced.","show":"y − 3 = 9 → y = 12 ✅"}]},
+{"t":"Area of Polygons","steps":[
+{"e":"🏠","say":"How much carpet for a room? Today we find areas of many shapes.","show":"▭ ◺ ▱ ⏢"},
+{"e":"▭","say":"Rectangle: base times height.","show":"A = b × h\n8 × 5 = 40 sq m","try":{"p":"Rectangle 9 by 3. Area?","opts":["27","12","24"]}},
+{"e":"◺","say":"A triangle is half a rectangle.","show":"A = ½ × b × h\n½ × 6 × 4 = 12","try":{"p":"Triangle base 10, height 3. Area?","opts":["15","30","13"]}},
+{"e":"▱","say":"A parallelogram rearranges into a rectangle. Use base times height.","show":"A = b × h\n7 × 4 = 28","try":{"p":"Parallelogram b = 5, h = 6. Area?","opts":["30","11","15"]}},
+{"e":"⏢","say":"Trapezoid: average the two bases, times height.","show":"½ × (4 + 8) × 3\n= 18","try":{"p":"½ × (2 + 6) × 5 = ?","opts":["20","40","13"]}},
+{"e":"🧩","say":"Split odd shapes into rectangles and triangles, then add.","show":"▭ 24 + ◺ 6 = 30","try":{"p":"Parts 15 and 9. Total area?","opts":["24","6","135"]}},
+{"e":"⭐","say":"Great! Base and height are the keys to every area.","show":"A = ½bh, A = bh ✅"}]},
+{"t":"Mean, Median, Mode, and Range","steps":[
+{"e":"📊","say":"Your quiz scores tell a story. These four tools describe a data set.","show":"6, 8, 8, 9, 9, 9, 7"},
+{"e":"➗","say":"Mean: add all values, divide by how many.","show":"2, 4, 9\n15 ÷ 3 = 5","try":{"p":"Mean of 4, 6, 8?","opts":["6","18","4"]}},
+{"e":"🎯","say":"Median: put in order, pick the middle.","show":"3, 5, 7, 9, 11\nmedian = 7","try":{"p":"Median of 8, 2, 5?","opts":["5","8","2"]}},
+{"e":"🔁","say":"Mode: the value that appears most often.","show":"4, 6, 6, 6, 9\nmode = 6","try":{"p":"Mode of 1, 3, 3, 7?","opts":["3","1","7"]}},
+{"e":"↔️","say":"Range: biggest minus smallest. It shows the spread.","show":"12 − 3 = 9","try":{"p":"Range of 5, 14, 9?","opts":["9","14","5"]}},
+{"e":"⚠️","say":"An outlier pulls the mean, but the median stays steady.","show":"2, 3, 4, 31\nmean 10, median 3.5","try":{"p":"Which is less affected by an outlier?","opts":["median","mean","range"]}},
+{"e":"⭐","say":"Super! Mean averages, median is middle, mode is most, range is spread.","show":"📊 ✅"}]}
+]

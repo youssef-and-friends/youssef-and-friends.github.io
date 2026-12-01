@@ -1,0 +1,47 @@
+[
+{"t":"Particles and Matter","steps":[
+{"e":"🧂","say":"Sugar disappears in water, but it’s still there! Matter is made of tiny particles.","show":"🧂 + 💧 → sweet water"},
+{"e":"🔬","say":"All matter is made of particles too small to see.","show":"🎈 air = • • • • particles","try":{"p":"Matter is made of…","opts":["tiny particles","nothing","only light"]}},
+{"e":"🧊","say":"Solids, liquids and gases differ in how particles move.","show":"🧊 packed  💧 slide\n💨 spread out","try":{"p":"In a gas, particles are…","opts":["far apart","packed tight","not moving"]}},
+{"e":"⚖️","say":"When matter changes, total weight stays the same.","show":"100 g ice → 100 g water","try":{"p":"10 g salt + 90 g water = ?","opts":["100 g","90 g","80 g"]}},
+{"e":"🧪","say":"Properties like color, hardness and magnetism help identify materials.","show":"🧲 iron ✔  aluminum ✗","try":{"p":"A magnet can tell iron from…","opts":["aluminum","more iron","steel"]}},
+{"e":"🫧","say":"Mixing can make a new substance. Baking soda plus vinegar makes gas bubbles.","show":"🥄 + 🍶 → 🫧 new gas","try":{"p":"Bubbles from mixing show…","opts":["a new substance","no change","melting"]}},
+{"e":"⭐","say":"Great! Particles make up matter, and mass is always conserved.","show":"• • • = matter ✅"}]},
+{"t":"Plants and Matter","steps":[
+{"e":"🌳","say":"A tiny seed becomes a giant tree. Where does all that matter come from?","show":"🌰 → 🌳"},
+{"e":"🌬️","say":"Plants get most of their matter from air and water, not soil!","show":"💨 CO₂ + 💧 → 🌳","try":{"p":"Plants build bodies mostly from…","opts":["air and water","soil only","rocks"]}},
+{"e":"☀️","say":"Photosynthesis uses sunlight to make sugar food in the leaves.","show":"☀️ + CO₂ + 💧\n→ 🍬 sugar + O₂","try":{"p":"Photosynthesis needs…","opts":["sunlight","darkness","snow"]}},
+{"e":"🍎","say":"Energy in food first came from the sun.","show":"☀️ → 🌾 → 🍞 → 🧒","try":{"p":"The energy in your bread came from…","opts":["the sun","the oven only","the table"]}},
+{"e":"🫁","say":"Plants give off oxygen that animals breathe.","show":"🌿 → O₂ → 🐕","try":{"p":"Plants release…","opts":["oxygen","plastic","sand"]}},
+{"e":"⭐","say":"Wonderful! Plants turn air, water and sunlight into food.","show":"☀️💨💧 → 🌿 ✅"}]},
+{"t":"Ecosystems and Food Webs","steps":[
+{"e":"🦊","say":"A fox eats a rabbit, a rabbit eats grass. Everything is connected!","show":"🌾 → 🐇 → 🦊"},
+{"e":"🌿","say":"Producers make their own food. Plants are producers.","show":"🌿 ☀️ → food","try":{"p":"Which is a producer?","opts":["grass","lion","mushroom"]}},
+{"e":"🐇","say":"Consumers eat other living things for energy.","show":"🐇 eats 🌾\n🦊 eats 🐇","try":{"p":"A rabbit is a…","opts":["consumer","producer","rock"]}},
+{"e":"🍄","say":"Decomposers break down dead things and return nutrients to soil.","show":"🍂 → 🍄🪱 → 🟫 soil","try":{"p":"Which is a decomposer?","opts":["mushroom","hawk","tree"]}},
+{"e":"🕸️","say":"A food web shows many food chains linked together. Arrows show energy flow.","show":"🌾→🐇→🦊\n🌾→🐭→🦉","try":{"p":"Arrows in a food web show…","opts":["energy flow","wind","time"]}},
+{"e":"⚠️","say":"If one part disappears, others are affected.","show":"🐇 ✗ → 🦊 hungry","try":{"p":"If grass dies, rabbits…","opts":["have less food","grow bigger","fly"]}},
+{"e":"⭐","say":"Great! Energy flows from the sun to producers to consumers.","show":"☀️→🌿→🐇→🦊 ✅"}]},
+{"t":"Earth's Spheres and Water","steps":[
+{"e":"🌍","say":"Earth has four big parts that work together: rock, water, air and life.","show":"🪨 💧 💨 🌱"},
+{"e":"🔵","say":"Geosphere is rock, hydrosphere is water, atmosphere is air, biosphere is life.","show":"geo🪨 hydro💧\natmo💨 bio🌱","try":{"p":"The atmosphere is…","opts":["air","rock","animals"]}},
+{"e":"🔗","say":"The spheres affect each other. Rain wears down mountains.","show":"💧 rain → 🪨 erosion","try":{"p":"Wind shaping rocks links…","opts":["air and rock","water and life","life and space"]}},
+{"e":"🌊","say":"Most of Earth’s water is salty ocean. Very little is fresh water we can drink.","show":"🌊 97% salty\n💧 3% fresh","try":{"p":"Most of Earth’s water is…","opts":["salty ocean","in rivers","in clouds"]}},
+{"e":"🧊","say":"Most fresh water is frozen in glaciers and ice caps.","show":"💧 fresh → 🧊 mostly ice","try":{"p":"Where is most fresh water?","opts":["ice","lakes","puddles"]}},
+{"e":"♻️","say":"Communities protect resources: recycle, save water, reduce pollution.","show":"🚿 short showers\n♻️ recycle","try":{"p":"A way to protect water is…","opts":["don’t waste it","pour oil in rivers","leave taps on"]}},
+{"e":"⭐","say":"Super! Four spheres interact, and fresh water is precious.","show":"🪨💧💨🌱 ✅"}]},
+{"t":"Gravity","steps":[
+{"e":"🍎","say":"Drop an apple and it falls down. Why? Gravity!","show":"🍎 ↓ 🌍"},
+{"e":"⬇️","say":"Gravity is a pull. Earth pulls things toward its center.","show":"🌍 pulls → ⬇️","try":{"p":"Gravity is a…","opts":["pull","push","light"]}},
+{"e":"🌐","say":"Down means toward Earth’s center, everywhere on the planet.","show":"🌍 ↓ from all sides","try":{"p":"In Egypt and in the USA, things fall…","opts":["toward Earth’s center","up","sideways"]}},
+{"e":"🏀","say":"That is why a ball thrown up always comes back down.","show":"🏀 ↑ … ↓","try":{"p":"A ball thrown up will…","opts":["fall back","float away","stop in air"]}},
+{"e":"🌙","say":"Gravity also keeps the moon going around Earth.","show":"🌍 ⟲ 🌙","try":{"p":"What keeps the moon near Earth?","opts":["gravity","wind","magnets"]}},
+{"e":"⭐","say":"Great! Earth’s gravity pulls everything toward its center.","show":"⬇️ 🌍 ✅"}]},
+{"t":"Sun, Stars and Shadows","steps":[
+{"e":"☀️","say":"The sun is a star! It looks big only because it is close to us.","show":"☀️ = ⭐ close"},
+{"e":"🔭","say":"Stars are far away, so they look small and dim.","show":"⭐ far = dim\n☀️ near = bright","try":{"p":"Why does the sun look brighter than stars?","opts":["it is closer","it is bigger than all","stars are off"]}},
+{"e":"🌍","say":"Earth spins once a day. That makes day and night.","show":"🌍 spin 24 h\n🌞 day  🌙 night","try":{"p":"One full spin of Earth takes…","opts":["one day","one year","one month"]}},
+{"e":"👤","say":"Shadows change in a day: long in morning, short at noon, long at evening.","show":"🌅 long 👤  🌞 short  🌇 long","try":{"p":"Shortest shadow is near…","opts":["noon","sunrise","sunset"]}},
+{"e":"🌌","say":"Earth orbits the sun once a year, so we see different stars in different seasons.","show":"🌍 → ☀️ 1 year\nwinter ✨ ≠ summer ✨","try":{"p":"Earth goes around the sun in…","opts":["one year","one day","one week"]}},
+{"e":"⭐","say":"Awesome! Spinning gives day and night, orbiting gives the seasons’ stars.","show":"🌍⟳ day  🌍→☀️ year ✅"}]}
+]

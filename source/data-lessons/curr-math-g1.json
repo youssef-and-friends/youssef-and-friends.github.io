@@ -1,0 +1,44 @@
+[
+{"t":"Adding Within 20","steps":[
+{"e":"🍎🍎","say":"Adding means putting groups together. You have 3 apples and get 2 more. How many now?","show":"🍎🍎🍎 + 🍎🍎\n= 5 apples"},
+{"e":"🔢","say":"Start with the bigger number and count on. Say 8, then count 9, 10, 11.","show":"8 + 3\n8 → 9, 10, 11","try":{"p":"Count on: 7 + 2 = ?","opts":["9","8","10"]}},
+{"e":"🔟","say":"Make a ten to add fast. Take 2 from the 5 to fill up the 8.","show":"8 + 5\n→ 10 + 3 = 13","try":{"p":"9 + 4 = 10 + ?","opts":["3","4","5"]}},
+{"e":"👯","say":"Doubles are easy to remember. Doubles plus one is one more.","show":"6 + 6 = 12\n6 + 7 = 13","try":{"p":"If 5 + 5 = 10, then 5 + 6 = ?","opts":["11","10","12"]}},
+{"e":"🔄","say":"You can add in any order. The answer stays the same.","show":"4 + 9 = 13\n9 + 4 = 13","try":{"p":"3 + 8 = 8 + ?","opts":["3","8","11"]}},
+{"e":"⭐","say":"Great job! Count on, make a ten, or use doubles to add.","show":"7 + 6 = 13 ✅"}]},
+{"t":"Subtracting Within 20","steps":[
+{"e":"🍪","say":"Subtracting means taking away. You have 5 cookies and eat 2. How many are left?","show":"🍪🍪🍪🍪🍪 − 🍪🍪\n= 3 left"},
+{"e":"⬅️","say":"Count back from the big number. Start at 12 and count back 3.","show":"12 − 3\n12 → 11, 10, 9","try":{"p":"Count back: 10 − 2 = ?","opts":["8","9","12"]}},
+{"e":"🔟","say":"Go down to ten first. Then take away the rest.","show":"13 − 5\n13 − 3 = 10, 10 − 2 = 8","try":{"p":"14 − 6: first 14 − 4 = ?","opts":["10","8","12"]}},
+{"e":"🔗","say":"Use an addition fact you know. Adding helps you subtract!","show":"9 + 6 = 15\nso 15 − 6 = 9","try":{"p":"8 + 7 = 15, so 15 − 7 = ?","opts":["8","7","9"]}},
+{"e":"❓","say":"A missing number puzzle is a subtraction too. What plus 4 makes 11?","show":"? + 4 = 11\n11 − 4 = 7","try":{"p":"? + 5 = 12","opts":["7","6","17"]}},
+{"e":"⭐","say":"Super! Count back, go to ten, or think of adding.","show":"16 − 9 = 7 ✅"}]},
+{"t":"Tens and Ones","steps":[
+{"e":"🥢","say":"Big numbers are made of tens and ones. Ten sticks in a bundle make one ten!","show":"|||||||||| = 1 ten"},
+{"e":"🔢","say":"In 34, the 3 means 3 tens. The 4 means 4 ones.","show":"34 = 3 tens + 4 ones\n30 + 4","try":{"p":"How many tens in 52?","opts":["5","2","52"]}},
+{"e":"➕","say":"Add tens to tens and ones to ones.","show":"23 + 14\n20+10=30, 3+4=7 → 37","try":{"p":"41 + 6 = ?","opts":["47","101","45"]}},
+{"e":"🔟","say":"Ten more or ten less changes only the tens digit.","show":"45 → 55 (10 more)\n45 → 35 (10 less)","try":{"p":"What is 10 more than 62?","opts":["72","63","52"]}},
+{"e":"🧱","say":"Add whole tens by counting tens. 30 + 20 is 3 tens and 2 tens.","show":"30 + 20 = 50\n3 tens + 2 tens = 5 tens","try":{"p":"40 + 30 = ?","opts":["70","43","700"]}},
+{"e":"⭐","say":"Well done! Every two digit number is tens and ones.","show":"68 = 6 tens + 8 ones ✅"}]},
+{"t":"Comparing Numbers","steps":[
+{"e":"🐊","say":"Who has more? Today we compare numbers with special signs.","show":"> greater  < less  = same"},
+{"e":"🔟","say":"Look at the tens first. More tens means a bigger number.","show":"42 vs 38\n4 tens > 3 tens → 42 > 38","try":{"p":"Which is bigger: 51 or 49?","opts":["51","49","same"]}},
+{"e":"1️⃣","say":"If the tens are the same, look at the ones.","show":"67 vs 64\n7 ones > 4 ones → 67 > 64","try":{"p":"Which is bigger: 25 or 28?","opts":["28","25","same"]}},
+{"e":"🐊","say":"The open mouth eats the bigger number. The point faces the smaller one.","show":"🐊 9 > 3\n3 < 9","try":{"p":"15 ___ 51","opts":["<",">","="]}},
+{"e":"🔢","say":"We can count all the way to 120. After 100 comes 101, 102...","show":"98, 99, 100, 101, 102","try":{"p":"What comes after 109?","opts":["110","1010","100"]}},
+{"e":"⭐","say":"Great! Check tens first, then ones, then pick the sign.","show":"73 > 37 ✅"}]},
+{"t":"Length and Time","steps":[
+{"e":"📏","say":"We can measure how long things are and tell what time it is!","show":"📏 length   🕐 time"},
+{"e":"🖍️","say":"Compare lengths by lining things up at the same start.","show":"🖍️🖍️🖍️ long\n🖍️ short","try":{"p":"Which is longer, a bus or a pencil?","opts":["bus","pencil","same"]}},
+{"e":"📎","say":"Measure with same-size units, end to end, no gaps.","show":"📎📎📎📎 = 4 clips long","try":{"p":"A book is 6 paper clips long. Its length is?","opts":["6 clips","6 books","3 clips"]}},
+{"e":"🕐","say":"The short hand shows the hour. When the long hand is on 12, it is o’clock.","show":"short → 3, long → 12\n= 3:00","try":{"p":"Short hand on 7, long hand on 12. Time?","opts":["7:00","12:07","12:00"]}},
+{"e":"🕧","say":"When the long hand points to 6, it is half past.","show":"long hand on 6\n4:30 = half past 4","try":{"p":"Half past 2 is written as?","opts":["2:30","2:00","6:02"]}},
+{"e":"⭐","say":"Nice work! Line up to measure, and read the clock hands.","show":"📏 + 🕐 ✅"}]},
+{"t":"Shapes and Equal Parts","steps":[
+{"e":"🔺","say":"Shapes are all around us. A pizza is a circle, a door is a rectangle!","show":"⚪ 🔺 🟥 ▭"},
+{"e":"📐","say":"Count sides and corners to name a shape. A triangle has 3 sides.","show":"🔺 3 sides, 3 corners\n🟥 4 sides, 4 corners","try":{"p":"How many sides does a triangle have?","opts":["3","4","0"]}},
+{"e":"🧊","say":"Color or size does not change a shape. A big red square is still a square.","show":"🟥 🟦 = squares","try":{"p":"A tiny blue triangle is a…","opts":["triangle","circle","square"]}},
+{"e":"🍕","say":"Cut a shape into 2 equal parts. Each part is one half.","show":"⚪ → ◐ ◑\n2 halves","try":{"p":"2 equal parts are called…","opts":["halves","fourths","thirds"]}},
+{"e":"🍰","say":"Cut into 4 equal parts. Each part is one fourth, or a quarter.","show":"🟥 → ▫▫▫▫\n4 fourths","try":{"p":"Which part is smaller: a half or a fourth?","opts":["a fourth","a half","same"]}},
+{"e":"⭐","say":"Awesome! Shapes have sides and corners, and can be cut into equal parts.","show":"halves ◐  fourths ⊕ ✅"}]}
+]

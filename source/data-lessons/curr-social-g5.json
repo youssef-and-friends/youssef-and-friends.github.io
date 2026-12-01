@@ -1,0 +1,48 @@
+[
+{"t":"The First Americans","steps":[
+{"e":"🪶","say":"Thousands of years ago, the first people arrived in the Americas. How did they get here?","show":"🌏 Asia → 🌎 Americas"},
+{"e":"🧊","say":"Many scientists think people crossed a land bridge from Asia during the Ice Age.","show":"🧊 Beringia land bridge\nAsia ↔ Alaska","try":{"p":"The land bridge connected Asia and…","opts":["Alaska","Egypt","Europe"]}},
+{"e":"🏹","say":"Early people hunted big animals like mammoths and gathered plants.","show":"🏹 → 🦣 mammoth","try":{"p":"Early hunters chased…","opts":["mammoths","dinosaurs","cars"]}},
+{"e":"🌽","say":"Farming corn let people settle in villages and grow cultures.","show":"🌽 farming → 🏘️ villages","try":{"p":"Farming helped people…","opts":["settle in one place","stop eating","travel more"]}},
+{"e":"🏛️","say":"Great civilizations grew: Maya, Aztec and Inca built cities and temples.","show":"🏛️ Maya  Aztec  Inca","try":{"p":"Which was an American civilization?","opts":["Inca","Romans","Vikings"]}},
+{"e":"🌎","say":"In North America, hundreds of nations adapted to deserts, forests and plains.","show":"🏜️🌲🌾 → many nations","try":{"p":"Native nations adapted to their…","opts":["environment","phones","cars"]}},
+{"e":"⭐","say":"Great! The first Americans built rich cultures long before Europeans came.","show":"🧊→🏹→🌽→🏛️ ✅"}]},
+{"t":"Age of Exploration","steps":[
+{"e":"⛵","say":"In the 1400s, European ships set out to explore the world. Let’s sail along!","show":"⛵ 1400s–1600s"},
+{"e":"🌶️","say":"Europeans wanted spices, gold and new routes to Asia.","show":"🌶️💰 → 🗺️ new routes","try":{"p":"Europeans wanted a sea route to…","opts":["Asia","Antarctica","the Moon"]}},
+{"e":"🧭","say":"New tools like the caravel ship and compass made long trips possible.","show":"⛵ caravel  🧭 compass","try":{"p":"Which helped long voyages?","opts":["the caravel","the airplane","the train"]}},
+{"e":"🌎","say":"Columbus reached the Americas in 1492, sailing for Spain.","show":"🇪🇸 → ⛵ → 🌎 1492","try":{"p":"Columbus sailed for…","opts":["Spain","England","China"]}},
+{"e":"🔁","say":"The Columbian Exchange moved plants, animals and diseases between worlds.","show":"🌽🥔 → Europe\n🐎🐄 → Americas","try":{"p":"Which came from the Americas to Europe?","opts":["potatoes","horses","cows"]}},
+{"e":"⚠️","say":"Diseases from Europe killed many Native people. Exploration had a heavy cost.","show":"🦠 → 🪶 ⬇","try":{"p":"Many Native people died from…","opts":["new diseases","too much food","the cold only"]}},
+{"e":"⭐","say":"Super! Exploration connected the world, with gains and great losses.","show":"⛵🔁🌎 ✅"}]},
+{"t":"The 13 Colonies","steps":[
+{"e":"🏘️","say":"England started 13 colonies on America’s east coast. Let’s explore them!","show":"🇬🇧 → 13 🏘️"},
+{"e":"🗺️","say":"The colonies formed three regions: New England, Middle and Southern.","show":"New England\nMiddle\nSouthern","try":{"p":"How many colonial regions?","opts":["3","13","5"]}},
+{"e":"🐟","say":"New England had rocky soil, so people fished, built ships and traded.","show":"🐟 ⛵ 🌲 New England","try":{"p":"New England was known for…","opts":["fishing and ships","cotton","deserts"]}},
+{"e":"🌾","say":"Middle colonies grew wheat. They were called the breadbasket colonies.","show":"🌾 Middle colonies","try":{"p":"Breadbasket colonies grew…","opts":["wheat","rice only","fish"]}},
+{"e":"🌿","say":"Southern colonies had big plantations growing tobacco, rice and cotton, using enslaved people.","show":"🌿 tobacco 🍚 rice\nplantations","try":{"p":"Southern colonies grew…","opts":["tobacco","apples only","ice"]}},
+{"e":"🏛️","say":"Jamestown in 1607 was the first lasting English colony.","show":"🏘️ Jamestown 1607","try":{"p":"The first lasting English colony was…","opts":["Jamestown","Boston","New York"]}},
+{"e":"⭐","say":"Great! Geography shaped how each colonial region lived.","show":"🐟🌾🌿 ✅"}]},
+{"t":"The American Revolution","steps":[
+{"e":"🔔","say":"Why did the colonies fight Britain? Let’s find out how America was born!","show":"🇬🇧 vs 13 colonies"},
+{"e":"💵","say":"Britain taxed the colonists, but they had no vote in Parliament.","show":"No taxation\nwithout representation","try":{"p":"Colonists were upset about taxes without…","opts":["representation","food","ships"]}},
+{"e":"☕","say":"In the Boston Tea Party, colonists dumped British tea into the harbor.","show":"☕ → 🌊 Boston 1773","try":{"p":"The Boston Tea Party was a protest against…","opts":["taxes","schools","farms"]}},
+{"e":"📜","say":"The Declaration of Independence was signed on July 4, 1776. Jefferson wrote it.","show":"📜 July 4, 1776\nJefferson","try":{"p":"Who wrote the Declaration?","opts":["Thomas Jefferson","Abraham Lincoln","Rosa Parks"]}},
+{"e":"⚔️","say":"George Washington led the army. France helped. America won in 1783.","show":"🎖️ Washington\n🇫🇷 help → 🇺🇸 wins","try":{"p":"Who led the Continental Army?","opts":["George Washington","King George","Columbus"]}},
+{"e":"⭐","say":"Awesome! Colonists fought for freedom and created the United States.","show":"☕→📜→⚔️→🇺🇸 ✅"}]},
+{"t":"Constitution and Bill of Rights","steps":[
+{"e":"📜","say":"A new country needs a plan. The Constitution is America’s rulebook!","show":"📜 We the People"},
+{"e":"🏛️","say":"Leaders met in Philadelphia in 1787 to write the Constitution.","show":"🏛️ Philadelphia 1787","try":{"p":"The Constitution was written in…","opts":["1787","1492","1950"]}},
+{"e":"⚖️","say":"It splits power so no one person has too much. That is checks and balances.","show":"power ➗ 3 branches","try":{"p":"Checks and balances stop…","opts":["one group getting too much power","all laws","voting"]}},
+{"e":"🔟","say":"The Bill of Rights is the first 10 amendments. It protects freedoms.","show":"📜 10 amendments","try":{"p":"How many amendments in the Bill of Rights?","opts":["10","50","3"]}},
+{"e":"🗣️","say":"The First Amendment protects speech, religion, press and peaceful gatherings.","show":"1st: 🗣️ 🛐 📰 👥","try":{"p":"Free speech is in which amendment?","opts":["First","Tenth","Fifth"]}},
+{"e":"✏️","say":"The Constitution can be changed with amendments. Today there are 27.","show":"27 amendments","try":{"p":"Changes to the Constitution are called…","opts":["amendments","taxes","treaties"]}},
+{"e":"⭐","say":"Great! The Constitution sets the plan, the Bill of Rights guards freedoms.","show":"📜 + 🔟 ✅"}]},
+{"t":"Three Branches of Government","steps":[
+{"e":"🌳","say":"The US government has three branches, like a tree. Each has its own job!","show":"🏛️ 📜 ⚖️"},
+{"e":"📜","say":"The legislative branch, Congress, makes laws. It has the Senate and the House.","show":"📜 Congress\nSenate + House","try":{"p":"Which branch makes laws?","opts":["legislative","executive","judicial"]}},
+{"e":"🎩","say":"The executive branch, led by the president, carries out laws.","show":"🎩 President → carries out","try":{"p":"The president leads the … branch","opts":["executive","judicial","legislative"]}},
+{"e":"⚖️","say":"The judicial branch, with the Supreme Court, explains laws.","show":"⚖️ Supreme Court\n9 justices","try":{"p":"The Supreme Court is in the … branch","opts":["judicial","executive","legislative"]}},
+{"e":"🔄","say":"Each branch checks the others. The president can veto. Congress can override.","show":"📜 → 🎩 veto ✗\n→ 📜 override ⅔","try":{"p":"A president rejecting a bill is a…","opts":["veto","vote","verdict"]}},
+{"e":"⭐","say":"Super! Make, carry out, and explain laws, with checks and balances.","show":"📜🎩⚖️ ✅"}]}
+]

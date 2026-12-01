@@ -1,0 +1,182 @@
+{
+"g6-en-087": [
+{"p":"Who was Dr. Mona?","opts":["The children’s aunt and a chemistry teacher","Their grandmother","A baker"]},
+{"p":"Why is melting butter a physical change?","opts":["It is still butter, just in a different state","It makes a new substance","It gives off light"]},
+{"p":"How did Zaki know the sugar was still in the milk?","opts":["The milk tasted sweet","He could see the grains","It turned blue"]},
+{"p":"What made the cake rise?","opts":["Bubbles of carbon dioxide from baking powder","The eggs alone","Melted butter"]},
+{"p":"Which is a sign of a chemical change?","opts":["A new smell appears","Something is cut","Something melts"]},
+{"p":"What did Grandma say about her cooking?","opts":["She had done chemistry for sixty years without knowing","She hated baking","She never used ovens"]},
+{"p":"What experiment did Leila plan for next week?","opts":["Forgetting the baking powder","Baking without eggs","Freezing the cake"]}
+],
+"g6-en-088": [
+{"p":"Where did Hana spend Wednesday evenings?","opts":["At the city library","At her grandmother’s house","At school"]},
+{"p":"What did Hana decide to do instead of letting her imagination run wild?","opts":["Collect data","Run home","Call the police"]},
+{"p":"When did the tapping always begin?","opts":["A few minutes after the big lights switched off","At noon","When someone knocked"]},
+{"p":"What did the old pipe carry?","opts":["Hot water from the boiler to radiators","Cold drinking water","Air"]},
+{"p":"Why do engineers leave gaps in bridges and railways?","opts":["So metal can expand when it gets hot","To save metal","So water can drain"]},
+{"p":"How did Mr. Karim stop the tapping?","opts":["He added rubber pads between the pipe and brackets","He turned off the boiler","He removed the pipe"]},
+{"p":"What was Hana’s newsletter report called?","opts":["The Ghost in the Pipes","The Library at Night","Hot and Cold"]}
+],
+"g6-en-089": [
+{"p":"What did Daedalus build for King Minos?","opts":["The Labyrinth","A ship","A tower of gold"]},
+{"p":"What gave Daedalus the idea of flying?","opts":["Watching seabirds circle the tower","A dream","A book"]},
+{"p":"What did Daedalus use to hold the small feathers?","opts":["Soft wax from candles","Glue from fish","Iron nails"]},
+{"p":"What would happen if Icarus flew too low?","opts":["Sea spray would make the feathers heavy","The sun would melt the wax","Birds would attack"]},
+{"p":"How did Icarus feel as he flew?","opts":["Full of joy and pride","Afraid and careful","Tired and bored"]},
+{"p":"What did Daedalus name in memory of his son?","opts":["The island of Icaria","The Labyrinth","The city of Crete"]},
+{"p":"What does flew too close to the sun mean today?","opts":["Pride led someone into trouble","Someone became very tanned","Someone won a race"]}
+],
+"g6-en-090": [
+{"p":"Why did Karim’s family move to Cairo?","opts":["His mother got a new job there","They wanted a bigger house","His school closed"]},
+{"p":"Who was Karim’s best friend in Alexandria?","opts":["Hazem","Adam","Ziad"]},
+{"p":"What did Karim miss doing with his father?","opts":["Morning walks along the Corniche","Fishing on a boat","Playing football"]},
+{"p":"What did Karim’s father say feelings after moving show?","opts":["That you loved the place you left","That you are weak","That you should move back"]},
+{"p":"What did Karim and Hazem plan to do every Friday?","opts":["Play an online chess game","Visit each other","Write letters"]},
+{"p":"How did Karim feel on his first day at the new school?","opts":["Nervous, with butterflies","Calm and bored","Angry"]},
+{"p":"What did Karim decide home really is?","opts":["The people and moments that fill it","Only an address","The house by the sea"]}
+],
+"g6-en-091": [
+{"p":"Near which bay was Pompeii?","opts":["The Bay of Naples","The Bay of Alexandria","The Bay of Athens"]},
+{"p":"In what year did Vesuvius erupt?","opts":["79 CE","1748 CE","79 BCE"]},
+{"p":"What did Pliny the Younger say the eruption cloud looked like?","opts":["A giant umbrella pine tree","A mushroom","A dragon"]},
+{"p":"When did digging at Pompeii begin?","opts":["1748","79","1900"]},
+{"p":"What does cave canem mean?","opts":["Beware of the dog","Welcome home","Shop open"]},
+{"p":"Why did Pompeii streets have tall stepping stones?","opts":["So people could cross without stepping in mud and water","For carts to climb","To mark houses"]},
+{"p":"How did later archaeologists work differently from early diggers?","opts":["They recorded where each object was found","They looked only for gold","They worked faster"]}
+],
+"g6-en-092": [
+{"p":"What is the particle model of matter?","opts":["Everything is made of tiny moving particles","Matter never moves","Only gases have particles"]},
+{"p":"Why does a liquid take the shape of its container?","opts":["Its particles can slide past one another","Its particles are locked in place","It has no particles"]},
+{"p":"What does a gas do in a container?","opts":["Spreads out to fill it completely","Sinks to the bottom","Keeps its own shape"]},
+{"p":"What does temperature measure?","opts":["How fast particles move on average","How heavy an object is","How big an object is"]},
+{"p":"At what temperature does water boil at sea level?","opts":["100 degrees Celsius","0 degrees Celsius","50 degrees Celsius"]},
+{"p":"Why do cold glasses get wet on the outside?","opts":["Water vapor condenses on them","They leak","Ice melts through the glass"]},
+{"p":"What is diffusion?","opts":["Particles spreading out by moving and bumping","Water freezing","Light bending"]}
+],
+"g6-en-093": [
+{"p":"Who were Grandma Samia’s letters written to?","opts":["Grandpa, who worked abroad","Her sister","Dalia"]},
+{"p":"What were most of the letters about?","opts":["Ordinary things like weather and neighbors","Secret missions","Math problems"]},
+{"p":"Which book did the cousins use to decode the numbers?","opts":["A small poetry book with Grandpa’s initials","A cookbook","A dictionary"]},
+{"p":"What did the first decoded message say?","opts":["The key is","Find the box","Look in the tin"]},
+{"p":"Where was the brass key hidden?","opts":["At the bottom of the blue button tin","Under a rug","Inside a book"]},
+{"p":"What recipe was in the secret drawer?","opts":["Grandpa’s date cookies","Grandma’s cake","Basbousa"]},
+{"p":"Why had Grandpa hidden the recipe?","opts":["Grandma always teased him about his cooking","It was a secret family business","He forgot it"]}
+],
+"g6-en-094": [
+{"p":"What was the origin, the point (0, 0), in the treasure hunt?","opts":["The flagpole","The camp kitchen","A bench"]},
+{"p":"What does a negative x-value mean in this hunt?","opts":["Go west","Go east","Go north"]},
+{"p":"In which quadrant is the point (3, 4)?","opts":["Quadrant I","Quadrant II","Quadrant IV"]},
+{"p":"In which quadrant is the point (−5, 2)?","opts":["Quadrant II","Quadrant I","Quadrant III"]},
+{"p":"How are the quadrants numbered?","opts":["Counterclockwise from the top right","Clockwise from the bottom left","Left to right"]},
+{"p":"Why did other teams go the wrong way?","opts":["They mixed up the order of x and y","They lost their cards","They ran too fast"]},
+{"p":"Where was the treasure found?","opts":["Behind the camp kitchen","Under the flagpole","In the lake"]}
+],
+"g6-en-095": [
+{"p":"Who founded the Maurya Empire?","opts":["Chandragupta Maurya","Ashoka","Kautilya"]},
+{"p":"What was the capital of the Maurya Empire?","opts":["Pataliputra","Delhi","Sarnath"]},
+{"p":"What does the word dhamma mean?","opts":["Right conduct or moral law","War","Empire"]},
+{"p":"How did Ashoka treat other religions?","opts":["He respected them and asked people to respect each other","He banned them","He ignored them"]},
+{"p":"What did Ashoka do for travelers?","opts":["Dug wells, planted shade trees, and built rest houses","Charged them taxes","Closed the roads"]},
+{"p":"Who deciphered the Brahmi script in 1837?","opts":["James Prinsep","Champollion","Aryabhata"]},
+{"p":"What important question does Ashoka’s story raise?","opts":["Can a powerful leader admit a mistake and change?","Is war always good?","Should kings build pillars?"]}
+],
+"g6-en-096": [
+{"p":"What starts every sound?","opts":["A vibration","A light","A wind"]},
+{"p":"What is a compression in a sound wave?","opts":["Where air particles are squeezed close together","Where particles are spread apart","Where sound stops"]},
+{"p":"Why is sound called a longitudinal wave?","opts":["Particles move back and forth in the direction the wave travels","It travels a long way","It moves up and down"]},
+{"p":"In which material does sound travel fastest?","opts":["Steel","Water","Air"]},
+{"p":"What happens when a guitar string is plucked harder?","opts":["The sound is louder","The pitch is higher","The sound is quieter"]},
+{"p":"What is ultrasound?","opts":["Sound too high for humans to hear","Very loud sound","Sound in space"]},
+{"p":"How do astronauts talk on spacewalks?","opts":["Using radios","By shouting","By tapping helmets"]}
+],
+"g6-en-097": [
+{"p":"Where did Sofia and Ziad find the dog?","opts":["Under a tree in their street","At the vet","In the school yard"]},
+{"p":"What did the dog do when Ziad said sit?","opts":["Sat politely and lifted a paw","Ran away","Barked loudly"]},
+{"p":"What did the cut-off rope suggest?","opts":["The dog had been tied up and pulled free","The dog was a stray","Someone was walking it"]},
+{"p":"What did painters have in front of the primary school?","opts":["Scaffolding","A truck","A fence"]},
+{"p":"What was the dog’s name?","opts":["Simsim","Mishmish","Lucky"]},
+{"p":"What did Mr. Hassan bring the families the next day?","opts":["A box of sweets","Flowers","A new leash"]},
+{"p":"What poster did the children make?","opts":["If You Find a Lost Pet","Beware of the Dog","Paint Here"]}
+],
+"g6-en-098": [
+{"p":"Where did King Dionysius rule?","opts":["Syracuse on Sicily","Athens","Rome"]},
+{"p":"What did Damocles often tell the king?","opts":["He must be the happiest man in the world","He should give away his gold","He was a poor ruler"]},
+{"p":"What did the king offer Damocles?","opts":["To be ruler for a whole day","A bag of gold","A new house"]},
+{"p":"What held the sword above the throne?","opts":["A single hair from a horse’s tail","A strong rope","A chain"]},
+{"p":"How did Damocles feel after seeing the sword?","opts":["Frozen with fear","Proud","Hungry"]},
+{"p":"Who retold this story more than two thousand years ago?","opts":["Cicero","Homer","Herodotus"]},
+{"p":"What does the sword of Damocles describe today?","opts":["A danger that hangs over someone","A great reward","A brave soldier"]}
+],
+"g6-en-099": [
+{"p":"Around what year did the Gupta Empire rise?","opts":["320 CE","1202 CE","825 CE"]},
+{"p":"Who was the most famous Gupta poet?","opts":["Kalidasa","Aryabhata","Brahmagupta"]},
+{"p":"What value for pi did Aryabhata calculate?","opts":["Close to 3.1416","Exactly 3","About 4"]},
+{"p":"In 305, what does the 3 stand for?","opts":["Three hundreds","Three tens","Three ones"]},
+{"p":"What does the Sanskrit word shunya mean?","opts":["Empty","One","Ten"]},
+{"p":"Who introduced the new numerals to Europe in 1202?","opts":["Fibonacci","al-Khwarizmi","Brahmagupta"]},
+{"p":"What Gupta-era object has resisted rust for about 1,600 years?","opts":["An iron pillar in Delhi","A gold crown","A bronze bell"]}
+],
+"g6-en-100": [
+{"p":"What is the carbon cycle?","opts":["The loop carbon atoms move through on Earth","A bicycle race","A kind of rock"]},
+{"p":"What does photosynthesis release?","opts":["Oxygen","Carbon dioxide","Coal"]},
+{"p":"What happens when Laila’s body breaks down the mango’s sugar?","opts":["She breathes out carbon dioxide","She makes oxygen","She makes coal"]},
+{"p":"What do decomposers do?","opts":["Break down dead plants and release carbon","Make sunlight","Build shells"]},
+{"p":"What can sea shells slowly form on the seafloor?","opts":["Rocks like limestone","Oil","Sand dunes"]},
+{"p":"What happens to oceans that absorb extra carbon dioxide?","opts":["The water becomes slightly more acidic","It becomes fresh water","It freezes"]},
+{"p":"Which action helps keep carbon stored in trees?","opts":["Planting and protecting forests","Burning coal","Cutting down forests"]}
+],
+"g6-en-101": [
+{"p":"Where was Grandpa Mahmoud’s garden?","opts":["Fayoum","Siwa","Alexandria"]},
+{"p":"Who did Hamza first blame for the holes?","opts":["The neighbor’s goat","A dog","Nadia"]},
+{"p":"How many toes did each footprint show?","opts":["Five","Two","Three"]},
+{"p":"How did the children catch the digger on camera?","opts":["An outdoor camera that takes pictures when something moves","They stayed awake all night","They set a trap"]},
+{"p":"What does nocturnal mean?","opts":["Active at night","Active in the morning","Sleeps all winter"]},
+{"p":"Why should hedgehogs not be given milk?","opts":["It can upset their stomachs","They are allergic to cups","It makes them grow too fast"]},
+{"p":"What did Grandpa name the hedgehog?","opts":["The Night Gardener","The Digger","Spiky"]}
+],
+"g6-en-102": [
+{"p":"In which neighborhood was the little library?","opts":["Maadi","Heliopolis","Zamalek"]},
+{"p":"What is a little free library?","opts":["A box where anyone can take or leave a book","A shop that sells books","A school library"]},
+{"p":"Who helped design the library box?","opts":["Hiro’s mother, an architect","Diego’s teacher","The building manager"]},
+{"p":"Why did the roof slant?","opts":["So rain would run off","To look pretty","To hold more books"]},
+{"p":"What problem happened a week after opening?","opts":["Rain leaked and three books got wet","Someone stole the box","No one took any books"]},
+{"p":"Which books disappeared fastest?","opts":["Chapter books","Picture books","Cookbooks"]},
+{"p":"What did children on two other streets ask for?","opts":["Help building their own libraries","Their books back","A bigger box"]}
+],
+"g6-en-103": [
+{"p":"Where is Ras Mohammed National Park?","opts":["At the southern tip of the Sinai Peninsula","Near Alexandria","In Aswan"]},
+{"p":"What was Uncle Hesham’s job?","opts":["Diving instructor","Fisherman","Boat builder"]},
+{"p":"What was rule one?","opts":["Never stand on the coral","Always swim alone","Feed the fish"]},
+{"p":"Who was Laila’s snorkel buddy?","opts":["Karim from Alexandria","Uncle Hesham","Her cousin Ali"]},
+{"p":"What animal glided past them?","opts":["A green sea turtle","A shark","A dolphin"]},
+{"p":"What signal did Laila use to call the boat?","opts":["She raised one arm high","She blew a whistle","She splashed water"]},
+{"p":"What new rule did Laila write?","opts":["Know the plan before you need it","Never go snorkeling","Always swim against the current"]}
+],
+"g6-en-104": [
+{"p":"Where did the Maya civilization live?","opts":["Southern Mexico and Central America","Egypt","India"]},
+{"p":"Which three crops did Maya farmers grow?","opts":["Maize, beans, and squash","Wheat, barley, and rice","Dates, olives, and grapes"]},
+{"p":"What did the Dresden Codex track?","opts":["The cycles of Venus","The Nile floods","Trade routes"]},
+{"p":"On what number was the Maya number system based?","opts":["Twenty","Ten","Sixty"]},
+{"p":"How often did the same combination of the two calendars come around?","opts":["Once every 52 years","Every year","Every 260 years"]},
+{"p":"What shadow appears on El Castillo at the equinoxes?","opts":["A giant serpent sliding down","A jaguar","A bird"]},
+{"p":"Why do historians think southern Maya cities were abandoned?","opts":["Droughts, wars, and tired soil","A volcano","An earthquake only"]}
+],
+"g6-en-105": [
+{"p":"How fast does light travel through empty space?","opts":["About 300,000 kilometers per second","About 343 meters per second","About 100 kilometers per hour"]},
+{"p":"What is reflection?","opts":["Light bouncing off a surface","Light bending in water","Light turning into heat"]},
+{"p":"Why can you see your face in a mirror but not in paper?","opts":["Rough paper scatters light in many directions","Paper absorbs all light","Mirrors make light"]},
+{"p":"What did the glass prism show?","opts":["White sunlight is a mixture of colors","Light is only white","Glass makes colors"]},
+{"p":"Why do black cars get hot in summer?","opts":["Absorbed light energy turns into heat","They reflect all colors","Their engines are bigger"]},
+{"p":"What acts like a tiny prism to make a rainbow?","opts":["Each raindrop","Each cloud","The sun"]},
+{"p":"Who showed with prisms that white light has many colors?","opts":["Isaac Newton","Archimedes","Aryabhata"]}
+],
+"g6-en-106": [
+{"p":"What was the taxi starting fee?","opts":["12 pounds","5 pounds","17 pounds"]},
+{"p":"What is a variable?","opts":["A letter that stands for a number that can change","A fixed number","A kind of operation"]},
+{"p":"What was the fare from the museum to the zoo, 4 kilometers?","opts":["32 pounds","20 pounds","68 pounds"]},
+{"p":"What was the correct fare for the 6-kilometer trip?","opts":["42 pounds","102 pounds","30 pounds"]},
+{"p":"Which expression showed Aunt Dina’s phone plan?","opts":["50 + 2g","2 + 50g","50g + 2g"]},
+{"p":"What was the total cost of the three taxi trips?","opts":["126 pounds","116 pounds","136 pounds"]},
+{"p":"What should you do first when evaluating 12 + 5 × 8?","opts":["Multiply 5 by 8","Add 12 and 5","Divide by 8"]}
+]
+}

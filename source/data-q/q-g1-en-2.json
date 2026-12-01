@@ -1,0 +1,202 @@
+{
+"g1-en-21": [
+{"p":"How many eggs did the mother duck have?","opts":["Five","Four","Two"]},
+{"p":"What color were the four small ducklings?","opts":["Yellow","Gray","White"]},
+{"p":"What did the last bird look like?","opts":["Big and gray","Small and yellow","Tiny and green"]},
+{"p":"What did the others say to the gray bird?","opts":["You do not look like us","You are our best friend","Come play with us"]},
+{"p":"Where did the gray bird live all winter?","opts":["By a lake","In a barn","In a tree"]},
+{"p":"When did he look into the water?","opts":["When spring came","In the winter","At night"]},
+{"p":"Who said come with us?","opts":["Other swans","The ducklings","The mother duck"]},
+{"p":"How did he feel at the end?","opts":["Happy at last","Sad and lonely","Angry"]}
+],
+"g1-en-22": [
+{"p":"What happens in spring?","opts":["Flowers bloom","Leaves fall","It snows"]},
+{"p":"How does summer feel?","opts":["Warm","Cold","Wet"]},
+{"p":"What happens to leaves in fall?","opts":["They change color and drop","They grow big","They turn blue"]},
+{"p":"How does winter feel in many places?","opts":["Cold","Hot","Warm"]},
+{"p":"When does it get dark early?","opts":["In winter","In summer","In spring"]},
+{"p":"Which season comes first in the order?","opts":["Spring","Winter","Fall"]},
+{"p":"Which season has the fewest hours of daylight?","opts":["Winter","Summer","Spring"]},
+{"p":"In summer, what is it like at dinner time?","opts":["Still light","Very dark","Snowy"]}
+],
+"g1-en-23": [
+{"p":"At 7 o’clock, where does the short hand point?","opts":["To 7","To 12","To 6"]},
+{"p":"What does Adam do at 8 o’clock?","opts":["Gets on the bus","Eats lunch","Goes to bed"]},
+{"p":"When does Adam eat lunch?","opts":["At half past 12","At 3 o’clock","At 7 o’clock"]},
+{"p":"What does half past mean?","opts":["30 minutes after the hour","10 minutes after","One hour later"]},
+{"p":"Who says what half past means?","opts":["His teacher","His mom","The bus driver"]},
+{"p":"When does Adam go home?","opts":["At 3 o’clock","At 8 o’clock","At half past 12"]},
+{"p":"When does Adam go to bed?","opts":["At half past 8","At 7 o’clock","At 3 o’clock"]},
+{"p":"At 8 o’clock, where does the long hand point?","opts":["To 12","To 6","To 8"]}
+],
+"g1-en-24": [
+{"p":"What does a symbol do?","opts":["Stands for something","Sings a song","Flies away"]},
+{"p":"What colors is the American flag?","opts":["Red, white, and blue","Green and yellow","Black and red"]},
+{"p":"What does each star stand for?","opts":["A state","A city","A person"]},
+{"p":"How many stripes does the flag have?","opts":["13","50","7"]},
+{"p":"What do the stripes stand for?","opts":["The first 13 colonies","13 birds","13 cities"]},
+{"p":"What color is the bald eagle’s head?","opts":["White","Red","Blue"]},
+{"p":"What does the Statue of Liberty hold?","opts":["A torch","A flag","A book only"]},
+{"p":"Who gave the statue as a gift?","opts":["The people of France","The people of Egypt","A king"]}
+],
+"g1-en-25": [
+{"p":"What problem did the mice have?","opts":["A big cat chased them","They had no food","It was too cold"]},
+{"p":"Who had the idea of the bell?","opts":["A young mouse","The wise old mouse","The cat"]},
+{"p":"Why did the mice want a bell?","opts":["To hear the cat and hide","To make music","To play a game"]},
+{"p":"What did the mice do when they heard the idea?","opts":["They cheered","They cried","They ran away"]},
+{"p":"What did the mice do after the old mouse asked?","opts":["Looked at each other","Tied the bell","Chased the cat"]},
+{"p":"How many mice said they would tie the bell?","opts":["No one","All of them","One"]},
+{"p":"What does wise mean?","opts":["Smart and careful","Very small","Very fast"]},
+{"p":"What is the lesson of the story?","opts":["An idea must be doable","Cats like bells","Always cheer loudly"]}
+],
+"g1-en-26": [
+{"p":"Where was Molly going?","opts":["To the market","To school","To the beach"]},
+{"p":"Where did Molly carry the pail?","opts":["On her head","In her hand","On a cart"]},
+{"p":"What did Molly want to buy with the milk money?","opts":["Some eggs","A cake","A cow"]},
+{"p":"What would the eggs hatch into?","opts":["Hens","Ducks","Cows"]},
+{"p":"What did Molly want to buy with the hen money?","opts":["A new dress","A new house","A pail"]},
+{"p":"How did Molly feel before the pail fell?","opts":["So happy","Very sad","Angry"]},
+{"p":"Where did the milk spill?","opts":["On the ground","In the river","On a table"]},
+{"p":"What is the lesson of the story?","opts":["Do not count chickens before they hatch","Always skip","Milk is good"]}
+],
+"g1-en-027": [
+{"p":"What color was the library book?","opts":["Red","Blue","Green"]},
+{"p":"What was the book about?","opts":["Big trucks","Dogs","The sea"]},
+{"p":"When did Youssef have to give the book back?","opts":["On Monday","On Friday","Next month"]},
+{"p":"Where did Youssef look first?","opts":["Under his bed","In his toy box","In the kitchen"]},
+{"p":"Where did Youssef look second?","opts":["In his bag","Under his bed","In the car"]},
+{"p":"What was on top of the book?","opts":["A teddy bear","A truck","A shoe"]},
+{"p":"Who thanked Youssef at the library?","opts":["Miss Amal","Mom","His teacher Ms. Lee"]},
+{"p":"Why does Youssef keep books on one shelf?","opts":["So he can always find them","So they look nice","So his sister can read"]}
+],
+"g1-en-028": [
+{"p":"When did the lights go out?","opts":["At night","In the morning","At lunch"]},
+{"p":"What could Lina not see?","opts":["Her room","The sun","Her shoes"]},
+{"p":"What pet does Lina have?","opts":["A cat","A dog","A fish"]},
+{"p":"Who came in with a flashlight?","opts":["Mom","Dad","Her brother"]},
+{"p":"What did the light shine on?","opts":["The cat","The bed","The door"]},
+{"p":"What is it like with no light?","opts":["All dark","Very bright","Very loud"]},
+{"p":"What do we use for light at night?","opts":["Lamps and flashlights","The sun","Water"]},
+{"p":"What did Lina ask in the dark?","opts":["Where is my bed","What time is it","Can I have cake"]}
+],
+"g1-en-029": [
+{"p":"Why did Mariam make a family tree?","opts":["For school","For a party","For her grandma"]},
+{"p":"What did Mariam draw on?","opts":["A big sheet of paper","A wall","A small card"]},
+{"p":"What did each branch have?","opts":["A name","A fruit","A bird"]},
+{"p":"Whose mom and dad are the grandma and grandpa?","opts":["Mom’s","Dad’s","Mariam’s friend’s"]},
+{"p":"Who did Mariam put under the grandparents?","opts":["Mom and Dad","Her brother","Her teacher"]},
+{"p":"Who else is in Mariam’s family?","opts":["Her baby brother","A big sister","An uncle"]},
+{"p":"Who did Mariam show her tree to?","opts":["The class","Her grandma","The doctor"]},
+{"p":"How are families?","opts":["Every family is different","All families are the same","Families have no names"]}
+],
+"g1-en-030": [
+{"p":"Who runs the bakery?","opts":["Mr. Sami","Adam","Miss Amal"]},
+{"p":"How many rolls were in the box at first?","opts":["7","3","10"]},
+{"p":"Who is Adam?","opts":["Mr. Sami’s son","A baker","A teacher"]},
+{"p":"How did Adam find the answer?","opts":["He counted up from 7","He ate the rolls","He asked a friend"]},
+{"p":"How many more rolls did they need?","opts":["3","7","10"]},
+{"p":"What did Adam count?","opts":["Eight, nine, ten","One, two, three","Seven, six, five"]},
+{"p":"What did Mr. Sami call Adam?","opts":["A good helper","A slow boy","A baker"]},
+{"p":"What does Mr. Sami put rolls in?","opts":["Boxes of ten","Bags of five","Big bowls"]}
+],
+"g1-en-031": [
+{"p":"Where did the three bears live?","opts":["In the woods","In a city","By the sea"]},
+{"p":"Why did the bears go for a walk?","opts":["Their soup was cooling","They were lost","They saw a girl"]},
+{"p":"Who came to the bears’ house?","opts":["Goldilocks","A wolf","A fox"]},
+{"p":"How was the soup she liked?","opts":["Just right","Too hot","Too cold"]},
+{"p":"What happened to the little chair?","opts":["It broke","It flew away","It got painted"]},
+{"p":"Who said someone is sleeping in my bed?","opts":["Baby Bear","Papa Bear","Goldilocks"]},
+{"p":"What did Goldilocks do when she woke up?","opts":["Ran home","Ate more soup","Said hello"]},
+{"p":"Was anyone home when Goldilocks went in?","opts":["No one","All the bears","Baby Bear"]}
+],
+"g1-en-032": [
+{"p":"What color was Zara’s balloon?","opts":["Red","Blue","Yellow"]},
+{"p":"Where did Zara get the balloon?","opts":["At the park","At school","At a store"]},
+{"p":"What made the string slip?","opts":["The wind","A dog","A bird"]},
+{"p":"Which way did the balloon go?","opts":["Up, up, up","Down to the ground","Into a lake"]},
+{"p":"Who helped Zara?","opts":["A park helper","Her mom","A firefighter"]},
+{"p":"What did the helper use?","opts":["A long pole","A ladder","A rope"]},
+{"p":"What did Zara say to the helper?","opts":["Thank you","Go away","I am sad"]},
+{"p":"How did Zara feel walking home?","opts":["Happy with a big smile","Sad","Scared"]}
+],
+"g1-en-033": [
+{"p":"Where does the mother turtle crawl?","opts":["Up on the beach","Up a tree","Into a cave"]},
+{"p":"What does she dig in the sand?","opts":["A hole","A river","A castle"]},
+{"p":"What does the mother turtle do after laying eggs?","opts":["Goes back to the sea","Sits on them","Eats them"]},
+{"p":"What keeps the sand warm?","opts":["The sun","The moon","The mother"]},
+{"p":"How long until the eggs hatch?","opts":["Many weeks","One hour","One day"]},
+{"p":"How do the babies get out?","opts":["They dig out of the sand","Their mother digs","A bird helps"]},
+{"p":"When do the babies often crawl to the sea?","opts":["At night","At noon","In the morning"]},
+{"p":"What do the babies do in the sea?","opts":["Swim and grow","Lay eggs","Sleep all day"]}
+],
+"g1-en-034": [
+{"p":"Who has a job chart?","opts":["Mrs. Grant","Ms. Lee","Mr. Sami"]},
+{"p":"How often does each child get a job?","opts":["Every week","Every year","Every hour"]},
+{"p":"What is Ali’s job?","opts":["Waters the plants","Passes out paper","Is the line leader"]},
+{"p":"What does Sofia do?","opts":["Passes out the paper","Waters the plants","Checks the floor"]},
+{"p":"Who is the line leader?","opts":["Huda","Ben","Ali"]},
+{"p":"What does Ben check?","opts":["That the floor is clean","The plants","The paper"]},
+{"p":"What will happen next week?","opts":["The jobs will change","School will close","Jobs stay the same"]},
+{"p":"What is the class like when all do a job?","opts":["A team","A mess","Very sad"]}
+],
+"g1-en-035": [
+{"p":"Who got new shoes?","opts":["Hadi","Kareem","Dad"]},
+{"p":"What was special about the shoes?","opts":["They had flashing lights","They were gold","They could fly"]},
+{"p":"Who did Kareem tell at home?","opts":["Dad","Mom","His sister"]},
+{"p":"What did Kareem want?","opts":["Shoes like Hadi’s","A new ball","A bike"]},
+{"p":"What did Dad give Kareem?","opts":["A hug","New shoes","A toy"]},
+{"p":"What did Dad say Kareem can still do?","opts":["Be happy for his friend","Take the shoes","Stay home"]},
+{"p":"What did Kareem and Hadi play?","opts":["Ball","Tag","Cards"]},
+{"p":"How did Kareem feel at the end?","opts":["Much better","Very jealous","Grumpy"]}
+],
+"g1-en-036": [
+{"p":"Where was the contest?","opts":["At the beach","At school","At the park"]},
+{"p":"What did Noor make?","opts":["A tall tower","A long wall","A boat"]},
+{"p":"What did Tim make?","opts":["A long wall","A tall tower","A bridge"]},
+{"p":"How did Tim feel when his wall fell?","opts":["Sad","Happy","Sleepy"]},
+{"p":"Who said let us build one castle together?","opts":["Noor","Tim","A judge"]},
+{"p":"What did they put on top of the castle?","opts":["Shells","Flags","Rocks"]},
+{"p":"What did their castle win?","opts":["A prize","Nothing","A boat"]},
+{"p":"What is the lesson of the story?","opts":["Working together is best","Always work alone","Waves are fun"]}
+],
+"g1-en-037": [
+{"p":"What did Salma see one night?","opts":["A big round moon","A shooting star","The sun"]},
+{"p":"What is a big round moon called?","opts":["A full moon","A half moon","A new star"]},
+{"p":"What did Salma see a week later?","opts":["Half of the moon","A full moon","No moon"]},
+{"p":"Does the moon make its own light?","opts":["No, it does not","Yes, it does","Only in winter"]},
+{"p":"Why does the moon look like it changes?","opts":["We see different lit parts","It breaks","Clouds eat it"]},
+{"p":"What did Salma do each night?","opts":["Drew the moon","Sang a song","Read a book"]},
+{"p":"What shapes did Salma draw?","opts":["Round, half, and thin","Square and star","Heart and circle"]},
+{"p":"What happens after the full moon comes back?","opts":["The pattern starts again","The moon goes away","The sun sets"]}
+],
+"g1-en-038": [
+{"p":"What kind of animal is the bald eagle?","opts":["A big bird","A fish","A cat"]},
+{"p":"Is the bald eagle really bald?","opts":["No, it has white feathers","Yes, it has no feathers","It has a hat"]},
+{"p":"How big are bald eagle nests?","opts":["Very big","Very small","They have no nests"]},
+{"p":"Where do bald eagles often build nests?","opts":["High in tall trees","On the ground","In caves"]},
+{"p":"What do bald eagles fly over?","opts":["Lakes and rivers","Deserts","Cities only"]},
+{"p":"What do bald eagles catch?","opts":["Fish","Apples","Bees"]},
+{"p":"What do they use to catch food?","opts":["Their strong feet","Their wings","Their beaks only"]},
+{"p":"What does the eagle stand for?","opts":["Being strong and free","Being sleepy","Being small"]}
+],
+"g1-en-039": [
+{"p":"When did Omar get a bike?","opts":["For his birthday","At school","On a trip"]},
+{"p":"Who held the back of the seat?","opts":["Dad","Mom","A friend"]},
+{"p":"Where did Omar fall?","opts":["On the grass","In a puddle","On the road"]},
+{"p":"What did Omar say after he fell?","opts":["I can not do it","I love falling","I am done"]},
+{"p":"What did Dad say?","opts":["Try one more time","Stop now","Go inside"]},
+{"p":"What happened when Dad let go?","opts":["Omar kept going","Omar fell again","Omar cried"]},
+{"p":"What did Omar yell?","opts":["I can ride","Help me","Stop"]},
+{"p":"What does wobbled mean?","opts":["Moved from side to side","Went very fast","Sat still"]}
+],
+"g1-en-040": [
+{"p":"Who is Rana?","opts":["Sami’s sister","Sami’s mom","Sami’s friend"]},
+{"p":"Where are their rooms?","opts":["Across the hall","In two houses","On a ship"]},
+{"p":"What does each of them have?","opts":["A flashlight","A phone","A drum"]},
+{"p":"What does one flash mean?","opts":["Hello","Good night","Come here"]},
+{"p":"What do three flashes mean?","opts":["Come here","Hello","Good night"]},
+{"p":"What did Sami do after three flashes?","opts":["Ran to her room","Went to sleep","Called Dad"]},
+{"p":"Where do ships flash lights?","opts":["Across the dark sea","In the desert","In the sky"]},
+{"p":"What can light carry without words?","opts":["A message","A box","Water"]}
+]
+}

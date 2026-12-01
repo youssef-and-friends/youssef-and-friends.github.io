@@ -1,0 +1,46 @@
+[
+{"t":"Local Government","steps":[
+{"e":"🏙️","say":"Who fixes the roads and runs the parks in your town? The local government!","show":"🏛️ town hall → 🛣️🌳"},
+{"e":"🎩","say":"A mayor leads the city. A city council makes local laws.","show":"🎩 mayor = leader\n👥 council = laws","try":{"p":"Who leads a city?","opts":["mayor","president","judge"]}},
+{"e":"🚒","say":"Local government gives services: police, fire, parks, libraries, trash pickup.","show":"🚒 📚 🌳 🗑️","try":{"p":"Which is a local service?","opts":["public library","an army","a national flag"]}},
+{"e":"💵","say":"Taxes pay for these services. People pay money to the government.","show":"💵 taxes → 🛣️ roads","try":{"p":"Taxes help pay for…","opts":["roads and schools","private toys","video games"]}},
+{"e":"🗳️","say":"Citizens vote for local leaders and can speak at council meetings.","show":"🗳️ → 🎩 mayor","try":{"p":"How do people choose a mayor?","opts":["they vote","they draw names","they guess"]}},
+{"e":"⭐","say":"Great! Local government runs town services paid by taxes.","show":"🎩👥💵 ✅"}]},
+{"t":"Landforms and Water","steps":[
+{"e":"⛰️","say":"Earth has mountains, valleys, rivers and lakes. These are landforms and bodies of water!","show":"⛰️ 🏞️ 🌊 🏜️"},
+{"e":"⛰️","say":"A mountain is very high land. A hill is lower and rounder.","show":"⛰️ high\n🌄 hill lower","try":{"p":"The highest landform is a…","opts":["mountain","valley","plain"]}},
+{"e":"🏞️","say":"A valley is low land between hills. A plain is wide and flat.","show":"⛰️ \\_/ ⛰️ valley\n▬▬ plain","try":{"p":"Wide flat land is a…","opts":["plain","mountain","island"]}},
+{"e":"🏝️","say":"An island has water all around. A peninsula has water on three sides.","show":"🏝️ island\nSinai = peninsula","try":{"p":"Land with water all around is an…","opts":["island","peninsula","canyon"]}},
+{"e":"🌊","say":"Rivers flow to oceans. Lakes are surrounded by land. The Nile is a long river.","show":"🏞️ Nile → Mediterranean","try":{"p":"The Nile is a…","opts":["river","lake","ocean"]}},
+{"e":"🏘️","say":"People often settle near water for drinking, farming and travel.","show":"💧 + 🌾 → 🏘️","try":{"p":"Why do towns grow near rivers?","opts":["water and farming","no reason","to avoid water"]}},
+{"e":"⭐","say":"Super! Landforms and water shape where people live.","show":"⛰️🏞️🏝️🌊 ✅"}]},
+{"t":"Native Americans","steps":[
+{"e":"🪶","say":"People lived in America for thousands of years before Europeans came. They are Native Americans.","show":"🪶 first Americans"},
+{"e":"🗺️","say":"Different tribes lived in different regions, each with its own culture.","show":"Plains 🦬  Pueblo 🏜️\nIroquois 🌲","try":{"p":"Were all Native nations the same?","opts":["no, many cultures","yes","only one tribe"]}},
+{"e":"🦬","say":"Plains people followed buffalo and lived in tipis that could move.","show":"🦬 → ⛺ tipi","try":{"p":"Plains nations hunted…","opts":["buffalo","whales","penguins"]}},
+{"e":"🏜️","say":"The Pueblo people built adobe homes of clay in the dry Southwest.","show":"🏜️ 🧱 adobe","try":{"p":"Adobe homes are made from…","opts":["clay and straw","ice","glass"]}},
+{"e":"🌽","say":"Many Native nations grew the Three Sisters: corn, beans and squash.","show":"🌽 + 🫘 + 🎃","try":{"p":"The Three Sisters are corn, beans and…","opts":["squash","rice","wheat"]}},
+{"e":"🤝","say":"Native Americans still live today and keep their traditions.","show":"🪶 past + present","try":{"p":"Do Native Americans live today?","opts":["yes","no","only in books"]}},
+{"e":"⭐","say":"Great! Native nations used their land wisely and still share rich cultures.","show":"🦬🏜️🌽 ✅"}]},
+{"t":"Immigration","steps":[
+{"e":"🧳","say":"Many families move to new countries for a better life. That is immigration!","show":"🏠 → 🧳 → 🏡 new home"},
+{"e":"🚢","say":"An immigrant is a person who moves to live in a new country.","show":"🇮🇹 → 🚢 → 🇺🇸","try":{"p":"Someone who moves to a new country is an…","opts":["immigrant","astronaut","explorer"]}},
+{"e":"🗽","say":"Long ago, many immigrants arrived at Ellis Island in New York.","show":"🗽 Ellis Island\n1892–1954","try":{"p":"Many immigrants arrived at…","opts":["Ellis Island","the Moon","Antarctica"]}},
+{"e":"🤔","say":"People move for jobs, freedom, safety, or to join family.","show":"💼 jobs  🕊️ freedom\n👨‍👩‍👧 family","try":{"p":"Which is a reason to immigrate?","opts":["to find work","to stay home","to sleep"]}},
+{"e":"🍕","say":"Immigrants brought foods, music, words and holidays that enrich America.","show":"🍕 🌮 🥟 = USA","try":{"p":"Immigrants added to America’s…","opts":["culture","weather","mountains"]}},
+{"e":"⭐","say":"Wonderful! Immigrants made America a mix of many cultures.","show":"🌍 → 🇺🇸 ✅"}]},
+{"t":"Scarcity and Saving","steps":[
+{"e":"🍪","say":"There are 10 kids but only 5 cookies. Not enough! That is scarcity.","show":"🧒×10  🍪×5"},
+{"e":"⚖️","say":"Scarcity means wants are bigger than what is available.","show":"wants ⬆  stuff ⬇\n= scarcity","try":{"p":"Scarcity means…","opts":["not enough for all wants","too much of all","free stuff"]}},
+{"e":"🤔","say":"Because of scarcity, we make choices.","show":"$10 → 🎮 or 📚?","try":{"p":"Scarcity forces us to…","opts":["choose","stop thinking","get everything"]}},
+{"e":"🔁","say":"What you give up is the opportunity cost.","show":"choose 📚 → give up 🎮\n🎮 = opportunity cost","try":{"p":"You pick soccer over swim. The cost is…","opts":["swimming","soccer","nothing"]}},
+{"e":"🐷","say":"Saving means keeping money now to buy something later.","show":"🐷 $2 a week × 10\n= $20","try":{"p":"Save $3 a week for 5 weeks. Total?","opts":["$15","$8","$35"]}},
+{"e":"⭐","say":"Super! Scarcity means choices, and saving helps reach goals.","show":"⚖️ choose  🐷 save ✅"}]},
+{"t":"Citizenship","steps":[
+{"e":"🤝","say":"A good citizen helps the community. You can be one today!","show":"🧒 + 🏘️ = 🤝"},
+{"e":"🪪","say":"A citizen is a member of a country with rights and responsibilities.","show":"rights ✔ + duties 📋","try":{"p":"Citizens have rights and…","opts":["responsibilities","no rules","only fun"]}},
+{"e":"🗣️","say":"Rights are freedoms, like speaking your mind and practicing your religion.","show":"🗣️ speech  🛐 religion","try":{"p":"Which is a right?","opts":["free speech","littering","stealing"]}},
+{"e":"📋","say":"Responsibilities include obeying laws, voting, and helping others.","show":"📜 obey laws\n🗳️ vote  🤲 help","try":{"p":"Which is a responsibility?","opts":["obeying laws","skipping school","breaking rules"]}},
+{"e":"🌳","say":"Good citizens volunteer, like cleaning a park or helping a neighbor.","show":"🧹 park clean-up\n🍲 food drive","try":{"p":"Volunteering means…","opts":["helping without pay","getting paid","staying home"]}},
+{"e":"⭐","say":"Great! Use your rights and do your duties to be a good citizen.","show":"🗣️ + 📋 + 🤲 ✅"}]}
+]

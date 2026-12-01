@@ -1,0 +1,202 @@
+{
+"g2-en-01": [
+{"p":"How many goats could walk on the bridge at one time?","opts":["Only one","Two","Five"]},
+{"p":"What color were the first two goats?","opts":["White and black","Brown and gray","Red and blue"]},
+{"p":"Where did the two goats meet?","opts":["In the middle of the bridge","At the top of a hill","Under a tree"]},
+{"p":"What did the first two goats push with?","opts":["Their horns","Their tails","Their tongues"]},
+{"p":"How did the wet goats feel at the end?","opts":["Silly","Proud","Sleepy"]},
+{"p":"What did the first goat of the second pair do?","opts":["Lay down flat on the bridge","Jumped into the stream","Ran back home"]},
+{"p":"What does give way mean in this story?","opts":["Let the other one pass","Give a present","Run very fast"]},
+{"p":"What is the lesson of this fable?","opts":["Working together helps everyone","Always push to win","Never cross a bridge"]}
+],
+"g2-en-02": [
+{"p":"Why did Maya want new boots?","opts":["She wanted to play outside in the rain","She was going to a party","Her old boots were too big"]},
+{"p":"Who helped Maya test the materials?","opts":["Her dad","Her teacher","Her sister"]},
+{"p":"What did they test first?","opts":["Paper","Rubber","Wood"]},
+{"p":"What happened when water dripped on the cotton sock?","opts":["The water soaked in","The water rolled off","The sock turned blue"]},
+{"p":"Why is wood not good for boots?","opts":["It is hard and stiff","It is too soft","It is too wet"]},
+{"p":"What does waterproof mean?","opts":["Water cannot get through","It loves water","It is full of water"]},
+{"p":"What did Maya do after she put on her rubber boots?","opts":["She jumped in a puddle","She went to sleep","She painted a picture"]},
+{"p":"How did Maya’s feet feel in the rubber boots?","opts":["Warm and dry","Cold and wet","Sore and tired"]}
+],
+"g2-en-03": [
+{"p":"How are Leo, Ava, and Sam related?","opts":["They are cousins","They are classmates","They are neighbors"]},
+{"p":"What is a community?","opts":["A place where people live, work, and play","A kind of farm animal","A big store"]},
+{"p":"How does Leo get to school?","opts":["He rides the subway","He rides a horse","He takes a boat"]},
+{"p":"Where does Ava live?","opts":["In a suburb","On a farm","On a boat"]},
+{"p":"What is another word for a city community?","opts":["Urban","Rural","Desert"]},
+{"p":"What does Sam help do on the farm?","opts":["Feed the cows and pick corn","Drive the subway","Build tall buildings"]},
+{"p":"What can Sam see at night in the country?","opts":["A sky full of stars","Tall buildings","Busy streets"]},
+{"p":"What do the cousins do when they visit each other?","opts":["They learn new things","They argue","They stay inside"]}
+],
+"g2-en-04": [
+{"p":"How much did one cup of lemonade cost?","opts":["50 cents","1 dollar","10 cents"]},
+{"p":"Where did Nadia and her brother keep the money?","opts":["In a jar","In a shoe","In a bag of lemons"]},
+{"p":"How much is one quarter worth?","opts":["25 cents","10 cents","5 cents"]},
+{"p":"How did the first customer pay?","opts":["With 2 quarters","With a 1 dollar bill","With 10 pennies"]},
+{"p":"How much is one nickel worth?","opts":["5 cents","1 cent","25 cents"]},
+{"p":"How many cups did the neighbor buy?","opts":["2 cups","1 cup","5 cups"]},
+{"p":"How many cups did they sell in all?","opts":["4 cups","3 cups","10 cups"]},
+{"p":"How many pennies make 1 dollar?","opts":["100 pennies","50 pennies","10 pennies"]}
+],
+"g2-en-05": [
+{"p":"Where is this folk tale from?","opts":["Germany","Egypt","China"]},
+{"p":"Why did the girl and her mother need help?","opts":["They had very little food","Their house was broken","They were lost"]},
+{"p":"Where did the girl meet the old woman?","opts":["In the woods","At the market","At school"]},
+{"p":"What did the pot make?","opts":["Sweet porridge","Hot soup","Fresh bread"]},
+{"p":"What words made the pot start cooking?","opts":["Cook, little pot, cook","Stop, little pot","Hello, little pot"]},
+{"p":"Where was the girl when the mother used the pot?","opts":["She had gone out","She was asleep","She was cooking"]},
+{"p":"How far did the porridge spread?","opts":["Over the whole town","Only into one bowl","Into the river"]},
+{"p":"How did people get into town at the end?","opts":["They ate their way through the porridge","They flew over it","They swam in a river"]}
+],
+"g2-en-06": [
+{"p":"Who was Sami helping in the kitchen?","opts":["Mom","Grandpa","His teacher"]},
+{"p":"Where did Sami put the ice cube?","opts":["On a plate in the warm sun","In a cup of tea","Under his bed"]},
+{"p":"How did the water turn back into ice?","opts":["It was put in the freezer","It was put in the sun","It was stirred"]},
+{"p":"What happened when the chocolate was warmed?","opts":["It melted into a runny sauce","It turned into ice","It became a cake"]},
+{"p":"What happened when the melted chocolate cooled down?","opts":["It became hard again","It turned into water","It disappeared"]},
+{"p":"What happened to the egg in the pan?","opts":["It turned white and firm","It turned into ice","It became chocolate"]},
+{"p":"Can toast turn back into soft bread?","opts":["No, it cannot","Yes, in the freezer","Yes, in the sun"]},
+{"p":"What does reversed mean in this story?","opts":["Changed back","Cooked longer","Made colder"]}
+],
+"g2-en-07": [
+{"p":"Who walked down Main Street with Nora?","opts":["Her grandma","Her teacher","Her brother"]},
+{"p":"Where did they stop first?","opts":["The bakery","The toy store","The doctor’s office"]},
+{"p":"What did they buy at the bakery?","opts":["A loaf of bread and two muffins","A doll and a ball","A cake and juice"]},
+{"p":"What was the barber doing?","opts":["Cutting a man’s hair","Baking bread","Bringing letters"]},
+{"p":"What did Nora see at the toy store?","opts":["Dolls, balls, and puzzles","Bread and muffins","Letters and stamps"]},
+{"p":"Who brings letters to people?","opts":["The mail carrier","The barber","The baker"]},
+{"p":"What do workers do with the money they get?","opts":["Buy what they need","Throw it away","Hide it in a tree"]},
+{"p":"How did Nora feel about her walk?","opts":["She loved it","She was bored","She was scared"]}
+],
+"g2-en-08": [
+{"p":"What does the short hand on a clock show?","opts":["The hour","The minutes","The day"]},
+{"p":"What does each number mean for the long hand?","opts":["5 minutes","1 minute","10 minutes"]},
+{"p":"What time did Omar wake up?","opts":["7 o’clock","9 o’clock","12 o’clock"]},
+{"p":"What time did Omar eat breakfast?","opts":["7:15","9:30","3:20"]},
+{"p":"What did Omar do at 9:30?","opts":["Soccer practice","Read a book","Ate lunch"]},
+{"p":"Where does the long hand point at 9:30?","opts":["To the 6","To the 9","To the 3"]},
+{"p":"What did Omar do at 3:20?","opts":["He read a book","He woke up","He ate breakfast"]},
+{"p":"What helps make telling time easy?","opts":["Counting by fives","Counting by twos","Counting backward"]}
+],
+"g2-en-09": [
+{"p":"Where is this folk tale from?","opts":["Ghana in West Africa","Germany","India"]},
+{"p":"What kind of animal is Anansi?","opts":["A spider","A lion","A rabbit"]},
+{"p":"What did Anansi put the wisdom in?","opts":["A clay pot","A basket","A sack"]},
+{"p":"Where did Anansi want to hide the pot?","opts":["At the top of a tall tree","Under the river","In a cave"]},
+{"p":"Why did Anansi keep slipping down the tree?","opts":["The pot was in the way","The tree was wet","He was too tired"]},
+{"p":"What was the son’s good idea?","opts":["Tie the pot on his back","Climb a smaller tree","Break the pot"]},
+{"p":"What happened to the wisdom when the pot broke?","opts":["It spread all over the world","It went back into Anansi","It turned into rain"]},
+{"p":"What does the story teach us?","opts":["We can learn from each other","Spiders are the wisest","Never climb trees"]}
+],
+"g2-en-10": [
+{"p":"Whose class planted the bean plants?","opts":["Ms. Rivera’s class","Mr. Kim’s class","Mrs. Grant’s class"]},
+{"p":"How many bean plants did the class plant?","opts":["Three","Two","Five"]},
+{"p":"Where did they put the second plant?","opts":["In a dark closet","By a sunny window","Outside in the rain"]},
+{"p":"What did the third plant not get?","opts":["Water","Light","Soil"]},
+{"p":"How long did the class wait before looking at the plants?","opts":["Two weeks","Two days","Two months"]},
+{"p":"How did the first plant look?","opts":["Tall, green, and strong","Thin and yellow","Dry and droopy"]},
+{"p":"What does wilted mean?","opts":["Droopy and weak","Tall and strong","Bright and shiny"]},
+{"p":"What did the class do with the two weak plants at the end?","opts":["Moved them to the window and gave them water","Threw them away","Put them in the closet"]}
+],
+"g2-en-11": [
+{"p":"Who found the treasure map?","opts":["Lina and Max","Nora and Grandma","Zoe and Adam"]},
+{"p":"Where did they find the map?","opts":["At the park","At school","At the beach"]},
+{"p":"Which direction points to the top of the map?","opts":["North","South","West"]},
+{"p":"What did a blue shape mean on the map?","opts":["A pond","A tree","A bench"]},
+{"p":"What did a green circle mean?","opts":["A tree","A pond","A gate"]},
+{"p":"Where did the first clue tell them to walk?","opts":["North to the pond","South to the gate","West to the slide"]},
+{"p":"Where was the box hidden?","opts":["Under the bench","In the pond","Up a tree"]},
+{"p":"What was inside the box?","opts":["Stickers for everyone","Gold coins","A puppy"]}
+],
+"g2-en-12": [
+{"p":"Where did Zoe sit at lunch?","opts":["At a table by herself","With her sister","Outside on the grass"]},
+{"p":"How did Adam’s tummy feel before he walked over?","opts":["Nervous","Hungry","Sick"]},
+{"p":"What did Adam remember?","opts":["His own first day at a new school","His birthday party","A funny movie"]},
+{"p":"Who smiled at Adam on his first day?","opts":["A boy named Ben","His teacher","Zoe"]},
+{"p":"What did Adam ask Zoe?","opts":["If she wanted to sit with them","If she had a pencil","If she liked soccer"]},
+{"p":"What do Zoe and Adam both love to do?","opts":["Draw","Swim","Sing"]},
+{"p":"What did Adam draw for Zoe?","opts":["A rocket ship","A cat","A house"]},
+{"p":"How did Adam feel at the end?","opts":["Proud and happy","Lonely and sad","Angry"]}
+],
+"g2-en-13": [
+{"p":"Where is this folk tale from?","opts":["Nigeria in West Africa","Germany","India"]},
+{"p":"Where was the sky long ago?","opts":["Very close to the ground","Under the sea","Inside a cave"]},
+{"p":"What did people do with pieces of sky?","opts":["They ate them","They built houses","They made clothes"]},
+{"p":"Why did nobody have to farm or cook?","opts":["They could eat the sky","Animals cooked for them","It rained food"]},
+{"p":"How did the sky feel when its pieces were wasted?","opts":["Unhappy","Proud","Sleepy"]},
+{"p":"What did the sky warn the people?","opts":["Take only what you need","Eat faster","Build taller houses"]},
+{"p":"When did the woman take a huge piece of sky?","opts":["During a big festival","On a rainy night","On her birthday"]},
+{"p":"What did people have to do after the sky went away?","opts":["Plant crops and cook their food","Climb mountains","Fly to the sky"]}
+],
+"g2-en-14": [
+{"p":"What helps seeds travel to new places?","opts":["Animals and the wind","Cars and trucks","Rain only"]},
+{"p":"How do dandelion seeds travel?","opts":["They float on the wind","They stick to fur","They roll down hills"]},
+{"p":"What do dandelion seeds look like when they float?","opts":["Tiny umbrellas","Tiny rocks","Tiny boats"]},
+{"p":"What are burrs?","opts":["Seeds with tiny hooks","Fluffy white seeds","Sweet berries"]},
+{"p":"How did the berry seeds get far away?","opts":["A bird ate the berries","The wind blew them","A dog carried them"]},
+{"p":"Why did some acorns grow into oak trees?","opts":["The squirrel forgot where it hid them","The squirrel planted them on purpose","A bird dropped them"]},
+{"p":"Why does a bee visit a flower?","opts":["To drink nectar","To sleep","To build a nest"]},
+{"p":"What is moving pollen from flower to flower called?","opts":["Pollination","Melting","Voting"]}
+],
+"g2-en-15": [
+{"p":"Who wrote this fable?","opts":["Aesop","The Brothers Grimm","Anansi"]},
+{"p":"How many sons did the farmer have?","opts":["Three","Two","Five"]},
+{"p":"What problem did the sons have?","opts":["They argued all the time","They were always sleepy","They were lost"]},
+{"p":"What did the farmer tie the sticks with?","opts":["A string","A chain","A ribbon of grass"]},
+{"p":"Who tried to break the bundle first?","opts":["The oldest son","The youngest son","The farmer"]},
+{"p":"What happened when each son had only one stick?","opts":["Each broke his stick easily","Nobody could break it","They threw the sticks away"]},
+{"p":"What did the sound snap, snap, snap mean?","opts":["The sticks were breaking","The sons were clapping","A door was closing"]},
+{"p":"What did the sons do after they understood?","opts":["Stopped arguing and helped each other","Left the farm","Argued even more"]}
+],
+"g2-en-16": [
+{"p":"What does Grandpa Joe grow?","opts":["Apples","Corn","Oranges"]},
+{"p":"Where does Grandpa Joe sell his apples?","opts":["At the market","At the toy store","At the barber shop"]},
+{"p":"What does Ms. Hana own?","opts":["A bakery","A farm","A school"]},
+{"p":"What does Ms. Hana bake with the apples?","opts":["Apple pies","Bread","Cookies"]},
+{"p":"Who buys an apple pie from the bakery?","opts":["The Lopez family","Grandpa Joe","Mr. Kim"]},
+{"p":"What does Grandpa Joe buy with his money?","opts":["A new ladder","A new car","An apple pie"]},
+{"p":"What is a consumer?","opts":["Someone who buys and uses goods","Someone who grows apples","Someone who bakes pies"]},
+{"p":"What are most people?","opts":["Both producers and consumers","Only producers","Only consumers"]}
+],
+"g2-en-17": [
+{"p":"What did Lily get?","opts":["A new ruler","A new book","A new desk"]},
+{"p":"What two units are on Lily’s ruler?","opts":["Inches and centimeters","Pounds and grams","Hours and minutes"]},
+{"p":"How long was Lily’s pencil in inches?","opts":["6 inches","3 inches","10 inches"]},
+{"p":"How long was the pencil in centimeters?","opts":["About 15 centimeters","About 6 centimeters","About 30 centimeters"]},
+{"p":"Which is bigger?","opts":["An inch","A centimeter","They are the same"]},
+{"p":"How long was Lily’s book?","opts":["10 inches","6 inches","3 inches"]},
+{"p":"Where did Lily always start measuring on the ruler?","opts":["At the 0 mark","At the 5 mark","In the middle"]},
+{"p":"What does Lily want to measure next?","opts":["Her whole room","Her dog","The school bus"]}
+],
+"g2-en-18": [
+{"p":"Whose class learned about habitats?","opts":["Mr. Kim’s class","Ms. Rivera’s class","Mrs. Grant’s class"]},
+{"p":"Which animals live in the pond habitat?","opts":["Frogs, ducks, and fish","Camels and lizards","Whales and turtles"]},
+{"p":"What plants grow in the pond?","opts":["Cattails and lily pads","Cactus plants","Palm trees"]},
+{"p":"What do the forest trees give animals?","opts":["Food and places to hide","Salty water","Hot sand"]},
+{"p":"What is the desert like?","opts":["Hot and dry","Cold and wet","Salty and deep"]},
+{"p":"Which animals live in the ocean?","opts":["Whales, sea turtles, and colorful fish","Deer and owls","Camels and lizards"]},
+{"p":"What is biodiversity?","opts":["Having many kinds of plants and animals","A kind of desert plant","A big ocean wave"]},
+{"p":"What did Mr. Kim say we should do?","opts":["Take care of every habitat","Move animals to the desert","Cut down forests"]}
+],
+"g2-en-19": [
+{"p":"Where does this tale come from?","opts":["The Jataka stories of India","Aesop’s fables","Ghana"]},
+{"p":"Where was the hare napping?","opts":["Under a palm tree","In a cave","By a river"]},
+{"p":"What did the hare think was happening?","opts":["The earth was breaking apart","The sky was falling","A storm was coming"]},
+{"p":"What kind of hare was he?","opts":["One who worried a lot","One who was very brave","One who loved to sing"]},
+{"p":"Which animals ran after the hares?","opts":["Deer, pigs, and elephants","Cats and dogs","Fish and frogs"]},
+{"p":"Who stopped all the running animals?","opts":["A wise lion","A big elephant","An old owl"]},
+{"p":"What did the lion ask the hare to do?","opts":["Show him where it happened","Run faster","Go to sleep"]},
+{"p":"How did the animals go home at the end?","opts":["Calmly","Running and scared","Crying"]}
+],
+"g2-en-20": [
+{"p":"What did Room 12 get?","opts":["A new pet fish","A new teacher","A new computer"]},
+{"p":"What two names did the class pick?","opts":["Bubbles and Captain","Goldie and Finn","Nemo and Spot"]},
+{"p":"How many votes does each person get?","opts":["One vote","Two votes","Ten votes"]},
+{"p":"How many votes did Bubbles get?","opts":["14 votes","10 votes","12 votes"]},
+{"p":"How many more votes did Bubbles get than Captain?","opts":["4 more","2 more","10 more"]},
+{"p":"Why did the students agree with the result?","opts":["The vote was fair","The teacher was angry","They forgot the names"]},
+{"p":"What is a bill?","opts":["An idea for a law","A kind of fish","A school paper"]},
+{"p":"Who do grown ups in the United States vote for?","opts":["Leaders like the President","Pet names","Lunch food"]}
+]
+}

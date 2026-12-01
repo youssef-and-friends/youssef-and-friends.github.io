@@ -1,0 +1,48 @@
+[
+{"t":"Regions of the United States","steps":[
+{"e":"🗺️","say":"The USA is huge! We split it into five regions to study it.","show":"🇺🇸 = 5 regions"},
+{"e":"🧭","say":"The five regions: Northeast, Southeast, Midwest, Southwest and West.","show":"NE  SE  MW  SW  W","try":{"p":"How many US regions are there?","opts":["5","7","50"]}},
+{"e":"🍁","say":"The Northeast has old cities and colorful fall leaves.","show":"🍁 Northeast\n🏙️ New York, Boston","try":{"p":"New York is in the…","opts":["Northeast","Southwest","West"]}},
+{"e":"🌾","say":"The Midwest has flat plains and big farms. It is called the breadbasket.","show":"🌾 Midwest\n🌽 corn, wheat","try":{"p":"Which region has many big farms?","opts":["Midwest","Northeast","none"]}},
+{"e":"🌵","say":"The Southwest is dry with deserts and canyons, like the Grand Canyon.","show":"🌵 Southwest\n🏜️ Grand Canyon","try":{"p":"The Grand Canyon is in the…","opts":["Southwest","Southeast","Midwest"]}},
+{"e":"🏔️","say":"The Southeast is warm and wet. The West has the Rocky Mountains and the Pacific coast.","show":"🌴 Southeast  🏔️ West","try":{"p":"The Rocky Mountains are in the…","opts":["West","Southeast","Northeast"]}},
+{"e":"⭐","say":"Great! Each region has its own land, climate and resources.","show":"🍁🌴🌾🌵🏔️ ✅"}]},
+{"t":"State Government","steps":[
+{"e":"🏛️","say":"Every state has its own government, just like a mini country!","show":"🏛️ state capitol"},
+{"e":"🎩","say":"The governor leads the state. This is the executive branch.","show":"🎩 governor = leader","try":{"p":"The leader of a state is the…","opts":["governor","mayor","king"]}},
+{"e":"📜","say":"The state legislature makes state laws.","show":"👥 legislature → 📜 laws","try":{"p":"Who makes state laws?","opts":["legislature","governor alone","judges"]}},
+{"e":"⚖️","say":"State courts decide if laws are followed fairly.","show":"⚖️ courts = judge","try":{"p":"State courts…","opts":["decide cases","build roads","collect trash"]}},
+{"e":"🏫","say":"States run things like public schools, highways and state parks.","show":"🏫 🛣️ 🏞️","try":{"p":"Which does a state run?","opts":["highways","the army","money printing"]}},
+{"e":"⭐","say":"Super! States have three branches: governor, legislature and courts.","show":"🎩📜⚖️ ✅"}]},
+{"t":"Native Cultures by Region","steps":[
+{"e":"🪶","say":"Native nations adapted to their region’s land and climate. Let’s visit them!","show":"🌲 🌾 🏜️ 🌊"},
+{"e":"🌲","say":"Eastern Woodlands people like the Iroquois lived in longhouses and farmed.","show":"🌲 Iroquois\n🏠 longhouse","try":{"p":"The Iroquois lived in…","opts":["longhouses","igloos","tipis only"]}},
+{"e":"🦬","say":"Great Plains nations like the Lakota hunted buffalo and used tipis.","show":"🦬 Lakota\n⛺ tipi","try":{"p":"Plains nations depended on…","opts":["buffalo","salmon","seals"]}},
+{"e":"🏜️","say":"Southwest nations like the Hopi built adobe pueblos and grew corn.","show":"🏜️ Hopi\n🧱 pueblo 🌽","try":{"p":"Pueblos are made of…","opts":["adobe","logs","snow"]}},
+{"e":"🐟","say":"Northwest Coast nations fished salmon and carved totem poles from cedar.","show":"🌊 🐟 salmon\n🪵 totem pole","try":{"p":"Totem poles were carved from…","opts":["cedar wood","stone","metal"]}},
+{"e":"🔗","say":"Environment shaped food, homes and clothing for each nation.","show":"land → food + home","try":{"p":"Why were homes different?","opts":["different environments","same land","random"]}},
+{"e":"⭐","say":"Great! Each Native culture adapted to its own region.","show":"🌲🦬🏜️🐟 ✅"}]},
+{"t":"Explorers","steps":[
+{"e":"⛵","say":"Long ago brave sailors crossed unknown seas. Why did they go?","show":"⛵ → 🌊 → ❓"},
+{"e":"🌶️","say":"Explorers searched for spices, gold, new trade routes and land.","show":"🌶️ spices  💰 gold\n🗺️ routes","try":{"p":"One reason explorers sailed was…","opts":["to find trade routes","to go swimming","to find snow"]}},
+{"e":"⛵","say":"Columbus sailed for Spain in 1492 and reached the Caribbean.","show":"⛵ Columbus 1492\n🇪🇸 → Caribbean","try":{"p":"Columbus sailed in…","opts":["1492","1776","1969"]}},
+{"e":"🌎","say":"Magellan’s crew was first to sail around the whole world.","show":"🌍 ⟲ Magellan’s crew\n1519–1522","try":{"p":"Magellan’s crew sailed…","opts":["around the world","to the moon","only to Egypt"]}},
+{"e":"🧭","say":"Tools like the compass and astrolabe helped sailors navigate.","show":"🧭 compass\n✴️ astrolabe","try":{"p":"Which tool helped sailors find direction?","opts":["compass","telephone","clock radio"]}},
+{"e":"⚖️","say":"Exploration brought trade, but also harm to Native peoples through disease and war.","show":"📈 trade  ⚠️ disease","try":{"p":"Exploration harmed Native peoples through…","opts":["disease","rainbows","music"]}},
+{"e":"⭐","say":"Wonderful! Explorers changed the world, in good and hard ways.","show":"⛵🧭🌎 ✅"}]},
+{"t":"Inventors and Innovation","steps":[
+{"e":"💡","say":"Who made the light bulb and the telephone? Inventors change how we live!","show":"💡 ☎️ ✈️"},
+{"e":"💡","say":"Thomas Edison made a long-lasting light bulb.","show":"💡 Edison 1879","try":{"p":"Edison is famous for the…","opts":["light bulb","airplane","phone app"]}},
+{"e":"☎️","say":"Alexander Graham Bell got the first patent for the telephone.","show":"☎️ Bell 1876","try":{"p":"Bell is known for the…","opts":["telephone","car","radio"]}},
+{"e":"✈️","say":"The Wright brothers flew the first powered airplane.","show":"✈️ Wright brothers 1903","try":{"p":"The Wright brothers built the first…","opts":["powered airplane","train","bicycle"]}},
+{"e":"🔧","say":"Innovation solves problems and creates new jobs and businesses.","show":"❓ problem → 💡 idea\n→ 🏭 jobs","try":{"p":"Innovation means…","opts":["new ideas that solve problems","doing nothing new","breaking things"]}},
+{"e":"⭐","say":"Super! Inventors turn ideas into things that change the world.","show":"💡☎️✈️ ✅"}]},
+{"t":"50 States and Capitals","steps":[
+{"e":"🇺🇸","say":"The USA has 50 states, and each one has a capital city.","show":"🇺🇸 50 states"},
+{"e":"⭐","say":"A capital is where the state government meets.","show":"⭐ capital = 🏛️","try":{"p":"A capital city has the…","opts":["state government","biggest zoo","most rain"]}},
+{"e":"🌉","say":"California’s capital is Sacramento, not Los Angeles!","show":"California → Sacramento","try":{"p":"Capital of California?","opts":["Sacramento","Los Angeles","San Diego"]}},
+{"e":"🗽","say":"New York’s capital is Albany. Texas’s capital is Austin.","show":"New York → Albany\nTexas → Austin","try":{"p":"Capital of Texas?","opts":["Austin","Houston","Dallas"]}},
+{"e":"🏝️","say":"Alaska and Hawaii are not connected to the other 48 states.","show":"🏔️ Alaska  🌺 Hawaii","try":{"p":"Which state is a group of islands?","opts":["Hawaii","Ohio","Texas"]}},
+{"e":"🏛️","say":"Washington, D.C. is the nation’s capital. It is not a state.","show":"🇺🇸 → Washington, D.C.","try":{"p":"The US capital is…","opts":["Washington, D.C.","New York","Chicago"]}},
+{"e":"⭐","say":"Great! 50 states, 50 capitals, and one national capital.","show":"50 ⭐ + D.C. ✅"}]}
+]

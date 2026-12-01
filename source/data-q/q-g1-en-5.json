@@ -1,0 +1,205 @@
+{
+"g1-en-081": [
+{"p":"What did Youssef fold?","opts":["A sheet of paper","A towel","A leaf"]},
+{"p":"What did the paper become?","opts":["A little paper boat","A plane","A hat"]},
+{"p":"When was there a big puddle?","opts":["After the rain","In the morning","At night"]},
+{"p":"Where did Youssef set his boat?","opts":["On the puddle","In the sea","In the bath"]},
+{"p":"What happened to the wet paper?","opts":["It got soft","It got hard","It got hot"]},
+{"p":"How did Youssef feel when the boat sank?","opts":["Not sad","Very sad","Angry"]},
+{"p":"What will Youssef use next time?","opts":["Wax paper","A leaf","A rock"]},
+{"p":"What does float mean?","opts":["Stay on top of water","Go to the bottom","Fly in the sky"]}
+],
+"g1-en-082": [
+{"p":"What came to Lina’s home?","opts":["A new fridge","A new car","A new bed"]},
+{"p":"What did the fridge come in?","opts":["A big box","A bag","A truck"]},
+{"p":"What was the box the next day?","opts":["A castle","A boat","A car"]},
+{"p":"Who was Lina in the castle?","opts":["The queen","The king","A dragon"]},
+{"p":"What was the box after the castle?","opts":["A train","A rocket","A house"]},
+{"p":"Who is Sami?","opts":["Lina’s little brother","Lina’s dad","Lina’s friend"]},
+{"p":"What did they paint on the box?","opts":["Stars and windows","Flowers","Animals"]},
+{"p":"What do you need to make a box many things?","opts":["Your mind","Lots of money","A new box"]}
+],
+"g1-en-083": [
+{"p":"What is Jack’s dog’s name?","opts":["Bo","Biscuit","Max"]},
+{"p":"What does Bo love to do?","opts":["Run and jump","Sleep","Swim"]},
+{"p":"When did Bo run in the mud?","opts":["After the rain","At night","In the snow"]},
+{"p":"What color was Bo after the mud?","opts":["All brown","All white","All black"]},
+{"p":"What was on the rug?","opts":["Muddy paw prints","Toys","Water"]},
+{"p":"Who saw the mess?","opts":["Mom","Dad","Jack’s sister"]},
+{"p":"What did Jack say to Mom?","opts":["I am sorry, I will help","It was not me","Bo did it"]},
+{"p":"What did Jack give Bo?","opts":["A bath","A bone","A ball"]},
+{"p":"What did Mom give Jack?","opts":["A big hug","A toy","A cookie"]}
+],
+"g1-en-084": [
+{"p":"How many little pigs were there?","opts":["Three","Two","Four"]},
+{"p":"What did the first pig use?","opts":["Straw","Sticks","Bricks"]},
+{"p":"What did the second pig use?","opts":["Sticks","Straw","Bricks"]},
+{"p":"What did the third pig use?","opts":["Bricks","Straw","Sticks"]},
+{"p":"Which house took a long time to make?","opts":["The brick house","The straw house","The stick house"]},
+{"p":"What did the wolf do to the houses?","opts":["Huffed and puffed","Knocked politely","Painted them"]},
+{"p":"Where did the two pigs run?","opts":["To the brick house","Into the woods","Back home"]},
+{"p":"What did the tired wolf do?","opts":["Went away","Ate the pigs","Built a house"]}
+],
+"g1-en-085": [
+{"p":"What were the peacock’s feathers like?","opts":["Big and bright","Plain and gray","Short and brown"]},
+{"p":"How did the peacock feel about his feathers?","opts":["Very proud","Sad","Scared"]},
+{"p":"What color were the crane’s feathers?","opts":["Plain gray","Bright blue","Gold"]},
+{"p":"What did the peacock say to the crane?","opts":["Your feathers are so dull","You are pretty","Let us fly"]},
+{"p":"Did the crane get mad?","opts":["No, she did not","Yes, very mad","She cried"]},
+{"p":"What did the crane spread?","opts":["Her wings","Her feet","Her tail"]},
+{"p":"Where did the peacock stay?","opts":["On the ground","In the sky","In a tree"]},
+{"p":"What does dull mean?","opts":["Not bright","Very shiny","Very big"]},
+{"p":"What is the lesson of the story?","opts":["What you can do matters more","Pretty feathers are best","Never fly"]}
+],
+"g1-en-086": [
+{"p":"Who went into the cave with Maya and Leo?","opts":["Grandpa","Mom","Their teacher"]},
+{"p":"What did Leo call out?","opts":["Hello","Help","Good night"]},
+{"p":"What did the cave say back?","opts":["Hello","Go away","Who are you"]},
+{"p":"Who asked who said that?","opts":["Maya","Leo","Grandpa"]},
+{"p":"What does sound move through?","opts":["The air","The ground only","Water only"]},
+{"p":"What do you hear in an echo?","opts":["Your own voice again","A new voice","Music"]},
+{"p":"What did Maya call out?","opts":["I like caves","Hello","Help me"]},
+{"p":"What was the cave wall like?","opts":["Hard rock","Soft cloth","Wood"]}
+],
+"g1-en-087": [
+{"p":"What did Hana and Zain have?","opts":["Two paper cups and a string","Two phones","A drum"]},
+{"p":"Who made a hole in each cup?","opts":["Dad","Hana","Zain"]},
+{"p":"Who talked into the cup?","opts":["Hana","Zain","Dad"]},
+{"p":"Where did Zain put his cup?","opts":["By his ear","On his head","On the table"]},
+{"p":"What did they do to the string?","opts":["Pulled it tight","Cut it","Tied a bow"]},
+{"p":"What does sound make things do?","opts":["Shake","Melt","Grow"]},
+{"p":"What happens when the string is loose?","opts":["It does not work well","It works best","It breaks"]},
+{"p":"Could Zain hear Hana?","opts":["Yes, he could","No, he could not","Only a little"]}
+],
+"g1-en-088": [
+{"p":"How many ducklings does Mother Duck have?","opts":["Five","Three","Ten"]},
+{"p":"How do the ducklings walk?","opts":["In a line behind her","All alone","In a circle"]},
+{"p":"Where does Mother Duck go?","opts":["Into the pond","Into a tree","Into a barn"]},
+{"p":"What does Mother Duck dip to find food?","opts":["Her head","Her feet","Her wings"]},
+{"p":"What do ducklings do when she quacks?","opts":["Swim to her fast","Hide","Fly away"]},
+{"p":"Why do they sleep under her wings?","opts":["To stay warm","To hide food","To play"]},
+{"p":"When do the ducklings sleep under her wings?","opts":["At night","At lunch","In the morning"]},
+{"p":"How do many young animals learn?","opts":["By watching their parents","By reading","By sleeping"]}
+],
+"g1-en-089": [
+{"p":"Where did the man walk his dog?","opts":["In the hills","At the beach","In the city"]},
+{"p":"What was stuck to the dog’s fur?","opts":["Little burrs","Mud","Sand"]},
+{"p":"What else did burrs stick to?","opts":["His pants","His hat","His shoes"]},
+{"p":"What did the man see on a burr up close?","opts":["Lots of tiny hooks","Little eyes","Tiny wings"]},
+{"p":"What did the hooks grab?","opts":["Loops in fur and cloth","Rocks","Water"]},
+{"p":"What did the man make?","opts":["Straps with hooks and loops","A dog bed","A burr"]},
+{"p":"Where do we use sticky straps now?","opts":["On shoes and bags","On trees","On cars"]},
+{"p":"What can people get from plants?","opts":["Good ideas","Bad luck","Burrs only"]}
+],
+"g1-en-090": [
+{"p":"When did the sun come out?","opts":["After it rained","At night","Before the rain"]},
+{"p":"Who sees the rainbow?","opts":["Nadia","Salma","Karim"]},
+{"p":"Which color comes first?","opts":["Red","Blue","Green"]},
+{"p":"Which color is last?","opts":["Violet","Red","Yellow"]},
+{"p":"Which color comes after yellow?","opts":["Green","Blue","Red"]},
+{"p":"What has all the colors in it?","opts":["Sunlight","Water","Clouds"]},
+{"p":"What splits the light?","opts":["Raindrops","Trees","Wind"]},
+{"p":"Where must the sun be to see a rainbow?","opts":["Behind you","In front of you","Under you"]}
+],
+"g1-en-091": [
+{"p":"When does the sun go down?","opts":["In the evening","In the morning","At noon"]},
+{"p":"Who asks where the sun goes?","opts":["Karim","Mom","Salma"]},
+{"p":"What did Mom get?","opts":["A ball and a lamp","A map and a pen","A book"]},
+{"p":"What is the ball in Mom’s model?","opts":["Earth","The sun","The moon"]},
+{"p":"What is the lamp in Mom’s model?","opts":["The sun","Earth","A star"]},
+{"p":"What happened to one side of the ball?","opts":["It was bright","It got wet","It broke"]},
+{"p":"How did Mom spin the ball?","opts":["Slowly","Very fast","Not at all"]},
+{"p":"Does the sun go away at night?","opts":["No, it does not","Yes, it hides","It falls down"]},
+{"p":"When it is night for us, what is it on the other side?","opts":["Day","Night too","Winter"]}
+],
+"g1-en-092": [
+{"p":"Where did George Washington live?","opts":["On a farm in Virginia","In a city in France","In a castle"]},
+{"p":"What did he help America become?","opts":["A new country","A big farm","A city"]},
+{"p":"When did he become president?","opts":["In 1789","In 1776","Last year"]},
+{"p":"What is a president?","opts":["A leader who helps run the country","A farmer","A teacher"]},
+{"p":"What does a president keep?","opts":["The laws","The animals","The money"]},
+{"p":"Which bill has his face?","opts":["The one dollar bill","The five dollar bill","The penny"]},
+{"p":"Which city is named after him?","opts":["Washington, D.C.","New York","Philadelphia"]},
+{"p":"When did George Washington live?","opts":["Long ago","Today","Next year"]}
+],
+"g1-en-093": [
+{"p":"Where does the statue stand?","opts":["By the sea in New York","In a desert","In a park in France"]},
+{"p":"How big is the statue?","opts":["Very big","Very small","As big as a cat"]},
+{"p":"What does the torch stand for?","opts":["Freedom and light","Fire and heat","Food"]},
+{"p":"What was the statue made of?","opts":["Copper","Wood","Glass"]},
+{"p":"What color was the statue at first?","opts":["Brown","Green","Blue"]},
+{"p":"What color is the statue now?","opts":["Green","Brown","Red"]},
+{"p":"Who saw the statue long ago?","opts":["People on ships","People in planes","People on trains"]},
+{"p":"What is the statue a symbol of?","opts":["Freedom","Food","Money"]}
+],
+"g1-en-094": [
+{"p":"Who shows the class a globe?","opts":["Ms. Reem","Ms. Lee","Miss Sara"]},
+{"p":"What shape is a globe?","opts":["Round like a ball","Flat","Square"]},
+{"p":"What shape is Earth?","opts":["Round","Flat","Square"]},
+{"p":"What do the green and brown parts show?","opts":["Land","Water","Sky"]},
+{"p":"What is a map?","opts":["A flat picture of a place","A round ball","A book"]},
+{"p":"What did the class draw a map of?","opts":["Their school","Their homes","Egypt"]},
+{"p":"What places did they draw?","opts":["Gym, library, and lunch room","Park and zoo","Beach and sea"]},
+{"p":"Why does Tarek like the globe?","opts":["He can spin the whole world","It is blue","It is small"]}
+],
+"g1-en-095": [
+{"p":"Why does Farida ask about jobs?","opts":["For a school project","For fun","For a party"]},
+{"p":"What is Dad’s job?","opts":["A nurse","A teacher","A baker"]},
+{"p":"What is Mom’s job?","opts":["A teacher","A nurse","A doctor"]},
+{"p":"What does Mom help kids do?","opts":["Read and add","Bake bread","Get well"]},
+{"p":"What was Grandpa’s job?","opts":["A baker","A nurse","A farmer"]},
+{"p":"Who did Grandpa make bread for?","opts":["The whole street","Only Farida","The king"]},
+{"p":"Who has work to do?","opts":["Everyone","Only Dad","No one"]},
+{"p":"What happens when we all help?","opts":["Family and town work well","Things break","Nobody is happy"]}
+],
+"g1-en-096": [
+{"p":"Where does Ben’s family have a picnic?","opts":["In the park","At the beach","At home"]},
+{"p":"When did the country begin?","opts":["July 4, 1776","July 4, 1789","January 1"]},
+{"p":"Who said today is America’s birthday?","opts":["Mom","Dad","Ben"]},
+{"p":"What do people wear on this day?","opts":["Red, white, and blue","Green and gold","All black"]},
+{"p":"What does the band do?","opts":["Plays music","Cooks food","Sleeps"]},
+{"p":"What do people march in?","opts":["A parade","A race","A pool"]},
+{"p":"What lights up the sky at night?","opts":["Fireworks","The sun","Lamps"]},
+{"p":"What did Ben do during the fireworks?","opts":["Covered his ears and smiled","Cried","Went to sleep"]}
+],
+"g1-en-097": [
+{"p":"Where does Salma go on a shape hunt?","opts":["In her home","At school","In the park"]},
+{"p":"What shape is the door?","opts":["A rectangle","A circle","A triangle"]},
+{"p":"How many corners does a rectangle have?","opts":["4","3","0"]},
+{"p":"What shape is the clock?","opts":["A circle","A square","A triangle"]},
+{"p":"What shape is the cheese?","opts":["A triangle","A circle","A square"]},
+{"p":"What shape is the floor tile?","opts":["A square","A circle","A triangle"]},
+{"p":"What is true about a square’s sides?","opts":["All 4 are the same","It has 3 sides","It has no sides"]},
+{"p":"How many shapes did Salma find?","opts":["Four","Two","Six"]}
+],
+"g1-en-098": [
+{"p":"What does Youssef have at half past two?","opts":["A soccer game","A party","A test"]},
+{"p":"At two o’clock, where is the short hand?","opts":["On the 2","On the 6","On the 12"]},
+{"p":"At two o’clock, where is the long hand?","opts":["On the 12","On the 6","On the 2"]},
+{"p":"What did Dad say at two o’clock?","opts":["Not yet","Time to go","Hurry up"]},
+{"p":"How far must the long hand go?","opts":["Halfway around","All the way around","Not at all"]},
+{"p":"Where is the short hand at half past two?","opts":["Between the 2 and the 3","On the 6","On the 12"]},
+{"p":"What did Youssef grab?","opts":["His ball","His bag","His hat"]},
+{"p":"Where did Youssef run?","opts":["To the car","To his room","To the park"]}
+],
+"g1-en-099": [
+{"p":"When does this story happen?","opts":["At recess","At lunch","At night"]},
+{"p":"What are the three girls playing?","opts":["Jump rope","Tag","Ball"]},
+{"p":"Where does Mona stand?","opts":["By the wall","By the swing","In the class"]},
+{"p":"What happens to Mona’s eyes?","opts":["They get wet","They close","They get big"]},
+{"p":"Who sees Mona?","opts":["Her teacher","Her mom","Dina"]},
+{"p":"What kind of voice did the teacher say to use?","opts":["A brave voice","A loud voice","A sad voice"]},
+{"p":"What did Dina say Mona could do?","opts":["Turn the rope","Go away","Watch"]},
+{"p":"How did asking feel to Mona?","opts":["Scary, but it helped","Easy and fun","Boring"]}
+],
+"g1-en-100": [
+{"p":"Who did Mom and Dad bring home?","opts":["A new baby girl","A puppy","A kitten"]},
+{"p":"What is the baby’s name?","opts":["Laila","Lina","Hala"]},
+{"p":"What does Laila do a lot?","opts":["Cry","Laugh","Sleep"]},
+{"p":"Why is Mom very busy?","opts":["The new baby","Her job","Cooking"]},
+{"p":"What did Mom give Adam?","opts":["A hug","A toy","A cookie"]},
+{"p":"What did Mom say to Adam?","opts":["I love you just as much","Go play","Be quiet"]},
+{"p":"What did Adam get for the baby?","opts":["The soft socks","A bottle","A blanket"]},
+{"p":"What happened when Adam sang?","opts":["Laila stopped crying","Laila cried more","Mom left"]}
+]
+}

@@ -1,0 +1,46 @@
+[
+{"t":"Add and Subtract Within 100","steps":[
+{"e":"🛒","say":"At the store you add prices and find change. Let’s add and subtract bigger numbers!","show":"35 + 24 = ?"},
+{"e":"🧱","say":"Split numbers into tens and ones. Add tens, then ones.","show":"35 + 24\n30+20=50, 5+4=9 → 59","try":{"p":"42 + 35 = ?","opts":["77","67","87"]}},
+{"e":"🔁","say":"If ones make 10 or more, regroup them into a new ten.","show":"27 + 15\n20+10=30, 7+5=12 → 42","try":{"p":"38 + 24 = ?","opts":["62","52","512"]}},
+{"e":"➖","say":"To subtract, take away tens, then ones. Jump on a number line.","show":"64 − 22\n64 → 44 → 42","try":{"p":"86 − 34 = ?","opts":["52","42","120"]}},
+{"e":"🧠","say":"Know your facts to 20 by heart. They make big sums fast.","show":"8 + 7 = 15\n80 + 70 = 150","try":{"p":"9 + 6 = ?","opts":["15","14","16"]}},
+{"e":"📖","say":"In word problems, find the numbers and decide: join or take away?","show":"Sam has 45 🍬, eats 12\n45 − 12 = 33","try":{"p":"30 kids, 8 leave. How many stay?","opts":["22","38","28"]}},
+{"e":"⭐","say":"Great! Tens with tens, ones with ones, and regroup when needed.","show":"56 + 27 = 83 ✅"}]},
+{"t":"Place Value to 1,000","steps":[
+{"e":"💯","say":"Numbers can grow into the hundreds! Ten tens make one hundred.","show":"10 tens = 1 hundred"},
+{"e":"🏠","say":"Each digit lives in a place: hundreds, tens, ones.","show":"347\n3 hundreds 4 tens 7 ones","try":{"p":"In 528, the 5 means…","opts":["500","50","5"]}},
+{"e":"✍️","say":"Expanded form shows what each digit is worth.","show":"347 = 300 + 40 + 7","try":{"p":"600 + 20 + 9 = ?","opts":["629","692","6209"]}},
+{"e":"🔢","say":"Skip count by 5s, 10s and 100s to move fast.","show":"100, 200, 300, 400\n5, 10, 15, 20","try":{"p":"Next: 250, 260, 270, …","opts":["280","271","370"]}},
+{"e":"⚖️","say":"Compare hundreds first, then tens, then ones.","show":"462 > 426\n6 tens > 2 tens","try":{"p":"Which is bigger: 389 or 398?","opts":["398","389","same"]}},
+{"e":"🔟","say":"Adding 10 or 100 changes just one digit.","show":"435 + 100 = 535\n435 + 10 = 445","try":{"p":"712 + 100 = ?","opts":["812","722","713"]}},
+{"e":"⭐","say":"Wonderful! Every digit has a place and a value.","show":"905 = 900 + 0 + 5 ✅"}]},
+{"t":"Add and Subtract Within 1,000","steps":[
+{"e":"🏟️","say":"Big numbers like 245 + 132 are easy when we go place by place.","show":"245 + 132 = ?"},
+{"e":"🧱","say":"Add hundreds, tens and ones separately, then put them together.","show":"245 + 132\n300 + 70 + 7 = 377","try":{"p":"321 + 456 = ?","opts":["777","767","677"]}},
+{"e":"🔁","say":"If a place gets 10 or more, regroup to the next place.","show":"158 + 67\n8+7=15 → carry 1 ten\n= 225","try":{"p":"146 + 38 = ?","opts":["184","174","1714"]}},
+{"e":"➖","say":"When subtracting, if the top digit is too small, borrow a ten.","show":"52 − 18\n12 − 8 = 4, 4 − 1 = 3 → 34","try":{"p":"73 − 26 = ?","opts":["47","53","57"]}},
+{"e":"✅","say":"Check subtraction by adding back.","show":"300 − 120 = 180\n180 + 120 = 300 ✔","try":{"p":"500 − 200 = ?","opts":["300","700","200"]}},
+{"e":"⭐","say":"Great work! Line up places, regroup, and check your answer.","show":"406 − 152 = 254 ✅"}]},
+{"t":"Counting Money","steps":[
+{"e":"💵","say":"Coins and bills buy things we need. Let’s learn what each one is worth.","show":"¢ cents   $ dollars"},
+{"e":"🪙","say":"Penny 1¢, nickel 5¢, dime 10¢, quarter 25¢.","show":"1¢  5¢  10¢  25¢","try":{"p":"Which coin is worth 10¢?","opts":["dime","nickel","penny"]}},
+{"e":"➕","say":"Count the biggest coins first, then count on.","show":"25 + 10 + 5 + 1\n= 41¢","try":{"p":"2 quarters = ?","opts":["50¢","25¢","20¢"]}},
+{"e":"💵","say":"100 cents make 1 dollar. Bills come as $1, $5, $10, $20.","show":"100¢ = $1.00","try":{"p":"4 quarters = ?","opts":["$1.00","40¢","$4.00"]}},
+{"e":"🛍️","say":"Add bills and coins to find the total.","show":"$5 + $1 + 3 dimes\n= $6.30","try":{"p":"$10 + $5 = ?","opts":["$15","$105","$50"]}},
+{"e":"⭐","say":"Super! Start with the biggest, count on, and use $ or ¢.","show":"🪙🪙💵 ✅"}]},
+{"t":"Time and Measuring","steps":[
+{"e":"⏰","say":"When does school start? How long is your desk? Let’s tell time and measure!","show":"🕗 8:05   📏 60 cm"},
+{"e":"🕐","say":"The long hand moves 5 minutes for each number.","show":"long hand on 3 → 15 min\n9:15","try":{"p":"Long hand on 4 means … minutes","opts":["20","4","40"]}},
+{"e":"🌅","say":"a.m. is morning, before noon. p.m. is after noon.","show":"7:00 a.m. 🌅 breakfast\n7:00 p.m. 🌙 dinner","try":{"p":"Lunch at noon-thirty is…","opts":["12:30 p.m.","12:30 a.m.","6:00 a.m."]}},
+{"e":"📏","say":"Use a ruler. Start at 0. Inches and centimeters are units.","show":"0|——|——|——| 3 in","try":{"p":"Where do you start measuring on a ruler?","opts":["0","1","the end"]}},
+{"e":"↔️","say":"Find how much longer by subtracting lengths.","show":"12 in − 8 in\n= 4 in longer","try":{"p":"A 9 cm and a 5 cm pencil. Difference?","opts":["4 cm","14 cm","5 cm"]}},
+{"e":"⭐","say":"Great! Read the hands, say a.m. or p.m., and measure from 0.","show":"3:45 p.m. ✅"}]},
+{"t":"Odd, Even, and Arrays","steps":[
+{"e":"👟","say":"Socks come in pairs. Numbers that make pairs with none left are even!","show":"👟👟 👟👟 = 4 even"},
+{"e":"🔢","say":"Even numbers end in 0, 2, 4, 6, 8. Odd numbers end in 1, 3, 5, 7, 9.","show":"even: 12, 34, 50\nodd: 13, 27, 49","try":{"p":"Is 18 odd or even?","opts":["even","odd","both"]}},
+{"e":"👯","say":"An even number is a double: two equal groups.","show":"10 = 5 + 5 ✔ even\n7 = 3 + 4 ✗ odd","try":{"p":"Which is even: 9, 14, 21?","opts":["14","9","21"]}},
+{"e":"🟦","say":"An array is rows and columns. Add the rows to count.","show":"🟦🟦🟦\n🟦🟦🟦  2 rows of 3 = 6","try":{"p":"3 rows of 4. Total?","opts":["12","7","10"]}},
+{"e":"🍫","say":"A rectangle can be cut into rows and columns of same-size squares.","show":"▦ 2 × 5\n10 squares","try":{"p":"4 rows of 2 squares = ?","opts":["8","6","42"]}},
+{"e":"⭐","say":"Awesome! Pairs mean even, and arrays use equal rows.","show":"6 = 3 + 3 even ✅"}]}
+]

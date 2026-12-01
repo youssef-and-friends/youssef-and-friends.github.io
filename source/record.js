@@ -33,12 +33,13 @@ for (const subj of storiesOnly ? [] : ['math', 'science', 'social']) for (let g 
     add('en', tp.t);
     tp.lesson.forEach(([, txt]) => (txt.match(/[^.!?]+[.!?]*/g) || [txt]).map(x => x.trim()).filter(Boolean).forEach(x => add('en', x)));
     tp.qs.forEach(q => add('en', q.p.replace(/[«»"…]/g, '')));
+    (tp.steps || []).forEach(st => { (st.say.match(/[^.!?]+[.!?]*/g) || [st.say]).map(x => x.trim()).filter(Boolean).forEach(x => add('en', x)); if (st.try) add('en', st.try.p); });
   });
 }
 const storyFiles = grades.flatMap(g => ['ar', 'en'].map(L => [L, path.join(D, `stories-g${g}-${L}.json`)]));
 const extra = path.join(Y, 'starter-stories.json');
 const storyLists = storyFiles.map(([L, f]) => [L, JSON.parse(fs.readFileSync(f, 'utf8'))]);
-if (grades.includes(1) && fs.existsSync(extra)) { const s = JSON.parse(fs.readFileSync(extra, 'utf8')); storyLists.push(['ar', s.ar], ['en', s.en]); }
+if (grades.includes(1) && fs.existsSync(extra)) { const s = JSON.parse(fs.readFileSync(extra, 'utf8')); const xq = JSON.parse(fs.readFileSync(path.join(D, 'extra-q.json'), 'utf8')); for (const L of ['ar', 'en']) s[L].forEach(st => { st.q = (Array.isArray(st.q) ? st.q : [st.q]).concat(xq[st.id] || []); }); storyLists.push(['ar', s.ar], ['en', s.en]); }
 for (const [L, list] of storyLists) for (const st of list) {
   st.pages.forEach(([, text]) => (text.match(/[^.!?؟]+[.!?؟]*[”"]?/g) || [text]).map(x => x.trim()).filter(Boolean).forEach(x => add(L, x.replace(/[“”"]/g, ''))));
   (Array.isArray(st.q) ? st.q : [st.q]).forEach(q => add(L, q.p));

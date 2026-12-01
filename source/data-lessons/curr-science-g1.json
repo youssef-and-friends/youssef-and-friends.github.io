@@ -1,0 +1,44 @@
+[
+{"t":"Sound and Vibration","steps":[
+{"e":"🥁","say":"Bang a drum and you hear a sound! Let’s find out where sound comes from.","show":"🥁 → 🔊 → 👂"},
+{"e":"〰️","say":"Sound is made when something vibrates. Vibrate means shake back and forth very fast.","show":"🎸 string shakes\n→ 🎵 sound","try":{"p":"Sound is made by…","opts":["vibrations","light","colors"]}},
+{"e":"🫳","say":"Touch your throat and hum. You can feel it vibrate!","show":"🙂 hum → throat buzzes","try":{"p":"What buzzes when you talk?","opts":["your throat","your hair","your feet"]}},
+{"e":"🔔","say":"Stop the vibration and the sound stops.","show":"🔔 ring → ✋ hold\n→ 🔇 quiet","try":{"p":"Hold a ringing bell. What happens?","opts":["sound stops","louder","it glows"]}},
+{"e":"🥫","say":"People use sound to talk far away, like a cup phone on a string.","show":"🥫——string——🥫","try":{"p":"In a cup phone, sound moves along the…","opts":["string","air only","table"]}},
+{"e":"⭐","say":"Great job! Vibrations make sound. No shake, no sound.","show":"〰️ = 🔊 ✅"}]},
+{"t":"Light and Shadows","steps":[
+{"e":"🔦","say":"In a dark room we can’t see. Light helps us see things!","show":"🌑 dark → 🔦 → 👀"},
+{"e":"👀","say":"We see objects only when light shines on them.","show":"💡 → 🍎 → 👀","try":{"p":"We need … to see things","opts":["light","sound","wind"]}},
+{"e":"🪟","say":"Some things let light through, like glass. Others block it, like wood.","show":"🪟 clear: passes\n🪵 blocks light","try":{"p":"Which blocks light?","opts":["a book","window glass","clear water"]}},
+{"e":"👤","say":"A shadow forms when an object blocks light.","show":"☀️ → 🧍 → 👤 shadow","try":{"p":"A shadow is made when light is…","opts":["blocked","louder","colder"]}},
+{"e":"🪞","say":"A mirror bounces light back. It changes the light’s path.","show":"🔦 → 🪞 ↩ light bounces","try":{"p":"A mirror makes light…","opts":["bounce","disappear","freeze"]}},
+{"e":"⭐","say":"Awesome! Light lets us see, and blocked light makes shadows.","show":"☀️ + 🧍 = 👤 ✅"}]},
+{"t":"Plant and Animal Parts","steps":[
+{"e":"🌻","say":"Plants and animals have special parts that help them live. Let’s explore!","show":"🌻 🐢 🦅"},
+{"e":"🌱","say":"Roots drink water. Stems hold the plant up. Leaves make food from sunlight.","show":"🍃 leaves\n🌿 stem\n🌱 roots","try":{"p":"Which part takes in water?","opts":["roots","flower","leaf tip"]}},
+{"e":"🌵","say":"A cactus has spines to stay safe from animals.","show":"🌵 spines → 🛡️ safe","try":{"p":"Why do roses have thorns?","opts":["to protect them","to drink","to sleep"]}},
+{"e":"🐢","say":"Animals have parts too. A turtle hides in its hard shell.","show":"🐢 shell → 🛡️","try":{"p":"An eagle uses sharp eyes to…","opts":["find food","swim","dig"]}},
+{"e":"💡","say":"People copy nature! Helmets copy hard shells. Velcro copied sticky seeds.","show":"🐢 shell → ⛑️ helmet","try":{"p":"A helmet copies a…","opts":["turtle shell","bird song","fish fin"]}},
+{"e":"⭐","say":"Great! Every part has a job to help living things survive.","show":"🌱🐢 parts = jobs ✅"}]},
+{"t":"Parents and Babies","steps":[
+{"e":"🐣","say":"Baby animals look a lot like their parents, but not exactly. Let’s see why!","show":"🐔 → 🐣"},
+{"e":"🧬","say":"Babies get traits from parents, like color or shape.","show":"🐕 brown → 🐶 brown","try":{"p":"A baby looks like its parents because of…","opts":["traits","weather","toys"]}},
+{"e":"🔍","say":"Babies are alike but a bit different too. Every puppy is a little unique.","show":"🐶🐶🐶 spots differ","try":{"p":"Are all kittens in a litter exactly the same?","opts":["no","yes","only on Mondays"]}},
+{"e":"🍼","say":"Parents help babies live. They feed and protect them.","show":"🐦 brings food → 🐣","try":{"p":"A mother bird brings babies…","opts":["food","toys","rain"]}},
+{"e":"📢","say":"Babies call for help. A crying baby or a chirping chick gets the parent’s attention.","show":"🐣 cheep! → 🐔 comes","try":{"p":"Why do chicks chirp?","opts":["to call parents","to sleep","to grow"]}},
+{"e":"⭐","say":"Wonderful! Babies look like parents, and parents help them survive.","show":"👨‍👩‍👧 traits + care ✅"}]},
+{"t":"Sun, Moon and Stars","steps":[
+{"e":"🌞","say":"Look up! The sun, moon and stars move in patterns we can predict.","show":"🌞 🌙 ⭐"},
+{"e":"🌅","say":"The sun seems to rise in the east and set in the west every day.","show":"🌅 east → 🌞 → 🌇 west","try":{"p":"Where does the sun rise?","opts":["east","west","north"]}},
+{"e":"🌍","say":"The sun is not really moving. Earth spins, so the sun seems to move.","show":"🌍 spins → day 🌞 / night 🌙","try":{"p":"Day and night happen because Earth…","opts":["spins","stops","shrinks"]}},
+{"e":"🌙","say":"The moon seems to change shape. These shapes are called phases.","show":"🌑 🌒 🌓 🌔 🌕","try":{"p":"A full round moon is a…","opts":["full moon","new moon","half sun"]}},
+{"e":"⭐","say":"Stars shine at night. In daytime the bright sun hides them.","show":"🌃 ⭐⭐⭐ night\n🏙️ sun hides stars","try":{"p":"Why can’t we see stars in the day?","opts":["the sun is too bright","stars go away","they sleep"]}},
+{"e":"🔁","say":"Super! Sun, moon and stars follow patterns again and again.","show":"🌞→🌙→🌞 ✅"}]},
+{"t":"Seasons and Daylight","steps":[
+{"e":"🍂","say":"Some months feel hot and some feel cool. Daylight changes too!","show":"☀️ 🍂 ❄️ 🌸"},
+{"e":"📅","say":"The four seasons are winter, spring, summer and fall.","show":"❄️ → 🌸 → ☀️ → 🍂","try":{"p":"Which season comes after spring?","opts":["summer","winter","fall"]}},
+{"e":"☀️","say":"In summer the days are long. There is lots of daylight.","show":"☀️ summer\nlong days","try":{"p":"Which season has the longest days?","opts":["summer","winter","fall"]}},
+{"e":"🌙","say":"In winter the days are short. It gets dark early.","show":"❄️ winter\nshort days, long nights","try":{"p":"In winter it gets dark…","opts":["earlier","later","never"]}},
+{"e":"📊","say":"Scientists count daylight hours each month to see the pattern.","show":"Jun 14 h ☀️\nDec 10 h 🌙","try":{"p":"More daylight hours means…","opts":["longer days","colder nights","no sun"]}},
+{"e":"⭐","say":"Great! Seasons repeat, and daylight is longer in summer.","show":"☀️ long  ❄️ short ✅"}]}
+]

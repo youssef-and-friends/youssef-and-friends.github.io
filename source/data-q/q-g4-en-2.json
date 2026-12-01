@@ -1,0 +1,173 @@
+{
+"g4-en-20": [
+{"p":"What tool did Mr. Grant hand each student?","opts":["A protractor","A ruler","A calculator"]},
+{"p":"What is the point where two rays meet called?","opts":["The vertex","The degree","The angle hunter"]},
+{"p":"How many degrees are in a full turn?","opts":["360","180","90"]},
+{"p":"Where did Leila find a right angle?","opts":["At the corner of her notebook","On the tip of a pizza slice","On a half-open door"]},
+{"p":"How many degrees did the pizza slice’s tip measure?","opts":["45 degrees","90 degrees","120 degrees"]},
+{"p":"What angle did Jack’s book make when he opened it flat?","opts":["A straight angle of 180 degrees","A right angle of 90 degrees","An acute angle of 45 degrees"]},
+{"p":"What angle do the clock hands make at 1 o’clock?","opts":["30 degrees","60 degrees","12 degrees"]}
+],
+"g4-en-21": [
+{"p":"What harsh rule did the young lord make?","opts":["Everyone over seventy must leave the village","Children must work in the fields","No one may grow rice"]},
+{"p":"Where did Taro hide his mother?","opts":["In a small room beneath the floor","In a cave in the mountains","In the castle tower"]},
+{"p":"What was the first puzzle?","opts":["Make a rope out of ashes","Make a drum that sounds by itself","Pass a thread through a shell"]},
+{"p":"How did they make a rope of ashes?","opts":["Soaked a rope in salty water, dried it, then burned it","Glued ashes into a long line","Wove ashes with grass"]},
+{"p":"How did the drum hum without being struck?","opts":["Bees buzzed inside against the paper","The wind blew across it","An ant crawled over it"]},
+{"p":"Why was Taro ready to accept punishment?","opts":["He knew he had broken the rule","He had failed the puzzles","He had lied to the lord"]},
+{"p":"What did the young lord do in the end?","opts":["Ended the rule and let the elders come home","Sent Taro away from the village","Gave the neighbor lord the village"]}
+],
+"g4-en-22": [
+{"p":"What is Karim’s mother’s job?","opts":["Engineer","Doctor","Teacher"]},
+{"p":"Which are fossil fuels?","opts":["Coal, oil, and natural gas","Sunlight, wind, and water","Wood, paper, and cotton"]},
+{"p":"What did fossil fuels form from?","opts":["Plants and tiny sea creatures from long ago","Sand and seashells from beaches","Melted ice from mountains"]},
+{"p":"What is one problem with burning fossil fuels?","opts":["It pollutes the air","It makes the air cleaner","It cools the Earth"]},
+{"p":"Near which Egyptian city is the Benban Solar Park?","opts":["Aswan","Alexandria","Port Said"]},
+{"p":"Where does water make hydroelectric power in Egypt?","opts":["At the Aswan High Dam","At the Benban Solar Park","On the Red Sea coast"]},
+{"p":"What did Karim do to save energy?","opts":["Turned off lights and unplugged chargers","Built a wind turbine","Left the TV on all night"]}
+],
+"g4-en-23": [
+{"p":"Where and when was Thomas Edison born?","opts":["Ohio in 1847","New Jersey in 1876","North Carolina in 1903"]},
+{"p":"What did people call Edison’s lab at Menlo Park?","opts":["An invention factory","A bicycle shop","A power station"]},
+{"p":"What could Edison’s phonograph do?","opts":["Record sound and play it back","Light up a room","Fly through the air"]},
+{"p":"Which filament lasted even longer than the first carbon one?","opts":["Carbonized bamboo","Gold wire","Thin paper"]},
+{"p":"What business did the Wright brothers run?","opts":["A bicycle shop","A toy store","A newspaper"]},
+{"p":"What did the Wright brothers study to learn how to turn and balance?","opts":["How birds twist their wings","How fish swim","How kites are painted"]},
+{"p":"How long was Wilbur’s last flight that day?","opts":["59 seconds","12 seconds","5 minutes"]}
+],
+"g4-en-24": [
+{"p":"Where did Rip Van Winkle live?","opts":["Near the Catskill Mountains","By the ocean in Boston","In a desert town"]},
+{"p":"What did Rip not like to do?","opts":["Work on his own farm","Help his neighbors","Play with children"]},
+{"p":"What was the name of Rip’s dog?","opts":["Wolf","Babe","Max"]},
+{"p":"What game were the strange men playing?","opts":["Ninepins","Chess","Soccer"]},
+{"p":"What made the thunder sound in the mountains?","opts":["The rolling ninepin balls","A real storm","A big drum"]},
+{"p":"Whose picture was on the inn’s new sign?","opts":["General Washington","King George the Third","Rip Van Winkle"]},
+{"p":"Who recognized Rip and took him home?","opts":["His grown daughter","His dog","The short old man"]}
+],
+"g4-en-25": [
+{"p":"What kind of owl did Mariam’s uncle spot?","opts":["A barn owl","A snowy owl","An eagle owl"]},
+{"p":"Why does an owl turn its head to look around?","opts":["Its eyes cannot move in their sockets","Its neck feels stiff","It cannot hear well"]},
+{"p":"Why is one barn owl ear higher than the other?","opts":["So sound reaches each ear at a different time","So it can sleep on one side","So rain stays out"]},
+{"p":"What do the owl’s soft, fringed feathers help it do?","opts":["Fly almost silently","Fly much faster","Swim underwater"]},
+{"p":"What are external structures?","opts":["Body parts on the outside","Body parts on the inside","Plants in the forest"]},
+{"p":"Where does a cactus store water?","opts":["In its thick stem","In its spines","In its flowers"]},
+{"p":"What chart did Mariam make in her notebook?","opts":["Structures and what each one does","A list of camping foods","A map of the campsite"]}
+],
+"g4-en-26": [
+{"p":"What did the old emperor love most?","opts":["Flowers","Gold","Horses"]},
+{"p":"Why did the emperor need to choose someone?","opts":["He had no children to rule after him","He wanted a new gardener","He was moving to another land"]},
+{"p":"What did Jun do when his seed did not sprout?","opts":["Moved it to a bigger pot with new soil","Threw the seed away","Borrowed a friend’s flower"]},
+{"p":"What did Jun’s father tell him to do?","opts":["Show the emperor the truth","Stay home and hide","Buy a flower at the market"]},
+{"p":"How did the emperor look at the other children’s flowers?","opts":["He frowned","He laughed with joy","He clapped loudly"]},
+{"p":"How did Jun walk to the palace with his empty pot?","opts":["With his head down","Running and singing","Smiling proudly"]},
+{"p":"What did Jun’s empty pot become a symbol of?","opts":["Courage and truth","Failure and shame","Wealth and power"]}
+],
+"g4-en-027": [
+{"p":"What did Salma’s grandfather take care of?","opts":["An old lighthouse","A fishing boat","A beach café"]},
+{"p":"What did the radio warn about?","opts":["A strong storm after sunset","A broken lighthouse","Lost fishing boats"]},
+{"p":"Why was Grandfather worried about the storm?","opts":["Fishing boats were still out at sea","The windows might break","He had no food at home"]},
+{"p":"How did Salma feel when the lamp stayed dark?","opts":["Worried, and her heart beat faster","Sleepy and bored","Happy and excited"]},
+{"p":"What did Salma hold while Grandfather searched?","opts":["The flashlight","The wire","The radio"]},
+{"p":"How many boats did Salma count at the dock?","opts":["Seven","Three","Twelve"]},
+{"p":"What did the fisherman bring the next morning?","opts":["A basket of fresh fish","A new lamp","A loaf of bread"]}
+],
+"g4-en-028": [
+{"p":"Who did Youssef play at the first meeting?","opts":["Hana","His father","Karim"]},
+{"p":"What did Hana capture within ten minutes?","opts":["His queen","His king","All his pawns"]},
+{"p":"How many more games did Youssef lose after the first?","opts":["Three","One","Ten"]},
+{"p":"What did Youssef tell his father after losing?","opts":["Maybe chess is not for me","I won every game","Hana cheated"]},
+{"p":"What did Youssef check before each move?","opts":["Every piece that could attack his own","How much time was left","Where his friends were sitting"]},
+{"p":"What did Hana say after their close game?","opts":["You are getting much better","You should quit","That was too easy"]},
+{"p":"How did Youssef act after his first win?","opts":["He just smiled quietly","He jumped and shouted","He ran home"]}
+],
+"g4-en-029": [
+{"p":"Why did Laila and Adam ride the Metro every Thursday?","opts":["To visit their grandmother","To go to school","To go to the zoo"]},
+{"p":"Who left the notebook on the train?","opts":["A young man who jumped off before the doors closed","An old woman with a cane","The train driver"]},
+{"p":"What color was the notebook?","opts":["Blue","Red","Green"]},
+{"p":"What words were on the back cover?","opts":["Faculty of Engineering","Lost and Found","Cairo Metro"]},
+{"p":"What did Laila write in her note to the staff?","opts":["The train time and where the student got off","Her home address","A thank-you poem"]},
+{"p":"What was the student’s name?","opts":["Karim","Adam","Omar"]},
+{"p":"What gift did Karim give the children?","opts":["A drawing of the Cairo Tower","A new notebook","A box of sweets"]}
+],
+"g4-en-030": [
+{"p":"In which area of Egypt is Wadi El Rayan?","opts":["Fayoum","Aswan","Alexandria"]},
+{"p":"What did Malak see between the two lakes?","opts":["Small waterfalls","A tall bridge","A sandy road"]},
+{"p":"What lives in the lakes now?","opts":["Fish and many birds","Camels and goats","Crocodiles and hippos"]},
+{"p":"What did Malak’s mother prepare for dinner?","opts":["Tea and warm bread","Pizza and juice","Grilled fish"]},
+{"p":"Whose footprints might Malak have found near the tent?","opts":["A fennec fox","A camel","A dog"]},
+{"p":"What is the Milky Way?","opts":["A cloudy band of stars","A river in the desert","A trail of sand"]},
+{"p":"Why does the desert get cold at night?","opts":["Sand loses heat quickly after sunset","A cold wind blows from the lakes","It always rains at night"]}
+],
+"g4-en-031": [
+{"p":"What did baby John Henry reach for when he was born?","opts":["A hammer","A spoon","A shovel"]},
+{"p":"Why did John Henry sing while he worked?","opts":["To keep the crew moving together","To scare away animals","To win a contest"]},
+{"p":"Who held the steel spike steady for John Henry?","opts":["His friend","The boss","The salesman"]},
+{"p":"Who brought the steam drill to the mountain?","opts":["A salesman","The boss","John Henry"]},
+{"p":"Who won the race?","opts":["John Henry","The steam drill","Nobody, it was a tie"]},
+{"p":"How did the race leave John Henry?","opts":["Completely worn out","Bored and sleepy","Angry at the crew"]},
+{"p":"What big question does the story ask?","opts":["What can people do that machines cannot?","How do you build a railroad?","Who invented the hammer?"]}
+],
+"g4-en-032": [
+{"p":"What did the derby carts NOT have?","opts":["Motors","Wheels","Wooden frames"]},
+{"p":"How far did the toy car roll when it started 30 centimeters high?","opts":["140 centimeters","50 centimeters","30 centimeters"]},
+{"p":"What did Priya notice about the cart’s wheels?","opts":["They squeaked and rubbed against the frame","They were flat","One wheel was missing"]},
+{"p":"What does friction turn some motion energy into?","opts":["Heat","Light","Height"]},
+{"p":"What place did Leo and Priya’s cart finish?","opts":["Third out of twelve","First place","Last place"]},
+{"p":"What did the judges give them a special ribbon for?","opts":["Their science notes","The fastest time","The prettiest paint"]},
+{"p":"According to Leo, where did the cart’s energy come from?","opts":["The hill","An engine","Batteries"]}
+],
+"g4-en-033": [
+{"p":"How often did the horn blow at the wave pool?","opts":["Every ten minutes","Every hour","Every minute"]},
+{"p":"What strange thing did Sam notice?","opts":["Nadia bobbed up and down but stayed in place","Nadia floated to the far end","The water stayed still"]},
+{"p":"Who explained how waves work?","opts":["A lifeguard","Nadia’s teacher","Sam’s mother"]},
+{"p":"What is the highest point of a wave called?","opts":["The crest","The trough","The wavelength"]},
+{"p":"What is the lowest point of a wave called?","opts":["The trough","The crest","The amplitude"]},
+{"p":"What did Nadia and Sam use to test waves at home?","opts":["A long baking pan of water","A bathtub","A swimming pool"]},
+{"p":"Which waves did Nadia write carry energy?","opts":["Ocean, sound, and light waves","Only ocean waves","Only waves in pools"]}
+],
+"g4-en-034": [
+{"p":"Why did Zayd go to Arizona?","opts":["To visit his uncle for spring break","To start a new school","To see a soccer game"]},
+{"p":"Which states are also in the Southwest?","opts":["New Mexico, Texas, and Oklahoma","Vermont, Maine, and Ohio","Florida, Georgia, and Alabama"]},
+{"p":"What tall plants looked like giants with raised arms?","opts":["Saguaro cactuses","Redwood trees","Palm trees"]},
+{"p":"How deep is the Grand Canyon in places?","opts":["More than a mile","About ten feet","Only one hundred feet"]},
+{"p":"What is the Navajo Nation?","opts":["The largest Native American reservation in the U.S.","A city in Texas","A river in Utah"]},
+{"p":"What flavored the food Zayd tasted in New Mexico?","opts":["Green and red chile peppers","Maple syrup","Lemon and honey"]},
+{"p":"Why do many Southwest towns have Spanish names?","opts":["The area was once part of Mexico","Spanish is the only language there","The towns were named last year"]}
+],
+"g4-en-035": [
+{"p":"Where does Emma live?","opts":["On a farm in Vermont","In a city in Texas","By a beach in California"]},
+{"p":"What is sap like?","opts":["Clear and watery, only a little sweet","Thick, brown, and very sweet","Red and sour"]},
+{"p":"What does Emma help her father do to the trees?","opts":["Drill small holes and tap in spouts","Cut down old branches","Paint the trunks"]},
+{"p":"Where is the sap boiled?","opts":["In the sugarhouse","In the school kitchen","In the barn with the cows"]},
+{"p":"Why does sap get thicker as it boils?","opts":["The water turns into steam","Sugar is poured in","It freezes in the pan"]},
+{"p":"How do some kids make chewy candy?","opts":["They pour hot syrup on clean snow","They bake sap in the oven","They mix syrup with flour"]},
+{"p":"Why does the family pull out the spouts in spring?","opts":["So the trees can heal","So the sap can flow faster","So birds can build nests"]}
+],
+"g4-en-036": [
+{"p":"Where was Miss Rivera’s class going?","opts":["To the zoo","To the museum","To the beach"]},
+{"p":"How many people could each van carry?","opts":["8","7","10"]},
+{"p":"Who asked about the people left over?","opts":["Lucy","Omar","Miss Rivera"]},
+{"p":"How many sandwiches did each picnic table get?","opts":["7","6","8"]},
+{"p":"How many sandwiches were left over?","opts":["3","2","6"]},
+{"p":"Who got the extra sandwiches?","opts":["The teachers and bus drivers","The zoo animals","Lucy and Omar"]},
+{"p":"What did Omar decide is most important with remainders?","opts":["Think about what the problem is really asking","Always ignore them","Always round down"]}
+],
+"g4-en-037": [
+{"p":"What did Miss Okafor sprinkle on the drum?","opts":["Rice","Sand","Sugar"]},
+{"p":"What is a vibration?","opts":["A fast back-and-forth motion","A very loud noise","A slow, steady push"]},
+{"p":"What carries vibrations to our ears?","opts":["The air, as sound waves","Light from the lamp","Our fingers"]},
+{"p":"What did Sara feel when she hummed?","opts":["A tickly buzz in her throat","Nothing at all","A cold breeze"]},
+{"p":"What happened when Ben held the rubber band still?","opts":["The sound stopped","The sound got louder","The band broke"]},
+{"p":"What kind of sound does a gentle pluck make?","opts":["A soft sound","A loud sound","No sound at all"]},
+{"p":"What did Ben write at the end of class?","opts":["Every sound starts with something shaking","Drums are the loudest","Sound only travels in air"]}
+],
+"g4-en-038": [
+{"p":"What did Miss Patel find one morning?","opts":["Her fence knocked over and lettuce nibbled","Her flowers stolen","Her tomatoes all ripe"]},
+{"p":"What did Ben grab to solve the mystery?","opts":["A notebook and a magnifying glass","A flashlight and a net","A camera and a map"]},
+{"p":"How did the lettuce leaves look?","opts":["Torn, not cut cleanly","Cut neatly in half","Dug up with the roots"]},
+{"p":"Why do some large animals tear plants?","opts":["They have no top front teeth","They are very angry","They are in a hurry"]},
+{"p":"Where did Ben match his track drawing?","opts":["In a library book about animal tracks","On a sign in the park","In Miss Patel’s diary"]},
+{"p":"What did Miss Patel plant outside the fence?","opts":["Lettuce for the deer","Thorny bushes","Tall sunflowers"]},
+{"p":"What was Ben’s next mystery?","opts":["Who was taking the birdseed","Who broke the window","Who ate the apples"]}
+]
+}

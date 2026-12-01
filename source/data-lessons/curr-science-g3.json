@@ -1,0 +1,47 @@
+[
+{"t":"Forces and Motion","steps":[
+{"e":"⚽","say":"You kick a ball and it flies! Pushes and pulls make things move.","show":"🦶 → ⚽ 💨"},
+{"e":"👐","say":"A force is a push or a pull.","show":"👉 push 🛒\n👈 pull 🚪","try":{"p":"Opening a drawer is a…","opts":["pull","push","sound"]}},
+{"e":"⚖️","say":"Balanced forces cancel out. Nothing changes.","show":"🧍→⬛←🧍\nsame push = no move","try":{"p":"Tug-of-war, both teams equal. The rope…","opts":["stays still","flies away","breaks"]}},
+{"e":"💨","say":"Unbalanced forces change motion: start, stop, speed up, or turn.","show":"💪→⬛← 👶\n⬛ moves →","try":{"p":"A bigger push on one side makes it…","opts":["move","stop forever","vanish"]}},
+{"e":"🎢","say":"Some motion repeats in a pattern, so we can predict it.","show":"🎠 swing ↔ ↔ ↔","try":{"p":"A swing moving back and forth is a…","opts":["pattern","accident","force field"]}},
+{"e":"⭐","say":"Great! Pushes and pulls are forces. Unbalanced forces change motion.","show":"⚖️ still  💨 move ✅"}]},
+{"t":"Magnets and Static","steps":[
+{"e":"🧲","say":"Magnets can pull without touching! Let’s see this invisible force.","show":"🧲 ~~~ 📎"},
+{"e":"📎","say":"Magnets attract things made of iron, like paper clips and nails.","show":"🧲 → 📎 ✔\n🧲 → 🪵 ✗","try":{"p":"A magnet picks up…","opts":["an iron nail","a wooden stick","a plastic cup"]}},
+{"e":"↔️","say":"Opposite poles attract. Same poles repel, or push apart.","show":"N S → N S  pull\nN N ← →  push","try":{"p":"North meets north. They…","opts":["push apart","stick","melt"]}},
+{"e":"📏","say":"Closer magnets pull harder. Far away the pull is weak.","show":"🧲📎 strong\n🧲 ——— 📎 weak","try":{"p":"Magnet force is stronger when…","opts":["closer","farther","colder"]}},
+{"e":"🎈","say":"Rub a balloon on your hair. Static electricity makes hair stand up!","show":"🎈 + 💇 → hair ↑","try":{"p":"Static can pull…","opts":["hair","rocks","water away"]}},
+{"e":"🛠️","say":"People use magnets to solve problems, like fridge doors and latches.","show":"🚪🧲 closes tight","try":{"p":"Which uses a magnet?","opts":["fridge door","spoon","pillow"]}},
+{"e":"⭐","say":"Super! Magnets and static push or pull without touching.","show":"🧲🎈 ✅"}]},
+{"t":"Life Cycles","steps":[
+{"e":"🦋","say":"A caterpillar turns into a butterfly! Every living thing has a life cycle.","show":"🥚 → 🐛 → 🛌 → 🦋"},
+{"e":"🔁","say":"A life cycle has birth, growth, reproduction and death.","show":"born → grow → babies → die","try":{"p":"Which is part of every life cycle?","opts":["growth","flying","swimming"]}},
+{"e":"🐸","say":"Frogs change from egg to tadpole to froglet to frog.","show":"🥚 → 🐟 tadpole → 🐸","try":{"p":"A baby frog is called a…","opts":["tadpole","kitten","cub"]}},
+{"e":"🦋","say":"Butterflies go egg, larva, pupa, adult. This is complete metamorphosis.","show":"🥚 → 🐛 larva → pupa → 🦋","try":{"p":"The caterpillar stage is the…","opts":["larva","pupa","egg"]}},
+{"e":"🌱","say":"Plants have life cycles too: seed, sprout, adult plant, flower, new seeds.","show":"🌰 → 🌱 → 🌻 → 🌰","try":{"p":"A plant life cycle starts with a…","opts":["seed","flower pot","leaf"]}},
+{"e":"⭐","say":"Wonderful! Life cycles go round and round.","show":"🔁 🥚🌰 ✅"}]},
+{"t":"Traits and Environment","steps":[
+{"e":"🐱","say":"Why does a kitten have its mom’s stripes? Traits come from parents!","show":"🐈 stripes → 🐱 stripes"},
+{"e":"🧬","say":"Inherited traits come from parents, like eye color or fur color.","show":"👩 brown eyes → 👧 brown eyes","try":{"p":"Eye color is…","opts":["inherited","learned","bought"]}},
+{"e":"🌳","say":"The environment can change traits. A plant in shade may grow tall and thin.","show":"☀️ 🌿 bushy\n🌥️ 🌱 thin","try":{"p":"A dog that eats too much gets heavy. This is from…","opts":["environment","parents only","magic"]}},
+{"e":"🎨","say":"Small differences can help survival. Darker moths hide better on dark trees.","show":"🌑🌳 + 🦋dark = safe","try":{"p":"Why do some animals blend in?","opts":["to hide from predators","to be cold","to sleep"]}},
+{"e":"🐺","say":"Living in groups helps animals survive, like wolves hunting together.","show":"🐺🐺🐺 → 🦌 hunt","try":{"p":"Fish swim in schools to…","opts":["stay safe","get lost","sleep"]}},
+{"e":"🌊","say":"If a habitat changes, some living things survive, some move, some die.","show":"🏞️ dries → 🐟 ✗ 🦎 ✔","try":{"p":"If a pond dries up, fish…","opts":["cannot survive","grow legs fast","fly away"]}},
+{"e":"⭐","say":"Great! Traits come from parents and the environment.","show":"🧬 + 🌳 = traits ✅"}]},
+{"t":"Fossils and Changing Habitats","steps":[
+{"e":"🦖","say":"Dinosaurs lived long ago. How do we know? Fossils!","show":"🦴 → 🦖"},
+{"e":"🪨","say":"A fossil is the remains or print of a living thing from long ago, kept in rock.","show":"🐚 → mud → 🪨 fossil","try":{"p":"Fossils are usually found in…","opts":["rock","clouds","the ocean surface"]}},
+{"e":"🐚","say":"Fossils tell us about old habitats. Sea shells on a mountain mean it was once under the sea.","show":"⛰️ + 🐚 fossil\n= sea long ago 🌊","try":{"p":"Fish fossils in a desert show it was once…","opts":["water","ice cream","a forest fire"]}},
+{"e":"🌴","say":"Palm fossils in a cold place mean it was once warm.","show":"❄️ now  🌴 fossil\n= warm long ago","try":{"p":"Fossils help us learn about…","opts":["the past","tomorrow’s weather","TV shows"]}},
+{"e":"🚧","say":"When habitats change today, people can help, like building bridges for animals.","show":"🛣️ + 🌉 → 🦌 crosses","try":{"p":"Which helps animals when habitats change?","opts":["wildlife bridges","more litter","cutting all trees"]}},
+{"e":"⭐","say":"Awesome! Fossils are clues to Earth’s past habitats.","show":"🦴🐚🪨 = clues ✅"}]},
+{"t":"Weather, Climate and Hazards","steps":[
+{"e":"⛈️","say":"Today is sunny, tomorrow may rain. Let’s learn weather and climate!","show":"☀️ 🌧️ ❄️ 🌪️"},
+{"e":"🌡️","say":"Weather is the air outside today: temperature, rain, wind.","show":"🌡️ 30°C  💨 windy","try":{"p":"Weather tells us about…","opts":["today","the past 100 years","rocks"]}},
+{"e":"📊","say":"We record weather in tables and graphs to find patterns.","show":"Mon ☀️ 31°\nTue 🌧️ 24°","try":{"p":"Graphs help us find weather…","opts":["patterns","fossils","magnets"]}},
+{"e":"🌍","say":"Climate is the usual weather of a place over many years.","show":"🏜️ Egypt: hot, dry\n🧊 Alaska: cold","try":{"p":"Climate is weather over…","opts":["many years","one day","one hour"]}},
+{"e":"🌪️","say":"Hazards like floods and hurricanes can be dangerous.","show":"🌊 flood  🌀 hurricane","try":{"p":"Which is a weather hazard?","opts":["tornado","rainbow","breeze"]}},
+{"e":"🛡️","say":"People reduce harm with storm shelters, levees and warnings.","show":"⚠️ warning → 🏠 shelter","try":{"p":"A levee helps stop…","opts":["floods","snow","sunshine"]}},
+{"e":"⭐","say":"Great! Weather is today, climate is long term, and we can stay safe.","show":"☀️ today  🌍 years ✅"}]}
+]

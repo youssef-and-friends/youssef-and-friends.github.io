@@ -1,0 +1,202 @@
+{
+"g1-en-101": [
+{"p":"Where did Sara go to play?","opts":["In the yard","At the beach","In the park"]},
+{"p":"What sound did Sara hear?","opts":["Peep, peep","Meow, meow","Woof, woof"]},
+{"p":"Where was the baby bird?","opts":["In the grass","In a box","On the roof"]},
+{"p":"Could the baby bird fly?","opts":["Not yet","Yes, very high","Only a little"]},
+{"p":"What did Mom see in the tree?","opts":["The nest","A cat","A kite"]},
+{"p":"Where did Sara and Mom watch from?","opts":["The window","The tree","The roof"]},
+{"p":"What did the mother bird bring?","opts":["A worm","A seed","A berry"]},
+{"p":"How did Sara help the bird?","opts":["By staying back","By picking it up","By feeding it bread"]}
+],
+"g1-en-102": [
+{"p":"When does the bat fly in this story?","opts":["At night","In the morning","At noon"]},
+{"p":"What sound does the bat make?","opts":["A high squeak","A loud roar","A low moo"]},
+{"p":"Can we hear the bat’s squeak?","opts":["No, it is too high","Yes, it is very loud","Only in the day"]},
+{"p":"What does the sound hit first?","opts":["A tree","A rock","A house"]},
+{"p":"What kind of ears does the bat have?","opts":["Big ears","No ears","Tiny ears"]},
+{"p":"What does the echo help the bat find to eat?","opts":["Bugs","Fish","Fruit"]},
+{"p":"How does the bat fly?","opts":["Fast","Very slowly","Upside down only"]},
+{"p":"What does the bat know from the echo?","opts":["The tree is there","It is morning","It is cold"]}
+],
+"g1-en-103": [
+{"p":"When do the kids say the pledge?","opts":["In the morning","At lunch","At night"]},
+{"p":"How does the class stand?","opts":["Up tall","On one foot","In a circle"]},
+{"p":"What do the kids look at?","opts":["The flag","The clock","The board"]},
+{"p":"What do the kids say?","opts":["The Pledge of Allegiance","A song about cats","The ABCs"]},
+{"p":"What does loyal mean?","opts":["Caring and true","Fast","Funny"]},
+{"p":"What are the words a promise to be?","opts":["Loyal to the country","Quiet in class","Kind to pets"]},
+{"p":"Who else has a pledge or song?","opts":["Kids in many lands","Only American kids","Only teachers"]},
+{"p":"What does saying the pledge show?","opts":["They care","They are tired","They are hungry"]}
+],
+"g1-en-104": [
+{"p":"What does Omar want to build?","opts":["A tower","A house","A car"]},
+{"p":"What shape did Omar pick first?","opts":["A ball","A cube","A cone"]},
+{"p":"What is a ball shape called?","opts":["A sphere","A cube","A cone"]},
+{"p":"What did the ball do?","opts":["It rolled away","It stacked","It broke"]},
+{"p":"Which shape stacks well?","opts":["A cube","A sphere","A ball"]},
+{"p":"What is a can shape called?","opts":["A cylinder","A cone","A sphere"]},
+{"p":"What did Omar put on top?","opts":["A cone","A ball","A cube"]},
+{"p":"What helps shapes stack?","opts":["Flat faces","Points","Being round"]}
+],
+"g1-en-105": [
+{"p":"What animal did the farmer have?","opts":["A goose","A cow","A hen"]},
+{"p":"What kind of egg did the goose lay?","opts":["An egg of gold","A blue egg","A big white egg"]},
+{"p":"How many gold eggs did she lay each day?","opts":["One","Two","Ten"]},
+{"p":"What happened to the farmer at first?","opts":["He got rich","He got sick","He got sad"]},
+{"p":"What did the farmer say?","opts":["I want all the eggs now","Thank you, goose","I will wait"]},
+{"p":"How did the goose feel when he ran at her?","opts":["Scared","Happy","Sleepy"]},
+{"p":"Where did the goose fly?","opts":["Over the hill","Into the barn","To the sea"]},
+{"p":"How many eggs did the farmer have at the end?","opts":["None at all","Many","One"]}
+],
+"g1-en-106": [
+{"p":"What sport does Hamza love?","opts":["Soccer","Swimming","Tennis"]},
+{"p":"What could Hamza not do well?","opts":["Kick the ball far","Run","Catch"]},
+{"p":"What happened at the first game?","opts":["He kicked and missed","He scored","He fell asleep"]},
+{"p":"What part of the foot did the coach say to use?","opts":["The side","The toes","The heel"]},
+{"p":"Where did Hamza kick the ball after school?","opts":["At a wall","At a tree","At his dog"]},
+{"p":"When did Hamza practice?","opts":["Each day after school","Once a year","Only at night"]},
+{"p":"What did Hamza’s team do after the goal?","opts":["Cheered","Cried","Went home"]},
+{"p":"What does grins mean?","opts":["Smiles big","Cries","Yells"]}
+],
+"g1-en-107": [
+{"p":"Where is this story?","opts":["At the beach","At school","In a cave"]},
+{"p":"What kind of day is it?","opts":["Hot and sunny","Cold and rainy","Snowy"]},
+{"p":"What did Dad put up?","opts":["A big umbrella","A tent","A flag"]},
+{"p":"What does the umbrella block?","opts":["Sunlight","Wind","Rain only"]},
+{"p":"What did Mona put on?","opts":["A hat and sunglasses","A coat","Mittens"]},
+{"p":"What do sunglasses block?","opts":["Light from her eyes","Sound","Water"]},
+{"p":"What is the dog doing?","opts":["Napping under a tree","Swimming","Running"]},
+{"p":"How does shade help us?","opts":["It helps us stay cool","It makes us hot","It makes light"]}
+],
+"g1-en-108": [
+{"p":"What does Lina eat?","opts":["A slice of bread","An apple","Cheese"]},
+{"p":"Where did the farmer grow wheat?","opts":["In a big field","In a pot","In a store"]},
+{"p":"What did the farmer do to the wheat?","opts":["Cut it","Ate it","Painted it"]},
+{"p":"Who mixed the flour and baked bread?","opts":["A baker","A farmer","A driver"]},
+{"p":"What took the bread to the store?","opts":["A truck","A boat","A bike"]},
+{"p":"Who bought the bread?","opts":["Lina’s dad","Lina’s mom","The baker"]},
+{"p":"What happened first?","opts":["A farmer grew wheat","A baker baked bread","Dad bought bread"]},
+{"p":"What is the big idea?","opts":["Many people help us get food","Bread grows on trees","Only farmers work"]}
+],
+"g1-en-109": [
+{"p":"What fell down?","opts":["Zain’s block tower","A tree","A cup"]},
+{"p":"What did Zain want to throw?","opts":["A block","A ball","A pillow"]},
+{"p":"Who said breathe like a balloon?","opts":["Mom","Dad","His teacher"]},
+{"p":"What did Zain make big when he breathed in?","opts":["His belly","His cheeks","His hands"]},
+{"p":"How did Zain let the air out?","opts":["Slow","Very fast","With a shout"]},
+{"p":"How many times did Zain breathe like a balloon?","opts":["Three times","One time","Ten times"]},
+{"p":"How did Zain’s body feel after?","opts":["Calm","Hot","Angry"]},
+{"p":"How did Zain make the new tower?","opts":["With a wide, strong bottom","Very tall and thin","Without blocks"]}
+],
+"g1-en-110": [
+{"p":"Where did the cat live?","opts":["At the town library","At a school","In a store"]},
+{"p":"Where did Pages like to nap?","opts":["On a soft chair by the window","Under a desk","On a shelf"]},
+{"p":"How did Rana feel at first?","opts":["Shy","Angry","Silly"]},
+{"p":"What did Rana not want to do?","opts":["Read out loud","Pet the cat","Go home"]},
+{"p":"What did Pages do next to Rana?","opts":["Purred","Hissed","Ran away"]},
+{"p":"What did the cat not mind?","opts":["Any mistakes","Loud noise","Water"]},
+{"p":"How often did Rana read to Pages?","opts":["Every week","Once","Every year"]},
+{"p":"How did Rana change at the end?","opts":["She was not shy at all","She got more shy","She stopped reading"]}
+],
+"g1-en-111": [
+{"p":"What does the mother hedgehog make a nest of?","opts":["Leaves","Sticks and mud","Feathers"]},
+{"p":"What do hoglets look like when born?","opts":["Tiny and pink","Big and gray","Brown and fuzzy"]},
+{"p":"How are their spines at first?","opts":["Soft","Hard","Sharp"]},
+{"p":"What happens to the spines soon?","opts":["They grow hard","They fall off","They turn blue"]},
+{"p":"What does the mother feed the babies?","opts":["Milk","Bugs","Seeds"]},
+{"p":"When do the hoglets follow her out?","opts":["At night","In the morning","At noon"]},
+{"p":"What does the mother keep them?","opts":["Warm and safe","Cold","Hungry"]},
+{"p":"Who do the hoglets look like?","opts":["Their mother","A cat","A bird"]}
+],
+"g1-en-112": [
+{"p":"Who does Salma want a gift for?","opts":["Grandma","Mom","Her teacher"]},
+{"p":"What gift does Salma want?","opts":["A pretty cup","A hat","A book"]},
+{"p":"How much does the cup cost?","opts":["Ten dollars","Two dollars","One hundred dollars"]},
+{"p":"Where does Salma keep her coins?","opts":["A piggy bank","Her shoe","A box"]},
+{"p":"What did Salma see at the store?","opts":["Candy","Toys","Shoes"]},
+{"p":"How long did Salma save?","opts":["A few weeks","One day","Ten years"]},
+{"p":"What did Grandma do when she got the cup?","opts":["Hugged her","Cried","Gave it back"]},
+{"p":"What is the lesson?","opts":["Saving helps you get what matters","Spend it all now","Candy is best"]}
+],
+"g1-en-113": [
+{"p":"Where did Emma move?","opts":["To a cold town","To a hot desert","To the beach"]},
+{"p":"What color did Emma see outside?","opts":["White","Green","Blue"]},
+{"p":"Had Emma seen snow before?","opts":["No, never","Yes, many times","Only once"]},
+{"p":"Who helped Emma get dressed?","opts":["Mom","Dad","Her sister"]},
+{"p":"What did Emma put on?","opts":["A coat, a hat, and mittens","A swimsuit","Sandals"]},
+{"p":"What sound did the snow make?","opts":["Crunch, crunch","Splash","Boom"]},
+{"p":"What did Emma drink after?","opts":["Warm milk","Cold juice","Water"]},
+{"p":"What color were Emma’s cheeks?","opts":["Pink","Blue","White"]}
+],
+"g1-en-114": [
+{"p":"What animal is Bebo?","opts":["A goat","A dog","A cat"]},
+{"p":"What was Bebo eating?","opts":["The neighbor’s plants","Grass","Bread"]},
+{"p":"Who said we can fix it?","opts":["Grandpa","Dad","The neighbor"]},
+{"p":"What did Grandpa get?","opts":["Wood, nails, and a hammer","Rope and tape","A new goat"]},
+{"p":"What did Tariq hold still?","opts":["The wood","Bebo","The hammer"]},
+{"p":"What sound did the nails make?","opts":["Tap, tap, tap","Boom","Ding"]},
+{"p":"Where did they put Bebo?","opts":["Back in the yard","In the house","At the neighbor’s"]},
+{"p":"What is the lesson?","opts":["Fix your mistakes","Goats are bad","Fences are not needed"]}
+],
+"g1-en-115": [
+{"p":"What does the wind do?","opts":["Blows hard","Stops","Gets warm"]},
+{"p":"What does the tree do in the wind?","opts":["Bends but does not fall","Falls down","Flies away"]},
+{"p":"Where are the roots?","opts":["Under the ground","On the leaves","In the sky"]},
+{"p":"How do roots grow?","opts":["Deep and wide","Up to the sky","Very short"]},
+{"p":"What do roots hold on like?","opts":["Hands","Wings","Wheels"]},
+{"p":"What do roots drink?","opts":["Water from the soil","Milk","Juice"]},
+{"p":"Where does the water go?","opts":["Up the stem to the leaves","Into the sky","Back to the river"]},
+{"p":"Can we eat some roots?","opts":["Yes, some","No, never","Only trees"]}
+],
+"g1-en-116": [
+{"p":"Where is the park?","opts":["On Lotus Street","In Cairo zoo","At school"]},
+{"p":"What was on the grass?","opts":["Cups and paper","Flowers","Snow"]},
+{"p":"Who made a sign?","opts":["Ms. Huda","Mr. Lee","Miss Rana"]},
+{"p":"What day was clean-up day?","opts":["Saturday","Monday","Friday"]},
+{"p":"What did neighbors put on?","opts":["Gloves","Hats","Boots"]},
+{"p":"What did they pick up?","opts":["Trash","Flowers","Rocks"]},
+{"p":"When did the park look clean?","opts":["By lunch","At night","Next week"]},
+{"p":"What do good citizens do?","opts":["Take care of shared places","Leave trash","Stay home"]}
+],
+"g1-en-117": [
+{"p":"Where did Adam and Mai collect shells?","opts":["At the beach","In the park","At school"]},
+{"p":"How many shells does Adam have?","opts":["23","32","20"]},
+{"p":"How many shells does Mai have?","opts":["32","23","30"]},
+{"p":"How many tens are in 23?","opts":["2","3","23"]},
+{"p":"How many ones are in 32?","opts":["2","3","32"]},
+{"p":"What do we look at first to compare?","opts":["The tens","The ones","The colors"]},
+{"p":"What does the open mouth eat?","opts":["The bigger number","The smaller number","Shells"]},
+{"p":"What did they make with the shells?","opts":["A shell path","A sand castle","A necklace"]}
+],
+"g1-en-118": [
+{"p":"What tree did the monkey live in?","opts":["A fig tree","An apple tree","A palm tree"]},
+{"p":"Who was the monkey’s friend?","opts":["The crocodile","A lion","A bird"]},
+{"p":"What did the monkey give the crocodile?","opts":["Sweet figs","Fish","Bananas"]},
+{"p":"How did the monkey cross the river?","opts":["On the crocodile’s back","In a boat","By swimming"]},
+{"p":"What did the crocodile want to do?","opts":["Eat the monkey","Play a game","Sleep"]},
+{"p":"What did the monkey say he left in the tree?","opts":["His heart","His hat","His figs"]},
+{"p":"How did the monkey think?","opts":["Fast","Slowly","Not at all"]},
+{"p":"What did the monkey say at the end?","opts":["You can not trick me again","Let us go again","Thank you, friend"]}
+],
+"g1-en-119": [
+{"p":"What season was it at first?","opts":["Fall","Spring","Summer"]},
+{"p":"What did Little Bear eat?","opts":["Berries and nuts","Fish","Honey"]},
+{"p":"What did Little Bear say?","opts":["I am not sleepy","I am hungry","I am cold"]},
+{"p":"What did Little Bear want to do?","opts":["Play in the leaves","Eat fish","Swim"]},
+{"p":"What did Little Bear do before sleeping?","opts":["Yawned a big yawn","Ran away","Cried"]},
+{"p":"What fell all winter long?","opts":["Snow","Rain","Leaves"]},
+{"p":"When did Little Bear wake up?","opts":["When spring came","In winter","In the fall"]},
+{"p":"How did Little Bear feel when he woke up?","opts":["So hungry","Very sleepy","Sad"]}
+],
+"g1-en-120": [
+{"p":"What else is long on a giraffe?","opts":["Its tongue","Its tail","Its ears"]},
+{"p":"What does the giraffe’s tongue do?","opts":["Pulls leaves off branches","Drinks water","Catches fish"]},
+{"p":"Which animal has a long trunk?","opts":["An elephant","A giraffe","A horse"]},
+{"p":"What does the elephant drink with its trunk?","opts":["Water","Milk","Juice"]},
+{"p":"What does the elephant pick up with its trunk?","opts":["Grass","Rocks","Sticks"]},
+{"p":"Why does the elephant spray water on its back?","opts":["To cool off","To get dirty","To play a song"]},
+{"p":"What do animal body parts have?","opts":["Jobs","Names","Colors only"]},
+{"p":"Where are the leaves a giraffe eats?","opts":["High in tall trees","On the ground","In the water"]}
+]
+}

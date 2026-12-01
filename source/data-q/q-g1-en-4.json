@@ -1,0 +1,203 @@
+{
+"g1-en-061": [
+{"p":"In which city is the Liberty Bell?","opts":["Philadelphia","Cairo","New York"]},
+{"p":"How big is the Liberty Bell?","opts":["Big","Tiny","Very thin"]},
+{"p":"Does the bell ring now?","opts":["No, it does not","Yes, every day","Only at night"]},
+{"p":"When was the bell made?","opts":["Long ago","Last week","Today"]},
+{"p":"What does freedom mean?","opts":["People can make choices","People must stay home","People have no rules"]},
+{"p":"What do families do at the bell?","opts":["Look and take pictures","Ring it","Paint it"]},
+{"p":"Who saw the bell on a trip?","opts":["Sami","Mona","Omar"]},
+{"p":"What did Sami say about the bell?","opts":["It still means so much","It is ugly","It is too small"]}
+],
+"g1-en-062": [
+{"p":"Who did Mona make a card for?","opts":["Grandma","Her teacher","Dad"]},
+{"p":"What did Mona put the card in?","opts":["An envelope","A box","A bag"]},
+{"p":"Who helped Mona write the address?","opts":["Mom","Grandma","The mail carrier"]},
+{"p":"Where did Mona and Mom go?","opts":["The post office","The park","The market"]},
+{"p":"What did the post office worker sell them?","opts":["A stamp","A card","A pen"]},
+{"p":"What do workers do with the letters?","opts":["Sort them","Eat them","Hide them"]},
+{"p":"What takes the letters to many towns?","opts":["Trucks","Boats","Bikes"]},
+{"p":"What did Grandma do when she got the card?","opts":["Called Mona","Sent it back","Lost it"]}
+],
+"g1-en-063": [
+{"p":"Where did Yousef count his steps to?","opts":["The park","School","The store"]},
+{"p":"How high could Yousef count?","opts":["To 120","To 50","To 10"]},
+{"p":"Where was Yousef at 50 steps?","opts":["At the big tree","At the gate","At the swings"]},
+{"p":"Where was Yousef at 100 steps?","opts":["At the gate","At the big tree","At home"]},
+{"p":"How did Yousef count at first?","opts":["By tens","By twos","By fives"]},
+{"p":"What number comes after 100?","opts":["101","110","200"]},
+{"p":"Where was Yousef at 120 steps?","opts":["At the swings","At the gate","At the big tree"]},
+{"p":"What did Yousef do at the park?","opts":["He played","He slept","He read"]}
+],
+"g1-en-064": [
+{"p":"Where did Hala have to go?","opts":["To the dentist","To school","To the zoo"]},
+{"p":"How did Hala’s tummy feel?","opts":["Tight","Full","Hungry"]},
+{"p":"Who held Hala’s hand?","opts":["Mom","Dad","The dentist"]},
+{"p":"What did Mom say?","opts":["It is OK to feel scared","Stop crying","Be quiet"]},
+{"p":"Where did Hala sit?","opts":["In a big chair","On the floor","On Mom’s lap"]},
+{"p":"What did the dentist do?","opts":["Counted and cleaned her teeth","Pulled a tooth","Gave her candy"]},
+{"p":"What did Hala get at the end?","opts":["A shiny sticker","A toy car","A cake"]},
+{"p":"What does brave mean?","opts":["Doing it even when scared","Never feeling scared","Running away"]}
+],
+"g1-en-065": [
+{"p":"What is the class hamster’s name?","opts":["Peanut","Biscuit","Cookie"]},
+{"p":"What was open one day?","opts":["His cage door","The window","The book box"]},
+{"p":"Where did everyone look first?","opts":["Under the desks and chairs","In the hall","Outside"]},
+{"p":"Who said be quiet and listen?","opts":["Miss Rana","Miss Sara","Mr. Lee"]},
+{"p":"What sound did they hear?","opts":["Scratch, scratch, scratch","Squeak, squeak","Boom"]},
+{"p":"What was Peanut doing?","opts":["Sleeping on a soft book","Eating a pencil","Running fast"]},
+{"p":"Who put Peanut back in his cage?","opts":["Miss Rana","A boy","The principal"]},
+{"p":"What does snug mean?","opts":["Warm and cozy","Cold and wet","Lost"]}
+],
+"g1-en-066": [
+{"p":"What did Ben and Grandma want to bake?","opts":["Bread","A cake","Cookies"]},
+{"p":"What went in the bowl?","opts":["Flour, water, and yeast","Milk and eggs","Sugar and salt"]},
+{"p":"What did Ben do to the dough?","opts":["Push, press, fold","Cut it","Freeze it"]},
+{"p":"Where did they put the dough to rest?","opts":["In a warm spot","In the fridge","Outside"]},
+{"p":"How long did the dough rest?","opts":["A long time","One second","No time"]},
+{"p":"Where did Grandma put the dough?","opts":["In the hot oven","In a pot","In the sink"]},
+{"p":"How did the house smell?","opts":["So good","Bad","Like flowers"]},
+{"p":"What did Ben say at the end?","opts":["We made this","I am full","It is too hot"]}
+],
+"g1-en-067": [
+{"p":"Who did Noor ride the train with?","opts":["Her dad","Her mom","Her uncle"]},
+{"p":"Who were they going to see?","opts":["Uncle Hany","Grandma","A friend"]},
+{"p":"What did the train have inside?","opts":["Little beds","A pool","A garden"]},
+{"p":"What did Noor see out the window?","opts":["The moon and dark fields","The sea","A big city"]},
+{"p":"What sound did the train make?","opts":["Clickety clack","Choo choo boom","Beep beep"]},
+{"p":"What did the train sound like?","opts":["A song","A dog","Rain"]},
+{"p":"Who tucked Noor in?","opts":["Dad","Uncle Hany","Mom"]},
+{"p":"What was Uncle Hany doing?","opts":["Waving hello","Sleeping","Driving"]}
+],
+"g1-en-068": [
+{"p":"Where did the oak tree stand?","opts":["By a river","On a hill","In a city"]},
+{"p":"What grew next to the oak?","opts":["Little reeds","Flowers","Apples"]},
+{"p":"What did the oak say about itself?","opts":["I am big and strong","I am small","I am scared"]},
+{"p":"What came one day?","opts":["A very strong wind","A big fire","A lot of snow"]},
+{"p":"What did the oak do in the wind?","opts":["Stood stiff","Bent low","Ran away"]},
+{"p":"What sound did the oak make?","opts":["Crack","Splash","Ding"]},
+{"p":"What did the reeds do when the wind stopped?","opts":["Stood up again","Fell over","Flew away"]},
+{"p":"What is the lesson of the story?","opts":["Bend a little so you do not break","Always be stiff","Big is always best"]}
+],
+"g1-en-069": [
+{"p":"What can a turtle do when it is scared?","opts":["Pull its head inside","Fly away","Roll into a ball"]},
+{"p":"What do other animals do near a porcupine?","opts":["Stay away","Play with it","Eat it"]},
+{"p":"What does a crab have to pinch?","opts":["Big claws","Quills","Wings"]},
+{"p":"When does a snail hide in its shell?","opts":["When dry or in danger","When it is hungry","When it rains"]},
+{"p":"Which animal rolls into a ball?","opts":["A hedgehog","A crab","A turtle"]},
+{"p":"What keeps a hedgehog safe?","opts":["Its spines","Its claws","Its tail"]},
+{"p":"Which animals have shells?","opts":["Turtle, crab, and snail","Porcupine and hedgehog","Cat and dog"]},
+{"p":"What does protection mean?","opts":["Keeping safe","Running fast","Eating food"]}
+],
+"g1-en-070": [
+{"p":"What plant did Rania have?","opts":["A bean plant","A sunflower","A cactus"]},
+{"p":"Where did Rania put her plant?","opts":["By the window","In a dark box","Under her bed"]},
+{"p":"What did Rania give her plant?","opts":["Some water","Milk","Candy"]},
+{"p":"What happened after a week?","opts":["The plant was bent","The plant died","The plant had fruit"]},
+{"p":"Who said plants grow toward light?","opts":["Mom","Dad","Her teacher"]},
+{"p":"What did Rania do to the pot?","opts":["Turned it around","Broke it","Painted it"]},
+{"p":"What happened after she turned the pot?","opts":["It leaned to the window again","It stood straight","It fell over"]},
+{"p":"What did Rania say her plant does?","opts":["Reaches for the sun","Sleeps all day","Runs away"]}
+],
+"g1-en-071": [
+{"p":"What did Karim have?","opts":["A flashlight","A mirror","A drum"]},
+{"p":"Who held up the mirror?","opts":["Dalia","Karim","Mom"]},
+{"p":"Where did the bright spot jump?","opts":["To the ceiling","To the floor","Out the window"]},
+{"p":"Where did the spot go after the ceiling?","opts":["The door, then the bed","The sky","The kitchen"]},
+{"p":"Did the book bounce light like the mirror?","opts":["No, it did not","Yes, just the same","It was brighter"]},
+{"p":"What kinds of things bounce light?","opts":["Shiny, smooth things","Soft, fuzzy things","Dark things"]},
+{"p":"What game did they play?","opts":["Light tag","Hide and seek","Ball"]},
+{"p":"What does bounce mean here?","opts":["Send back","Eat up","Hide"]}
+],
+"g1-en-072": [
+{"p":"When did this story happen?","opts":["At recess","At lunch","At night"]},
+{"p":"What did Tariq and Emma both want?","opts":["The swing","The slide","A ball"]},
+{"p":"How many swings were left?","opts":["One","Two","None"]},
+{"p":"What did Tariq say first?","opts":["Me first","You first","Let us share"]},
+{"p":"How did Emma feel at first?","opts":["Sad","Happy","Sleepy"]},
+{"p":"Who said good citizens take turns?","opts":["Mr. Lee","Miss Sara","Emma"]},
+{"p":"What did Tariq do when Emma swung?","opts":["Pushed her from the back","Went home","Took the swing"]},
+{"p":"What are Tariq and Emma now?","opts":["Good friends","Not friends","Brother and sister"]}
+],
+"g1-en-073": [
+{"p":"Who went to the market with Layla?","opts":["Her dad","Her mom","Her grandma"]},
+{"p":"What food did they buy?","opts":["Tomatoes and carrots","Apples and bread","Fish and rice"]},
+{"p":"Are tomatoes goods or services?","opts":["Goods","Services","Neither"]},
+{"p":"What did Dad get next door?","opts":["A haircut","A new shoe","A cake"]},
+{"p":"What did a man fix?","opts":["A broken shoe","A car","A bike"]},
+{"p":"What are services?","opts":["Jobs people do to help us","Things we eat","Toys"]},
+{"p":"What does Layla want to bake one day?","opts":["Cakes","Bread","Pies"]},
+{"p":"What will Layla sell?","opts":["Goods","Services","Haircuts"]}
+],
+"g1-en-074": [
+{"p":"Who asked about pets?","opts":["Miss Sara","Miss Rana","Mr. Lee"]},
+{"p":"What is each tally?","opts":["One line","Five lines","A circle"]},
+{"p":"How do we make five with tallies?","opts":["Four lines and one across","Five dots","One big line"]},
+{"p":"How many tallies did dog get?","opts":["3","5","2"]},
+{"p":"How many tallies did fish get?","opts":["2","3","1"]},
+{"p":"Which pet got only 1 tally?","opts":["Bird","Fish","Dog"]},
+{"p":"How many tallies did cat get?","opts":["5","3","8"]},
+{"p":"Which pet got the fewest tallies?","opts":["Bird","Cat","Dog"]}
+],
+"g1-en-075": [
+{"p":"What were Hamza and Dina doing?","opts":["Drawing","Reading","Eating"]},
+{"p":"What did Hamza bump?","opts":["Dina’s cup of water","Dina’s chair","A book"]},
+{"p":"What got wet?","opts":["Dina’s picture","Hamza’s shoes","The floor only"]},
+{"p":"What did Dina do?","opts":["She began to cry","She laughed","She ran away"]},
+{"p":"How did Hamza feel?","opts":["Bad","Happy","Angry"]},
+{"p":"Did Hamza spill the water on purpose?","opts":["No, he did not mean to","Yes, he did","He did not spill it"]},
+{"p":"What did they make together?","opts":["A new picture","A cake","A card"]},
+{"p":"What did Dina say at the end?","opts":["Thank you for saying sorry","Go away","I am still mad"]}
+],
+"g1-en-076": [
+{"p":"What did Yusuf play?","opts":["A board game","Ball","Tag"]},
+{"p":"Who did Yusuf play with?","opts":["His sisters","His dad","His friends"]},
+{"p":"Whose turn was it?","opts":["Mariam’s","Yusuf’s","Mom’s"]},
+{"p":"What did Yusuf want to grab?","opts":["The dice","A cookie","The board"]},
+{"p":"What did Yusuf do before counting?","opts":["Took a deep breath","Cried","Left the game"]},
+{"p":"How high did Yusuf count?","opts":["To ten","To five","To one hundred"]},
+{"p":"Who said good job waiting?","opts":["Mom","Mariam","Dad"]},
+{"p":"What made the game fun for all?","opts":["Waiting","Grabbing","Shouting"]}
+],
+"g1-en-077": [
+{"p":"Where is the treehouse?","opts":["In the big tree","On the roof","At school"]},
+{"p":"What was the first rule?","opts":["Only kids in red hats","No girls","Only big kids"]},
+{"p":"What color was Rana’s hat?","opts":["Blue","Red","Green"]},
+{"p":"What did Rana want?","opts":["To come in too","To go home","To climb the tree"]},
+{"p":"Who said the rule is not fair?","opts":["Zaid","Sam","Rana"]},
+{"p":"What was the new rule?","opts":["All kind kids can come in","Only red hats","No one can come in"]},
+{"p":"How many friends draw in the treehouse now?","opts":["Three","Two","Five"]},
+{"p":"What is a club?","opts":["A group of friends","A kind of tree","A hat"]}
+],
+"g1-en-078": [
+{"p":"Who is at the beach with Yasmin?","opts":["Her dad","Her mom","Her friend"]},
+{"p":"How is the sand?","opts":["Warm","Cold","Wet"]},
+{"p":"Where does Yasmin see the crab?","opts":["By a rock","In the water","In a tree"]},
+{"p":"What color is Yasmin’s bucket?","opts":["Red","Blue","Yellow"]},
+{"p":"What does the crab do in the bucket?","opts":["Walks round and round","Sleeps","Eats sand"]},
+{"p":"What can the crab not find?","opts":["The sea","Its food","Its friend"]},
+{"p":"Where does the crab live?","opts":["By the sea","In a bucket","In a house"]},
+{"p":"How does Yasmin tip the bucket?","opts":["Very slowly","Very fast","Upside down hard"]},
+{"p":"What does Yasmin say to the crab?","opts":["Bye, crab","Come back","Bad crab"]}
+],
+"g1-en-079": [
+{"p":"When does Ali plant the seed?","opts":["In the spring","In the winter","In the fall"]},
+{"p":"How often does Ali water the plant?","opts":["Every day","Once a month","Never"]},
+{"p":"What color are the leaves?","opts":["Green","Yellow","Orange"]},
+{"p":"What color is the flower?","opts":["Yellow","Red","Blue"]},
+{"p":"What color is the pumpkin at first?","opts":["Green","Orange","White"]},
+{"p":"What color is the pumpkin by fall?","opts":["Orange","Green","Purple"]},
+{"p":"What does Mom make with the pumpkin?","opts":["Soup and pie","Bread","Juice"]},
+{"p":"Who does Ali share the food with?","opts":["All of his friends","Nobody","Only his dog"]}
+],
+"g1-en-080": [
+{"p":"What does Omar love?","opts":["Robots","Trains","Dogs"]},
+{"p":"What did Omar use for the robot’s eyes?","opts":["Two caps","Two buttons","Two coins"]},
+{"p":"What did Omar name his robot?","opts":["Beep","Bop","Zip"]},
+{"p":"What did Omar use to stick it together?","opts":["Tape","Glue","Nails"]},
+{"p":"Who shared food with Omar?","opts":["Nour","His mom","His teacher"]},
+{"p":"What did Nour share?","opts":["Bread and cheese","An apple","Cake"]},
+{"p":"What did Omar pack the next day?","opts":["An apple","Nothing","A robot"]},
+{"p":"What did Omar do to thank Nour?","opts":["Packed a snack for her","Gave her Beep","Said nothing"]}
+]
+}
