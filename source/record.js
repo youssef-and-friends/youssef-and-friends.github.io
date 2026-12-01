@@ -47,6 +47,7 @@ for (const [L, list] of storyLists) for (const st of list) {
   (Array.isArray(st.q) ? st.q : [st.q]).forEach(q => add(L, q.p));
 }
 
+if (process.argv.includes('--prune')) { let n = 0; for (const d of fs.readdirSync(OUT)) { const p = path.join(OUT, d); if (!fs.statSync(p).isDirectory()) continue; for (const f of fs.readdirSync(p)) if (f.endsWith('.mp3') && !items.has(f.slice(0, -4))) { fs.unlinkSync(path.join(p, f)); n++; } } console.log('pruned', n); }
 const todo = [...items].filter(([k]) => !fs.existsSync(path.join(OUT, k.slice(0, 2), k + '.mp3')) && !fs.existsSync(path.join(MAIN, k.slice(0, 2), k + '.mp3')));
 console.log(`phrases: ${items.size}, to record: ${todo.length}`);
 if (dry) process.exit(0);
