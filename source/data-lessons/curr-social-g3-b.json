@@ -1,0 +1,140 @@
+[
+{"t":"Communities Around the World","i":"🌏","std":"C3 Geography D2.Geo.6.3-5",
+"steps":[
+{"e":"🏙️","say":"Your community is the place where you live, work and play. Other children live in very different communities.","show":"🏙️ city  🏡 town  🏔️ village"},
+{"e":"🗼","say":"Tokyo, Japan, is one of the biggest cities on Earth. Many people ride fast trains to work.","show":"🇯🇵 Tokyo = huge city 🚄","try":{"p":"Tokyo is a big city in…","opts":["Japan","Egypt","Mexico"]}},
+{"e":"❄️","say":"In the Arctic, Inuit communities live where winters are long and cold. Many people fish and travel by snowmobile.","show":"❄️ Arctic: 🎣 fish 🛷 snow","try":{"p":"Communities in the Arctic must handle…","opts":["long, cold winters","hot deserts","rainforests"]}},
+{"e":"🌽","say":"In Mexico City, markets sell corn tortillas, and families gather for big celebrations.","show":"🇲🇽 Mexico City 🌽 tortillas","try":{"p":"Tortillas are made from…","opts":["corn or wheat","rice only","fish"]}},
+{"e":"🏞️","say":"Along the Nile in Egypt, farming villages have grown crops like wheat and cotton for thousands of years.","show":"🇪🇬 Nile 🌾 wheat · cotton"},
+{"e":"⭐","say":"Great! Communities differ in weather, homes and food, but all people need food, shelter and each other.","show":"different 🏠🍲 · same ❤️ needs","try":{"p":"What do ALL communities need?","opts":["food, water and shelter","snow","fast trains"]}}
+],
+"qs":[
+{"p":"What is a community?","opts":["a place where people live, work and play","a kind of food","a single house"]},
+{"p":"Tokyo is a large city in which country?","v":"🗼","opts":["Japan","China","Kenya"]},
+{"p":"How do many people in Tokyo travel to work?","v":"🚄","opts":["by train","by camel","by canoe"]},
+{"p":"Inuit communities live in the…","v":"❄️","opts":["Arctic","Sahara","Amazon"]},
+{"p":"Why do Arctic homes need to be warm?","opts":["winters are long and cold","it is always hot","it never snows"]},
+{"p":"Mexico City is the capital of…","opts":["Mexico","Spain","Peru"]},
+{"p":"Egyptian farming villages grow crops near the…","v":"🏞️","opts":["Nile","Amazon","Arctic Ocean"]},
+{"p":"Weather affects a community’s…","opts":["clothes and homes","alphabet","flag colors"]},
+{"p":"Which is the same in every community?","opts":["people need food and shelter","everyone eats sushi","everyone lives in snow"]},
+{"p":"A village is usually…","opts":["smaller than a city","bigger than a city","a country"]},
+{"p":"Why do communities have different foods?","opts":["they grow different crops","they all have the same weather","food is not needed"]},
+{"p":"Learning about other communities helps us…","opts":["understand and respect people","forget our own home","stop traveling"]}
+]},
+{"t":"Income, Spending and Trade","i":"💱","std":"C3 Economics D2.Eco.1.3-5",
+"steps":[
+{"e":"💼","say":"Grown-ups earn money at their jobs. The money people earn is called income.","show":"💼 job → 💵 income"},
+{"e":"📋","say":"A budget is a plan for using income: some for needs, some for saving and some for wants.","show":"📋 budget\n🍞 needs | 🐷 save | 🎮 wants","try":{"p":"A budget is a…","opts":["plan for using money","kind of bank","job"]}},
+{"e":"🔁","say":"Long ago people bartered: they traded goods without money, like wheat for a goat.","show":"🌾 ⇄ 🐐 barter","try":{"p":"Bartering means trading…","opts":["goods without money","money for nothing","letters"]}},
+{"e":"🚢","say":"Countries trade too. Goods sold to another country are exports. Goods bought from another country are imports.","show":"📦 out = export\n📦 in = import","try":{"p":"Goods a country buys from another country are…","opts":["imports","exports","taxes"]}},
+{"e":"🌍","say":"Egypt exports goods such as cotton and oranges, and imports things like wheat and machines.","show":"🇪🇬 → 🍊 cotton\n🇪🇬 ← 🌾 machines"},
+{"e":"⭐","say":"Great! People earn income, follow a budget and trade to get what they need.","show":"💵 → 📋 → 🔁 trade","try":{"p":"Why do countries trade?","opts":["to get goods they don’t make enough of","to lose money","to close shops"]}}
+],
+"qs":[
+{"p":"What is income?","v":"💵","opts":["money people earn","money people lose","a store"]},
+{"p":"What is a budget?","v":"📋","opts":["a plan for spending and saving","a type of coin","a bank worker"]},
+{"p":"In a budget, which comes first?","opts":["needs","wants","toys"]},
+{"p":"Trading goods without money is called…","opts":["bartering","saving","borrowing"]},
+{"p":"Which is a barter?","opts":["trading eggs for bread","paying cash for bread","saving coins"]},
+{"p":"Goods sold to another country are…","v":"🚢","opts":["exports","imports","budgets"]},
+{"p":"Goods brought in from another country are…","opts":["imports","exports","incomes"]},
+{"p":"Egypt is famous for exporting…","opts":["cotton and oranges","snow","penguins"]},
+{"p":"Why do countries trade?","opts":["to get things they can’t make enough of","to make enemies","to stop working"]},
+{"p":"Spending more than you earn can lead to…","opts":["not having enough money","more savings","a bigger income"]},
+{"p":"Money is easier than bartering because…","opts":["everyone accepts it","it is heavy","it grows on trees"]},
+{"p":"A family saves part of its income to…","opts":["be ready for the future","throw it away","pay twice"]}
+]},
+{"t":"Map Grids, Scale and Directions","i":"🧭","std":"C3 Geography D2.Geo.1.3-5",
+"steps":[
+{"e":"🗺️","say":"Maps help us find places. Special tools on a map make finding things easy.","show":"🗺️ + 🧭 + 📏 = found!"},
+{"e":"🔲","say":"A map grid has letters on one side and numbers on the other. B3 means column B, row 3.","show":"   A  B  C\n3  ·  📍 ·   → B3","try":{"p":"In grid square C2, the letter tells…","opts":["the column","the weather","the country"]}},
+{"e":"🧭","say":"A compass rose shows N, S, E, W. Between them are northeast, northwest, southeast and southwest.","show":"NW  N  NE\nW  🧭  E\nSW  S  SE","try":{"p":"Between north and east is…","opts":["northeast","southwest","northwest"]}},
+{"e":"📏","say":"A map scale shows real distance. If 1 inch equals 10 miles, 3 inches equal 30 miles.","show":"📏 1 inch = 10 miles\n3 inches = 30 miles","try":{"p":"If 1 cm = 5 km, 2 cm = ?","opts":["10 km","5 km","7 km"]}},
+{"e":"🔑","say":"The map key, or legend, explains the symbols, like a tree for a park.","show":"🔑 🌳 park  🏥 hospital  🏫 school"},
+{"e":"⭐","say":"Great! Grid, compass rose, scale and key: four tools that make you a map expert.","show":"🔲 grid 🧭 rose 📏 scale 🔑 key","try":{"p":"Which tool tells real distance?","opts":["the scale","the key","the title"]}}
+],
+"qs":[
+{"p":"What does a map grid help you do?","v":"🔲","opts":["find exact places","measure weather","count people"]},
+{"p":"In the grid square D4, what is 4?","opts":["the row","the column","the scale"]},
+{"p":"What shows directions on a map?","v":"🧭","opts":["the compass rose","the key","the grid"]},
+{"p":"Which direction is between south and west?","opts":["southwest","northeast","southeast"]},
+{"p":"Which direction is between north and west?","opts":["northwest","southeast","northeast"]},
+{"p":"What does a map scale show?","v":"📏","opts":["real distance","colors","the date"]},
+{"p":"1 inch = 10 miles. How far are 4 inches?","opts":["40 miles","14 miles","4 miles"]},
+{"p":"1 cm = 100 meters. How far are 3 cm?","opts":["300 meters","103 meters","30 meters"]},
+{"p":"What explains the symbols on a map?","v":"🔑","opts":["the key or legend","the scale","the compass rose"]},
+{"p":"A tiny tree symbol on a map might mean…","v":"🌳","opts":["a park","a hospital","a bank"]},
+{"p":"You go from the school toward the NE. You move…","opts":["up and to the right","down and to the left","straight down"]},
+{"p":"On most maps, north is at the…","opts":["top","bottom","left"]}
+]},
+{"t":"How Communities Change","i":"🏗️","std":"C3 History D2.His.2.3-5",
+"steps":[
+{"e":"📷","say":"Look at an old photo of your city. Streets, buildings and cars look different from today!","show":"📷 then ≠ now 🏙️"},
+{"e":"👥","say":"Communities change when more people move in. Small towns can grow into big cities.","show":"🏡 → 🏘️ → 🏙️","try":{"p":"Why can a town grow into a city?","opts":["more people move in","the sun gets bigger","rivers stop"]}},
+{"e":"⚡","say":"New technology changes communities: electricity, cars, phones and the internet changed how people live.","show":"🕯️ → 💡   🐴 → 🚗","try":{"p":"Which technology lit homes after candles?","opts":["electric lights","horses","letters"]}},
+{"e":"🏙️","say":"Cairo has grown a lot. New cities like New Cairo were built to give people more room.","show":"🇪🇬 Cairo → New Cairo 🏗️","try":{"p":"Why do governments build new cities?","opts":["to give growing populations room","to make people leave Egypt","to stop farming"]}},
+{"e":"📜","say":"We learn about the past from primary sources like old photos, maps, letters and talking to elders.","show":"📷 photo ✉️ letter 👴 interview"},
+{"e":"⭐","say":"Great! Communities change over time, but some things, like schools and markets, stay important.","show":"change 🔄 + continuity 🏫","try":{"p":"Which is a primary source?","opts":["an old photo","a cartoon about space","a made-up story"]}}
+],
+"qs":[
+{"p":"What can change in a community over time?","opts":["buildings, roads and jobs","the number of days in a week","the sky color"]},
+{"p":"Why do towns grow?","v":"🏘️","opts":["more people move there","people stop having homes","roads disappear"]},
+{"p":"Which is an example of new technology?","opts":["the internet","a horse cart","a candle"]},
+{"p":"Before electric lights, people used…","v":"🕯️","opts":["candles and oil lamps","phones","TVs"]},
+{"p":"Before cars, many people traveled by…","opts":["horse or donkey","airplane","subway"]},
+{"p":"What is a primary source?","opts":["something made at the time it happened","a guess about the past","a cartoon"]},
+{"p":"Which is a primary source?","v":"✉️","opts":["a letter written long ago","a movie about dinosaurs","a fairy tale"]},
+{"p":"How can grandparents help us learn history?","v":"👴","opts":["by telling what life was like","by hiding photos","by buying toys"]},
+{"p":"New Cairo was built to…","opts":["give more people room to live","replace the Nile","move the pyramids"]},
+{"p":"Which stays important in most communities over time?","opts":["schools and markets","telegraph offices","candle shops"]},
+{"p":"Comparing then and now means…","opts":["looking at how things changed","only looking at today","guessing the future"]},
+{"p":"Which change came LAST?","opts":["smartphones","the telephone","the telegraph"]}
+]},
+{"t":"Public Services and Taxes","i":"🚒","std":"C3 Civics D2.Civ.1.3-5",
+"steps":[
+{"e":"📚","say":"Who pays for public libraries, parks and roads? Everyone in the community does, together!","show":"📚 🌳 🛣️ = for everyone"},
+{"e":"🚒","say":"Public services are jobs the government does for everyone, like firefighting, police and public schools.","show":"🚒 fire 🚓 police 🏫 school","try":{"p":"Which is a public service?","opts":["the fire department","a toy store","a private cafe"]}},
+{"e":"💰","say":"Taxes are money people and businesses pay to the government to pay for these services.","show":"💵 taxes → 🏛️ → 🚒🏫🛣️","try":{"p":"Taxes pay for…","opts":["public services","birthday gifts","video games"]}},
+{"e":"🗑️","say":"Trash pickup, clean water, streetlights and public hospitals are public services too.","show":"🗑️ trash 🚰 water 💡 lights 🏥","try":{"p":"Which is also a public service?","opts":["trash pickup","a movie ticket","a candy shop"]}},
+{"e":"🗳️","say":"Leaders decide how to spend tax money. Citizens vote and share ideas to help choose.","show":"🗳️ citizens → 🏛️ leaders"},
+{"e":"⭐","say":"Great! When we all pay taxes, we all share services that keep the community safe and clean.","show":"together 💵 → services for all","try":{"p":"Why are public services important?","opts":["they help everyone in the community","they help only one person","they cost nothing to run"]}}
+],
+"qs":[
+{"p":"What is a public service?","opts":["a service the government gives to everyone","a store that sells toys","a private party"]},
+{"p":"Which is a public service?","v":"🚓","opts":["the police","a pizza shop","a toy factory"]},
+{"p":"What are taxes?","v":"💰","opts":["money paid to the government for services","money found on the street","a kind of bank"]},
+{"p":"Who pays taxes?","opts":["people and businesses","only children","only animals"]},
+{"p":"Taxes help pay for…","opts":["roads and schools","your birthday party","your toys"]},
+{"p":"Who puts out fires?","v":"🚒","opts":["firefighters","librarians","bakers"]},
+{"p":"A public library lets people…","v":"📚","opts":["borrow books for free","buy cars","play loud music"]},
+{"p":"Which is NOT a public service?","opts":["a private toy store","trash pickup","public parks"]},
+{"p":"Who decides how to spend tax money?","opts":["government leaders","one child","the weather"]},
+{"p":"How can citizens have a say?","v":"🗳️","opts":["by voting","by littering","by hiding"]},
+{"p":"Streetlights help keep streets…","v":"💡","opts":["safe at night","wet","quiet"]},
+{"p":"Public services are paid for by…","opts":["everyone together through taxes","one rich person only","nobody"]}
+]},
+{"t":"People and the Environment","i":"🏞️","std":"C3 Geography D2.Geo.4.3-5",
+"steps":[
+{"e":"☀️","say":"In hot Egypt we wear light clothes in summer. That is one way people live with their environment.","show":"☀️ hot → 👕 light clothes"},
+{"e":"🧥","say":"People adapt, or change how they live, to fit the environment, like wearing coats in cold places.","show":"adapt: ❄️ → 🧥","try":{"p":"Wearing a coat in the snow is…","opts":["adapting","polluting","trading"]}},
+{"e":"🏗️","say":"People also modify, or change, the environment, like building roads, farms and dams.","show":"modify: 🏞️ → 🛣️ 🌾 🧱","try":{"p":"Building a road is an example of…","opts":["modifying the environment","adapting your clothes","voting"]}},
+{"e":"🌊","say":"Egypt built the Aswan High Dam, finished in 1970. It controls Nile floods and makes electricity.","show":"🧱 Aswan High Dam (1970)\n⚡ power  💧 water control","try":{"p":"The Aswan High Dam is on the…","opts":["Nile","Amazon","Thames"]}},
+{"e":"🌳","say":"Some changes cause problems, like pollution. People can protect nature by recycling and planting trees.","show":"🏭 pollution → ♻️ 🌳 protect"},
+{"e":"⭐","say":"Great! People adapt to, modify and protect their environment.","show":"adapt 🧥 · modify 🏗️ · protect 🌳","try":{"p":"Planting trees is a way to…","opts":["protect the environment","pollute","adapt to cold"]}}
+],
+"qs":[
+{"p":"What is the environment?","opts":["the land, water, air and living things around us","only buildings","a kind of map"]},
+{"p":"To adapt means to…","opts":["change how you live to fit a place","destroy a place","buy a new house"]},
+{"p":"Which is adapting to a hot place?","v":"☀️","opts":["wearing light clothes","wearing a heavy coat","building a snowman"]},
+{"p":"To modify the environment means to…","opts":["change it","ignore it","paint a picture of it"]},
+{"p":"Which is modifying the environment?","v":"🏗️","opts":["building a dam","wearing boots","drinking water"]},
+{"p":"Egypt’s big dam on the Nile is the…","v":"🧱","opts":["Aswan High Dam","Hoover Dam","Nile Bridge"]},
+{"p":"The Aswan High Dam makes…","opts":["electricity","snow","sand"]},
+{"p":"Which is a problem caused by people?","v":"🏭","opts":["pollution","sunshine","rain"]},
+{"p":"How can people protect the environment?","opts":["recycle and plant trees","litter","waste water"]},
+{"p":"Farmers digging canals to water crops is…","opts":["modifying the environment","adapting clothes","trading"]},
+{"p":"People in snowy places build homes with…","opts":["warm walls and heaters","no roofs","open windows only"]},
+{"p":"Which word means keeping nature safe?","opts":["protect","pollute","waste"]}
+]}
+]

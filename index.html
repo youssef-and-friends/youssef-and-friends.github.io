@@ -932,9 +932,11 @@ function renderHome() {
 function renderSubject(s) {
   const curr = CURR_KEY[s.key];
   room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
-    ${curr ? `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies' }[curr]}</span></h3>
+    ${curr ? (s.lang === 'ar' ? `<h3 class="sec-h">📘 دُرُوسُ الْمَنْهَجِ <span>الصف ${AR_ORD[grade]}</span></h3>
+      ${gradeTabs('ar')}<div class="acts" id="currActs"><div class="loading">⏳ بيحمّل...</div></div>
+      <h3 class="sec-h">🎮 أَلْعَابٌ وَمُرَاجَعَةٌ</h3>` : `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies', english: 'Common Core ELA' }[curr]}</span></h3>
       ${gradeTabs('en')}<div class="acts" id="currActs"><div class="loading">⏳ Loading...</div></div>
-      <h3 class="sec-h">🎮 Fun Games</h3>` : ''}
+      <h3 class="sec-h">🎮 Fun Games</h3>`) : ''}
     <div class="acts">${s.acts.map((a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`).join('')}</div>`);
   view.querySelectorAll('.act').forEach(b => b.onclick = () => {
     const a = s.acts[b.dataset.i]; pop();
@@ -1125,43 +1127,43 @@ const normQ = st => (Array.isArray(st.q) ? st.q : [st.q]).concat(EXTRA_Q[st.id] 
 // teach → show → try: one idea per screen, a big worked example, then a quick check
 function renderSteps(s, tp) {
   const quiz = () => renderQuiz(s, { t: tp.t, i: tp.i, bank: () => tp.qs.map(q => ({ p: q.p, v: q.v, opts: q.opts.map(t => ({ t })) })) });
-  const n = tp.steps.length;
+  const n = tp.steps.length, L = s.lang, T = L10N[L], AR = L === 'ar', nm = x => AR ? arNum(x) : x;
   let k = 0;
   const show = () => {
     hush(); lessonTok++;
     const st = tp.steps[k], nav = navId;
-    const sents = (st.say.match(/[^.!?]+[.!?]*/g) || [st.say]).map(x => x.trim()).filter(Boolean);
+    const sents = (st.say.match(/[^.!?؟]+[.!?؟]*/g) || [st.say]).map(x => x.trim()).filter(Boolean);
     const tr = st.try, opts = tr ? shuffle(tr.opts.map((t, j) => ({ t, ok: j === 0 }))) : [];
     room(s, `${bar(s, `${tp.i} ${tp.t}`, () => renderSubject(s))}
       <div class="dots">${tp.steps.map((_, j) => `<span class="dot ${j < k ? 'done' : j === k ? 'now' : ''}"></span>`).join('')}<span class="dot">🏆</span></div>
       <div class="slide step">
         <div class="step-pic">${st.e}</div>
         <p class="slide-txt">${sents.map((t, j) => `<span class="sn" data-j="${j}">${t}</span>`).join(' ')}</p>
-        ${st.show ? `<div class="step-show" dir="ltr">${String(st.show).replace(/</g, '&lt;').replace(/\n/g, '<br>')}</div>` : ''}
+        ${st.show ? `<div class="step-show" dir="${AR ? 'rtl' : 'ltr'}">${String(st.show).replace(/</g, '&lt;').replace(/\n/g, '<br>')}</div>` : ''}
         <button class="say" id="sayL" aria-label="Listen">🔊</button>
         ${tr ? `<div class="step-try"><p class="try-q">🤔 ${tr.p}</p><div class="opts n3">${opts.map((o, j) => `<button class="opt" data-j="${j}">${o.t}</button>`).join('')}</div></div>` : ''}
       </div>
-      <div class="pager"><button class="pill ghost" id="prevL" ${k === 0 ? 'disabled' : ''}>← Back</button>
-        <span class="pnum">${k + 1} / ${n}</span>
-        ${k < n - 1 ? '<button class="pill" id="nextL">Next →</button>' : '<button class="pill alt" id="quizL">🏆 Quiz time!</button>'}</div>
+      <div class="pager"><button class="pill ghost" id="prevL" ${k === 0 ? 'disabled' : ''}>${T.prev}</button>
+        <span class="pnum">${nm(k + 1)} / ${nm(n)}</span>
+        ${k < n - 1 ? `<button class="pill" id="nextL">${T.next}</button>` : `<button class="pill alt" id="quizL">${AR ? '🏆 يَلَّا الْأَسْئِلَةُ!' : '🏆 Quiz time!'}</button>`}</div>
       ${tp.std ? `<p class="std" style="text-align:center;margin-top:14px">📐 ${tp.std}</p>` : ''}`);
     const sEls = [...view.querySelectorAll('.slide-txt .sn')];
     const read = async (withQ) => {
       const my = ++lessonTok, live = () => my === lessonTok && nav === navId;
       const b = $('#sayL'); if (b) b.classList.add('talk');
-      for (let j = 0; j < sents.length; j++) { if (!live()) return; sEls.forEach((x, m) => x.classList.toggle('lit', m === j)); await speak(sents[j], 'en', 0.85); }
+      for (let j = 0; j < sents.length; j++) { if (!live()) return; sEls.forEach((x, m) => x.classList.toggle('lit', m === j)); await speak(sents[j], L, 0.85); }
       if (!live()) return;
       sEls.forEach(x => x.classList.remove('lit')); if (b) b.classList.remove('talk');
-      if (withQ && tr) { await wait(400); if (live()) speak(tr.p, 'en', 0.85); }
+      if (withQ && tr) { await wait(400); if (live()) speak(tr.p, L, 0.85); }
     };
     let solved = !tr;
     view.querySelectorAll('.step-try .opt').forEach(btn => btn.onclick = async () => {
       if (solved) return;
       const o = opts[btn.dataset.j];
-      if (!o.ok) { btn.classList.remove('wrong'); void btn.offsetWidth; btn.classList.add('wrong'); buzz(); speak(L10N.en.retry, 'en'); return; }
+      if (!o.ok) { btn.classList.remove('wrong'); void btn.offsetWidth; btn.classList.add('wrong'); buzz(); speak(T.retry, L); return; }
       solved = true; btn.classList.add('right'); ding(); addStar(); lessonTok++;
       const nx = $('#nextL') || $('#quizL'); if (nx) nx.classList.add('glow');
-      speak(pick(L10N.en.praise), 'en');
+      speak(pick(T.praise), L);
     });
     $('#sayL').onclick = () => read(false);
     $('#prevL').onclick = () => { if (k > 0) { pop(); k--; show(); } };
@@ -1173,14 +1175,14 @@ function renderSteps(s, tp) {
 }
 
 /* ----- curriculum (Math / Science / Social Studies) ----- */
-const CURR_KEY = { ma: 'math', sc: 'science', so: 'social' };
+const CURR_KEY = { ma: 'math', sc: 'science', so: 'social', en: 'english', ar: 'arabic', is: 'islamic' };
 function fillCurriculum(s) {
   const box = $('#currActs'); if (!box) return;
   const nav = navId;
   loadJSON(`data/curr-${CURR_KEY[s.key]}-g${grade}.json`).then(topics => {
     if (nav !== navId) return;
-    box.innerHTML = topics.map((tp, i) => `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">Lesson + Quiz</span></button>`).join('');
-    box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); go(() => renderLesson(s, tp)); speak(tp.t, 'en'); });
+    box.innerHTML = topics.map((tp, i) => `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">${s.lang === 'ar' ? 'دَرْسٌ + أَسْئِلَةٌ' : 'Lesson + Quiz'}</span></button>`).join('');
+    box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); go(() => renderLesson(s, tp)); speak(tp.t, s.lang); });
   }).catch(() => { if (nav === navId) box.innerHTML = LOAD_ERR; });
 }
 // one idea per screen: big picture, big text, read aloud, then Next
@@ -1403,7 +1405,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-01 10:43';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-01 13:14';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));

@@ -28,12 +28,14 @@ const items = new Map();
 const add = (lang, t) => { t = String(t || '').trim(); if (t) items.set(audioKey(lang, t), [lang, t]); };
 if (!storiesOnly) JSON.parse(fs.readFileSync(path.join(Y, 'app-phrases.json'), 'utf8')).forEach(([l, t]) => add(l, t));
 const D = path.join(Y, 'out', 'data');
-for (const subj of storiesOnly ? [] : ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
-  JSON.parse(fs.readFileSync(path.join(D, `curr-${subj}-g${g}.json`), 'utf8')).forEach(tp => {
-    add('en', tp.t);
-    tp.lesson.forEach(([, txt]) => (txt.match(/[^.!?]+[.!?]*/g) || [txt]).map(x => x.trim()).filter(Boolean).forEach(x => add('en', x)));
-    tp.qs.forEach(q => add('en', q.p.replace(/[«»"…]/g, '')));
-    (tp.steps || []).forEach(st => { (st.say.match(/[^.!?]+[.!?]*/g) || [st.say]).map(x => x.trim()).filter(Boolean).forEach(x => add('en', x)); if (st.try) add('en', st.try.p); });
+for (const subj of storiesOnly ? [] : ['math', 'science', 'social', 'english', 'arabic', 'islamic']) for (let g = 1; g <= 6; g++) {
+  const cf = path.join(D, `curr-${subj}-g${g}.json`); if (!fs.existsSync(cf)) continue;
+  const LG = ['arabic', 'islamic'].includes(subj) ? 'ar' : 'en';
+  JSON.parse(fs.readFileSync(cf, 'utf8')).forEach(tp => {
+    add(LG, tp.t);
+    (tp.lesson || []).forEach(([, txt]) => (txt.match(/[^.!?]+[.!?]*/g) || [txt]).map(x => x.trim()).filter(Boolean).forEach(x => add('en', x)));
+    tp.qs.forEach(q => add(LG, q.p.replace(/[«»"…]/g, '')));
+    (tp.steps || []).forEach(st => { (st.say.match(/[^.!?؟]+[.!?؟]*/g) || [st.say]).map(x => x.trim()).filter(Boolean).forEach(x => add(LG, x)); if (st.try) add(LG, st.try.p); });
   });
 }
 const storyFiles = grades.flatMap(g => ['ar', 'en'].map(L => [L, path.join(D, `stories-g${g}-${L}.json`)]));

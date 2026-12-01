@@ -1,0 +1,140 @@
+[
+{"t":"Me and My School","i":"🏫","std":"C3 Civics D2.Civ.2.K-2",
+"steps":[
+{"e":"🎒","say":"Every morning you go to school with your backpack. School is a place to learn and make friends!","show":"🎒 → 🏫 learn + play"},
+{"e":"👩‍🏫","say":"Many people work at school. The teacher helps you learn and the principal leads the whole school.","show":"👩‍🏫 teacher\n🧑‍💼 principal","try":{"p":"Who leads the whole school?","opts":["the principal","the bus","a student"]}},
+{"e":"🩺","say":"The nurse helps when you feel sick. The librarian helps you find books.","show":"🩺 nurse   📚 librarian","try":{"p":"You feel sick at school. Who helps you?","opts":["the nurse","the librarian","the cook"]}},
+{"e":"🧹","say":"The custodian keeps the school clean. Cooks and bus drivers help us too.","show":"🧹 custodian 🍲 cook 🚌 driver","try":{"p":"Who keeps the school clean?","opts":["the custodian","the principal","the nurse"]}},
+{"e":"🗺️","say":"A school has many rooms: classrooms, a library, a playground and an office.","show":"🏫 class 📚 library\n⚽ play  🏢 office"},
+{"e":"⭐","say":"Great! School is a team. Everyone helps us learn and stay safe.","show":"👩‍🏫 + 🩺 + 🧹 + 🧒 = 🏫","try":{"p":"Why do many people work at school?","opts":["to help us learn and stay safe","to watch TV","to sleep"]}}
+],
+"qs":[
+{"p":"What is school a place for?","v":"🏫","opts":["learning and making friends","sleeping all day","buying food"]},
+{"p":"Who teaches you in class?","v":"👩‍🏫","opts":["the teacher","the bus driver","the custodian"]},
+{"p":"Who is the leader of the whole school?","opts":["the principal","the cook","a new student"]},
+{"p":"Where do you go to borrow a book?","v":"📚","opts":["the library","the playground","the bus"]},
+{"p":"Who helps you find a good book?","opts":["the librarian","the nurse","the bus driver"]},
+{"p":"You fall and hurt your knee. Who helps?","v":"🩹","opts":["the school nurse","the librarian","the custodian"]},
+{"p":"Who drives you safely to school?","v":"🚌","opts":["the bus driver","the principal","the nurse"]},
+{"p":"Who makes lunch in the school kitchen?","v":"🍲","opts":["the cook","the librarian","the teacher’s pet"]},
+{"p":"Where do you run and play at recess?","opts":["the playground","the office","the library"]},
+{"p":"How can YOU help your school?","opts":["keep your room and desk tidy","throw trash on the floor","shout in the library"]},
+{"p":"Who keeps the halls clean and shiny?","v":"🧹","opts":["the custodian","the nurse","the principal"]},
+{"p":"School workers are like a…","opts":["team that helps us","race to finish first","toy box"]}
+]},
+{"t":"Past, Present and Future","i":"⏳","std":"C3 History D2.His.2.K-2",
+"steps":[
+{"e":"👶","say":"You were a baby once. Now you are bigger. One day you will be a grown-up!","show":"👶 → 🧒 → 🧑"},
+{"e":"⏪","say":"The past is what already happened, like yesterday or when you were a baby.","show":"⏪ PAST = yesterday","try":{"p":"Yesterday is part of the…","opts":["past","future","present"]}},
+{"e":"⏺️","say":"The present is now, like today. The future is what has not happened yet, like tomorrow.","show":"⏺️ PRESENT = today\n⏩ FUTURE = tomorrow","try":{"p":"Tomorrow is part of the…","opts":["future","past","present"]}},
+{"e":"📏","say":"A timeline shows things in the order they happened, from left to right.","show":"👶 ── 🚶 ── 🎒 ── 🧒\nborn   walk   school  now","try":{"p":"A timeline shows things in…","opts":["the order they happened","color order","size order"]}},
+{"e":"☎️","say":"Things change over time. Long ago phones had wires. Now many phones fit in a pocket.","show":"☎️ then  →  📱 now","try":{"p":"Which phone is from long ago?","opts":["a phone with a wire","a smartphone","a tablet"]}},
+{"e":"⭐","say":"Great! Past is before, present is now, and future is later.","show":"⏪ past | ⏺️ now | ⏩ future"}
+],
+"qs":[
+{"p":"What is the past?","opts":["things that already happened","things happening now","things that will happen"]},
+{"p":"What is the present?","opts":["now, today","last year","next year"]},
+{"p":"What is the future?","opts":["things that have not happened yet","things that already happened","a kind of game"]},
+{"p":"When you were a baby is part of your…","v":"👶","opts":["past","future","present"]},
+{"p":"Your next birthday is in the…","v":"🎂","opts":["future","past","present"]},
+{"p":"Reading this question right now is the…","opts":["present","past","future"]},
+{"p":"What does a timeline show?","v":"📏","opts":["the order things happened","the weather","how tall you are"]},
+{"p":"On a timeline, what comes first?","v":"👶 ── 🎒 ── 🧒","opts":["being a baby","starting school","being six"]},
+{"p":"Which is from long ago?","opts":["a horse and wagon","an electric car","a tablet"]},
+{"p":"Which is from today?","opts":["a smartphone","a candle lamp","a horse cart"]},
+{"p":"Things change over…","opts":["time","color","noise"]},
+{"p":"Which word means later?","opts":["future","past","before"]}
+]},
+{"t":"Cultures Around the World","i":"🌍","std":"C3 Geography D2.Geo.6.K-2",
+"steps":[
+{"e":"🌍","say":"Children all over the world eat, play, learn and love their families, just like you!","show":"🧒🏽 🧒🏻 🧒🏿 🧒🏼 = friends"},
+{"e":"🗣️","say":"Culture is the way a group of people live: their language, food, clothes and holidays.","show":"culture = 🗣️ + 🍲 + 👗 + 🎉","try":{"p":"Which is part of culture?","opts":["language and food","the sun","a rock"]}},
+{"e":"👋","say":"People say hello in many languages. In Arabic: Ahlan. In Spanish: Hola. In French: Bonjour.","show":"Ahlan 👋 Hola 👋 Bonjour","try":{"p":"Hola means hello in…","opts":["Spanish","Arabic","French"]}},
+{"e":"🍲","say":"Foods are different too. Egypt has koshari, Italy has pasta and Japan has sushi.","show":"🇪🇬 koshari 🇮🇹 pasta 🇯🇵 sushi","try":{"p":"Koshari is a food from…","opts":["Egypt","Japan","Italy"]}},
+{"e":"🎉","say":"People have special holidays. Muslims celebrate Eid, and many people in China celebrate Lunar New Year.","show":"🌙 Eid   🏮 Lunar New Year"},
+{"e":"⭐","say":"Great! Cultures are different, and that makes the world wonderful. We respect everyone.","show":"different + respect = 🌍❤️","try":{"p":"How should we treat other cultures?","opts":["with respect","by laughing at them","by ignoring them"]}}
+],
+"qs":[
+{"p":"What is culture?","opts":["the way a group of people live","a type of weather","a kind of car"]},
+{"p":"Which is part of a culture?","opts":["holidays","clouds","stones"]},
+{"p":"Ahlan means hello in…","v":"👋","opts":["Arabic","Spanish","French"]},
+{"p":"Bonjour means hello in…","opts":["French","Arabic","Chinese"]},
+{"p":"Which food is from Egypt?","v":"🇪🇬","opts":["koshari","sushi","tacos"]},
+{"p":"Sushi is a food from…","v":"🍣","opts":["Japan","Egypt","Mexico"]},
+{"p":"Pasta is a famous food from…","v":"🍝","opts":["Italy","Egypt","Japan"]},
+{"p":"Which holiday do Muslims celebrate?","v":"🌙","opts":["Eid","Lunar New Year","Diwali"]},
+{"p":"Lunar New Year is a big holiday in…","v":"🏮","opts":["China","Egypt","France"]},
+{"p":"How are children around the world the same?","opts":["they play and love their families","they all eat the same food","they all speak Arabic"]},
+{"p":"A new friend eats a food you do not know. You should…","opts":["be kind and curious","make a face","tell them it is bad"]},
+{"p":"Different cultures make the world…","opts":["interesting and wonderful","boring","smaller"]}
+]},
+{"t":"Jobs and Earning Money","i":"💵","std":"C3 Economics D2.Eco.1.K-2",
+"steps":[
+{"e":"👨‍👩‍👧","say":"Grown-ups go to work every day. Do you know what job your parents do?","show":"🏠 → 💼 → 🏠"},
+{"e":"💼","say":"A job is work people do. Doctors, farmers, builders and teachers all have jobs.","show":"🧑‍⚕️ 🧑‍🌾 👷 🧑‍🏫","try":{"p":"Which is a job?","opts":["farmer","pillow","rainbow"]}},
+{"e":"💵","say":"People earn money for the work they do. Earn means to get paid.","show":"work 💼 → earn 💵","try":{"p":"Earn means to…","opts":["get paid for work","lose money","sleep"]}},
+{"e":"🛒","say":"Families use money to buy things they need, like food, clothes and a home.","show":"💵 → 🍞 👕 🏠","try":{"p":"What do families buy with money?","opts":["food and clothes","the moon","the sky"]}},
+{"e":"🐷","say":"Some money can be saved for later in a piggy bank or a bank.","show":"🐷 save for later","try":{"p":"Where can you save coins?","opts":["a piggy bank","the trash","the garden"]}},
+{"e":"⭐","say":"Great! People work, earn money, then spend some and save some.","show":"💼 → 💵 → 🛒 + 🐷"}
+],
+"qs":[
+{"p":"What is a job?","opts":["work that people do","a toy","a holiday"]},
+{"p":"Why do people work?","opts":["to earn money and help others","to get sleepy","to lose things"]},
+{"p":"What does earn mean?","v":"💵","opts":["to get paid for work","to give away","to forget"]},
+{"p":"Who grows food on a farm?","v":"🧑‍🌾","opts":["a farmer","a pilot","a dentist"]},
+{"p":"Who helps sick people get well?","v":"🧑‍⚕️","opts":["a doctor","a baker","a builder"]},
+{"p":"Who builds houses?","v":"👷","opts":["a builder","a librarian","a nurse"]},
+{"p":"What can money buy?","opts":["food","sunshine","friendship"]},
+{"p":"Where can you keep money safe for later?","v":"🐷","opts":["a piggy bank","under a tree","in the sink"]},
+{"p":"Keeping money for later is called…","opts":["saving","spending","losing"]},
+{"p":"Using money to buy something is called…","v":"🛒","opts":["spending","saving","earning"]},
+{"p":"What is a good first thing to buy?","opts":["something you need, like food","ten candy bars","a toy you will not use"]},
+{"p":"What comes first?","opts":["work, then earn money","spend, then work","save, then earn"]}
+]},
+{"t":"Caring for Our Earth","i":"♻️","std":"C3 Geography D2.Geo.5.K-2",
+"steps":[
+{"e":"🌍","say":"The Earth is our home. It gives us water, air, food and trees.","show":"🌍 → 💧 🌬️ 🍎 🌳"},
+{"e":"♻️","say":"We can reduce, reuse and recycle. Reduce means use less.","show":"♻️ reduce · reuse · recycle","try":{"p":"Reduce means…","opts":["use less","use more","throw away"]}},
+{"e":"🫙","say":"Reuse means use something again. An old jar can hold your crayons!","show":"🫙 jar → 🖍️ crayon cup","try":{"p":"Which is reusing?","opts":["using a jar as a pencil cup","throwing a jar away","breaking a jar"]}},
+{"e":"🗑️","say":"Recycle means turning old paper, plastic and cans into new things.","show":"🥫 + 📰 → 🔄 → new things","try":{"p":"Which can be recycled?","opts":["a paper box","a banana peel","a rock"]}},
+{"e":"🚰","say":"Turn off the tap while you brush. Turn off lights when you leave a room.","show":"🚰 off  💡 off  = save"},
+{"e":"⭐","say":"Great! Small acts help our Earth stay clean and healthy.","show":"♻️ + 🌳 + 🚰 = 🌍😊","try":{"p":"How can you help the Earth?","opts":["turn off the water when brushing","leave lights on","litter in the park"]}}
+],
+"qs":[
+{"p":"What does the Earth give us?","opts":["water, air and food","toys and games","phones"]},
+{"p":"What are the three Rs?","v":"♻️","opts":["reduce, reuse, recycle","read, run, rest","rain, river, rock"]},
+{"p":"Reduce means…","opts":["use less","use more","buy more"]},
+{"p":"Reuse means…","opts":["use something again","throw it away","burn it"]},
+{"p":"Recycle means…","opts":["make old things into new things","hide things","break things"]},
+{"p":"Which can go in the recycling bin?","v":"🗑️","opts":["a plastic bottle","old food","a sock with a hole"]},
+{"p":"What should you do while brushing your teeth?","v":"🚰","opts":["turn off the water","let the water run","fill the bathtub"]},
+{"p":"You leave your room. What should you do?","v":"💡","opts":["turn off the light","leave the light on","open the fridge"]},
+{"p":"What should you do with trash at the park?","opts":["put it in a trash can","leave it on the grass","throw it in the lake"]},
+{"p":"Planting a tree helps by…","v":"🌳","opts":["giving clean air and shade","making more trash","using more water"]},
+{"p":"Using a cloth bag instead of a plastic bag is…","opts":["reducing waste","making waste","wasting water"]},
+{"p":"Who should care for the Earth?","opts":["everyone","only grown-ups","nobody"]}
+]},
+{"t":"Getting Along with Others","i":"🤝","std":"C3 Civics D2.Civ.7.K-2",
+"steps":[
+{"e":"🧸","say":"Have you ever wanted the same toy as a friend? Let’s learn how to get along.","show":"🧒 🧸 🧒  → ?"},
+{"e":"🤝","say":"Sharing and taking turns help everyone have fun.","show":"🧸 you → 🧸 me → 🔄","try":{"p":"Two kids want one swing. What is fair?","opts":["take turns","push","cry"]}},
+{"e":"👂","say":"Good friends listen when others talk and use kind words.","show":"👂 listen  💬 please, thank you","try":{"p":"Which are kind words?","opts":["please and thank you","go away","you’re bad"]}},
+{"e":"🗣️","say":"When there is a problem, stop, calm down and talk about it.","show":"🛑 stop → 😌 calm → 🗣️ talk","try":{"p":"What should you do first when upset?","opts":["stop and calm down","hit","yell"]}},
+{"e":"🙏","say":"If you hurt someone, say sorry and try to make it right.","show":"😢 → 🙏 sorry → 😊"},
+{"e":"⭐","say":"Great! Share, listen, talk it out and say sorry. That is how we get along.","show":"🤝 share 👂 listen 🙏 sorry","try":{"p":"Which helps people get along?","opts":["listening to each other","grabbing toys","teasing"]}}
+],
+"qs":[
+{"p":"What does sharing mean?","v":"🤝","opts":["letting others use things too","keeping everything","hiding toys"]},
+{"p":"Why do we take turns?","opts":["so everyone gets a chance","so one kid wins always","to waste time"]},
+{"p":"Your friend is talking. What should you do?","v":"👂","opts":["listen","talk louder","walk away"]},
+{"p":"Which are kind words?","opts":["thank you","be quiet, you","that’s dumb"]},
+{"p":"You feel angry. What is a good first step?","opts":["stop and take a deep breath","throw something","shout"]},
+{"p":"How can friends solve a problem?","v":"🗣️","opts":["talk about it calmly","fight","never speak again"]},
+{"p":"You bumped a friend by mistake. You say…","v":"🙏","opts":["I’m sorry","it’s your fault","nothing"]},
+{"p":"A new kid is alone at recess. You can…","opts":["ask them to play","laugh at them","ignore them"]},
+{"p":"Two kids want the same book. What is fair?","opts":["read it together or take turns","rip it","hide it"]},
+{"p":"Which shows respect?","opts":["waiting your turn to speak","cutting in line","grabbing"]},
+{"p":"Using kind words makes others feel…","opts":["happy and safe","sad","scared"]},
+{"p":"Getting along helps the class…","opts":["learn and play together","fight more","stop learning"]}
+]}
+]

@@ -1,0 +1,2008 @@
+[
+ {
+  "t": "Short Vowel Sounds",
+  "i": "🍎",
+  "std": "RF.1.3b, RF.1.2a",
+  "steps": [
+   {
+    "e": "🗣️",
+    "say": "Every word you say has a vowel in it. The vowels are a, e, i, o and u!",
+    "show": "a  e  i  o  u"
+   },
+   {
+    "e": "🍎",
+    "say": "Short a says /a/ like in apple. Listen: cat, map, bag.",
+    "show": "a → cat, map, bag",
+    "try": {
+     "p": "Which word has short a?",
+     "opts": [
+      "hat",
+      "hot",
+      "hit"
+     ]
+    }
+   },
+   {
+    "e": "🥚",
+    "say": "Short e says /e/ like in egg. Short i says /i/ like in igloo.",
+    "show": "e → bed, pen\ni → pig, sit",
+    "try": {
+     "p": "Which word has short i?",
+     "opts": [
+      "fish",
+      "fan",
+      "fun"
+     ]
+    }
+   },
+   {
+    "e": "🐙",
+    "say": "Short o says /o/ like in octopus. Short u says /u/ like in umbrella.",
+    "show": "o → dog, top\nu → bus, cup",
+    "try": {
+     "p": "Which word has short u?",
+     "opts": [
+      "sun",
+      "sit",
+      "sad"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Blend the sounds to read a word: c, a, t makes cat.",
+    "show": "c + a + t = cat",
+    "try": {
+     "p": "Blend s + u + n. What word?",
+     "opts": [
+      "sun",
+      "sin",
+      "son"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great job! Short vowels live in little words like cat, bed, pig, dog and bus.",
+    "show": "cat  bed  pig  dog  bus"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which letters are vowels?",
+    "opts": [
+     "a, e, i, o, u",
+     "b, c, d, f, g",
+     "m, n, p, r, s"
+    ]
+   },
+   {
+    "p": "Which word has short a?",
+    "opts": [
+     "bat",
+     "bit",
+     "but"
+    ]
+   },
+   {
+    "p": "Which word has short e?",
+    "opts": [
+     "net",
+     "nut",
+     "not"
+    ]
+   },
+   {
+    "p": "Which word has short i?",
+    "opts": [
+     "lip",
+     "lap",
+     "lop"
+    ]
+   },
+   {
+    "p": "Which word has short o?",
+    "opts": [
+     "fox",
+     "fix",
+     "fax"
+    ]
+   },
+   {
+    "p": "Which word has short u?",
+    "opts": [
+     "bug",
+     "bag",
+     "big"
+    ]
+   },
+   {
+    "p": "What is the vowel in pig?",
+    "opts": [
+     "i",
+     "a",
+     "o"
+    ]
+   },
+   {
+    "p": "What is the vowel in cup?",
+    "opts": [
+     "u",
+     "a",
+     "e"
+    ]
+   },
+   {
+    "p": "Blend h + e + n. What word?",
+    "opts": [
+     "hen",
+     "hun",
+     "hin"
+    ]
+   },
+   {
+    "p": "Which word rhymes with cat?",
+    "opts": [
+     "hat",
+     "hot",
+     "hut"
+    ]
+   },
+   {
+    "p": "Change the vowel in bag to i. New word?",
+    "v": "bag → b_g",
+    "opts": [
+     "big",
+     "bug",
+     "beg"
+    ]
+   },
+   {
+    "p": "Which picture word has short o?",
+    "opts": [
+     "dog 🐶",
+     "cat 🐱",
+     "pig 🐷"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Consonant Blends",
+  "i": "🐸",
+  "std": "RF.1.3, RF.1.2b",
+  "steps": [
+   {
+    "e": "🐸",
+    "say": "Frogs say ribbit! The word frog starts with two sounds glued together: f and r.",
+    "show": "fr → frog"
+   },
+   {
+    "e": "🤝",
+    "say": "A blend is two consonants side by side. You can hear both sounds.",
+    "show": "f + r = fr\nfrog, from",
+    "try": {
+     "p": "Which word starts with a blend?",
+     "opts": [
+      "frog",
+      "fog",
+      "log"
+     ]
+    }
+   },
+   {
+    "e": "🔴",
+    "say": "Some blends have an L or R: bl, cl, fl, pl, br, cr, dr, gr, tr.",
+    "show": "bl → block   cr → crab\npl → plan    tr → tree",
+    "try": {
+     "p": "What blend starts crab?",
+     "opts": [
+      "cr",
+      "ca",
+      "rb"
+     ]
+    }
+   },
+   {
+    "e": "🐍",
+    "say": "Some blends start with S: st, sp, sn, sl, sw, sm.",
+    "show": "st → stop   sn → snake\nsw → swim",
+    "try": {
+     "p": "What blend starts swim?",
+     "opts": [
+      "sw",
+      "sm",
+      "si"
+     ]
+    }
+   },
+   {
+    "e": "✋",
+    "say": "Blends can come at the end too: nd, st, mp, nt.",
+    "show": "ha + nd = hand\nju + mp = jump",
+    "try": {
+     "p": "What blend ends hand?",
+     "opts": [
+      "nd",
+      "an",
+      "hd"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! In a blend you hear both sounds, like fl in flag and mp in lamp.",
+    "show": "flag  drum  stop  lamp"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a blend?",
+    "opts": [
+     "Two consonants, both sounds heard",
+     "Two vowels together",
+     "A word with no vowel"
+    ]
+   },
+   {
+    "p": "Which word starts with bl?",
+    "opts": [
+     "black",
+     "back",
+     "lack"
+    ]
+   },
+   {
+    "p": "Which word starts with tr?",
+    "opts": [
+     "truck",
+     "tuck",
+     "rock"
+    ]
+   },
+   {
+    "p": "What blend starts flag?",
+    "opts": [
+     "fl",
+     "fa",
+     "lg"
+    ]
+   },
+   {
+    "p": "What blend starts stop?",
+    "opts": [
+     "st",
+     "sp",
+     "to"
+    ]
+   },
+   {
+    "p": "What blend ends lamp?",
+    "opts": [
+     "mp",
+     "la",
+     "mb"
+    ]
+   },
+   {
+    "p": "Which word starts with a blend?",
+    "opts": [
+     "grass",
+     "gas",
+     "rat"
+    ]
+   },
+   {
+    "p": "Which word ends with nt?",
+    "opts": [
+     "tent",
+     "ten",
+     "net"
+    ]
+   },
+   {
+    "p": "Add s to the front of nap. New word?",
+    "v": "_nap",
+    "opts": [
+     "snap",
+     "slap",
+     "spin"
+    ]
+   },
+   {
+    "p": "Which word starts with dr?",
+    "opts": [
+     "drum",
+     "dog",
+     "rug"
+    ]
+   },
+   {
+    "p": "Fill in: _ _ ab (a sea animal with claws)",
+    "opts": [
+     "cr",
+     "br",
+     "gr"
+    ]
+   },
+   {
+    "p": "Which word has a blend at the end?",
+    "opts": [
+     "nest",
+     "net",
+     "nap"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Digraphs: sh, ch, th, wh, ck",
+  "i": "🐚",
+  "std": "RF.1.3a",
+  "steps": [
+   {
+    "e": "🤫",
+    "say": "When we want quiet, we say shhh! That sound is made by two letters: s and h.",
+    "show": "sh → shhh!"
+   },
+   {
+    "e": "🐚",
+    "say": "A digraph is two letters that make ONE new sound. Sh says /sh/ like in ship.",
+    "show": "sh → ship, fish, shell",
+    "try": {
+     "p": "Which word has sh?",
+     "opts": [
+      "shop",
+      "sop",
+      "hop"
+     ]
+    }
+   },
+   {
+    "e": "🧀",
+    "say": "Ch says /ch/ like in cheese. Th says /th/ like in thumb.",
+    "show": "ch → chin, lunch\nth → this, bath",
+    "try": {
+     "p": "What digraph starts chin?",
+     "opts": [
+      "ch",
+      "sh",
+      "th"
+     ]
+    }
+   },
+   {
+    "e": "🐳",
+    "say": "Wh says /w/ like in whale. Ck says /k/ at the end of short words.",
+    "show": "wh → when, whale\nck → duck, sock",
+    "try": {
+     "p": "Which word ends with ck?",
+     "opts": [
+      "duck",
+      "dug",
+      "dot"
+     ]
+    }
+   },
+   {
+    "e": "👂",
+    "say": "Listen for one sound, not two. In fish, s and h make just /sh/.",
+    "show": "f - i - sh\n3 sounds, 4 letters",
+    "try": {
+     "p": "How many sounds in ship?",
+     "opts": [
+      "3",
+      "4",
+      "2"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Sh, ch, th, wh and ck are teams that make one sound.",
+    "show": "sh  ch  th  wh  ck"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a digraph?",
+    "opts": [
+     "Two letters that make one sound",
+     "Two words put together",
+     "A word with a silent e"
+    ]
+   },
+   {
+    "p": "Which word starts with sh?",
+    "opts": [
+     "sheep",
+     "seep",
+     "peep"
+    ]
+   },
+   {
+    "p": "Which word starts with ch?",
+    "opts": [
+     "chick",
+     "kick",
+     "sick"
+    ]
+   },
+   {
+    "p": "Which word starts with th?",
+    "opts": [
+     "thin",
+     "tin",
+     "pin"
+    ]
+   },
+   {
+    "p": "Which word starts with wh?",
+    "opts": [
+     "whip",
+     "hip",
+     "lip"
+    ]
+   },
+   {
+    "p": "What digraph ends fish?",
+    "opts": [
+     "sh",
+     "ch",
+     "ck"
+    ]
+   },
+   {
+    "p": "What digraph ends lunch?",
+    "opts": [
+     "ch",
+     "sh",
+     "th"
+    ]
+   },
+   {
+    "p": "What digraph ends bath?",
+    "opts": [
+     "th",
+     "sh",
+     "ck"
+    ]
+   },
+   {
+    "p": "Fill in: so _ _ (you wear it on your foot)",
+    "opts": [
+     "ck",
+     "sh",
+     "th"
+    ]
+   },
+   {
+    "p": "What sound does wh make in when?",
+    "opts": [
+     "/w/",
+     "/h/",
+     "/ch/"
+    ]
+   },
+   {
+    "p": "Which word has a digraph?",
+    "opts": [
+     "shut",
+     "sun",
+     "sad"
+    ]
+   },
+   {
+    "p": "How many sounds are in chop?",
+    "opts": [
+     "3",
+     "4",
+     "5"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Silent e and Long Vowels",
+  "i": "🎂",
+  "std": "RF.1.3c",
+  "steps": [
+   {
+    "e": "🎂",
+    "say": "You eat cake at a party. Cake has a sneaky letter at the end that you do not hear!",
+    "show": "cake"
+   },
+   {
+    "e": "🤫",
+    "say": "A silent e at the end makes no sound. It makes the vowel say its name.",
+    "show": "cap → cape\nshort a → long a",
+    "try": {
+     "p": "Add silent e to tap. New word?",
+     "opts": [
+      "tape",
+      "tap",
+      "top"
+     ]
+    }
+   },
+   {
+    "e": "🚲",
+    "say": "Silent e works with every vowel: a, i, o and u.",
+    "show": "kit → kite\nhop → hope\ncub → cube",
+    "try": {
+     "p": "Add silent e to kit. New word?",
+     "opts": [
+      "kite",
+      "kitten",
+      "cat"
+     ]
+    }
+   },
+   {
+    "e": "🔤",
+    "say": "A long vowel says its own letter name: A, E, I, O, U.",
+    "show": "long i → bike, five\nlong o → bone, rose",
+    "try": {
+     "p": "Which word has long i?",
+     "opts": [
+      "bike",
+      "big",
+      "bag"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Compare: with no e, the vowel is short. With e, it is long.",
+    "show": "not ↔ note\npin ↔ pine",
+    "try": {
+     "p": "Which word has a long vowel?",
+     "opts": [
+      "note",
+      "not",
+      "nut"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Awesome! Silent e is quiet, but it makes the vowel say its name.",
+    "show": "cake  kite  bone  cube"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What does silent e do?",
+    "opts": [
+     "Makes the vowel say its name",
+     "Says /e/ loudly",
+     "Makes the word plural"
+    ]
+   },
+   {
+    "p": "Add silent e to cap. New word?",
+    "opts": [
+     "cape",
+     "cop",
+     "cup"
+    ]
+   },
+   {
+    "p": "Add silent e to pin. New word?",
+    "opts": [
+     "pine",
+     "pan",
+     "pen"
+    ]
+   },
+   {
+    "p": "Add silent e to hop. New word?",
+    "opts": [
+     "hope",
+     "hip",
+     "hat"
+    ]
+   },
+   {
+    "p": "Add silent e to cub. New word?",
+    "opts": [
+     "cube",
+     "cab",
+     "cob"
+    ]
+   },
+   {
+    "p": "Which word has long a?",
+    "opts": [
+     "lake",
+     "lack",
+     "lick"
+    ]
+   },
+   {
+    "p": "Which word has long o?",
+    "opts": [
+     "home",
+     "hot",
+     "hum"
+    ]
+   },
+   {
+    "p": "Which word has long u?",
+    "opts": [
+     "mule",
+     "mud",
+     "mat"
+    ]
+   },
+   {
+    "p": "Which word has a short vowel?",
+    "opts": [
+     "rat",
+     "rate",
+     "ride"
+    ]
+   },
+   {
+    "p": "Do you hear the e in bike?",
+    "opts": [
+     "No, it is silent",
+     "Yes, it says /e/",
+     "Yes, it says E"
+    ]
+   },
+   {
+    "p": "Which word rhymes with make?",
+    "opts": [
+     "bake",
+     "back",
+     "beak"
+    ]
+   },
+   {
+    "p": "Remove the e from kite. New word?",
+    "opts": [
+     "kit",
+     "kitten",
+     "cat"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Sight Words",
+  "i": "👀",
+  "std": "RF.1.3g",
+  "steps": [
+   {
+    "e": "📚",
+    "say": "Some words are in almost every book. Readers know them in a snap!",
+    "show": "the  is  and  to"
+   },
+   {
+    "e": "👀",
+    "say": "Sight words are words we read by heart, fast, without sounding them out.",
+    "show": "said  was  you  they",
+    "try": {
+     "p": "Which is a sight word?",
+     "opts": [
+      "the",
+      "zebra",
+      "octopus"
+     ]
+    }
+   },
+   {
+    "e": "🤔",
+    "say": "Some sight words are tricky. They do not follow the rules, like said and was.",
+    "show": "said → sounds like /sed/\nwas → sounds like /wuz/",
+    "try": {
+     "p": "Which tricky word fits? She ___ hello.",
+     "opts": [
+      "said",
+      "sad",
+      "sand"
+     ]
+    }
+   },
+   {
+    "e": "✍️",
+    "say": "Learn them three ways: read it, spell it, write it.",
+    "show": "w-h-e-r-e → where",
+    "try": {
+     "p": "Which is spelled right?",
+     "opts": [
+      "where",
+      "wher",
+      "whear"
+     ]
+    }
+   },
+   {
+    "e": "📝",
+    "say": "Sight words help you read whole sentences quickly.",
+    "show": "They went to the park.",
+    "try": {
+     "p": "Pick the word: I ___ a cat.",
+     "opts": [
+      "have",
+      "hav",
+      "haf"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great reading! Practice sight words every day and they will stick.",
+    "show": "said  have  come  where  there"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What are sight words?",
+    "opts": [
+     "Words we read by heart",
+     "Words about our eyes",
+     "Words with no vowels"
+    ]
+   },
+   {
+    "p": "Which is a sight word?",
+    "opts": [
+     "and",
+     "alligator",
+     "astronaut"
+    ]
+   },
+   {
+    "p": "Fill in: ___ are my friends.",
+    "opts": [
+     "They",
+     "Then",
+     "There"
+    ]
+   },
+   {
+    "p": "Fill in: He ___ happy.",
+    "opts": [
+     "was",
+     "saw",
+     "wash"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "said",
+     "sed",
+     "siad"
+    ]
+   },
+   {
+    "p": "Fill in: Can you ___ here?",
+    "opts": [
+     "come",
+     "came",
+     "cone"
+    ]
+   },
+   {
+    "p": "Fill in: ___ is my book?",
+    "opts": [
+     "Where",
+     "Were",
+     "Wear"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "could",
+     "cud",
+     "coud"
+    ]
+   },
+   {
+    "p": "Fill in: I like ___ apple.",
+    "opts": [
+     "the",
+     "then",
+     "them"
+    ]
+   },
+   {
+    "p": "Which word does NOT follow the sound rules?",
+    "opts": [
+     "was",
+     "cat",
+     "sun"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "friend",
+     "frend",
+     "freind"
+    ]
+   },
+   {
+    "p": "How should you read sight words?",
+    "opts": [
+     "Fast, by heart",
+     "Very slowly, letter by letter",
+     "Only backwards"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Nouns, Plurals and Pronouns",
+  "i": "🐶",
+  "std": "L.1.1b, L.1.1c, L.1.1d",
+  "steps": [
+   {
+    "e": "🏫",
+    "say": "Look around you! A desk, a book, a friend, a school. All of these are nouns.",
+    "show": "desk  book  friend  school"
+   },
+   {
+    "e": "🐶",
+    "say": "A noun names a person, a place, an animal or a thing.",
+    "show": "person: teacher\nplace: park\nthing: ball",
+    "try": {
+     "p": "Which word is a noun?",
+     "opts": [
+      "dog",
+      "run",
+      "big"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Plural means more than one. Most nouns just add s.",
+    "show": "one cat → two cats",
+    "try": {
+     "p": "Plural of book?",
+     "opts": [
+      "books",
+      "bookes",
+      "book"
+     ]
+    }
+   },
+   {
+    "e": "📦",
+    "say": "If a noun ends in s, x, sh or ch, add es.",
+    "show": "box → boxes\ndish → dishes",
+    "try": {
+     "p": "Plural of fox?",
+     "opts": [
+      "foxes",
+      "foxs",
+      "fox"
+     ]
+    }
+   },
+   {
+    "e": "👧",
+    "say": "A pronoun takes the place of a noun: I, you, he, she, it, we, they.",
+    "show": "Sara runs. → She runs.",
+    "try": {
+     "p": "Sam is tall. ___ is tall.",
+     "opts": [
+      "He",
+      "She",
+      "It"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! Nouns name things, plurals mean more than one, and pronouns replace nouns.",
+    "show": "dog → dogs → they"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a noun?",
+    "opts": [
+     "A person, place, animal or thing",
+     "An action word",
+     "A describing word"
+    ]
+   },
+   {
+    "p": "Which word is a noun?",
+    "opts": [
+     "park",
+     "jump",
+     "happy"
+    ]
+   },
+   {
+    "p": "Which word names a person?",
+    "opts": [
+     "teacher",
+     "table",
+     "tiny"
+    ]
+   },
+   {
+    "p": "Plural of hat?",
+    "opts": [
+     "hats",
+     "hates",
+     "hat"
+    ]
+   },
+   {
+    "p": "Plural of bus?",
+    "opts": [
+     "buses",
+     "buss",
+     "bus"
+    ]
+   },
+   {
+    "p": "Plural of dish?",
+    "opts": [
+     "dishes",
+     "dishs",
+     "dish"
+    ]
+   },
+   {
+    "p": "Which means more than one?",
+    "opts": [
+     "cups",
+     "cup",
+     "a cup"
+    ]
+   },
+   {
+    "p": "Mom and I went home. ___ went home.",
+    "opts": [
+     "We",
+     "They",
+     "She"
+    ]
+   },
+   {
+    "p": "The ball is red. ___ is red.",
+    "opts": [
+     "It",
+     "He",
+     "We"
+    ]
+   },
+   {
+    "p": "Lina sings. ___ sings.",
+    "opts": [
+     "She",
+     "He",
+     "It"
+    ]
+   },
+   {
+    "p": "Which word is a pronoun?",
+    "opts": [
+     "they",
+     "tree",
+     "fast"
+    ]
+   },
+   {
+    "p": "Find the noun: The bird can fly.",
+    "opts": [
+     "bird",
+     "can",
+     "fly"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Verbs and Past Tense",
+  "i": "🏃",
+  "std": "L.1.1c, L.1.1e",
+  "steps": [
+   {
+    "e": "⚽",
+    "say": "You run, kick and jump at recess. Those are action words!",
+    "show": "run  kick  jump"
+   },
+   {
+    "e": "🏃",
+    "say": "A verb is an action word. It tells what someone does.",
+    "show": "The dog runs.\nverb: runs",
+    "try": {
+     "p": "Which word is a verb?",
+     "opts": [
+      "swim",
+      "fish",
+      "blue"
+     ]
+    }
+   },
+   {
+    "e": "🧍",
+    "say": "For one person or thing, we often add s to the verb now.",
+    "show": "He jumps.  They jump.",
+    "try": {
+     "p": "The cat ___ milk.",
+     "opts": [
+      "drinks",
+      "drink",
+      "drinking"
+     ]
+    }
+   },
+   {
+    "e": "⏪",
+    "say": "Past tense tells what already happened. Many verbs add ed.",
+    "show": "Today I walk.\nYesterday I walked.",
+    "try": {
+     "p": "Yesterday I ___ the door.",
+     "opts": [
+      "opened",
+      "open",
+      "opens"
+     ]
+    }
+   },
+   {
+    "e": "⏩",
+    "say": "Use will for the future: things that have not happened yet.",
+    "show": "Tomorrow I will play.",
+    "try": {
+     "p": "Which tells about tomorrow?",
+     "opts": [
+      "I will jump.",
+      "I jumped.",
+      "I jump."
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Verbs show action, and ed or will tell us when.",
+    "show": "play → played → will play"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a verb?",
+    "opts": [
+     "An action word",
+     "A naming word",
+     "A describing word"
+    ]
+   },
+   {
+    "p": "Which word is a verb?",
+    "opts": [
+     "kick",
+     "kite",
+     "kind"
+    ]
+   },
+   {
+    "p": "Find the verb: Birds sing.",
+    "opts": [
+     "sing",
+     "Birds",
+     "both"
+    ]
+   },
+   {
+    "p": "She ___ to school.",
+    "opts": [
+     "walks",
+     "walk",
+     "walking"
+    ]
+   },
+   {
+    "p": "They ___ in the pool.",
+    "opts": [
+     "swim",
+     "swims",
+     "swimming"
+    ]
+   },
+   {
+    "p": "Past tense of jump?",
+    "opts": [
+     "jumped",
+     "jumps",
+     "jumping"
+    ]
+   },
+   {
+    "p": "Past tense of help?",
+    "opts": [
+     "helped",
+     "helps",
+     "helper"
+    ]
+   },
+   {
+    "p": "Last night we ___ a movie.",
+    "opts": [
+     "watched",
+     "watch",
+     "will watch"
+    ]
+   },
+   {
+    "p": "Which sentence tells about the past?",
+    "opts": [
+     "I played ball.",
+     "I play ball.",
+     "I will play ball."
+    ]
+   },
+   {
+    "p": "Which sentence tells about the future?",
+    "opts": [
+     "We will bake a cake.",
+     "We baked a cake.",
+     "We bake a cake."
+    ]
+   },
+   {
+    "p": "What ending shows the past?",
+    "opts": [
+     "ed",
+     "ing",
+     "es"
+    ]
+   },
+   {
+    "p": "Find the verb: The baby cries.",
+    "opts": [
+     "cries",
+     "baby",
+     "The"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Adjectives",
+  "i": "🌈",
+  "std": "L.1.1f",
+  "steps": [
+   {
+    "e": "🍦",
+    "say": "Is your ice cream cold, sweet or yummy? Those words describe it!",
+    "show": "cold  sweet  yummy"
+   },
+   {
+    "e": "🌈",
+    "say": "An adjective is a describing word. It tells about a noun.",
+    "show": "a red ball\nred tells about ball",
+    "try": {
+     "p": "Which word is an adjective?",
+     "opts": [
+      "soft",
+      "sit",
+      "sock"
+     ]
+    }
+   },
+   {
+    "e": "🎨",
+    "say": "Adjectives can tell color, size and shape.",
+    "show": "a big, round, green ball",
+    "try": {
+     "p": "Which adjective tells size?",
+     "opts": [
+      "tiny",
+      "blue",
+      "jump"
+     ]
+    }
+   },
+   {
+    "e": "👅",
+    "say": "Adjectives can tell how things feel, taste, sound or smell.",
+    "show": "a loud drum\na sour lemon",
+    "try": {
+     "p": "A lemon tastes ___.",
+     "opts": [
+      "sour",
+      "loud",
+      "tall"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Adjectives can tell how many too.",
+    "show": "three cats\nmany stars",
+    "try": {
+     "p": "Which adjective tells how many?",
+     "opts": [
+      "five",
+      "fast",
+      "furry"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Awesome! Adjectives make our sentences colorful and clear.",
+    "show": "a happy, little puppy"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is an adjective?",
+    "opts": [
+     "A describing word",
+     "An action word",
+     "A naming word"
+    ]
+   },
+   {
+    "p": "Find the adjective: a tall tree",
+    "opts": [
+     "tall",
+     "tree",
+     "a"
+    ]
+   },
+   {
+    "p": "Find the adjective: The cat is fluffy.",
+    "opts": [
+     "fluffy",
+     "cat",
+     "is"
+    ]
+   },
+   {
+    "p": "Which adjective tells color?",
+    "opts": [
+     "yellow",
+     "huge",
+     "sticky"
+    ]
+   },
+   {
+    "p": "Which adjective tells size?",
+    "opts": [
+     "small",
+     "sing",
+     "sock"
+    ]
+   },
+   {
+    "p": "Which adjective tells how many?",
+    "opts": [
+     "two",
+     "tall",
+     "tired"
+    ]
+   },
+   {
+    "p": "Fire is ___.",
+    "opts": [
+     "hot",
+     "cold",
+     "wet"
+    ]
+   },
+   {
+    "p": "A feather is ___.",
+    "opts": [
+     "light",
+     "heavy",
+     "loud"
+    ]
+   },
+   {
+    "p": "Which word is NOT an adjective?",
+    "opts": [
+     "run",
+     "sad",
+     "round"
+    ]
+   },
+   {
+    "p": "Best word: The ___ elephant.",
+    "opts": [
+     "giant",
+     "giants",
+     "giving"
+    ]
+   },
+   {
+    "p": "A drum sounds ___.",
+    "opts": [
+     "loud",
+     "sweet",
+     "sour"
+    ]
+   },
+   {
+    "p": "Which sentence has an adjective?",
+    "opts": [
+     "I see a shiny star.",
+     "I see a star.",
+     "I see."
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Sentences, Capitals and End Marks",
+  "i": "✏️",
+  "std": "L.1.1j, L.1.2a, L.1.2b",
+  "steps": [
+   {
+    "e": "✉️",
+    "say": "When you write a note to a friend, you write sentences. Let’s make them perfect!",
+    "show": "I like you."
+   },
+   {
+    "e": "🧩",
+    "say": "A sentence is a complete idea. It tells who and what happens.",
+    "show": "The frog jumps.\nwho: frog  what: jumps",
+    "try": {
+     "p": "Which is a complete sentence?",
+     "opts": [
+      "The bird sings.",
+      "The bird.",
+      "Sings loud."
+     ]
+    }
+   },
+   {
+    "e": "🔠",
+    "say": "A sentence starts with a capital letter. Names and I are always capital too.",
+    "show": "My friend Omar and I play.",
+    "try": {
+     "p": "Which is written correctly?",
+     "opts": [
+      "I see Ali.",
+      "i see ali.",
+      "I see ali."
+     ]
+    }
+   },
+   {
+    "e": "🔴",
+    "say": "A telling sentence ends with a period.",
+    "show": "The sun is hot.",
+    "try": {
+     "p": "Which mark ends: We are home",
+     "opts": [
+      ".",
+      "?",
+      "!"
+     ]
+    }
+   },
+   {
+    "e": "❓",
+    "say": "An asking sentence ends with a question mark. Strong feelings end with an exclamation mark.",
+    "show": "Where is my hat?\nWow, I won!",
+    "try": {
+     "p": "Which mark ends: Can you swim",
+     "opts": [
+      "?",
+      ".",
+      "!"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great writing! Capital at the start, a mark at the end, and a whole idea.",
+    "show": "Capital ... end mark . ? !"
+   }
+  ],
+  "qs": [
+   {
+    "p": "How does a sentence begin?",
+    "opts": [
+     "With a capital letter",
+     "With a period",
+     "With a number"
+    ]
+   },
+   {
+    "p": "Which is a complete sentence?",
+    "opts": [
+     "My dog barks.",
+     "My dog.",
+     "Barks at night."
+    ]
+   },
+   {
+    "p": "Which is written correctly?",
+    "opts": [
+     "We go to school.",
+     "we go to school.",
+     "We go to school"
+    ]
+   },
+   {
+    "p": "Which word always needs a capital?",
+    "opts": [
+     "I",
+     "cat",
+     "run"
+    ]
+   },
+   {
+    "p": "Which name is written correctly?",
+    "opts": [
+     "Sara",
+     "sara",
+     "sARA"
+    ]
+   },
+   {
+    "p": "What ends a telling sentence?",
+    "opts": [
+     "A period",
+     "A question mark",
+     "A comma"
+    ]
+   },
+   {
+    "p": "What ends an asking sentence?",
+    "opts": [
+     "A question mark",
+     "A period",
+     "A capital"
+    ]
+   },
+   {
+    "p": "Which mark ends: What is your name",
+    "opts": [
+     "?",
+     ".",
+     "!"
+    ]
+   },
+   {
+    "p": "Which mark ends: Look out, a snake",
+    "opts": [
+     "!",
+     "?",
+     ","
+    ]
+   },
+   {
+    "p": "Which mark ends: I have a red bike",
+    "opts": [
+     ".",
+     "?",
+     ","
+    ]
+   },
+   {
+    "p": "Which is an asking sentence?",
+    "opts": [
+     "Do you like pizza?",
+     "I like pizza.",
+     "Pizza is hot!"
+    ]
+   },
+   {
+    "p": "Fix it: the cat sleeps",
+    "opts": [
+     "The cat sleeps.",
+     "the cat sleeps.",
+     "The cat sleeps"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Characters, Setting and Retelling",
+  "i": "📖",
+  "std": "RL.1.2, RL.1.3",
+  "steps": [
+   {
+    "e": "🐢",
+    "say": "Do you know the story of the tortoise and the hare? Let’s learn what makes a story!",
+    "show": "🐢 vs 🐇"
+   },
+   {
+    "e": "👥",
+    "say": "Characters are the people or animals in a story.",
+    "show": "Characters:\nTortoise, Hare",
+    "try": {
+     "p": "Who are characters?",
+     "opts": [
+      "People or animals in a story",
+      "Where the story happens",
+      "The book cover"
+     ]
+    }
+   },
+   {
+    "e": "🏞️",
+    "say": "The setting is where and when the story happens.",
+    "show": "Setting: a forest path,\none sunny day",
+    "try": {
+     "p": "A story happens at the beach at night. That is the…",
+     "opts": [
+      "setting",
+      "character",
+      "title"
+     ]
+    }
+   },
+   {
+    "e": "🧭",
+    "say": "Most stories have a beginning, a middle and an end.",
+    "show": "beginning → middle → end",
+    "try": {
+     "p": "What comes after the middle?",
+     "opts": [
+      "the end",
+      "the beginning",
+      "the title"
+     ]
+    }
+   },
+   {
+    "e": "🔁",
+    "say": "To retell, say the main events in order: first, next, then, last.",
+    "show": "First the race starts.\nLast the tortoise wins.",
+    "try": {
+     "p": "Which word starts a retell?",
+     "opts": [
+      "First",
+      "Last",
+      "Then"
+     ]
+    }
+   },
+   {
+    "e": "💡",
+    "say": "Many stories teach a lesson. Slow and steady wins the race!",
+    "show": "Lesson: keep trying ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What are characters?",
+    "opts": [
+     "The people or animals in a story",
+     "Where a story happens",
+     "The last page"
+    ]
+   },
+   {
+    "p": "What is the setting?",
+    "opts": [
+     "Where and when a story happens",
+     "Who is in the story",
+     "The story’s lesson"
+    ]
+   },
+   {
+    "p": "What are the three parts of a story?",
+    "opts": [
+     "Beginning, middle, end",
+     "Title, cover, page",
+     "First, letter, word"
+    ]
+   },
+   {
+    "p": "A story happens in a school on Monday. What is the setting?",
+    "opts": [
+     "A school on Monday",
+     "The teacher",
+     "A happy ending"
+    ]
+   },
+   {
+    "p": "Which word helps tell what happened last?",
+    "opts": [
+     "Finally",
+     "First",
+     "Next"
+    ]
+   },
+   {
+    "p": "What does retell mean?",
+    "opts": [
+     "Tell the main events in order",
+     "Make up a new story",
+     "Read only the title"
+    ]
+   },
+   {
+    "p": "In The Three Little Pigs, who is a character?",
+    "opts": [
+     "The wolf",
+     "The straw",
+     "The hill"
+    ]
+   },
+   {
+    "p": "Hare stopped to nap. Tortoise kept going. Who won?",
+    "opts": [
+     "Tortoise",
+     "Hare",
+     "Nobody"
+    ]
+   },
+   {
+    "p": "What lesson does the tortoise teach?",
+    "opts": [
+     "Keep going and do not give up",
+     "Always run fast",
+     "Sleep a lot"
+    ]
+   },
+   {
+    "p": "Which is a good retell order?",
+    "opts": [
+     "First, next, then, last",
+     "Last, first, then, next",
+     "Then, last, next, first"
+    ]
+   },
+   {
+    "p": "A character who feels sad might…",
+    "opts": [
+     "cry",
+     "laugh",
+     "cheer"
+    ]
+   },
+   {
+    "p": "Where do you find the setting?",
+    "opts": [
+     "In the words and pictures",
+     "Only on the back cover",
+     "In the page numbers"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Nonfiction Text Features",
+  "i": "🔍",
+  "std": "RI.1.5, RI.1.2",
+  "steps": [
+   {
+    "e": "🦁",
+    "say": "Some books tell true facts, like how lions live. These are nonfiction books.",
+    "show": "Fiction = made up\nNonfiction = true facts"
+   },
+   {
+    "e": "📰",
+    "say": "A title tells the topic. Headings tell what each part is about.",
+    "show": "Title: All About Lions\nHeading: What Lions Eat",
+    "try": {
+     "p": "What tells the topic of a whole book?",
+     "opts": [
+      "title",
+      "page number",
+      "period"
+     ]
+    }
+   },
+   {
+    "e": "📷",
+    "say": "Photos and captions show and explain real things.",
+    "show": "📷 photo of a lion\ncaption: A lion rests.",
+    "try": {
+     "p": "What explains a photo?",
+     "opts": [
+      "caption",
+      "heading",
+      "glossary"
+     ]
+    }
+   },
+   {
+    "e": "📋",
+    "say": "The table of contents at the front shows where each part begins.",
+    "show": "Homes ......... 4\nFood .......... 8",
+    "try": {
+     "p": "Where is the table of contents?",
+     "opts": [
+      "At the front",
+      "At the very end",
+      "In a photo"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "A glossary at the back tells what hard words mean. Bold words are in it.",
+    "show": "pride: a group of lions",
+    "try": {
+     "p": "Where can you find what a hard word means?",
+     "opts": [
+      "glossary",
+      "caption",
+      "title"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Text features help you find facts fast.",
+    "show": "title  heading  photo  caption\ncontents  glossary"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What does a nonfiction book tell?",
+    "opts": [
+     "True facts",
+     "Make-believe tales",
+     "Only jokes"
+    ]
+   },
+   {
+    "p": "Which is a nonfiction title?",
+    "opts": [
+     "All About Frogs",
+     "The Frog Prince",
+     "Silly Frog Goes to Space"
+    ]
+   },
+   {
+    "p": "What does a heading tell?",
+    "opts": [
+     "What a part is about",
+     "Who wrote the book",
+     "The price"
+    ]
+   },
+   {
+    "p": "What is a caption?",
+    "opts": [
+     "Words that explain a picture",
+     "The book’s last page",
+     "A big title"
+    ]
+   },
+   {
+    "p": "Where is the table of contents?",
+    "opts": [
+     "Near the front",
+     "In the middle of a photo",
+     "Under each picture"
+    ]
+   },
+   {
+    "p": "What does a glossary tell?",
+    "opts": [
+     "What words mean",
+     "Who the characters are",
+     "The story’s end"
+    ]
+   },
+   {
+    "p": "Bold words are often…",
+    "opts": [
+     "in the glossary",
+     "spelled wrong",
+     "not important"
+    ]
+   },
+   {
+    "p": "You want the page about food. Where do you look?",
+    "opts": [
+     "Table of contents",
+     "Caption",
+     "Cover photo"
+    ]
+   },
+   {
+    "p": "What shows real pictures of the topic?",
+    "opts": [
+     "Photos",
+     "Periods",
+     "Page numbers only"
+    ]
+   },
+   {
+    "p": "Which feature is at the back of the book?",
+    "opts": [
+     "glossary",
+     "title",
+     "cover"
+    ]
+   },
+   {
+    "p": "What is the main topic of All About Bees?",
+    "opts": [
+     "bees",
+     "cars",
+     "trees"
+    ]
+   },
+   {
+    "p": "Why use text features?",
+    "opts": [
+     "To find facts fast",
+     "To make the book longer",
+     "To hide information"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Writing: Opinion, Story and How-To",
+  "i": "📝",
+  "std": "W.1.1, W.1.2, W.1.3",
+  "steps": [
+   {
+    "e": "✏️",
+    "say": "Writers write for different reasons. Today you will try three kinds of writing!",
+    "show": "opinion  story  how-to"
+   },
+   {
+    "e": "👍",
+    "say": "An opinion tells what you think and why. Use because.",
+    "show": "I think cats are the best\nbecause they are soft.",
+    "try": {
+     "p": "Which is an opinion?",
+     "opts": [
+      "Pizza is the best food.",
+      "Pizza has cheese.",
+      "Pizza is round."
+     ]
+    }
+   },
+   {
+    "e": "📚",
+    "say": "A story tells what happened in order. Use first, next, and last.",
+    "show": "First I woke up.\nNext I ate. Last I left.",
+    "try": {
+     "p": "Which word helps put events in order?",
+     "opts": [
+      "Next",
+      "Because",
+      "Very"
+     ]
+    }
+   },
+   {
+    "e": "🥪",
+    "say": "A how-to piece teaches steps to do something, one step at a time.",
+    "show": "1. Get bread\n2. Add cheese",
+    "try": {
+     "p": "How-to writing gives…",
+     "opts": [
+      "steps",
+      "an opinion",
+      "a poem"
+     ]
+    }
+   },
+   {
+    "e": "🏁",
+    "say": "Every good piece has an ending, like That is why… or The end.",
+    "show": "That is why I love cats!",
+    "try": {
+     "p": "Which is a good ending?",
+     "opts": [
+      "That is why I love summer!",
+      "First I went outside.",
+      "Get a cup."
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great writer! Opinion says why, story says what happened, how-to says how.",
+    "show": "why  •  what happened  •  how"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What does an opinion tell?",
+    "opts": [
+     "What you think and why",
+     "Steps to make something",
+     "Only true facts"
+    ]
+   },
+   {
+    "p": "Which word gives a reason?",
+    "opts": [
+     "because",
+     "first",
+     "last"
+    ]
+   },
+   {
+    "p": "Which is an opinion?",
+    "opts": [
+     "Summer is the best season.",
+     "Summer comes after spring.",
+     "Summer has hot days in Egypt."
+    ]
+   },
+   {
+    "p": "What does a story tell?",
+    "opts": [
+     "What happened, in order",
+     "How to do something",
+     "A list of numbers"
+    ]
+   },
+   {
+    "p": "Which word starts a story’s events?",
+    "opts": [
+     "First",
+     "Finally",
+     "Because"
+    ]
+   },
+   {
+    "p": "What does how-to writing teach?",
+    "opts": [
+     "Steps to do something",
+     "Why you like something",
+     "A make-believe tale"
+    ]
+   },
+   {
+    "p": "Which is a how-to title?",
+    "opts": [
+     "How to Plant a Seed",
+     "My Best Day",
+     "Dogs Are Great"
+    ]
+   },
+   {
+    "p": "In a how-to, what comes after step 1?",
+    "opts": [
+     "Step 2",
+     "The end",
+     "The title"
+    ]
+   },
+   {
+    "p": "Which is a good ending?",
+    "opts": [
+     "And that was my fun day!",
+     "First, get a pencil.",
+     "My name is"
+    ]
+   },
+   {
+    "p": "Which kind of writing is: I went to the zoo. Then I saw a lion.",
+    "opts": [
+     "Story",
+     "How-to",
+     "Opinion"
+    ]
+   },
+   {
+    "p": "Which kind of writing is: Dogs are the best pets because they play.",
+    "opts": [
+     "Opinion",
+     "How-to",
+     "Story"
+    ]
+   },
+   {
+    "p": "What should every sentence you write have?",
+    "opts": [
+     "A capital and an end mark",
+     "Only capitals",
+     "No spaces"
+    ]
+   }
+  ]
+ }
+]

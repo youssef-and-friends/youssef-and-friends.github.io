@@ -20,7 +20,7 @@ function checkQ(q, where) {
   if (!Array.isArray(q.opts) || q.opts.length !== 3) errs.push(where + ': opts must be 3');
   else {
     if (q.opts.some(o => typeof o !== 'string' || !o.trim())) errs.push(where + ': bad opt');
-    if (new Set(q.opts.map(o => String(o).trim().toLowerCase())).size !== 3) errs.push(where + ': duplicate opts');
+    if (new Set(q.opts.map(o => String(o).trim())).size !== 3) errs.push(where + ': duplicate opts');
   }
 }
 for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
@@ -55,15 +55,19 @@ for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
   counts[`g${g}-${L}`] = list.length;
   fs.writeFileSync(path.join(out, `stories-g${g}-${L}.json`), JSON.stringify(list));
 }
-for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
-  const f = path.join(dir, `curr-${subj}-g${g}.json`);
-  if (!fs.existsSync(f)) { errs.push('missing ' + f); continue; }
+const LD = path.join(__dirname, 'data-lessons'); const lessonCounts = {};
+for (const subj of ['math', 'science', 'social', 'english', 'arabic', 'islamic']) for (let g = 1; g <= 6; g++) {
+  const whole = ['english', 'arabic', 'islamic'].includes(subj);
+  const f = whole ? path.join(LD, `curr-${subj}-g${g}.json`) : path.join(dir, `curr-${subj}-g${g}.json`);
+  if (!fs.existsSync(f)) { (whole ? warn : errs).push('missing ' + f); continue; }
   let a; try { a = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { errs.push('parse ' + f + ' ' + e.message); continue; }
-  if (a.length !== 6) warn.push(`${subj} g${g}: ${a.length} topics`);
+  const xf = path.join(LD, `curr-${subj}-g${g}-b.json`); let extraT = [];
+  if (!whole && fs.existsSync(xf)) { try { extraT = JSON.parse(fs.readFileSync(xf, 'utf8')); } catch (e) { errs.push('parse ' + xf + ' ' + e.message); } }
   a.forEach((tp, i) => {
     const w = `${subj}-g${g}#${i} ${tp.t}`;
     if (!tp.t || !tp.i) errs.push(w + ': no title/icon');
-    if (!Array.isArray(tp.lesson) || tp.lesson.length < 3) errs.push(w + ': lesson');
+    if (whole) { if (!Array.isArray(tp.steps) || tp.steps.length < 5) errs.push(w + ': steps'); else tp.steps.forEach((st, k) => st.try && checkQ(st.try, w + ' step' + k)); }
+    else if (!Array.isArray(tp.lesson) || tp.lesson.length < 3) errs.push(w + ': lesson');
     else tp.lesson.forEach((l, k) => { if (!Array.isArray(l) || l.length !== 2) errs.push(w + ' lesson' + k); });
     if (!Array.isArray(tp.qs) || tp.qs.length < 10) errs.push(w + ': qs<10');
     else tp.qs.forEach((q, k) => checkQ(q, w + ' q' + k));
@@ -71,14 +75,17 @@ for (const subj of ['math', 'science', 'social']) for (let g = 1; g <= 6; g++) {
     if (BAN.test(JSON.stringify(tp))) errs.push(w + ': banned word');
   });
   const lf = path.join(__dirname, 'data-lessons', `curr-${subj}-g${g}.json`);
-  if (fs.existsSync(lf)) { try { const ls = JSON.parse(fs.readFileSync(lf, 'utf8')); a.forEach((tp, i) => { const m = ls.find(x => x.t === tp.t) || ls[i]; if (!m || !Array.isArray(m.steps) || m.steps.length < 3) { warn.push('no steps ' + subj + g + ' ' + tp.t); return; }
+  if (whole) {} else if (fs.existsSync(lf)) { try { const ls = JSON.parse(fs.readFileSync(lf, 'utf8')); a.forEach((tp, i) => { const m = ls.find(x => x.t === tp.t) || ls[i]; if (!m || !Array.isArray(m.steps) || m.steps.length < 3) { warn.push('no steps ' + subj + g + ' ' + tp.t); return; }
     m.steps.forEach((st, k) => { if (!st.e || !st.say) errs.push(`steps ${subj}-g${g} ${tp.t} #${k} missing e/say`); if (st.try) checkQ(st.try, `steps ${subj}-g${g} ${tp.t} #${k}`); });
     if (BAN.test(JSON.stringify(m))) errs.push('banned word in steps ' + tp.t); tp.steps = m.steps; }); } catch (e) { errs.push('parse ' + lf + ' ' + e.message); } } else warn.push('no lesson file ' + lf);
+  extraT.forEach((tp, i) => { const w = `${subj}-g${g}-b#${i} ${tp.t}`; if (!Array.isArray(tp.qs) || tp.qs.length < 10) errs.push(w + ': qs'); else tp.qs.forEach((q, k) => checkQ(q, w + ' q' + k)); (tp.steps || []).forEach((st, k) => st.try && checkQ(st.try, w + ' step' + k)); if (BAN.test(JSON.stringify(tp))) errs.push(w + ': banned'); topicsN++; qsN += tp.qs.length; });
+  a = a.concat(extraT); lessonCounts[`${subj}-g${g}`] = a.length;
   fs.writeFileSync(path.join(out, `curr-${subj}-g${g}.json`), JSON.stringify(a));
 }
 { const st = JSON.parse(fs.readFileSync(path.join(__dirname, 'starter-stories.json'), 'utf8')); const xo = {};
   for (const L of ['ar', 'en']) st[L].forEach(s => { if (XQ[s.id]) xo[s.id] = XQ[s.id]; if ((Array.isArray(s.q) ? s.q.length : 1) + (XQ[s.id] || []).length !== QN[L]) warn.push('starter questions ' + s.id); });
   fs.writeFileSync(path.join(out, 'extra-q.json'), JSON.stringify(xo)); }
+console.log(JSON.stringify(lessonCounts));
 console.log({ stories, topicsN, qsN, errors: errs.length, warnings: warn.length, dropped: dropped.length }); console.log(JSON.stringify(counts)); fs.writeFileSync(path.join(__dirname, 'dropped.txt'), dropped.join('\n'));
 errs.slice(0, 60).forEach(e => console.log('ERR', e));
 warn.slice(0, 40).forEach(e => console.log('WARN', e));

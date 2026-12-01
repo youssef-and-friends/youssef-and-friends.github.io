@@ -1,0 +1,140 @@
+[
+{"t":"Latitude and Longitude","i":"🌐","std":"C3 Geography D2.Geo.1.3-5",
+"steps":[
+{"e":"📍","say":"How can a pilot find any spot on Earth? Mapmakers drew an imaginary grid around the globe.","show":"🌐 grid = find any place"},
+{"e":"➖","say":"Lines of latitude run east and west. They measure how far north or south a place is from the equator.","show":"➖ latitude\nequator = 0°","try":{"p":"The equator is at what latitude?","opts":["0°","90°","180°"]}},
+{"e":"🧊","say":"Latitude goes up to 90° at the North Pole and 90° at the South Pole.","show":"N Pole 90°N\n── 0° equator ──\nS Pole 90°S","try":{"p":"The North Pole is at…","opts":["90°N","0°","45°S"]}},
+{"e":"〰️","say":"Lines of longitude run north and south. They measure east or west from the Prime Meridian at 0°, which passes through Greenwich, England.","show":"| longitude\nPrime Meridian = 0°","try":{"p":"The Prime Meridian passes through…","opts":["Greenwich, England","Cairo, Egypt","New York, USA"]}},
+{"e":"🇪🇬","say":"Coordinates give latitude first, then longitude. Cairo is about 30°N, 31°E.","show":"📍 Cairo ≈ 30°N, 31°E"},
+{"e":"⭐","say":"Great! Latitude tells north or south; longitude tells east or west. Together they pinpoint any place.","show":"lat ➖ N/S + long | E/W = 📍","try":{"p":"Coordinates are written…","opts":["latitude first, then longitude","longitude only","city name first"]}}
+],
+"qs":[
+{"p":"Which lines run east and west around the globe?","v":"➖","opts":["latitude","longitude","borders"]},
+{"p":"Which lines run from pole to pole?","opts":["longitude","latitude","rivers"]},
+{"p":"What is the latitude of the equator?","opts":["0°","90°","30°"]},
+{"p":"Latitude measures distance…","opts":["north or south of the equator","east or west of England","above the sea"]},
+{"p":"Longitude measures distance…","opts":["east or west of the Prime Meridian","north of the equator","from the Moon"]},
+{"p":"The Prime Meridian is at…","v":"〰️","opts":["0° longitude","90° latitude","180° latitude"]},
+{"p":"What is the latitude of the South Pole?","v":"🐧","opts":["90°S","0°","45°N"]},
+{"p":"Cairo is about 30°N. Cairo is…","opts":["north of the equator","south of the equator","on the equator"]},
+{"p":"Which comes first in coordinates?","opts":["latitude","longitude","the country"]},
+{"p":"Lines of latitude are also called…","opts":["parallels","meridians","borders"]},
+{"p":"Lines of longitude are also called…","opts":["meridians","parallels","equators"]},
+{"p":"Why do we use latitude and longitude?","v":"📍","opts":["to find exact places on Earth","to measure rain","to tell time only"]}
+]},
+{"t":"Economy of the U.S. Regions","i":"🏭","std":"C3 Economics D2.Eco.1.3-5",
+"steps":[
+{"e":"🍊","say":"Why does Florida grow oranges but Maine catches lobsters? Each region’s resources shape its jobs.","show":"🍊 Florida  🦞 Maine"},
+{"e":"🦞","say":"The Northeast has busy ports and cities. Fishing, finance and shipping are important there.","show":"Northeast: 🦞 fishing 🏦 finance 🚢 ports","try":{"p":"Which job is important in the Northeast?","opts":["fishing","cactus farming","oil drilling in the desert"]}},
+{"e":"🌽","say":"The Midwest has flat, rich soil. It grows so much corn and wheat it is called the breadbasket.","show":"Midwest: 🌽 corn 🌾 wheat","try":{"p":"Why is the Midwest called the breadbasket?","opts":["it grows lots of grain","it bakes all bread","it has big baskets"]}},
+{"e":"🍑","say":"The Southeast has a warm climate for crops like oranges, peanuts and cotton. Tourists visit its beaches.","show":"Southeast: 🍊 🥜 cotton 🏖️"},
+{"e":"🛢️","say":"The Southwest produces oil and cattle. The West has technology, movies, farms and timber.","show":"Southwest: 🛢️ 🐄\nWest: 💻 🎬 🌲","try":{"p":"Which region is known for tech and movies?","opts":["the West","the Midwest","the Northeast"]}},
+{"e":"⭐","say":"Great! Regions specialize in what their land and climate do best, then trade with each other.","show":"specialize → trade 🔁","try":{"p":"Why do regions trade?","opts":["each makes different goods","they all make the same thing","trade is not allowed"]}}
+],
+"qs":[
+{"p":"What shapes the jobs in a region?","opts":["its natural resources and climate","its flag","its holidays"]},
+{"p":"Which region is called the breadbasket?","v":"🌾","opts":["the Midwest","the Southwest","the Northeast"]},
+{"p":"Which crop is grown a lot in the Midwest?","opts":["corn","bananas","coffee"]},
+{"p":"Lobster fishing is important in…","v":"🦞","opts":["the Northeast","the Southwest","the Midwest"]},
+{"p":"Florida, in the Southeast, is famous for…","v":"🍊","opts":["oranges","lobsters","wheat"]},
+{"p":"Which region is known for oil and cattle?","v":"🛢️","opts":["the Southwest","the Northeast","the Midwest"]},
+{"p":"Hollywood movies are made in which region?","v":"🎬","opts":["the West","the Southeast","the Midwest"]},
+{"p":"Forests in the West provide…","v":"🌲","opts":["timber","oil","oranges"]},
+{"p":"To specialize means to…","opts":["focus on making certain goods","make everything","stop working"]},
+{"p":"Why do regions trade with each other?","opts":["to get goods they don’t make","to lose money","to close factories"]},
+{"p":"Warm weather and beaches bring which industry?","v":"🏖️","opts":["tourism","coal mining","ice fishing"]},
+{"p":"Busy ports help a region with…","opts":["shipping and trade","growing corn","drilling oil"]}
+]},
+{"t":"Supply and Demand","i":"⚖️","std":"C3 Economics D2.Eco.3.3-5",
+"steps":[
+{"e":"🍉","say":"Why are watermelons cheap in summer but hard to find in winter? Supply and demand!","show":"🍉 summer = cheap\n❄️ winter = rare"},
+{"e":"📦","say":"Supply is how much of a good is available to sell.","show":"📦📦📦 = supply","try":{"p":"Supply means…","opts":["how much is available","how much people want","the price tag"]}},
+{"e":"🙋","say":"Demand is how much of a good people want to buy.","show":"🙋🙋🙋 = demand","try":{"p":"Demand means…","opts":["how much people want to buy","how much is in the store","a kind of tax"]}},
+{"e":"📈","say":"When demand is high and supply is low, prices usually go up.","show":"🙋🙋🙋 + 📦 → 💲⬆️","try":{"p":"Many people want a toy, but few are left. The price will likely…","opts":["go up","go down","stay at zero"]}},
+{"e":"📉","say":"When supply is high and demand is low, prices usually go down. Stores have sales!","show":"📦📦📦 + 🙋 → 💲⬇️ SALE"},
+{"e":"⭐","say":"Great! Supply and demand work together to set prices.","show":"supply ⚖️ demand = price","try":{"p":"Lots of mangoes and few buyers means prices…","opts":["go down","go up","never change"]}}
+],
+"qs":[
+{"p":"What is supply?","v":"📦","opts":["the amount of a good available","the amount people want","a store’s name"]},
+{"p":"What is demand?","v":"🙋","opts":["how much people want to buy","how much is made","a bank"]},
+{"p":"High demand + low supply usually makes prices…","opts":["go up","go down","disappear"]},
+{"p":"High supply + low demand usually makes prices…","opts":["go down","go up","double"]},
+{"p":"Why are summer fruits cheap in summer?","v":"🍉","opts":["there is a big supply","nobody eats them","they are not fruits"]},
+{"p":"A new game is very popular. Demand is…","opts":["high","low","zero"]},
+{"p":"A store has too many winter coats in spring. It will likely…","opts":["have a sale","raise prices","hide the coats"]},
+{"p":"Who decides demand?","opts":["buyers","only factories","the weather alone"]},
+{"p":"A storm destroys many crops. Supply will…","opts":["go down","go up","stay the same"]},
+{"p":"After the storm, crop prices will likely…","opts":["rise","fall","be free"]},
+{"p":"Supply and demand together help set…","v":"⚖️","opts":["prices","holidays","laws"]},
+{"p":"Few tickets and a huge crowd means tickets are…","opts":["expensive and hard to get","cheap and easy to get","free"]}
+]},
+{"t":"Primary and Secondary Sources","i":"📜","std":"C3 History D2.His.10.3-5",
+"steps":[
+{"e":"🕵️","say":"Historians are like detectives. They use clues called sources to learn about the past.","show":"🕵️ historian + 🔍 sources"},
+{"e":"✉️","say":"A primary source was made by someone who was there, like a diary, letter, photo or old map.","show":"primary: ✉️ letter 📷 photo 📔 diary","try":{"p":"Which is a primary source?","opts":["a diary from 1850","a textbook written today","an encyclopedia"]}},
+{"e":"📚","say":"A secondary source was made later by someone who studied the event, like a textbook or encyclopedia.","show":"secondary: 📚 textbook 📰 article later","try":{"p":"A textbook is a…","opts":["secondary source","primary source","map key"]}},
+{"e":"🏺","say":"Objects are primary sources too. Ancient Egyptian tools and papyrus show how people lived.","show":"🏺 artifacts = primary","try":{"p":"An ancient pot found by archaeologists is…","opts":["a primary source","a secondary source","not a source"]}},
+{"e":"🤔","say":"Good historians ask: Who made this? When? Why? Is it fact or opinion?","show":"Who? When? Why? Fact or opinion?"},
+{"e":"⭐","say":"Great! Primary sources come from the time; secondary sources explain it later.","show":"primary = then  ·  secondary = later","try":{"p":"Which question helps check a source?","opts":["Who made this and why?","What color is it?","How heavy is it?"]}}
+],
+"qs":[
+{"p":"What is a primary source?","opts":["something made by people who were there","a book written much later","a guess"]},
+{"p":"What is a secondary source?","opts":["something made later about an event","a letter from the event","an old photo"]},
+{"p":"Which is a primary source?","v":"📷","opts":["a photo taken at the event","a history textbook","a movie made 100 years later"]},
+{"p":"Which is a secondary source?","v":"📚","opts":["an encyclopedia article","a soldier’s letter","an old map"]},
+{"p":"A diary written by a girl in 1900 is…","v":"📔","opts":["a primary source","a secondary source","a fiction book"]},
+{"p":"Ancient Egyptian papyrus scrolls are…","opts":["primary sources","secondary sources","modern toys"]},
+{"p":"Who uses sources to study the past?","v":"🕵️","opts":["historians","chefs","pilots"]},
+{"p":"Objects from the past are called…","v":"🏺","opts":["artifacts","budgets","imports"]},
+{"p":"Which question helps judge a source?","opts":["When was it made?","Is it shiny?","Is it big?"]},
+{"p":"A statement that can be proven is a…","opts":["fact","opinion","guess"]},
+{"p":"‘The pyramids are the most beautiful buildings’ is…","opts":["an opinion","a fact","a primary source"]},
+{"p":"A website article about Lincoln written today is…","opts":["a secondary source","a primary source","an artifact"]}
+]},
+{"t":"National Parks and Landmarks","i":"🏞️","std":"C3 Geography D2.Geo.3.3-5",
+"steps":[
+{"e":"🗽","say":"Egypt has the pyramids. The United States also has famous places that people visit from all over the world.","show":"🇪🇬 🔺  🇺🇸 🗽"},
+{"e":"🌋","say":"Yellowstone became the first national park in the world in 1872. It has geysers like Old Faithful.","show":"Yellowstone 1872\n💨 Old Faithful geyser","try":{"p":"The first national park was…","opts":["Yellowstone","Central Park","Grand Canyon"]}},
+{"e":"🏜️","say":"The Grand Canyon in Arizona was carved by the Colorado River over millions of years.","show":"🏜️ Grand Canyon = Colorado River","try":{"p":"What carved the Grand Canyon?","opts":["the Colorado River","the wind only","people"]}},
+{"e":"🗽","say":"The Statue of Liberty in New York Harbor was a gift from France in 1886. It stands for freedom.","show":"🗽 gift from 🇫🇷 1886\n= freedom","try":{"p":"Who gave the Statue of Liberty to the U.S.?","opts":["France","Egypt","England"]}},
+{"e":"🪨","say":"Mount Rushmore in South Dakota shows four presidents: Washington, Jefferson, Theodore Roosevelt and Lincoln.","show":"🪨 Washington · Jefferson\nT. Roosevelt · Lincoln"},
+{"e":"⭐","say":"Great! National parks protect nature, and landmarks remind people of their history.","show":"🏞️ protect nature 🗽 remember history","try":{"p":"Why do we have national parks?","opts":["to protect nature for everyone","to build factories","to hide animals"]}}
+],
+"qs":[
+{"p":"What is a landmark?","opts":["a famous place people recognize","a kind of tax","a small rock"]},
+{"p":"Which was the world’s first national park?","v":"🌋","opts":["Yellowstone","Yosemite","Everglades"]},
+{"p":"Yellowstone became a national park in…","opts":["1872","1776","1990"]},
+{"p":"Old Faithful is a famous…","opts":["geyser","statue","bridge"]},
+{"p":"The Grand Canyon is in which state?","v":"🏜️","opts":["Arizona","Florida","Maine"]},
+{"p":"Which river carved the Grand Canyon?","opts":["the Colorado River","the Nile","the Hudson River"]},
+{"p":"The Statue of Liberty was a gift from…","v":"🗽","opts":["France","Spain","Egypt"]},
+{"p":"The Statue of Liberty stands for…","opts":["freedom","farming","weather"]},
+{"p":"Where is Mount Rushmore?","v":"🪨","opts":["South Dakota","Texas","California"]},
+{"p":"Which president is on Mount Rushmore?","opts":["Abraham Lincoln","John Adams","Barack Obama"]},
+{"p":"National parks are protected so that…","opts":["nature stays safe for the future","people can build malls","animals leave"]},
+{"p":"Which is a famous landmark in Egypt?","opts":["the Pyramids of Giza","the Grand Canyon","Mount Rushmore"]}
+]},
+{"t":"U.S. Time Zones","i":"🕐","std":"C3 Geography D2.Geo.2.3-5",
+"steps":[
+{"e":"🌅","say":"When the sun rises in New York, it is still dark in California. The U.S. is very wide!","show":"🌅 New York · 🌙 California"},
+{"e":"🌍","say":"Earth spins, so the sun lights different places at different times. That is why we have time zones.","show":"🌍 spins → 🕐 time zones","try":{"p":"Why do time zones exist?","opts":["Earth spins and the sun lights places at different times","clocks break","people like change"]}},
+{"e":"🕐","say":"The 48 connected states have four main zones: Eastern, Central, Mountain and Pacific.","show":"Pacific · Mountain · Central · Eastern","try":{"p":"How many main time zones do the 48 connected states have?","opts":["4","2","10"]}},
+{"e":"⬅️","say":"Moving west, each zone is one hour earlier. Noon in New York is 9 a.m. in Los Angeles.","show":"🕛 NY 12:00 → 🕘 LA 9:00","try":{"p":"It is 3 p.m. Eastern. What time is it Pacific?","opts":["12 p.m.","6 p.m.","3 p.m."]}},
+{"e":"🌺","say":"Alaska and Hawaii have their own zones, even earlier than Pacific time.","show":"🏔️ Alaska  🌺 Hawaii = earlier"},
+{"e":"⭐","say":"Great! Going west, clocks go back one hour per zone. Going east, they go forward.","show":"west ⬅️ −1h  ·  east ➡️ +1h","try":{"p":"You fly from Chicago (Central) east to New York. Your clock goes…","opts":["forward one hour","back one hour","no change"]}}
+],
+"qs":[
+{"p":"What is a time zone?","opts":["an area that uses the same clock time","a kind of map key","a weather report"]},
+{"p":"Why are there different time zones?","v":"🌍","opts":["Earth spins, so the sun shines on places at different times","the Moon is far away","countries choose randomly"]},
+{"p":"Which is a U.S. time zone?","opts":["Mountain","River","Desert"]},
+{"p":"Which time zone includes New York?","opts":["Eastern","Pacific","Mountain"]},
+{"p":"Which time zone includes California?","opts":["Pacific","Eastern","Central"]},
+{"p":"Going west, each time zone is one hour…","opts":["earlier","later","the same"]},
+{"p":"Noon in New York is what time in Los Angeles?","v":"🕛","opts":["9 a.m.","3 p.m.","noon"]},
+{"p":"It is 10 a.m. Central. What time is it Eastern?","opts":["11 a.m.","9 a.m.","10 a.m."]},
+{"p":"It is 8 p.m. Eastern. What time is it Mountain?","opts":["6 p.m.","10 p.m.","7 a.m."]},
+{"p":"Which state is in a zone earlier than Pacific?","v":"🌺","opts":["Hawaii","Florida","Ohio"]},
+{"p":"Flying east, you set your clock…","opts":["forward","back","to midnight"]},
+{"p":"How many main time zones do the 48 connected states use?","opts":["4","6","1"]}
+]}
+]
