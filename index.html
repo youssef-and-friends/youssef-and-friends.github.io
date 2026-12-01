@@ -259,6 +259,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 .step-try{margin:18px auto 0;max-width:600px;border-top:3px dotted var(--c);padding-top:14px}
 .try-q{font-size:clamp(19px,4.6vw,24px);font-weight:700;margin:0 0 10px}
 .step-try .opt{font-size:clamp(18px,4.4vw,22px);min-height:58px}
+.term-h{grid-column:1/-1;margin:10px 4px 2px;font-size:20px;color:var(--c)}
 .pill.glow{animation:glow 1s ease-in-out infinite alternate}
 @keyframes glow{from{box-shadow:0 0 0 0 var(--c)}to{box-shadow:0 0 0 8px transparent}}
 .ver{text-align:center;color:var(--muted);font-size:12px;padding:0 16px 18px}
@@ -1181,7 +1182,9 @@ function fillCurriculum(s) {
   const nav = navId;
   loadJSON(`data/curr-${CURR_KEY[s.key]}-g${grade}.json`).then(topics => {
     if (nav !== navId) return;
-    box.innerHTML = topics.map((tp, i) => `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">${s.lang === 'ar' ? 'دَرْسٌ + أَسْئِلَةٌ' : 'Lesson + Quiz'}</span></button>`).join('');
+    const termOf = tp => /الثَّانِي|الثاني/.test(String(tp.std).split('–')[1] || '') ? 2 : 1;
+    let lastTerm = 0;
+    box.innerHTML = topics.map((tp, i) => { const tm = s.lang === 'ar' ? termOf(tp) : 0; const hd = tm && tm !== lastTerm ? `<h4 class="term-h">${tm === 1 ? '📗 الْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ' : '📘 الْفَصْلُ الدِّرَاسِيُّ الثَّانِي'}</h4>` : ''; lastTerm = tm || lastTerm; return hd + `<button class="act" data-t="${i}"><span class="act-ico">${tp.i}</span><span class="act-t">${tp.t}</span><span class="act-k">${s.lang === 'ar' ? 'دَرْسٌ + أَسْئِلَةٌ' : 'Lesson + Quiz'}</span></button>`; }).join('');
     box.querySelectorAll('.act').forEach(b => b.onclick = () => { const tp = topics[b.dataset.t]; pop(); go(() => renderLesson(s, tp)); speak(tp.t, s.lang); });
   }).catch(() => { if (nav === navId) box.innerHTML = LOAD_ERR; });
 }
@@ -1405,7 +1408,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-01 13:14';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-01 15:26';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));

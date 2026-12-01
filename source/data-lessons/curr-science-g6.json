@@ -1,50 +1,4708 @@
 [
-{"t":"Cells","steps":[
-{"e":"🔬","say":"Your body is built from trillions of tiny cells. Let’s zoom in!","show":"🧒 → 🔬 → 🟢 cells"},
-{"e":"🧱","say":"The cell is the basic unit of life. All living things are made of cells.","show":"🐜 🌳 🧒 = cells","try":{"p":"All living things are made of…","opts":["cells","rocks","plastic"]}},
-{"e":"🦠","say":"Some living things are one cell, like bacteria. Others have many cells.","show":"🦠 1 cell\n🐘 trillions","try":{"p":"Bacteria are…","opts":["single-celled","made of 10 cells","not alive"]}},
-{"e":"🟢","say":"The nucleus is the control center. The membrane controls what goes in and out.","show":"⭕ membrane\n🟣 nucleus = control","try":{"p":"The cell’s control center is the…","opts":["nucleus","membrane","wall"]}},
-{"e":"⚡","say":"Mitochondria release energy from food for the cell.","show":"🍬 → mitochondria → ⚡","try":{"p":"Which part gives the cell energy?","opts":["mitochondria","nucleus","vacuole"]}},
-{"e":"🌿","say":"Plant cells also have a cell wall and chloroplasts for photosynthesis.","show":"🌿 cell: wall ▢ + 🟩 chloroplasts","try":{"p":"Which do plant cells have but animal cells don’t?","opts":["chloroplasts","nucleus","membrane"]}},
-{"e":"⭐","say":"Great! Cells are tiny factories with parts that each do a job.","show":"🟢 = life’s building block ✅"}]},
-{"t":"Body Systems","steps":[
-{"e":"🏃","say":"When you run, many body systems work together as a team!","show":"🫁 + 🫀 + 💪 = 🏃"},
-{"e":"🧱","say":"Cells form tissues, tissues form organs, organs form systems.","show":"cell → tissue → organ → system","try":{"p":"Organs are made of…","opts":["tissues","systems","bones only"]}},
-{"e":"🫀","say":"The circulatory system pumps blood to carry oxygen and food.","show":"🫀 → 🩸 → whole body","try":{"p":"Which organ pumps blood?","opts":["heart","lungs","brain"]}},
-{"e":"🫁","say":"The respiratory system brings in oxygen and lets out carbon dioxide.","show":"🫁 O₂ in → CO₂ out","try":{"p":"Lungs belong to which system?","opts":["respiratory","digestive","skeletal"]}},
-{"e":"🧠","say":"The nervous system sends signals. Senses send messages to the brain.","show":"👀 → nerves → 🧠 → 💪","try":{"p":"What carries messages to the brain?","opts":["nerves","blood cells","bones"]}},
-{"e":"🤝","say":"Systems work together. When you exercise, you breathe faster and your heart beats faster.","show":"🏃 → 🫁⬆ 🫀⬆","try":{"p":"During exercise your heart beats…","opts":["faster","slower","stops"]}},
-{"e":"⭐","say":"Awesome! Cells build organs, and systems team up to keep you alive.","show":"🫀🫁🧠 teamwork ✅"}]},
-{"t":"Weather and Climate","steps":[
-{"e":"🌦️","say":"Why does it rain? The sun and Earth’s water team up to make weather!","show":"☀️ + 🌊 → ☁️ → 🌧️"},
-{"e":"💧","say":"The water cycle: evaporation, condensation, precipitation.","show":"🌊 → ☁️ → 🌧️ → 🌊","try":{"p":"Water turning to vapor is…","opts":["evaporation","precipitation","freezing"]}},
-{"e":"🌬️","say":"Air masses move. When warm and cold air meet, weather changes.","show":"🔥 warm + ❄️ cold\n→ ⛈️ front","try":{"p":"When air masses meet we often get…","opts":["storms","earthquakes","eclipses"]}},
-{"e":"☀️","say":"The sun heats Earth unevenly. This drives winds and ocean currents.","show":"equator 🔥  poles ❄️\n→ 💨 winds","try":{"p":"Uneven heating causes…","opts":["winds","tides","fossils"]}},
-{"e":"🌊","say":"Ocean currents move heat around the world and shape climate.","show":"🌊 warm current → mild coast","try":{"p":"Ocean currents carry…","opts":["heat","sand only","sound"]}},
-{"e":"🌍","say":"Climate is the long-term pattern of weather in a region.","show":"🏜️ Cairo hot, dry\n🌧️ London mild, wet","try":{"p":"Climate is weather over…","opts":["many years","one day","one hour"]}},
-{"e":"⭐","say":"Great! Sun, water and moving air make weather and climate.","show":"☀️💧💨 → 🌦️ ✅"}]},
-{"t":"Plate Tectonics","steps":[
-{"e":"🧩","say":"Earth’s surface is like a giant cracked eggshell. The pieces move!","show":"🌍 = 🧩 plates"},
-{"e":"🗺️","say":"Continents fit like puzzle pieces. Africa and South America once joined.","show":"🌎 + 🌍 fit together\nPangaea","try":{"p":"The old supercontinent is called…","opts":["Pangaea","Atlantis","Asia"]}},
-{"e":"🐌","say":"Plates move a few centimeters each year, about as fast as nails grow.","show":"plate → 2-5 cm/year","try":{"p":"Plates move about as fast as…","opts":["fingernails grow","cars drive","birds fly"]}},
-{"e":"🌋","say":"Where plates meet, we get earthquakes, volcanoes and mountains.","show":"plate → ← plate\n= 🏔️ 🌋 💥","try":{"p":"Mountains like the Himalayas form when plates…","opts":["collide","stop","melt away"]}},
-{"e":"🪨","say":"Rocks and fossils match across oceans. This is evidence plates moved.","show":"🦴 same fossil\n🌎 ~~~ 🌍","try":{"p":"Same fossils on two continents shows…","opts":["they were joined","birds carried them","it is random"]}},
-{"e":"⚠️","say":"Scientists map hazards to forecast and prepare for earthquakes.","show":"📍 maps + ⚠️ alarms","try":{"p":"Mapping earthquakes helps people…","opts":["prepare","stop plates","make volcanoes"]}},
-{"e":"⭐","say":"Super! Moving plates shape continents, mountains and earthquakes.","show":"🧩 → 🏔️🌋 ✅"}]},
-{"t":"Solar System and Gravity","steps":[
-{"e":"🪐","say":"Eight planets circle our sun. Gravity holds the whole system together!","show":"☀️ ☿ ♀ 🌍 ♂ ♃ ♄ ⛢ ♆"},
-{"e":"☀️","say":"The sun is the center. Planets orbit it on paths.","show":"🌍 ⟲ ☀️","try":{"p":"What is at the center of our solar system?","opts":["the sun","Earth","the moon"]}},
-{"e":"🪨","say":"Inner planets are rocky. Outer planets are giant and made mostly of gas or ice.","show":"rocky: ☿♀🌍♂\ngiants: ♃♄⛢♆","try":{"p":"Jupiter is a…","opts":["gas giant","rocky planet","star"]}},
-{"e":"🧲","say":"Gravity pulls objects together. Bigger mass means stronger pull.","show":"☀️ huge mass → strong pull","try":{"p":"Gravity is stronger with more…","opts":["mass","color","light"]}},
-{"e":"🌗","say":"The moon’s orbit makes phases and eclipses. Earth’s tilt makes seasons.","show":"🌍 tilt 23.5° → seasons","try":{"p":"Seasons are caused by Earth’s…","opts":["tilt","distance only","color"]}},
-{"e":"📏","say":"Space is huge. Scale models help us see the distances.","show":"☀️ ⚽ → 🌍 pinhead\n24 m away","try":{"p":"Scale models help show…","opts":["size and distance","weather","sound"]}},
-{"e":"⭐","say":"Great! Gravity keeps planets orbiting, and Earth’s tilt gives seasons.","show":"☀️ + gravity = orbits ✅"}]},
-{"t":"Energy and Human Impact","steps":[
-{"e":"🌡️","say":"A thermos keeps soup hot. How? By controlling heat energy!","show":"🍲 + 🧴 thermos = hot"},
-{"e":"🔥","say":"Heat moves from warm things to cooler things.","show":"☕ hot → 🖐️ cool","try":{"p":"Heat flows from…","opts":["hot to cold","cold to hot","nowhere"]}},
-{"e":"🧤","say":"Insulators slow heat flow. Conductors let it move fast.","show":"🧤 wool: slow\n🍳 metal: fast","try":{"p":"Best insulator for a cooler?","opts":["foam","metal","glass"]}},
-{"e":"⚖️","say":"More mass needs more energy to heat up.","show":"🫖 big pot = longer\n☕ cup = faster","try":{"p":"Which heats faster?","opts":["a cup of water","a full bathtub","a swimming pool"]}},
-{"e":"🏭","say":"Human activity changes Earth: pollution, cutting forests and burning fuel.","show":"🏭 → 💨 CO₂ → 🌡️ ⬆","try":{"p":"Burning fuels adds … to the air","opts":["carbon dioxide","pure oxygen","water only"]}},
-{"e":"🌱","say":"We can reduce impact: clean energy, recycling and planting trees.","show":"☀️💨 power  ♻️  🌳","try":{"p":"Which reduces human impact?","opts":["solar power","more litter","wasting water"]}},
-{"e":"⭐","say":"Awesome! Control heat with insulators, and protect our planet.","show":"🧤🌍 ✅"}]}
+  {
+    "t": "Cells",
+    "i": "🔬",
+    "std": "MS-LS1-1, MS-LS1-2",
+    "qs": [
+      {
+        "p": "What is the basic unit of life?",
+        "opts": [
+          "The cell",
+          "The atom",
+          "The organ"
+        ]
+      },
+      {
+        "p": "Which living thing is made of only one cell?",
+        "v": "🦠",
+        "opts": [
+          "A bacterium",
+          "A dog",
+          "An oak tree"
+        ]
+      },
+      {
+        "p": "Which part controls what enters and leaves a cell?",
+        "opts": [
+          "The cell membrane",
+          "The nucleus",
+          "The chloroplast"
+        ]
+      },
+      {
+        "p": "Which part holds the cell's DNA?",
+        "opts": [
+          "The nucleus",
+          "The cell wall",
+          "The vacuole"
+        ]
+      },
+      {
+        "p": "Which organelle releases energy from food?",
+        "v": "⚡",
+        "opts": [
+          "The mitochondria",
+          "The chloroplasts",
+          "The cell wall"
+        ]
+      },
+      {
+        "p": "Which structure is found in plant cells but not in animal cells?",
+        "v": "🌿",
+        "opts": [
+          "Chloroplasts",
+          "Mitochondria",
+          "The cell membrane"
+        ]
+      },
+      {
+        "p": "What does the cell wall do?",
+        "opts": [
+          "Gives plant cells support and a stiff shape",
+          "Makes food from sunlight",
+          "Stores the DNA"
+        ]
+      },
+      {
+        "p": "What tool do scientists use to see most cells?",
+        "v": "🔬",
+        "opts": [
+          "A microscope",
+          "A telescope",
+          "A thermometer"
+        ]
+      },
+      {
+        "p": "About how many cells make up a human body?",
+        "opts": [
+          "Trillions",
+          "About ten",
+          "About one hundred"
+        ]
+      },
+      {
+        "p": "What do chloroplasts do?",
+        "opts": [
+          "Capture sunlight to make food",
+          "Pump blood",
+          "Control the whole body"
+        ]
+      },
+      {
+        "p": "Which statement is part of cell theory?",
+        "opts": [
+          "All living things are made of cells",
+          "Cells come from rocks",
+          "Only animals have cells"
+        ]
+      },
+      {
+        "p": "What is the large, water-filled sac in a plant cell called?",
+        "opts": [
+          "The central vacuole",
+          "The mitochondrion",
+          "The nucleus"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🔬",
+        "say": "Your body is built from trillions of tiny cells. Let’s zoom in!",
+        "show": "🧒 → 🔬 → 🟢 cells"
+      },
+      {
+        "e": "🧱",
+        "say": "The cell is the basic unit of life. All living things are made of cells.",
+        "show": "🐜 🌳 🧒 = cells",
+        "try": {
+          "p": "All living things are made of…",
+          "opts": [
+            "cells",
+            "rocks",
+            "plastic"
+          ]
+        }
+      },
+      {
+        "e": "🦠",
+        "say": "Some living things are one cell, like bacteria. Others have many cells.",
+        "show": "🦠 1 cell\n🐘 trillions",
+        "try": {
+          "p": "Bacteria are…",
+          "opts": [
+            "single-celled",
+            "made of 10 cells",
+            "not alive"
+          ]
+        }
+      },
+      {
+        "e": "🟢",
+        "say": "The nucleus is the control center. The membrane controls what goes in and out.",
+        "show": "⭕ membrane\n🟣 nucleus = control",
+        "try": {
+          "p": "The cell’s control center is the…",
+          "opts": [
+            "nucleus",
+            "membrane",
+            "wall"
+          ]
+        }
+      },
+      {
+        "e": "⚡",
+        "say": "Mitochondria release energy from food for the cell.",
+        "show": "🍬 → mitochondria → ⚡",
+        "try": {
+          "p": "Which part gives the cell energy?",
+          "opts": [
+            "mitochondria",
+            "nucleus",
+            "vacuole"
+          ]
+        }
+      },
+      {
+        "e": "🌿",
+        "say": "Plant cells also have a cell wall and chloroplasts for photosynthesis.",
+        "show": "🌿 cell: wall ▢ + 🟩 chloroplasts",
+        "try": {
+          "p": "Which do plant cells have but animal cells don’t?",
+          "opts": [
+            "chloroplasts",
+            "nucleus",
+            "membrane"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Cells are tiny factories with parts that each do a job.",
+        "show": "🟢 = life’s building block ✅"
+      }
+    ]
+  },
+  {
+    "t": "Body Systems",
+    "i": "🫀",
+    "std": "MS-LS1-3, MS-LS1-8",
+    "qs": [
+      {
+        "p": "Which order goes from smallest to largest?",
+        "opts": [
+          "Cell, tissue, organ, organ system",
+          "Organ, cell, tissue, organ system",
+          "Tissue, organ, cell, organ system"
+        ]
+      },
+      {
+        "p": "Which system brings oxygen into the body?",
+        "v": "🫁",
+        "opts": [
+          "The respiratory system",
+          "The digestive system",
+          "The skeletal system"
+        ]
+      },
+      {
+        "p": "Which system carries blood around the body?",
+        "opts": [
+          "The circulatory system",
+          "The nervous system",
+          "The skeletal system"
+        ]
+      },
+      {
+        "p": "Which organ pumps blood?",
+        "v": "🫀",
+        "opts": [
+          "The heart",
+          "The lungs",
+          "The stomach"
+        ]
+      },
+      {
+        "p": "Which system breaks food down into nutrients?",
+        "v": "🍎",
+        "opts": [
+          "The digestive system",
+          "The respiratory system",
+          "The skeletal system"
+        ]
+      },
+      {
+        "p": "Which two systems work together to lift your arm?",
+        "v": "💪",
+        "opts": [
+          "The skeletal and muscular systems",
+          "The digestive and respiratory systems",
+          "The nervous and digestive systems only"
+        ]
+      },
+      {
+        "p": "What does the nervous system do?",
+        "v": "🧠",
+        "opts": [
+          "Sends signals between the brain and the body",
+          "Digests food",
+          "Pumps blood"
+        ]
+      },
+      {
+        "p": "Where does oxygen pass from the air into the blood?",
+        "opts": [
+          "In the lungs",
+          "In the stomach",
+          "In the bones"
+        ]
+      },
+      {
+        "p": "What is a tissue?",
+        "opts": [
+          "A group of similar cells working together",
+          "A single atom",
+          "A whole body"
+        ]
+      },
+      {
+        "p": "You touch something sharp and pull away fast. Which system makes this happen?",
+        "opts": [
+          "The nervous system",
+          "The digestive system",
+          "The respiratory system"
+        ]
+      },
+      {
+        "p": "When you exercise, why does your heart beat faster?",
+        "v": "🏃",
+        "opts": [
+          "To deliver more oxygen to your muscles",
+          "To digest food faster",
+          "To make you grow taller"
+        ]
+      },
+      {
+        "p": "Your eyes sense light. Where do they send signals?",
+        "v": "👁️",
+        "opts": [
+          "To the brain",
+          "To the stomach",
+          "To the lungs"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🏃",
+        "say": "When you run, many body systems work together as a team!",
+        "show": "🫁 + 🫀 + 💪 = 🏃"
+      },
+      {
+        "e": "🧱",
+        "say": "Cells form tissues, tissues form organs, organs form systems.",
+        "show": "cell → tissue → organ → system",
+        "try": {
+          "p": "Organs are made of…",
+          "opts": [
+            "tissues",
+            "systems",
+            "bones only"
+          ]
+        }
+      },
+      {
+        "e": "🫀",
+        "say": "The circulatory system pumps blood to carry oxygen and food.",
+        "show": "🫀 → 🩸 → whole body",
+        "try": {
+          "p": "Which organ pumps blood?",
+          "opts": [
+            "heart",
+            "lungs",
+            "brain"
+          ]
+        }
+      },
+      {
+        "e": "🫁",
+        "say": "The respiratory system brings in oxygen and lets out carbon dioxide.",
+        "show": "🫁 O₂ in → CO₂ out",
+        "try": {
+          "p": "Lungs belong to which system?",
+          "opts": [
+            "respiratory",
+            "digestive",
+            "skeletal"
+          ]
+        }
+      },
+      {
+        "e": "🧠",
+        "say": "The nervous system sends signals. Senses send messages to the brain.",
+        "show": "👀 → nerves → 🧠 → 💪",
+        "try": {
+          "p": "What carries messages to the brain?",
+          "opts": [
+            "nerves",
+            "blood cells",
+            "bones"
+          ]
+        }
+      },
+      {
+        "e": "🤝",
+        "say": "Systems work together. When you exercise, you breathe faster and your heart beats faster.",
+        "show": "🏃 → 🫁⬆ 🫀⬆",
+        "try": {
+          "p": "During exercise your heart beats…",
+          "opts": [
+            "faster",
+            "slower",
+            "stops"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Awesome! Cells build organs, and systems team up to keep you alive.",
+        "show": "🫀🫁🧠 teamwork ✅"
+      }
+    ]
+  },
+  {
+    "t": "Reproduction and Growth",
+    "i": "🌸",
+    "std": "MS-LS1-4, MS-LS1-5",
+    "steps": [
+      {
+        "e": "🦚🌺",
+        "say": "Why does a peacock show off its tail, and why do flowers smell sweet? It is all about reproduction!",
+        "show": "🦚 tail  🌺 scent → young"
+      },
+      {
+        "e": "💃🐦",
+        "say": "Animal behaviors help them reproduce: birds sing, peacocks display, and parents build nests and protect young.",
+        "show": "🎶 song  🦚 display  🪺 nest",
+        "try": {
+          "p": "A bird singing to attract a mate is a…",
+          "opts": [
+            "reproductive behavior",
+            "kind of camouflage",
+            "weather pattern"
+          ]
+        }
+      },
+      {
+        "e": "🌸🐝",
+        "say": "Plant structures help too. Bright petals and nectar attract pollinators that carry pollen.",
+        "show": "🌸 color + nectar → 🐝 → pollen",
+        "try": {
+          "p": "Bright petals help a flower…",
+          "opts": [
+            "attract pollinators",
+            "drink water",
+            "hide from sun"
+          ]
+        }
+      },
+      {
+        "e": "🍒🐦",
+        "say": "Fruits help spread seeds. Birds eat berries and drop the seeds far away.",
+        "show": "🍒 → 🐦 → 🌱 far away",
+        "try": {
+          "p": "Tasty fruit helps a plant…",
+          "opts": [
+            "spread its seeds",
+            "stop growing",
+            "make pollen"
+          ]
+        }
+      },
+      {
+        "e": "🧬🌱",
+        "say": "Growth depends on genes and the environment. The same seeds grow differently with more or less water and light.",
+        "show": "🧬 genes + ☀️💧 → growth",
+        "try": {
+          "p": "Two identical seeds, one gets less water. It will likely grow…",
+          "opts": [
+            "smaller",
+            "larger",
+            "exactly the same"
+          ]
+        }
+      },
+      {
+        "e": "🐄🍽️",
+        "say": "Animals need food, space and good conditions too. Poor food can make a calf grow slowly.",
+        "show": "good food 🐄 big  poor food 🐄 small"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Behaviors and structures help organisms reproduce, and genes plus environment shape growth.",
+        "show": "reproduce + grow = genes + environment ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Why do many male birds sing in spring?",
+        "opts": [
+          "To attract a mate",
+          "To scare away the sun",
+          "To dig nests"
+        ]
+      },
+      {
+        "v": "🌸",
+        "p": "How does nectar help a flower reproduce?",
+        "opts": [
+          "It attracts pollinators",
+          "It keeps roots warm",
+          "It makes leaves green"
+        ]
+      },
+      {
+        "p": "How do birds help some plants reproduce?",
+        "opts": [
+          "They eat fruit and spread seeds",
+          "They plant trees with tools",
+          "They water flowers"
+        ]
+      },
+      {
+        "p": "Parent birds guard their nest. How does this help reproduction?",
+        "opts": [
+          "More young survive",
+          "Eggs hatch faster by magic",
+          "It makes more eggs"
+        ]
+      },
+      {
+        "p": "What two things affect how an organism grows?",
+        "opts": [
+          "Genes and the environment",
+          "Color and name",
+          "Only luck"
+        ]
+      },
+      {
+        "p": "Corn of the same type grows taller in one field. What could explain it?",
+        "opts": [
+          "Better water, light or nutrients",
+          "Different moon phase",
+          "Louder music"
+        ]
+      },
+      {
+        "p": "Some flowers smell like rotting meat. What does this attract?",
+        "opts": [
+          "Flies that pollinate them",
+          "Bees only",
+          "No animals"
+        ]
+      },
+      {
+        "p": "Burrs with hooks help seeds…",
+        "opts": [
+          "catch on fur and travel",
+          "make food",
+          "attract mates"
+        ]
+      },
+      {
+        "p": "Fish that release thousands of eggs are using what strategy?",
+        "opts": [
+          "Making many young so some survive",
+          "Raising one baby carefully",
+          "Not reproducing"
+        ]
+      },
+      {
+        "p": "A plant in a drought grows small with few seeds. This is caused by…",
+        "opts": [
+          "the environment",
+          "its genes only",
+          "its color"
+        ]
+      },
+      {
+        "p": "Which is a plant structure for reproduction?",
+        "opts": [
+          "A flower",
+          "A root hair for water",
+          "Bark"
+        ]
+      },
+      {
+        "p": "Penguin parents take turns keeping their egg warm. This behavior…",
+        "opts": [
+          "increases the chance the chick survives",
+          "makes the egg bigger",
+          "feeds the parents"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Photosynthesis and Respiration",
+    "i": "🍃",
+    "std": "MS-LS1-6, MS-LS1-7",
+    "steps": [
+      {
+        "e": "🌳",
+        "say": "Trees don’t eat lunch, yet they grow huge. They make their own food from sunlight!",
+        "show": "☀️ + 🌳 → food 🍬"
+      },
+      {
+        "e": "🍃",
+        "say": "Photosynthesis happens in chloroplasts in leaves. Plants use light, water and carbon dioxide.",
+        "show": "☀️ + 💧 + CO₂ → sugar + O₂",
+        "try": {
+          "p": "Plants take in which gas for photosynthesis?",
+          "opts": [
+            "carbon dioxide",
+            "oxygen",
+            "helium"
+          ]
+        }
+      },
+      {
+        "e": "🌬️",
+        "say": "Photosynthesis makes sugar for the plant and gives off oxygen that we breathe.",
+        "show": "🌳 → O₂ → 🧑 breathes",
+        "try": {
+          "p": "Photosynthesis releases…",
+          "opts": [
+            "oxygen",
+            "smoke",
+            "salt"
+          ]
+        }
+      },
+      {
+        "e": "🔋",
+        "say": "Cellular respiration happens in mitochondria. Cells use oxygen to break down sugar and release energy.",
+        "show": "sugar + O₂ → ⚡ energy + CO₂ + 💧",
+        "try": {
+          "p": "Respiration releases energy from…",
+          "opts": [
+            "sugar",
+            "rocks",
+            "light bulbs"
+          ]
+        }
+      },
+      {
+        "e": "🔄",
+        "say": "The two processes are partners. Plants and animals both do respiration, but mainly plants, algae and some bacteria do photosynthesis.",
+        "show": "🌳 CO₂ ⇄ O₂ 🧑\n🔄 a cycle",
+        "try": {
+          "p": "Do plants also do respiration?",
+          "opts": [
+            "yes",
+            "no",
+            "only in winter"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Photosynthesis stores sun energy in sugar. Respiration releases it.",
+        "show": "☀️ → 🍬 store  🍬 → ⚡ release ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Where does photosynthesis happen?",
+        "opts": [
+          "In chloroplasts",
+          "In mitochondria",
+          "In bones"
+        ]
+      },
+      {
+        "p": "What do plants need for photosynthesis?",
+        "opts": [
+          "Light, water and carbon dioxide",
+          "Oxygen and sugar only",
+          "Salt and sand"
+        ]
+      },
+      {
+        "p": "What gas does photosynthesis release?",
+        "v": "🍃",
+        "opts": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Nitrogen only"
+        ]
+      },
+      {
+        "p": "What food does photosynthesis make?",
+        "opts": [
+          "Sugar (glucose)",
+          "Protein bars",
+          "Salt"
+        ]
+      },
+      {
+        "p": "Where does cellular respiration happen?",
+        "opts": [
+          "In mitochondria",
+          "In chloroplasts only",
+          "In the soil"
+        ]
+      },
+      {
+        "p": "What does respiration release from sugar?",
+        "opts": [
+          "Energy",
+          "Sunlight",
+          "Rocks"
+        ]
+      },
+      {
+        "p": "Respiration gives off carbon dioxide and…",
+        "opts": [
+          "water",
+          "sugar",
+          "sunlight"
+        ]
+      },
+      {
+        "p": "Which living things do photosynthesis?",
+        "opts": [
+          "Plants and algae",
+          "Lions",
+          "Mushrooms"
+        ]
+      },
+      {
+        "p": "Which living things do cellular respiration?",
+        "opts": [
+          "Plants and animals",
+          "Only animals",
+          "Only rocks"
+        ]
+      },
+      {
+        "p": "The green substance that captures light is…",
+        "opts": [
+          "chlorophyll",
+          "hemoglobin",
+          "calcium"
+        ]
+      },
+      {
+        "p": "We breathe out carbon dioxide. Plants use it to…",
+        "opts": [
+          "make food",
+          "make rocks",
+          "make noise"
+        ]
+      },
+      {
+        "p": "Photosynthesis stores energy, and respiration…",
+        "opts": [
+          "releases it",
+          "destroys atoms",
+          "makes sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Ecosystems: Resources and Interactions",
+    "i": "🦁",
+    "std": "MS-LS2-1, MS-LS2-2",
+    "steps": [
+      {
+        "e": "🌳🐿️",
+        "say": "In a forest, squirrels, owls and oaks all depend on each other. How do living things interact?",
+        "show": "🌳 + 🐿️ + 🦉 = ecosystem"
+      },
+      {
+        "e": "🍽️📉",
+        "say": "Resources like food, water and space are limited. When resources drop, populations shrink.",
+        "show": "🌰 many → 🐿️ grows\n🌰 few → 🐿️ shrinks",
+        "try": {
+          "p": "If food becomes scarce, a population usually…",
+          "opts": [
+            "shrinks",
+            "grows fast",
+            "stays the same forever"
+          ]
+        }
+      },
+      {
+        "e": "⚔️🌾",
+        "say": "Competition: organisms compete for the same limited resources, like two plants for sunlight.",
+        "show": "🌿 vs 🌿 for ☀️💧",
+        "try": {
+          "p": "Two birds fight over the same seeds. This is…",
+          "opts": [
+            "competition",
+            "mutualism",
+            "decomposing"
+          ]
+        }
+      },
+      {
+        "e": "🦊🐇",
+        "say": "Predation: a predator eats prey. When rabbits increase, foxes often increase too.",
+        "show": "🐇 ⬆ → 🦊 ⬆ → 🐇 ⬇",
+        "try": {
+          "p": "A fox eating a rabbit is…",
+          "opts": [
+            "predation",
+            "mutualism",
+            "competition for light"
+          ]
+        }
+      },
+      {
+        "e": "🐝🌸",
+        "say": "Mutualism: both partners benefit. Bees get nectar and flowers get pollinated.",
+        "show": "🐝 nectar ⇄ 🌸 pollen  both win",
+        "try": {
+          "p": "Bees and flowers both benefit. This is…",
+          "opts": [
+            "mutualism",
+            "predation",
+            "parasitism"
+          ]
+        }
+      },
+      {
+        "e": "🦟🐕",
+        "say": "Parasitism: one benefits and the other is harmed, like a tick feeding on a dog.",
+        "show": "🦟 benefits  🐕 harmed"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Resources limit populations, and competition, predation and partnerships shape every ecosystem.",
+        "show": "compete • predate • partner ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What happens to a population when resources become limited?",
+        "opts": [
+          "It usually shrinks",
+          "It always grows",
+          "It turns into another species"
+        ]
+      },
+      {
+        "p": "Which is a limiting resource?",
+        "opts": [
+          "Food",
+          "Moonlight on a rock",
+          "Music"
+        ]
+      },
+      {
+        "p": "Two trees grow close and both need sunlight. This is…",
+        "opts": [
+          "competition",
+          "mutualism",
+          "decomposition"
+        ]
+      },
+      {
+        "p": "An owl catches a mouse. The owl is the…",
+        "opts": [
+          "predator",
+          "prey",
+          "producer"
+        ]
+      },
+      {
+        "p": "What is mutualism?",
+        "opts": [
+          "Both organisms benefit",
+          "One benefits, one is harmed",
+          "Both are harmed"
+        ]
+      },
+      {
+        "p": "A tick feeds on a deer’s blood. This is…",
+        "opts": [
+          "parasitism",
+          "mutualism",
+          "competition"
+        ]
+      },
+      {
+        "v": "🐇⬆",
+        "p": "The rabbit population grows. What often happens to the fox population next?",
+        "opts": [
+          "It grows",
+          "It disappears",
+          "It turns into rabbits"
+        ]
+      },
+      {
+        "p": "Then the foxes eat many rabbits. What happens to the rabbits?",
+        "opts": [
+          "Their numbers drop",
+          "Their numbers explode",
+          "They become predators"
+        ]
+      },
+      {
+        "p": "Clownfish hide in sea anemones and keep them clean. Both benefit. This is…",
+        "opts": [
+          "mutualism",
+          "parasitism",
+          "predation"
+        ]
+      },
+      {
+        "p": "Similar interaction patterns, like predator and prey, appear in…",
+        "opts": [
+          "many different ecosystems",
+          "only one forest",
+          "only zoos"
+        ]
+      },
+      {
+        "p": "A drought dries up a pond. Which population is most likely to decrease?",
+        "opts": [
+          "Frogs that live in the pond",
+          "Cacti nearby",
+          "Desert lizards"
+        ]
+      },
+      {
+        "p": "What is an ecosystem?",
+        "opts": [
+          "Living things and their environment interacting",
+          "Only the animals in an area",
+          "A single tree"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Energy Flow and Matter Cycles",
+    "i": "🔄",
+    "std": "MS-LS2-3",
+    "steps": [
+      {
+        "e": "🍂🍄",
+        "say": "Where does a fallen leaf go? Nature recycles it! Let’s follow energy and matter.",
+        "show": "🍂 → 🍄 → 🟫 soil → 🌱"
+      },
+      {
+        "e": "☀️🌿",
+        "say": "Producers, like plants, use sunlight to make food from carbon dioxide and water.",
+        "show": "☀️ + CO₂ + 💧 → 🌿 sugar",
+        "try": {
+          "p": "Plants are called…",
+          "opts": [
+            "producers",
+            "consumers",
+            "decomposers"
+          ]
+        }
+      },
+      {
+        "e": "🐛🐦",
+        "say": "Consumers eat other organisms. Energy flows along the food web: plant to caterpillar to bird.",
+        "show": "🌿 → 🐛 → 🐦 → 🦅",
+        "try": {
+          "p": "A caterpillar eating a leaf is a…",
+          "opts": [
+            "consumer",
+            "producer",
+            "decomposer"
+          ]
+        }
+      },
+      {
+        "e": "🔥📉",
+        "say": "At each level, most energy is used for life or lost as heat. Only about 10 percent moves up.",
+        "show": "🌿 1000 → 🐛 100 → 🐦 10",
+        "try": {
+          "p": "About how much energy passes to the next level?",
+          "opts": [
+            "10 percent",
+            "100 percent",
+            "0 percent"
+          ]
+        }
+      },
+      {
+        "e": "🍄♻️",
+        "say": "Decomposers, like fungi and bacteria, break down dead things and return matter to soil and air.",
+        "show": "💀🍂 → 🍄🦠 → nutrients + CO₂",
+        "try": {
+          "p": "Fungi breaking down a dead log are…",
+          "opts": [
+            "decomposers",
+            "producers",
+            "predators"
+          ]
+        }
+      },
+      {
+        "e": "🔄🌍",
+        "say": "Matter cycles again and again, but energy flows one way and is not recycled.",
+        "show": "matter 🔄 cycles\nenergy ➡️ flows"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Energy flows from the sun through food webs, while matter cycles through living and nonliving parts.",
+        "show": "☀️ ➡️ energy  •  🔄 matter ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Where does nearly all energy in an ecosystem come from?",
+        "opts": [
+          "The sun",
+          "The soil",
+          "Decomposers"
+        ]
+      },
+      {
+        "p": "What do producers do?",
+        "opts": [
+          "Make their own food using sunlight",
+          "Eat other animals",
+          "Break down dead things"
+        ]
+      },
+      {
+        "p": "What do decomposers do?",
+        "opts": [
+          "Break down dead matter and return nutrients",
+          "Make food from sunlight",
+          "Hunt predators"
+        ]
+      },
+      {
+        "v": "🌿→🐛→🐦",
+        "p": "In this food chain, the caterpillar is a…",
+        "opts": [
+          "primary consumer",
+          "producer",
+          "decomposer"
+        ]
+      },
+      {
+        "p": "Why are there fewer top predators than plants?",
+        "opts": [
+          "Less energy reaches each higher level",
+          "Predators are lazy",
+          "Plants eat predators"
+        ]
+      },
+      {
+        "p": "About how much energy moves from one level to the next?",
+        "opts": [
+          "About 10 percent",
+          "About 90 percent",
+          "All of it"
+        ]
+      },
+      {
+        "p": "Where does most of the lost energy go?",
+        "opts": [
+          "It is used for life and released as heat",
+          "Back to the sun",
+          "Into rocks"
+        ]
+      },
+      {
+        "p": "What is the difference between energy and matter in ecosystems?",
+        "opts": [
+          "Matter cycles, energy flows one way",
+          "Energy cycles, matter flows one way",
+          "Both disappear"
+        ]
+      },
+      {
+        "p": "Which returns carbon to the air?",
+        "opts": [
+          "Respiration and decomposition",
+          "Only rocks",
+          "Only sunlight"
+        ]
+      },
+      {
+        "p": "A food web is…",
+        "opts": [
+          "many connected food chains",
+          "one straight line",
+          "a spider’s home"
+        ]
+      },
+      {
+        "p": "Bacteria in the soil break down dead leaves. Their role is…",
+        "opts": [
+          "decomposer",
+          "producer",
+          "top predator"
+        ]
+      },
+      {
+        "p": "If all decomposers disappeared, what would happen?",
+        "opts": [
+          "Dead matter would pile up and nutrients would not return",
+          "Plants would grow faster",
+          "Nothing would change"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Changing Ecosystems and Biodiversity",
+    "i": "🐝",
+    "std": "MS-LS2-4, MS-LS2-5",
+    "steps": [
+      {
+        "e": "🔥🌲",
+        "say": "A wildfire burns a forest. Years later, plants and animals return. Ecosystems change all the time!",
+        "show": "🌲 → 🔥 → 🌱 → 🌲"
+      },
+      {
+        "e": "⚠️📉",
+        "say": "Changes to physical or living parts, like drought, fire or a new species, affect populations.",
+        "show": "🏜️ drought → 🐸 ⬇  🌵 ⬆",
+        "try": {
+          "p": "A long drought would most likely reduce…",
+          "opts": [
+            "frog populations",
+            "cactus populations",
+            "sand"
+          ]
+        }
+      },
+      {
+        "e": "🐍🏝️",
+        "say": "Invasive species come from elsewhere and spread fast, harming local species with no natural predators.",
+        "show": "🐍 new → local 🐦 ⬇",
+        "try": {
+          "p": "A species brought from another place that spreads fast is…",
+          "opts": [
+            "invasive",
+            "native",
+            "extinct"
+          ]
+        }
+      },
+      {
+        "e": "🌈🦋",
+        "say": "Biodiversity means the variety of life. More diverse ecosystems are usually more stable.",
+        "show": "many species = strong 🕸️",
+        "try": {
+          "p": "Biodiversity means…",
+          "opts": [
+            "the variety of living things",
+            "one kind of tree",
+            "only big animals"
+          ]
+        }
+      },
+      {
+        "e": "💧🍎",
+        "say": "Healthy ecosystems give people services: clean water, pollination, food and medicine.",
+        "show": "🐝 pollinate  🌳 clean air  💧 water"
+      },
+      {
+        "e": "🛠️⚖️",
+        "say": "People design solutions, like wildlife bridges and replanting, then compare them by cost and benefit.",
+        "show": "🌉 wildlife bridge  🌱 replant",
+        "try": {
+          "p": "A good way to compare solutions is by…",
+          "opts": [
+            "cost and how well they protect species",
+            "which is newest",
+            "color"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Ecosystems change, biodiversity keeps them strong, and smart solutions protect them.",
+        "show": "change • biodiversity • protect ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is biodiversity?",
+        "opts": [
+          "The variety of life in an area",
+          "The number of rocks",
+          "A kind of soil"
+        ]
+      },
+      {
+        "p": "Why is high biodiversity helpful?",
+        "opts": [
+          "It makes ecosystems more stable",
+          "It makes ecosystems weaker",
+          "It stops all change"
+        ]
+      },
+      {
+        "p": "What is an invasive species?",
+        "opts": [
+          "A species that spreads into a new area and harms native species",
+          "A species that has always lived there",
+          "An extinct species"
+        ]
+      },
+      {
+        "p": "Which is a change to the physical part of an ecosystem?",
+        "opts": [
+          "A drought",
+          "A new predator",
+          "A disease in deer"
+        ]
+      },
+      {
+        "p": "After a forest fire, what usually happens over many years?",
+        "opts": [
+          "Plants and animals slowly return",
+          "Nothing ever grows",
+          "It becomes an ocean"
+        ]
+      },
+      {
+        "p": "Which is an ecosystem service?",
+        "opts": [
+          "Bees pollinating crops",
+          "Plastic in rivers",
+          "Car exhaust"
+        ]
+      },
+      {
+        "p": "A wildlife bridge over a highway helps by…",
+        "opts": [
+          "letting animals cross safely",
+          "making cars faster",
+          "blocking all animals"
+        ]
+      },
+      {
+        "p": "Wetlands are drained to build a mall. Which effect is likely?",
+        "opts": [
+          "Loss of habitat for birds and frogs",
+          "More frogs",
+          "Cleaner water"
+        ]
+      },
+      {
+        "p": "When comparing two solutions, scientists consider…",
+        "opts": [
+          "cost, benefits and effects on species",
+          "only which is easier to say",
+          "only color"
+        ]
+      },
+      {
+        "p": "Why do people protect pollinators like bees?",
+        "opts": [
+          "Many crops need them",
+          "They are invasive",
+          "They eat crops"
+        ]
+      },
+      {
+        "p": "An invasive plant covers a lake. Native fish decline. Why?",
+        "opts": [
+          "The plant blocks light and uses oxygen",
+          "Fish love plants",
+          "The lake gets bigger"
+        ]
+      },
+      {
+        "p": "Which action helps biodiversity?",
+        "opts": [
+          "Planting native plants",
+          "Clearing all forests",
+          "Releasing pets into the wild"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Genetics and Heredity",
+    "i": "🧬",
+    "std": "MS-LS3-2",
+    "steps": [
+      {
+        "e": "👪",
+        "say": "You may have your mother’s eyes or your father’s smile. Why? Heredity!",
+        "show": "👩 + 👨 → 🧒 traits"
+      },
+      {
+        "e": "🧬",
+        "say": "Heredity is passing traits from parents to children. The instructions are carried by genes, made of DNA.",
+        "show": "🧬 DNA → genes → traits",
+        "try": {
+          "p": "Traits are passed on by…",
+          "opts": [
+            "genes",
+            "clothes",
+            "food"
+          ]
+        }
+      },
+      {
+        "e": "🔢",
+        "say": "Genes sit on chromosomes. People have 46 chromosomes, in 23 pairs: half from each parent.",
+        "show": "23 from 👩 + 23 from 👨 = 46",
+        "try": {
+          "p": "How many chromosomes come from each parent?",
+          "opts": [
+            "23",
+            "46",
+            "10"
+          ]
+        }
+      },
+      {
+        "e": "🅱️",
+        "say": "Some gene versions are dominant and show with one copy. Recessive ones need two copies. In peas, purple flowers beat white.",
+        "show": "P (purple) dominant\np (white) recessive\nPp → purple 🌸",
+        "try": {
+          "p": "A recessive trait shows when you have…",
+          "opts": [
+            "two recessive copies",
+            "one dominant copy",
+            "no genes"
+          ]
+        }
+      },
+      {
+        "e": "🌱",
+        "say": "Environment matters too. A plant with great genes still grows small without water or light.",
+        "show": "genes 🧬 + environment ☀️💧 → traits",
+        "try": {
+          "p": "Traits come from genes and…",
+          "opts": [
+            "the environment",
+            "only luck",
+            "the moon"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Genes from both parents, plus environment, shape who we are.",
+        "show": "👩🧬 + 👨🧬 + 🌍 → 🧒 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is heredity?",
+        "opts": [
+          "Passing traits from parents to children",
+          "Learning a skill",
+          "Eating healthy food"
+        ]
+      },
+      {
+        "p": "What carries the instructions for traits?",
+        "opts": [
+          "Genes",
+          "Bones",
+          "Muscles"
+        ]
+      },
+      {
+        "p": "Genes are made of…",
+        "v": "🧬",
+        "opts": [
+          "DNA",
+          "sugar",
+          "water only"
+        ]
+      },
+      {
+        "p": "How many chromosomes do most people have?",
+        "opts": [
+          "46",
+          "23",
+          "100"
+        ]
+      },
+      {
+        "p": "How much of your DNA comes from each parent?",
+        "opts": [
+          "Half",
+          "All of it",
+          "None"
+        ]
+      },
+      {
+        "p": "A trait that shows up with just one copy is…",
+        "opts": [
+          "dominant",
+          "recessive",
+          "learned"
+        ]
+      },
+      {
+        "p": "A trait that shows only with two copies is…",
+        "opts": [
+          "recessive",
+          "dominant",
+          "environmental"
+        ]
+      },
+      {
+        "p": "Which is an inherited trait?",
+        "opts": [
+          "Eye color",
+          "Speaking English",
+          "Riding a bike"
+        ]
+      },
+      {
+        "p": "Which is a learned trait, not inherited?",
+        "opts": [
+          "Reading",
+          "Hair color",
+          "Blood type"
+        ]
+      },
+      {
+        "p": "A plant with good genes grows small in the dark. This shows…",
+        "opts": [
+          "environment affects traits",
+          "genes do nothing",
+          "light is a gene"
+        ]
+      },
+      {
+        "p": "In peas, purple P is dominant. A plant with Pp has…",
+        "opts": [
+          "purple flowers",
+          "white flowers",
+          "no flowers"
+        ]
+      },
+      {
+        "p": "Where in the cell are chromosomes found?",
+        "opts": [
+          "In the nucleus",
+          "In the cell wall only",
+          "Outside the cell"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Mutations and Two Ways to Reproduce",
+    "i": "🧬",
+    "std": "MS-LS3-1, MS-LS3-2",
+    "steps": [
+      {
+        "e": "🍓🌱",
+        "say": "A strawberry plant sends out runners that grow new plants, but it also makes seeds. Two ways to reproduce!",
+        "show": "🍓 runner → 🌱 copy\n🌸 seed → 🌱 new mix"
+      },
+      {
+        "e": "🦠➗",
+        "say": "Asexual reproduction uses one parent. The offspring get identical genes, like bacteria splitting in two.",
+        "show": "🦠 → 🦠🦠 identical",
+        "try": {
+          "p": "Asexual reproduction has how many parents?",
+          "opts": [
+            "one",
+            "two",
+            "three"
+          ]
+        }
+      },
+      {
+        "e": "👩👨",
+        "say": "Sexual reproduction uses two parents. Offspring get half their genes from each, so they vary.",
+        "show": "½ 🧬 + ½ 🧬 → unique 🧒",
+        "try": {
+          "p": "Sexual reproduction makes offspring that are…",
+          "opts": [
+            "genetically different",
+            "exact copies",
+            "not living"
+          ]
+        }
+      },
+      {
+        "e": "🧬➡️🧪",
+        "say": "Genes are instructions for making proteins. Proteins build the body and control traits.",
+        "show": "gene → protein → trait",
+        "try": {
+          "p": "Genes are instructions for making…",
+          "opts": [
+            "proteins",
+            "rocks",
+            "sunlight"
+          ]
+        }
+      },
+      {
+        "e": "✏️❗",
+        "say": "A mutation is a change in a gene. It can change a protein and the trait, making it harmful, helpful or neutral.",
+        "show": "mutation → new protein → ?\n❌ harmful ✅ helpful ➖ neutral",
+        "try": {
+          "p": "Mutations can be…",
+          "opts": [
+            "harmful, helpful or neutral",
+            "always helpful",
+            "always harmful"
+          ]
+        }
+      },
+      {
+        "e": "🦠💊",
+        "say": "Example: a mutation can let a bacterium survive an antibiotic. That helpful trait then spreads.",
+        "show": "🦠 mutation → survives 💊"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Asexual means copies, sexual means variety, and mutations change genes, proteins and traits.",
+        "show": "1 parent = copy • 2 parents = mix ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is asexual reproduction?",
+        "opts": [
+          "Reproduction with one parent",
+          "Reproduction with two parents",
+          "No reproduction"
+        ]
+      },
+      {
+        "p": "Offspring from asexual reproduction are…",
+        "opts": [
+          "genetically identical to the parent",
+          "very different from the parent",
+          "a mix of two parents"
+        ]
+      },
+      {
+        "p": "Why do siblings from the same parents look different?",
+        "opts": [
+          "Each gets a different mix of genes",
+          "They eat different food only",
+          "They are clones"
+        ]
+      },
+      {
+        "p": "What is a mutation?",
+        "opts": [
+          "A change in a gene",
+          "A type of food",
+          "A cell wall"
+        ]
+      },
+      {
+        "p": "Genes are instructions for building…",
+        "opts": [
+          "proteins",
+          "bones only",
+          "water"
+        ]
+      },
+      {
+        "p": "Which is an example of asexual reproduction?",
+        "opts": [
+          "A potato sprouting new plants from its eyes",
+          "A dog having puppies",
+          "A flower being pollinated"
+        ]
+      },
+      {
+        "p": "What is an advantage of sexual reproduction?",
+        "opts": [
+          "More variation, so some may survive changes",
+          "It is always faster",
+          "Only one parent is needed"
+        ]
+      },
+      {
+        "p": "What is an advantage of asexual reproduction?",
+        "opts": [
+          "It is fast and needs only one parent",
+          "It creates lots of variety",
+          "It needs two parents"
+        ]
+      },
+      {
+        "p": "A mutation that has no effect on a trait is…",
+        "opts": [
+          "neutral",
+          "harmful",
+          "helpful"
+        ]
+      },
+      {
+        "p": "A bacterium has a mutation that lets it survive an antibiotic. This mutation is…",
+        "opts": [
+          "helpful to the bacterium",
+          "harmful to it",
+          "neutral"
+        ]
+      },
+      {
+        "p": "Can a mutation change a protein’s shape and job?",
+        "opts": [
+          "Yes",
+          "No, never",
+          "Only in rocks"
+        ]
+      },
+      {
+        "p": "Yeast and bacteria often reproduce by…",
+        "opts": [
+          "dividing in two",
+          "laying eggs",
+          "making seeds"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Fossils and Common Ancestry",
+    "i": "🦕",
+    "std": "MS-LS4-1, MS-LS4-2, MS-LS4-3",
+    "steps": [
+      {
+        "e": "🦴⛏️",
+        "say": "Scientists dig up bones of whales with legs! What can fossils tell us about the past?",
+        "show": "🐋🦵 ancient whale fossil"
+      },
+      {
+        "e": "🪨📚",
+        "say": "The fossil record is the set of all fossils, in rock layers from oldest at the bottom to youngest at top.",
+        "show": "🟫 young\n🟫 older\n🟫 oldest",
+        "try": {
+          "p": "In undisturbed rock layers, the oldest fossils are…",
+          "opts": [
+            "at the bottom",
+            "at the top",
+            "in the middle always"
+          ]
+        }
+      },
+      {
+        "e": "📈🦕",
+        "say": "Fossils show that life has changed over time. Many species went extinct and new ones appeared.",
+        "show": "simple → more complex life\n🦖 extinct",
+        "try": {
+          "p": "The fossil record shows life has…",
+          "opts": [
+            "changed over time",
+            "never changed",
+            "always been the same"
+          ]
+        }
+      },
+      {
+        "e": "🦇🐋🧍",
+        "say": "A bat wing, a whale flipper and a human arm share the same bones. This hints at a common ancestor.",
+        "show": "🦇 wing ≈ 🐋 flipper ≈ 💪 arm",
+        "try": {
+          "p": "Similar bone patterns in different animals suggest…",
+          "opts": [
+            "a common ancestor",
+            "they eat the same food",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "e": "🐣🐟",
+        "say": "Early embryos of fish, chickens and humans look surprisingly alike, more evidence of shared ancestry.",
+        "show": "🐟 embryo ≈ 🐔 embryo ≈ 👶 embryo",
+        "try": {
+          "p": "Similar early embryos are evidence of…",
+          "opts": [
+            "shared ancestry",
+            "the same diet",
+            "living in water"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Fossils, body structures and embryos all show that living things are related and change over time.",
+        "show": "fossils + bones + embryos → related ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is the fossil record?",
+        "opts": [
+          "All fossils and what they show about past life",
+          "A music album",
+          "A list of living animals"
+        ]
+      },
+      {
+        "p": "In undisturbed rock layers, where are the youngest fossils?",
+        "opts": [
+          "Near the top",
+          "At the bottom",
+          "In the core"
+        ]
+      },
+      {
+        "p": "What does it mean when a species is extinct?",
+        "opts": [
+          "No members are alive anymore",
+          "It lives only in zoos",
+          "It is very small"
+        ]
+      },
+      {
+        "p": "A human arm, bat wing and whale flipper have similar bones. These are evidence of…",
+        "opts": [
+          "a common ancestor",
+          "the same habitat",
+          "the same size"
+        ]
+      },
+      {
+        "p": "Why do scientists compare embryos of different animals?",
+        "opts": [
+          "To find evidence of shared ancestry",
+          "To see which is cutest",
+          "To measure their speed"
+        ]
+      },
+      {
+        "v": "🐋🦵",
+        "p": "Fossils of whales with small legs suggest whales…",
+        "opts": [
+          "descended from land animals",
+          "were always fish",
+          "came from birds"
+        ]
+      },
+      {
+        "p": "Simple life forms appear in older layers than complex ones. This shows…",
+        "opts": [
+          "life became more complex over time",
+          "complex life came first",
+          "layers are random"
+        ]
+      },
+      {
+        "p": "Which can become a fossil?",
+        "opts": [
+          "A bone, shell or footprint",
+          "A song",
+          "A cloud"
+        ]
+      },
+      {
+        "p": "Fossils of sea shells are found on a mountain. What does this suggest?",
+        "opts": [
+          "The land was once under the sea",
+          "Shells can climb",
+          "It rained shells"
+        ]
+      },
+      {
+        "p": "Similar structures in different species are called…",
+        "opts": [
+          "homologous structures",
+          "weather patterns",
+          "minerals"
+        ]
+      },
+      {
+        "p": "Birds and dinosaurs share many bone features. This suggests…",
+        "opts": [
+          "birds are related to dinosaurs",
+          "birds are mammals",
+          "dinosaurs could talk"
+        ]
+      },
+      {
+        "p": "Why is the fossil record incomplete?",
+        "opts": [
+          "Most dead organisms never become fossils",
+          "Fossils are invisible",
+          "Scientists ignore fossils"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Natural Selection and Adaptation",
+    "i": "🐦",
+    "std": "MS-LS4-4, MS-LS4-5, MS-LS4-6",
+    "steps": [
+      {
+        "e": "🐦🌰",
+        "say": "On the Galápagos Islands, finches have different beaks. Why? Natural selection!",
+        "show": "🐦 thick beak  🐦 thin beak"
+      },
+      {
+        "e": "🔀🧬",
+        "say": "Individuals in a population vary in traits because of their genes.",
+        "show": "🐭 dark  🐭 light  🐭 grey",
+        "try": {
+          "p": "Differences in traits within a population are…",
+          "opts": [
+            "variation",
+            "extinction",
+            "pollution"
+          ]
+        }
+      },
+      {
+        "e": "🦉🐭",
+        "say": "Some traits help survival. On dark soil, owls catch light mice more easily, so dark mice survive more.",
+        "show": "🟫 soil: dark 🐭 ✅  light 🐭 ❌",
+        "try": {
+          "p": "On dark soil, which mice survive more?",
+          "opts": [
+            "dark mice",
+            "light mice",
+            "mice of every color equally"
+          ]
+        }
+      },
+      {
+        "e": "👶📈",
+        "say": "Survivors reproduce and pass on their traits. Over generations, helpful traits become more common.",
+        "show": "gen 1: 50% dark → gen 10: 90% dark",
+        "try": {
+          "p": "Over generations, helpful traits become…",
+          "opts": [
+            "more common",
+            "less common",
+            "impossible"
+          ]
+        }
+      },
+      {
+        "e": "🌽🐕",
+        "say": "People also choose traits on purpose. Artificial selection gave us big corn and many dog breeds.",
+        "show": "🌾 wild → 🌽 big corn (people chose)",
+        "try": {
+          "p": "Breeding dogs for certain traits is…",
+          "opts": [
+            "artificial selection",
+            "natural selection",
+            "mutation"
+          ]
+        }
+      },
+      {
+        "e": "🧬✂️",
+        "say": "Today, genetic engineering lets scientists change genes directly, like crops that resist pests.",
+        "show": "🧬 + ✂️ → pest-resistant 🌽"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Variation plus survival plus reproduction makes populations adapt over many generations.",
+        "show": "variation → survival → adaptation ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is natural selection?",
+        "opts": [
+          "Organisms with helpful traits survive and reproduce more",
+          "Animals choosing their color",
+          "People picking crops"
+        ]
+      },
+      {
+        "p": "What must exist in a population for natural selection to happen?",
+        "opts": [
+          "Variation in traits",
+          "Identical individuals",
+          "No reproduction"
+        ]
+      },
+      {
+        "v": "🦋🌳",
+        "p": "Trees get covered in dark soot. Which moths survive better?",
+        "opts": [
+          "Dark moths",
+          "Light moths",
+          "Both equally"
+        ]
+      },
+      {
+        "p": "What is an adaptation?",
+        "opts": [
+          "An inherited trait that helps survival",
+          "A learned trick",
+          "A kind of rock"
+        ]
+      },
+      {
+        "p": "Why do adaptations spread over generations?",
+        "opts": [
+          "Survivors pass them to offspring",
+          "Animals decide to change",
+          "The weather gives them"
+        ]
+      },
+      {
+        "p": "Farmers breed cows that give more milk. This is…",
+        "opts": [
+          "artificial selection",
+          "natural selection",
+          "extinction"
+        ]
+      },
+      {
+        "p": "Finches with thick beaks survive a year of hard seeds. Next generation will likely have…",
+        "opts": [
+          "more thick-beaked birds",
+          "more thin-beaked birds",
+          "no birds"
+        ]
+      },
+      {
+        "p": "Bacteria that resist antibiotics become common because…",
+        "opts": [
+          "resistant ones survive and reproduce",
+          "antibiotics make them stronger on purpose",
+          "bacteria choose to change"
+        ]
+      },
+      {
+        "p": "What does genetic engineering do?",
+        "opts": [
+          "Changes an organism’s genes directly",
+          "Breeds animals over many years",
+          "Makes fossils"
+        ]
+      },
+      {
+        "p": "Can one individual animal evolve in its lifetime?",
+        "opts": [
+          "No, populations change over generations",
+          "Yes, overnight",
+          "Yes, by wanting to"
+        ]
+      },
+      {
+        "p": "Rabbits in a snowy area are mostly white. What best explains this?",
+        "opts": [
+          "White rabbits were harder to see and survived",
+          "Snow paints rabbits",
+          "Rabbits chose white fur"
+        ]
+      },
+      {
+        "p": "Which is a result of artificial selection?",
+        "opts": [
+          "Many breeds of dogs",
+          "Polar bear fur",
+          "Cactus spines"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "The Rock Cycle",
+    "i": "🪨",
+    "std": "MS-ESS2-1",
+    "steps": [
+      {
+        "e": "🏛️",
+        "say": "The pyramids are made of limestone, a rock that formed long ago from tiny sea shells!",
+        "show": "🐚🐚 → layers → limestone 🏛️"
+      },
+      {
+        "e": "🌋",
+        "say": "Igneous rock forms when melted rock, magma or lava, cools and hardens. Granite and basalt are igneous.",
+        "show": "🌋 magma → cools → igneous",
+        "try": {
+          "p": "Rock made from cooled lava is…",
+          "opts": [
+            "igneous",
+            "sedimentary",
+            "metamorphic"
+          ]
+        }
+      },
+      {
+        "e": "🏖️",
+        "say": "Sedimentary rock forms when layers of sand, mud and shells are pressed and cemented together.",
+        "show": "🏖️ layers ⬇️⬇️ pressed → sandstone",
+        "try": {
+          "p": "Rock made from pressed layers is…",
+          "opts": [
+            "sedimentary",
+            "igneous",
+            "metamorphic"
+          ]
+        }
+      },
+      {
+        "e": "🔥",
+        "say": "Metamorphic rock forms when heat and pressure deep underground change a rock. Limestone becomes marble.",
+        "show": "limestone + 🔥 + ⬇️ → marble",
+        "try": {
+          "p": "Heat and pressure make…",
+          "opts": [
+            "metamorphic rock",
+            "sedimentary rock",
+            "lava"
+          ]
+        }
+      },
+      {
+        "e": "🔄",
+        "say": "Rocks keep changing. Weathering breaks them, melting remakes magma, and the cycle goes on for millions of years.",
+        "show": "igneous → sediment → sedimentary\n→ metamorphic → magma 🔄",
+        "try": {
+          "p": "The rock cycle takes…",
+          "opts": [
+            "millions of years",
+            "one day",
+            "one hour"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Igneous cools, sedimentary layers, metamorphic changes. Rocks recycle!",
+        "show": "🌋 igneous  🏖️ sedimentary  🔥 metamorphic ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "How does igneous rock form?",
+        "opts": [
+          "Magma or lava cools and hardens",
+          "Layers of sand are pressed",
+          "Plants grow on it"
+        ]
+      },
+      {
+        "p": "How does sedimentary rock form?",
+        "opts": [
+          "Layers of sediment are pressed and cemented",
+          "Lava cools",
+          "Lightning strikes"
+        ]
+      },
+      {
+        "p": "How does metamorphic rock form?",
+        "opts": [
+          "Heat and pressure change a rock",
+          "Water freezes",
+          "Wind blows sand"
+        ]
+      },
+      {
+        "p": "Granite is an example of…",
+        "opts": [
+          "igneous rock",
+          "sedimentary rock",
+          "metamorphic rock"
+        ]
+      },
+      {
+        "p": "Limestone and sandstone are…",
+        "opts": [
+          "sedimentary rocks",
+          "igneous rocks",
+          "metamorphic rocks"
+        ]
+      },
+      {
+        "p": "Marble forms from limestone. Marble is…",
+        "opts": [
+          "metamorphic",
+          "igneous",
+          "sedimentary"
+        ]
+      },
+      {
+        "p": "Where are fossils usually found?",
+        "opts": [
+          "In sedimentary rock",
+          "In lava",
+          "In marble only"
+        ]
+      },
+      {
+        "p": "What breaks rocks into sediment?",
+        "opts": [
+          "Weathering and erosion",
+          "Magnets",
+          "Moonlight"
+        ]
+      },
+      {
+        "p": "What happens when rock melts deep underground?",
+        "opts": [
+          "It becomes magma",
+          "It becomes sand",
+          "It becomes water"
+        ]
+      },
+      {
+        "p": "The rock cycle shows that rocks…",
+        "opts": [
+          "change from one type to another",
+          "never change",
+          "are alive"
+        ]
+      },
+      {
+        "p": "The pyramids of Giza are mostly made of…",
+        "v": "🏛️",
+        "opts": [
+          "limestone",
+          "basalt",
+          "marble only"
+        ]
+      },
+      {
+        "p": "Basalt forms from lava cooling quickly. It is…",
+        "v": "🌋",
+        "opts": [
+          "igneous",
+          "sedimentary",
+          "metamorphic"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Plate Tectonics",
+    "i": "🌋",
+    "std": "MS-ESS2-2, MS-ESS2-3, MS-ESS3-2",
+    "qs": [
+      {
+        "p": "What are tectonic plates?",
+        "opts": [
+          "Huge pieces of Earth's outer layer",
+          "Dinner plates",
+          "Layers of clouds"
+        ]
+      },
+      {
+        "p": "About how fast do tectonic plates move?",
+        "opts": [
+          "A few centimeters per year",
+          "A few miles per hour",
+          "They never move"
+        ]
+      },
+      {
+        "p": "What was Pangaea?",
+        "v": "🗺️",
+        "opts": [
+          "A supercontinent from long ago",
+          "A type of volcano",
+          "An ocean"
+        ]
+      },
+      {
+        "p": "Which clue supports the idea that continents have moved?",
+        "v": "🦴",
+        "opts": [
+          "Matching fossils found on different continents",
+          "Today's rain patterns",
+          "The shapes of clouds"
+        ]
+      },
+      {
+        "p": "Where do most earthquakes happen?",
+        "opts": [
+          "Near plate boundaries",
+          "Only in the centers of plates",
+          "Only in the middle of oceans"
+        ]
+      },
+      {
+        "p": "How did the Himalaya mountains form?",
+        "v": "🏔️",
+        "opts": [
+          "Two plates pushed together",
+          "A river dug them up",
+          "A meteor dropped them"
+        ]
+      },
+      {
+        "p": "What happens where two ocean plates pull apart?",
+        "opts": [
+          "New crust forms from rising magma",
+          "Mountains of ice form",
+          "Nothing happens"
+        ]
+      },
+      {
+        "p": "What is the Ring of Fire?",
+        "v": "🔥",
+        "opts": [
+          "A zone of volcanoes and earthquakes around the Pacific Ocean",
+          "A circus act",
+          "A ring around the sun"
+        ]
+      },
+      {
+        "p": "Which two continents have coastlines that fit together like puzzle pieces?",
+        "opts": [
+          "South America and Africa",
+          "Asia and Antarctica",
+          "Europe and Australia"
+        ]
+      },
+      {
+        "p": "What helps drive the motion of plates?",
+        "opts": [
+          "Heat and slow movement in the mantle",
+          "Ocean waves",
+          "Wind"
+        ]
+      },
+      {
+        "p": "How can engineers reduce earthquake damage?",
+        "v": "🏗️",
+        "opts": [
+          "Build structures that flex and absorb shaking",
+          "Build only heavy stone towers",
+          "Build on loose sand"
+        ]
+      },
+      {
+        "p": "Tectonic plates move on top of which layer of Earth?",
+        "opts": [
+          "The mantle",
+          "The inner core",
+          "The atmosphere"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🧩",
+        "say": "Earth’s surface is like a giant cracked eggshell. The pieces move!",
+        "show": "🌍 = 🧩 plates"
+      },
+      {
+        "e": "🗺️",
+        "say": "Continents fit like puzzle pieces. Africa and South America once joined.",
+        "show": "🌎 + 🌍 fit together\nPangaea",
+        "try": {
+          "p": "The old supercontinent is called…",
+          "opts": [
+            "Pangaea",
+            "Atlantis",
+            "Asia"
+          ]
+        }
+      },
+      {
+        "e": "🐌",
+        "say": "Plates move a few centimeters each year, about as fast as nails grow.",
+        "show": "plate → 2-5 cm/year",
+        "try": {
+          "p": "Plates move about as fast as…",
+          "opts": [
+            "fingernails grow",
+            "cars drive",
+            "birds fly"
+          ]
+        }
+      },
+      {
+        "e": "🌋",
+        "say": "Where plates meet, we get earthquakes, volcanoes and mountains.",
+        "show": "plate → ← plate\n= 🏔️ 🌋 💥",
+        "try": {
+          "p": "Mountains like the Himalayas form when plates…",
+          "opts": [
+            "collide",
+            "stop",
+            "melt away"
+          ]
+        }
+      },
+      {
+        "e": "🪨",
+        "say": "Rocks and fossils match across oceans. This is evidence plates moved.",
+        "show": "🦴 same fossil\n🌎 ~~~ 🌍",
+        "try": {
+          "p": "Same fossils on two continents shows…",
+          "opts": [
+            "they were joined",
+            "birds carried them",
+            "it is random"
+          ]
+        }
+      },
+      {
+        "e": "⚠️",
+        "say": "Scientists map hazards to forecast and prepare for earthquakes.",
+        "show": "📍 maps + ⚠️ alarms",
+        "try": {
+          "p": "Mapping earthquakes helps people…",
+          "opts": [
+            "prepare",
+            "stop plates",
+            "make volcanoes"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Moving plates shape continents, mountains and earthquakes.",
+        "show": "🧩 → 🏔️🌋 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Geologic Time",
+    "i": "🕰️",
+    "std": "MS-ESS1-4",
+    "steps": [
+      {
+        "e": "🏜️🪨",
+        "say": "The Grand Canyon’s walls show nearly two billion years of history. How do we read Earth’s calendar?",
+        "show": "🟫🟧🟫🟨 layers = time"
+      },
+      {
+        "e": "🌍⏳",
+        "say": "Earth is about 4.6 billion years old. Geologic time is so long we use eras and periods to describe it.",
+        "show": "🌍 4.6 billion years",
+        "try": {
+          "p": "About how old is Earth?",
+          "opts": [
+            "4.6 billion years",
+            "6,000 years",
+            "100 years"
+          ]
+        }
+      },
+      {
+        "e": "⬇️📚",
+        "say": "Rock layers form like stacked pages. Lower layers are usually older. This is the law of superposition.",
+        "show": "top = youngest\nbottom = oldest",
+        "try": {
+          "p": "In undisturbed layers, the lowest layer is…",
+          "opts": [
+            "oldest",
+            "youngest",
+            "the same age as the top"
+          ]
+        }
+      },
+      {
+        "e": "🦕🔍",
+        "say": "Index fossils, from species that lived a short time, help match and date layers in different places.",
+        "show": "🐚 index fossil → same age 🪨🪨",
+        "try": {
+          "p": "Index fossils help scientists…",
+          "opts": [
+            "date and match rock layers",
+            "find gold",
+            "predict weather"
+          ]
+        }
+      },
+      {
+        "e": "🌋☄️",
+        "say": "Big events mark the scale, like the asteroid impact that ended the dinosaurs 66 million years ago.",
+        "show": "☄️ 66 million years ago → 🦖 extinct",
+        "try": {
+          "p": "What likely ended the dinosaurs?",
+          "opts": [
+            "an asteroid impact",
+            "an ice cream shortage",
+            "people"
+          ]
+        }
+      },
+      {
+        "e": "🕐🧍",
+        "say": "If Earth’s history were one day, humans would appear only in the last few seconds before midnight!",
+        "show": "24 h of Earth → 🧍 last seconds"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Rock layers and fossils let us organize Earth’s 4.6-billion-year history into a geologic time scale.",
+        "show": "layers + fossils = Earth’s timeline ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is the geologic time scale?",
+        "opts": [
+          "A timeline of Earth’s history",
+          "A clock for the moon",
+          "A weighing scale for rocks"
+        ]
+      },
+      {
+        "p": "How old is Earth?",
+        "opts": [
+          "About 4.6 billion years",
+          "About 2,000 years",
+          "About 1 million years"
+        ]
+      },
+      {
+        "p": "What does the law of superposition say?",
+        "opts": [
+          "Lower rock layers are usually older",
+          "Higher layers are older",
+          "All layers are the same age"
+        ]
+      },
+      {
+        "p": "What is an index fossil?",
+        "opts": [
+          "A fossil of a species that lived a short, known time",
+          "Any big bone",
+          "A fossil found only in museums"
+        ]
+      },
+      {
+        "p": "When did the dinosaurs go extinct?",
+        "opts": [
+          "About 66 million years ago",
+          "Last year",
+          "About 4.6 billion years ago"
+        ]
+      },
+      {
+        "p": "Compared with Earth’s history, humans have existed for…",
+        "opts": [
+          "a very short time",
+          "most of it",
+          "all of it"
+        ]
+      },
+      {
+        "p": "A rock layer cuts across other layers. It is…",
+        "opts": [
+          "younger than the layers it cuts",
+          "older than them",
+          "the same age"
+        ]
+      },
+      {
+        "p": "Scientists divide geologic time into…",
+        "opts": [
+          "eras and periods",
+          "weeks and days",
+          "seasons only"
+        ]
+      },
+      {
+        "v": "🟫🟧🟨",
+        "p": "The yellow layer is on top and undisturbed. It is…",
+        "opts": [
+          "the youngest",
+          "the oldest",
+          "in the middle in age"
+        ]
+      },
+      {
+        "p": "What evidence helps build the geologic time scale?",
+        "opts": [
+          "Rock layers and fossils",
+          "Clouds",
+          "Tree leaves today"
+        ]
+      },
+      {
+        "p": "Mass extinctions are used to mark…",
+        "opts": [
+          "boundaries between eras",
+          "new months",
+          "rainy seasons"
+        ]
+      },
+      {
+        "p": "Why can’t we use a regular calendar for Earth’s history?",
+        "opts": [
+          "The time spans are far too long",
+          "Earth has no history",
+          "Rocks cannot be studied"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Weather and Climate",
+    "i": "🌀",
+    "std": "MS-ESS2-4, MS-ESS2-5, MS-ESS2-6",
+    "qs": [
+      {
+        "p": "What causes wind?",
+        "v": "🌬️",
+        "opts": [
+          "Uneven heating of Earth's surface",
+          "The moon's light",
+          "Trees waving"
+        ]
+      },
+      {
+        "p": "What does warm air tend to do?",
+        "opts": [
+          "Rise",
+          "Sink",
+          "Stay perfectly still"
+        ]
+      },
+      {
+        "p": "What is an air mass?",
+        "opts": [
+          "A huge body of air with similar temperature and humidity",
+          "A single cloud",
+          "A weather balloon"
+        ]
+      },
+      {
+        "p": "What forms where two different air masses meet?",
+        "opts": [
+          "A front",
+          "A volcano",
+          "A canyon"
+        ]
+      },
+      {
+        "p": "What does a cold front often bring?",
+        "v": "⛈️",
+        "opts": [
+          "Sudden storms and cooler temperatures",
+          "A long heat wave",
+          "Calm, clear skies for weeks"
+        ]
+      },
+      {
+        "p": "What drives evaporation in the water cycle?",
+        "v": "☀️",
+        "opts": [
+          "Energy from the sun",
+          "Gravity",
+          "The moon"
+        ]
+      },
+      {
+        "p": "Which force brings rain and snow back down to the ground?",
+        "opts": [
+          "Gravity",
+          "Magnetism",
+          "Friction"
+        ]
+      },
+      {
+        "p": "How do ocean currents affect climate?",
+        "v": "🌊",
+        "opts": [
+          "They carry heat from place to place",
+          "They make the ocean disappear",
+          "They stop all rain"
+        ]
+      },
+      {
+        "p": "What is humidity?",
+        "v": "💧",
+        "opts": [
+          "The amount of water vapor in the air",
+          "How fast the wind blows",
+          "The air temperature"
+        ]
+      },
+      {
+        "p": "Why are coastal places often milder than places far inland?",
+        "opts": [
+          "Water heats up and cools down more slowly than land",
+          "Coasts get no sunlight",
+          "Coasts have no wind"
+        ]
+      },
+      {
+        "p": "What is the difference between weather and climate?",
+        "opts": [
+          "Weather is short term, and climate is the long-term pattern",
+          "They mean exactly the same thing",
+          "Climate changes every hour"
+        ]
+      },
+      {
+        "p": "Which tool measures air pressure?",
+        "opts": [
+          "A barometer",
+          "A thermometer",
+          "A rain gauge"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🌦️",
+        "say": "Why does it rain? The sun and Earth’s water team up to make weather!",
+        "show": "☀️ + 🌊 → ☁️ → 🌧️"
+      },
+      {
+        "e": "💧",
+        "say": "The water cycle: evaporation, condensation, precipitation.",
+        "show": "🌊 → ☁️ → 🌧️ → 🌊",
+        "try": {
+          "p": "Water turning to vapor is…",
+          "opts": [
+            "evaporation",
+            "precipitation",
+            "freezing"
+          ]
+        }
+      },
+      {
+        "e": "🌬️",
+        "say": "Air masses move. When warm and cold air meet, weather changes.",
+        "show": "🔥 warm + ❄️ cold\n→ ⛈️ front",
+        "try": {
+          "p": "When air masses meet we often get…",
+          "opts": [
+            "storms",
+            "earthquakes",
+            "eclipses"
+          ]
+        }
+      },
+      {
+        "e": "☀️",
+        "say": "The sun heats Earth unevenly. This drives winds and ocean currents.",
+        "show": "equator 🔥  poles ❄️\n→ 💨 winds",
+        "try": {
+          "p": "Uneven heating causes…",
+          "opts": [
+            "winds",
+            "tides",
+            "fossils"
+          ]
+        }
+      },
+      {
+        "e": "🌊",
+        "say": "Ocean currents move heat around the world and shape climate.",
+        "show": "🌊 warm current → mild coast",
+        "try": {
+          "p": "Ocean currents carry…",
+          "opts": [
+            "heat",
+            "sand only",
+            "sound"
+          ]
+        }
+      },
+      {
+        "e": "🌍",
+        "say": "Climate is the long-term pattern of weather in a region.",
+        "show": "🏜️ Cairo hot, dry\n🌧️ London mild, wet",
+        "try": {
+          "p": "Climate is weather over…",
+          "opts": [
+            "many years",
+            "one day",
+            "one hour"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Sun, water and moving air make weather and climate.",
+        "show": "☀️💧💨 → 🌦️ ✅"
+      }
+    ]
+  },
+  {
+    "t": "Earth’s Resources and People",
+    "i": "🛢️",
+    "std": "MS-ESS3-1, MS-ESS3-4",
+    "steps": [
+      {
+        "e": "⛽📱",
+        "say": "Your phone has metals from mines, and cars run on oil. Where do Earth’s resources come from?",
+        "show": "📱 metals  ⛽ oil  💧 water"
+      },
+      {
+        "e": "🗺️⛏️",
+        "say": "Resources are spread unevenly. Oil, minerals and groundwater are found only where geologic processes put them.",
+        "show": "🛢️ here  ⛏️ there  ❌ not everywhere",
+        "try": {
+          "p": "Oil is found…",
+          "opts": [
+            "only in certain places",
+            "everywhere equally",
+            "in the sky"
+          ]
+        }
+      },
+      {
+        "e": "🦕🛢️",
+        "say": "Oil, gas and coal formed from ancient organisms over millions of years. They are nonrenewable.",
+        "show": "🌿🦐 ancient life → ⏳ → 🛢️",
+        "try": {
+          "p": "Fossil fuels are…",
+          "opts": [
+            "nonrenewable",
+            "renewable in a week",
+            "made of air"
+          ]
+        }
+      },
+      {
+        "e": "☀️💨",
+        "say": "Renewable resources like sunlight, wind and water power are replaced naturally.",
+        "show": "☀️ ♻️  💨 ♻️  🌊 ♻️",
+        "try": {
+          "p": "Which resource is renewable?",
+          "opts": [
+            "wind",
+            "coal",
+            "natural gas"
+          ]
+        }
+      },
+      {
+        "e": "👥📈",
+        "say": "As the human population grows and each person uses more, we need more resources and cause more impact.",
+        "show": "👥⬆ + use⬆ → impact⬆",
+        "try": {
+          "p": "More people using more resources leads to…",
+          "opts": [
+            "greater impact on Earth",
+            "less impact",
+            "no change"
+          ]
+        }
+      },
+      {
+        "e": "♻️💡",
+        "say": "We can reduce impact: recycle metals, save water, and use energy wisely.",
+        "show": "♻️ recycle  🚰 save  💡 efficient"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Resources are unevenly spread and limited, so our growing population must use them wisely.",
+        "show": "uneven + limited → use wisely ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Why are resources like oil found only in some places?",
+        "opts": [
+          "Geologic processes formed them there",
+          "People put them there",
+          "They fall from space"
+        ]
+      },
+      {
+        "p": "How did fossil fuels form?",
+        "opts": [
+          "From remains of ancient organisms over millions of years",
+          "From volcanoes last year",
+          "From rain"
+        ]
+      },
+      {
+        "p": "Which is a nonrenewable resource?",
+        "opts": [
+          "Coal",
+          "Sunlight",
+          "Wind"
+        ]
+      },
+      {
+        "p": "Which is a renewable resource?",
+        "opts": [
+          "Solar energy",
+          "Oil",
+          "Natural gas"
+        ]
+      },
+      {
+        "p": "What happens to resource use as the population grows?",
+        "opts": [
+          "It increases",
+          "It decreases",
+          "It stays the same"
+        ]
+      },
+      {
+        "p": "Why does Egypt rely so much on the Nile?",
+        "opts": [
+          "Fresh water is scarce elsewhere in the desert",
+          "The Nile is salty",
+          "It never rains anywhere"
+        ]
+      },
+      {
+        "p": "Groundwater is found…",
+        "opts": [
+          "in rock layers below the surface",
+          "only in clouds",
+          "inside mountains of ice only"
+        ]
+      },
+      {
+        "p": "Recycling aluminum cans helps because…",
+        "opts": [
+          "less new metal needs to be mined",
+          "it creates more trash",
+          "cans are renewable on trees"
+        ]
+      },
+      {
+        "p": "Which action reduces the impact of using resources?",
+        "opts": [
+          "Using energy-efficient lights",
+          "Leaving taps running",
+          "Throwing away metals"
+        ]
+      },
+      {
+        "p": "Mining minerals can harm the environment by…",
+        "opts": [
+          "destroying habitats",
+          "adding forests",
+          "cleaning rivers"
+        ]
+      },
+      {
+        "p": "Per-person use of resources means…",
+        "opts": [
+          "how much each person uses",
+          "how many people there are",
+          "how big Earth is"
+        ]
+      },
+      {
+        "p": "Why is it important to save fossil fuels?",
+        "opts": [
+          "They take millions of years to form",
+          "They are replaced daily",
+          "They are unlimited"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Energy and Human Impact",
+    "i": "🌡️",
+    "std": "MS-PS3-4, MS-ESS3-3, MS-ESS3-5",
+    "qs": [
+      {
+        "p": "Which way does heat flow?",
+        "opts": [
+          "From warmer objects to cooler objects",
+          "From cooler objects to warmer objects",
+          "It never moves"
+        ]
+      },
+      {
+        "p": "A metal spoon in hot soup gets hot. What kind of heat transfer is this?",
+        "v": "🥄",
+        "opts": [
+          "Conduction",
+          "Radiation",
+          "Evaporation"
+        ]
+      },
+      {
+        "p": "Warm air rises and cool air sinks in a room. What kind of heat transfer is this?",
+        "opts": [
+          "Convection",
+          "Conduction",
+          "Reflection"
+        ]
+      },
+      {
+        "p": "How does the sun's energy reach Earth through space?",
+        "v": "☀️",
+        "opts": [
+          "Radiation",
+          "Conduction",
+          "Convection"
+        ]
+      },
+      {
+        "p": "Which material is a good insulator?",
+        "opts": [
+          "Foam",
+          "Copper",
+          "Aluminum"
+        ]
+      },
+      {
+        "p": "Why are coolers lined with foam?",
+        "v": "🧊",
+        "opts": [
+          "To slow down heat moving in",
+          "To make the ice melt faster",
+          "To make them heavier"
+        ]
+      },
+      {
+        "p": "What is the main cause of rising global temperatures today?",
+        "v": "🏭",
+        "opts": [
+          "Burning fossil fuels, which adds carbon dioxide to the air",
+          "The moon getting closer",
+          "Volcanoes alone"
+        ]
+      },
+      {
+        "p": "What does extra carbon dioxide in the atmosphere do?",
+        "opts": [
+          "Traps heat",
+          "Makes Earth much colder",
+          "Has no effect"
+        ]
+      },
+      {
+        "p": "Which choice reduces human impact on the environment?",
+        "v": "🌬️",
+        "opts": [
+          "Using solar or wind energy",
+          "Leaving lights on all day",
+          "Throwing trash in rivers"
+        ]
+      },
+      {
+        "p": "An ice cube melts in your hand. Which way did the heat move?",
+        "opts": [
+          "From your hand to the ice",
+          "From the ice to your hand",
+          "Nowhere"
+        ]
+      },
+      {
+        "p": "Why do cooking pots often have plastic or wooden handles?",
+        "v": "🍳",
+        "opts": [
+          "Those materials are insulators and stay cooler",
+          "Those materials conduct heat fast",
+          "Those materials are magnetic"
+        ]
+      },
+      {
+        "p": "How do forests help slow climate change?",
+        "v": "🌳",
+        "opts": [
+          "Trees absorb carbon dioxide",
+          "Trees make smoke",
+          "Trees heat the air"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🌡️",
+        "say": "A thermos keeps soup hot. How? By controlling heat energy!",
+        "show": "🍲 + 🧴 thermos = hot"
+      },
+      {
+        "e": "🔥",
+        "say": "Heat moves from warm things to cooler things.",
+        "show": "☕ hot → 🖐️ cool",
+        "try": {
+          "p": "Heat flows from…",
+          "opts": [
+            "hot to cold",
+            "cold to hot",
+            "nowhere"
+          ]
+        }
+      },
+      {
+        "e": "🧤",
+        "say": "Insulators slow heat flow. Conductors let it move fast.",
+        "show": "🧤 wool: slow\n🍳 metal: fast",
+        "try": {
+          "p": "Best insulator for a cooler?",
+          "opts": [
+            "foam",
+            "metal",
+            "glass"
+          ]
+        }
+      },
+      {
+        "e": "⚖️",
+        "say": "More mass needs more energy to heat up.",
+        "show": "🫖 big pot = longer\n☕ cup = faster",
+        "try": {
+          "p": "Which heats faster?",
+          "opts": [
+            "a cup of water",
+            "a full bathtub",
+            "a swimming pool"
+          ]
+        }
+      },
+      {
+        "e": "🏭",
+        "say": "Human activity changes Earth: pollution, cutting forests and burning fuel.",
+        "show": "🏭 → 💨 CO₂ → 🌡️ ⬆",
+        "try": {
+          "p": "Burning fuels adds … to the air",
+          "opts": [
+            "carbon dioxide",
+            "pure oxygen",
+            "water only"
+          ]
+        }
+      },
+      {
+        "e": "🌱",
+        "say": "We can reduce impact: clean energy, recycling and planting trees.",
+        "show": "☀️💨 power  ♻️  🌳",
+        "try": {
+          "p": "Which reduces human impact?",
+          "opts": [
+            "solar power",
+            "more litter",
+            "wasting water"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Awesome! Control heat with insulators, and protect our planet.",
+        "show": "🧤🌍 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Solar System and Gravity",
+    "i": "🪐",
+    "std": "MS-ESS1-1, MS-ESS1-2, MS-ESS1-3, MS-PS2-4",
+    "qs": [
+      {
+        "p": "What is at the center of our solar system?",
+        "v": "☀️",
+        "opts": [
+          "The sun",
+          "Earth",
+          "The moon"
+        ]
+      },
+      {
+        "p": "How many planets are in our solar system?",
+        "opts": [
+          "Eight",
+          "Five",
+          "Twelve"
+        ]
+      },
+      {
+        "p": "What keeps the planets in orbit around the sun?",
+        "opts": [
+          "The sun's gravity",
+          "Wind",
+          "Magnets"
+        ]
+      },
+      {
+        "p": "Which planet is closest to the sun?",
+        "opts": [
+          "Mercury",
+          "Mars",
+          "Neptune"
+        ]
+      },
+      {
+        "p": "Which planet is the largest?",
+        "v": "🪐",
+        "opts": [
+          "Jupiter",
+          "Earth",
+          "Mercury"
+        ]
+      },
+      {
+        "p": "What causes the seasons on Earth?",
+        "opts": [
+          "The tilt of Earth's axis",
+          "Big changes in Earth's distance from the sun",
+          "The moon blocking the sun"
+        ]
+      },
+      {
+        "p": "Why does the moon have phases?",
+        "v": "🌒🌓🌔",
+        "opts": [
+          "We see different amounts of its sunlit half as it orbits Earth",
+          "Earth's shadow covers part of it each night",
+          "The moon changes shape"
+        ]
+      },
+      {
+        "p": "What happens during a solar eclipse?",
+        "opts": [
+          "The moon blocks the sun",
+          "Earth's shadow falls on the moon",
+          "The sun goes out"
+        ]
+      },
+      {
+        "p": "What happens during a lunar eclipse?",
+        "v": "🌑",
+        "opts": [
+          "Earth's shadow falls on the moon",
+          "The moon blocks the sun",
+          "The moon disappears forever"
+        ]
+      },
+      {
+        "p": "How does an object's mass affect its gravity?",
+        "opts": [
+          "More mass means stronger gravity",
+          "More mass means weaker gravity",
+          "Mass has nothing to do with gravity"
+        ]
+      },
+      {
+        "p": "Which object is made mostly of ice and dust and grows a tail near the sun?",
+        "v": "☄️",
+        "opts": [
+          "A comet",
+          "A planet",
+          "A star"
+        ]
+      },
+      {
+        "p": "When it is summer in the Northern Hemisphere, how is that half of Earth tilted?",
+        "opts": [
+          "Toward the sun",
+          "Away from the sun",
+          "It is not tilted at all"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🪐",
+        "say": "Eight planets circle our sun. Gravity holds the whole system together!",
+        "show": "☀️ ☿ ♀ 🌍 ♂ ♃ ♄ ⛢ ♆"
+      },
+      {
+        "e": "☀️",
+        "say": "The sun is the center. Planets orbit it on paths.",
+        "show": "🌍 ⟲ ☀️",
+        "try": {
+          "p": "What is at the center of our solar system?",
+          "opts": [
+            "the sun",
+            "Earth",
+            "the moon"
+          ]
+        }
+      },
+      {
+        "e": "🪨",
+        "say": "Inner planets are rocky. Outer planets are giant and made mostly of gas or ice.",
+        "show": "rocky: ☿♀🌍♂\ngiants: ♃♄⛢♆",
+        "try": {
+          "p": "Jupiter is a…",
+          "opts": [
+            "gas giant",
+            "rocky planet",
+            "star"
+          ]
+        }
+      },
+      {
+        "e": "🧲",
+        "say": "Gravity pulls objects together. Bigger mass means stronger pull.",
+        "show": "☀️ huge mass → strong pull",
+        "try": {
+          "p": "Gravity is stronger with more…",
+          "opts": [
+            "mass",
+            "color",
+            "light"
+          ]
+        }
+      },
+      {
+        "e": "🌗",
+        "say": "The moon’s orbit makes phases and eclipses. Earth’s tilt makes seasons.",
+        "show": "🌍 tilt 23.5° → seasons",
+        "try": {
+          "p": "Seasons are caused by Earth’s…",
+          "opts": [
+            "tilt",
+            "distance only",
+            "color"
+          ]
+        }
+      },
+      {
+        "e": "📏",
+        "say": "Space is huge. Scale models help us see the distances.",
+        "show": "☀️ ⚽ → 🌍 pinhead\n24 m away",
+        "try": {
+          "p": "Scale models help show…",
+          "opts": [
+            "size and distance",
+            "weather",
+            "sound"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Gravity keeps planets orbiting, and Earth’s tilt gives seasons.",
+        "show": "☀️ + gravity = orbits ✅"
+      }
+    ]
+  },
+  {
+    "t": "Atoms and Molecules",
+    "i": "⚛️",
+    "std": "MS-PS1-1",
+    "steps": [
+      {
+        "e": "🧱",
+        "say": "A wall is built from tiny bricks. Everything around you is built from tiny atoms!",
+        "show": "🧱🧱🧱 → wall\n⚛️⚛️⚛️ → everything"
+      },
+      {
+        "e": "⚛️",
+        "say": "An atom is the smallest piece of an element. Its center has protons and neutrons, and electrons move around it.",
+        "show": "⚛️ center: ➕ protons, ⚪ neutrons\n➖ electrons around",
+        "try": {
+          "p": "Which part of an atom has a negative charge?",
+          "opts": [
+            "electron",
+            "proton",
+            "neutron"
+          ]
+        }
+      },
+      {
+        "e": "📋",
+        "say": "An element is made of only one kind of atom, like oxygen, gold or iron. The periodic table lists them all.",
+        "show": "O oxygen  Au gold  Fe iron\n📋 periodic table",
+        "try": {
+          "p": "Gold is an…",
+          "opts": [
+            "element",
+            "molecule of two kinds",
+            "mixture"
+          ]
+        }
+      },
+      {
+        "e": "💧",
+        "say": "Atoms join to make molecules. Water, H₂O, is two hydrogen atoms and one oxygen atom.",
+        "show": "H + H + O → 💧 H₂O",
+        "try": {
+          "p": "A water molecule has how many hydrogen atoms?",
+          "opts": [
+            "two",
+            "one",
+            "three"
+          ]
+        }
+      },
+      {
+        "e": "🧂",
+        "say": "A compound is made of different elements joined together. Table salt is sodium and chlorine.",
+        "show": "Na + Cl → 🧂 NaCl",
+        "try": {
+          "p": "Salt, made of sodium and chlorine, is a…",
+          "opts": [
+            "compound",
+            "single element",
+            "pure atom"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Atoms build elements, and atoms join into molecules and compounds.",
+        "show": "⚛️ → molecule → 💧🧂 everything ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is all matter made of?",
+        "opts": [
+          "Atoms",
+          "Only water",
+          "Light"
+        ]
+      },
+      {
+        "p": "Which particle has a positive charge?",
+        "opts": [
+          "Proton",
+          "Electron",
+          "Neutron"
+        ]
+      },
+      {
+        "p": "Which particle has no charge?",
+        "opts": [
+          "Neutron",
+          "Proton",
+          "Electron"
+        ]
+      },
+      {
+        "p": "Where are electrons found?",
+        "opts": [
+          "Moving around the center",
+          "Inside the protons",
+          "Outside the universe"
+        ]
+      },
+      {
+        "p": "An element is made of…",
+        "opts": [
+          "only one kind of atom",
+          "many kinds of atoms",
+          "no atoms"
+        ]
+      },
+      {
+        "p": "What chart lists all the elements?",
+        "opts": [
+          "The periodic table",
+          "A food chart",
+          "A weather map"
+        ]
+      },
+      {
+        "p": "What is the formula for water?",
+        "v": "💧",
+        "opts": [
+          "H₂O",
+          "CO₂",
+          "NaCl"
+        ]
+      },
+      {
+        "p": "Two or more atoms joined together make a…",
+        "opts": [
+          "molecule",
+          "cell",
+          "planet"
+        ]
+      },
+      {
+        "p": "Table salt is made of sodium and…",
+        "v": "🧂",
+        "opts": [
+          "chlorine",
+          "oxygen",
+          "gold"
+        ]
+      },
+      {
+        "p": "CO₂ is carbon dioxide. How many oxygen atoms does it have?",
+        "opts": [
+          "Two",
+          "One",
+          "Three"
+        ]
+      },
+      {
+        "p": "Can we see a single atom with our eyes?",
+        "opts": [
+          "No, atoms are far too small",
+          "Yes, easily",
+          "Only in sunlight"
+        ]
+      },
+      {
+        "p": "Different elements chemically joined make a…",
+        "opts": [
+          "compound",
+          "pure element",
+          "mixture of sand"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Heat, Particles and States",
+    "i": "🧊",
+    "std": "MS-PS1-4, MS-PS3-4",
+    "steps": [
+      {
+        "e": "🧊☕",
+        "say": "Ice melts in your drink. What is happening to the tiny particles inside?",
+        "show": "🧊 → 💧 → ♨️"
+      },
+      {
+        "e": "⚛️〰️",
+        "say": "All matter is made of particles that are always moving. Temperature measures their average motion.",
+        "show": "cold: ⚫ slow\nhot: ⚫💨 fast",
+        "try": {
+          "p": "Temperature measures particles’…",
+          "opts": [
+            "average motion",
+            "color",
+            "number of eyes"
+          ]
+        }
+      },
+      {
+        "e": "🔥⬆️",
+        "say": "Adding thermal energy makes particles move faster. Removing it slows them down.",
+        "show": "add heat → faster\nremove heat → slower",
+        "try": {
+          "p": "When you heat water, its particles…",
+          "opts": [
+            "move faster",
+            "stop moving",
+            "get bigger in number"
+          ]
+        }
+      },
+      {
+        "e": "🧊💧♨️",
+        "say": "In a solid, particles vibrate in place. In a liquid, they slide past each other. In a gas, they fly apart.",
+        "show": "solid: vibrate\nliquid: slide\ngas: fly free",
+        "try": {
+          "p": "In which state do particles move most freely?",
+          "opts": [
+            "gas",
+            "solid",
+            "liquid"
+          ]
+        }
+      },
+      {
+        "e": "🌡️🫖",
+        "say": "Enough energy changes state: melting, boiling. Removing energy causes condensing and freezing.",
+        "show": "melt ⬆  boil ⬆\nfreeze ⬇  condense ⬇",
+        "try": {
+          "p": "Water vapor on a cold glass turns to drops. This is…",
+          "opts": [
+            "condensation",
+            "melting",
+            "boiling"
+          ]
+        }
+      },
+      {
+        "e": "⚖️🛁",
+        "say": "How much the temperature changes depends on the mass and the material. A bathtub heats slower than a cup.",
+        "show": "same energy: ☕ ↑↑  🛁 ↑"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Thermal energy changes particle motion, temperature and even the state of matter.",
+        "show": "energy → particle speed → state ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What happens to particles when thermal energy is added?",
+        "opts": [
+          "They move faster",
+          "They stop",
+          "They disappear"
+        ]
+      },
+      {
+        "p": "What does temperature measure?",
+        "opts": [
+          "The average motion of particles",
+          "The size of an object",
+          "The color of light"
+        ]
+      },
+      {
+        "p": "In a solid, particles…",
+        "opts": [
+          "vibrate in fixed places",
+          "fly freely",
+          "do not move at all"
+        ]
+      },
+      {
+        "p": "In a gas, particles…",
+        "opts": [
+          "move fast and spread far apart",
+          "are packed tightly in place",
+          "never collide"
+        ]
+      },
+      {
+        "v": "🧊→💧",
+        "p": "Ice melts because…",
+        "opts": [
+          "thermal energy is added",
+          "energy is removed",
+          "particles stop moving"
+        ]
+      },
+      {
+        "p": "Water freezes because…",
+        "opts": [
+          "thermal energy is removed",
+          "energy is added",
+          "it gets more particles"
+        ]
+      },
+      {
+        "v": "🥤💧",
+        "p": "Drops form outside a cold can. Where do they come from?",
+        "opts": [
+          "Water vapor in the air condensing",
+          "Leaking through the can",
+          "The metal melting"
+        ]
+      },
+      {
+        "p": "Which change of state needs energy added?",
+        "opts": [
+          "Boiling",
+          "Freezing",
+          "Condensing"
+        ]
+      },
+      {
+        "p": "The same heat is added to a cup and a pot of water. Which warms up more?",
+        "opts": [
+          "The cup, because it has less mass",
+          "The pot",
+          "They warm the same"
+        ]
+      },
+      {
+        "p": "When a gas is cooled enough, it becomes a…",
+        "opts": [
+          "liquid",
+          "solid instantly every time",
+          "new element"
+        ]
+      },
+      {
+        "p": "Why does a balloon shrink in the freezer?",
+        "opts": [
+          "Gas particles slow down and push less",
+          "The rubber melts",
+          "Air leaves through the freezer"
+        ]
+      },
+      {
+        "p": "Which has particles moving the slowest?",
+        "opts": [
+          "Ice",
+          "Liquid water",
+          "Water vapor"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Chemical Reactions",
+    "i": "🧪",
+    "std": "MS-PS1-2, MS-PS1-5",
+    "steps": [
+      {
+        "e": "🌋",
+        "say": "Mix baking soda and vinegar: fizz! A chemical reaction just made something new.",
+        "show": "🧂 + 🍶 → 💨 fizz!"
+      },
+      {
+        "e": "🔄",
+        "say": "In a chemical reaction, atoms rearrange to form new substances with new properties.",
+        "show": "reactants → products\nA + B → C",
+        "try": {
+          "p": "In a reaction, atoms…",
+          "opts": [
+            "rearrange",
+            "disappear",
+            "multiply from nothing"
+          ]
+        }
+      },
+      {
+        "e": "📥",
+        "say": "The starting substances are reactants. The new substances made are products.",
+        "show": "📥 reactants → 📤 products",
+        "try": {
+          "p": "The new substances made are called…",
+          "opts": [
+            "products",
+            "reactants",
+            "atoms only"
+          ]
+        }
+      },
+      {
+        "e": "⚖️",
+        "say": "Mass is conserved. Atoms are not created or destroyed, so total mass stays the same.",
+        "show": "⚖️ mass before = mass after",
+        "try": {
+          "p": "In a closed container, total mass after a reaction…",
+          "opts": [
+            "stays the same",
+            "goes to zero",
+            "doubles"
+          ]
+        }
+      },
+      {
+        "e": "🔥",
+        "say": "Some reactions release heat, like burning. Some take in heat, like baking soda and citric acid.",
+        "show": "🔥 gives off heat\n🍋 + soda: takes in heat",
+        "try": {
+          "p": "Burning fuel gives off…",
+          "opts": [
+            "heat and light",
+            "only cold",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Reactants become products, atoms rearrange, and mass is conserved.",
+        "show": "📥 → 🔄 → 📤  ⚖️ same mass ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What happens in a chemical reaction?",
+        "opts": [
+          "Atoms rearrange to make new substances",
+          "Things only change shape",
+          "Nothing changes"
+        ]
+      },
+      {
+        "p": "The starting substances in a reaction are…",
+        "opts": [
+          "reactants",
+          "products",
+          "solutions"
+        ]
+      },
+      {
+        "p": "The new substances formed are…",
+        "opts": [
+          "products",
+          "reactants",
+          "elements only"
+        ]
+      },
+      {
+        "p": "What does conservation of mass mean?",
+        "opts": [
+          "Total mass stays the same",
+          "Mass disappears",
+          "Mass always doubles"
+        ]
+      },
+      {
+        "p": "Which is a sign of a chemical reaction?",
+        "opts": [
+          "Gas bubbles forming",
+          "Cutting paper",
+          "Melting ice"
+        ]
+      },
+      {
+        "p": "Baking soda and vinegar make bubbles of…",
+        "opts": [
+          "carbon dioxide gas",
+          "oxygen only",
+          "water vapor only"
+        ]
+      },
+      {
+        "p": "Burning wood is a reaction that…",
+        "v": "🔥",
+        "opts": [
+          "gives off heat",
+          "takes in heat",
+          "makes ice"
+        ]
+      },
+      {
+        "p": "Baking soda and citric acid in water get colder because the reaction…",
+        "v": "🧊",
+        "opts": [
+          "takes in heat",
+          "gives off heat",
+          "makes light"
+        ]
+      },
+      {
+        "p": "Are atoms destroyed in a chemical reaction?",
+        "opts": [
+          "No",
+          "Yes, all of them",
+          "Half of them"
+        ]
+      },
+      {
+        "p": "Rusting iron is a…",
+        "opts": [
+          "chemical reaction",
+          "physical change",
+          "solution"
+        ]
+      },
+      {
+        "p": "Which is NOT a chemical reaction?",
+        "opts": [
+          "Ice melting",
+          "Wood burning",
+          "Food digesting"
+        ]
+      },
+      {
+        "p": "Digesting food in your body involves…",
+        "opts": [
+          "chemical reactions",
+          "only cutting",
+          "no change"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Forces and Newton’s Laws",
+    "i": "🚀",
+    "std": "MS-PS2-1, MS-PS2-2",
+    "steps": [
+      {
+        "e": "🛹💥",
+        "say": "You push off a wall on a skateboard and roll backward. The wall pushed you! Let’s see why.",
+        "show": "🧍→🧱  ⬅️🛹 you roll back"
+      },
+      {
+        "e": "⚖️➡️",
+        "say": "An object’s motion changes only when forces are unbalanced. Balanced forces keep motion the same.",
+        "show": "net force 0 → no change\nnet force ≠ 0 → change",
+        "try": {
+          "p": "When forces on an object are balanced, its motion…",
+          "opts": [
+            "stays the same",
+            "speeds up",
+            "stops forever"
+          ]
+        }
+      },
+      {
+        "e": "🏋️🛒",
+        "say": "The same push makes a light cart speed up more than a heavy one. More mass needs more force.",
+        "show": "same push: 🛒 light → fast\n🛒📦 heavy → slow",
+        "try": {
+          "p": "The same force on more mass gives…",
+          "opts": [
+            "less change in motion",
+            "more change in motion",
+            "no motion ever"
+          ]
+        }
+      },
+      {
+        "e": "🔁🚀",
+        "say": "Newton’s third law: forces come in pairs. If A pushes B, B pushes A equally in the opposite direction.",
+        "show": "🚀 gas pushed ⬇ → rocket pushed ⬆",
+        "try": {
+          "p": "A rocket pushes gas down. The gas pushes the rocket…",
+          "opts": [
+            "up",
+            "down",
+            "sideways only"
+          ]
+        }
+      },
+      {
+        "e": "🚗🛡️",
+        "say": "In a collision, both objects feel equal and opposite forces. Engineers design bumpers and airbags to reduce harm.",
+        "show": "🚗💥🚙 equal forces → airbag 🛡️",
+        "try": {
+          "p": "An airbag is designed to…",
+          "opts": [
+            "spread out and slow the force on a person",
+            "make the crash faster",
+            "add mass to the car"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Unbalanced forces change motion, mass resists change, and every force has an equal and opposite partner.",
+        "show": "F = change  •  mass resists  •  pairs ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What does Newton’s third law say?",
+        "opts": [
+          "For every force there is an equal and opposite force",
+          "Heavy things fall faster",
+          "Objects always slow down"
+        ]
+      },
+      {
+        "v": "🛶",
+        "p": "You push water backward with a paddle. Which way does the canoe move?",
+        "opts": [
+          "Forward",
+          "Backward",
+          "Straight up"
+        ]
+      },
+      {
+        "p": "The same push is given to an empty cart and a full cart. Which speeds up more?",
+        "opts": [
+          "The empty cart",
+          "The full cart",
+          "They speed up equally"
+        ]
+      },
+      {
+        "p": "What causes an object’s motion to change?",
+        "opts": [
+          "An unbalanced force",
+          "Balanced forces",
+          "No force at all"
+        ]
+      },
+      {
+        "p": "A book rests on a table. The forces on it are…",
+        "opts": [
+          "balanced",
+          "unbalanced",
+          "zero because nothing touches it"
+        ]
+      },
+      {
+        "p": "To give a heavy object the same change in motion as a light one, you need…",
+        "opts": [
+          "more force",
+          "less force",
+          "no force"
+        ]
+      },
+      {
+        "v": "🚗💥🚙",
+        "p": "Two cars collide. How do the forces on each car compare?",
+        "opts": [
+          "They are equal and opposite",
+          "The bigger car feels no force",
+          "Only the small car feels a force"
+        ]
+      },
+      {
+        "p": "Why do cars have crumple zones?",
+        "opts": [
+          "To reduce the force on passengers in a crash",
+          "To make cars heavier",
+          "To make crashes louder"
+        ]
+      },
+      {
+        "p": "A soccer ball is rolling. What will stop it?",
+        "opts": [
+          "Friction, an unbalanced force",
+          "Balanced forces",
+          "Its own color"
+        ]
+      },
+      {
+        "p": "A swimmer pushes off a pool wall. What pushes the swimmer forward?",
+        "opts": [
+          "The wall pushing back",
+          "The water in front",
+          "Gravity only"
+        ]
+      },
+      {
+        "p": "What is mass?",
+        "opts": [
+          "The amount of matter in an object",
+          "How fast an object moves",
+          "The color of an object"
+        ]
+      },
+      {
+        "p": "An engineer designs a helmet. Which goal fits Newton’s laws?",
+        "opts": [
+          "Spread out the force of an impact",
+          "Make the head heavier",
+          "Make impacts happen faster"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Kinetic and Potential Energy",
+    "i": "🎢",
+    "std": "MS-PS3-1, MS-PS3-2, MS-PS3-5",
+    "steps": [
+      {
+        "e": "🎢😲",
+        "say": "A roller coaster climbs slowly, then races down. Where does all that speed come from?",
+        "show": "⬆️ slow climb → ⬇️ fast drop"
+      },
+      {
+        "e": "🏃⚡",
+        "say": "Kinetic energy is energy of motion. It grows with mass and grows even faster with speed.",
+        "show": "KE ↑ with mass\nKE ↑↑ with speed",
+        "try": {
+          "p": "Which has more kinetic energy?",
+          "opts": [
+            "a truck at 60 mph",
+            "the same truck at 20 mph",
+            "the same truck parked"
+          ]
+        }
+      },
+      {
+        "e": "⛰️🔋",
+        "say": "Potential energy is stored energy. A ball held high has gravitational potential energy.",
+        "show": "⚽ high = more PE\n⚽ low = less PE",
+        "try": {
+          "p": "A ball has the most potential energy when it is…",
+          "opts": [
+            "highest",
+            "on the ground",
+            "rolling slowly on the floor"
+          ]
+        }
+      },
+      {
+        "e": "🧲🪀",
+        "say": "Energy is stored in other ways too: a stretched spring, pulled-apart magnets, or chemicals in food.",
+        "show": "🪀 stretched  🧲 apart  🍎 food",
+        "try": {
+          "p": "A stretched rubber band stores…",
+          "opts": [
+            "potential energy",
+            "no energy",
+            "only light"
+          ]
+        }
+      },
+      {
+        "e": "🔄🎢",
+        "say": "As the coaster falls, potential energy turns into kinetic energy. Energy changes form but is not lost.",
+        "show": "top: PE max\nbottom: KE max",
+        "try": {
+          "p": "At the bottom of the drop, the coaster has the most…",
+          "opts": [
+            "kinetic energy",
+            "potential energy",
+            "mass"
+          ]
+        }
+      },
+      {
+        "e": "⚾🤚",
+        "say": "When energy is transferred, the object’s kinetic energy changes. A catcher’s glove absorbs the ball’s energy.",
+        "show": "⚾ KE → 🧤 → slower ball, warm glove"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Kinetic is motion, potential is stored, and energy transfers and changes form.",
+        "show": "PE ⇄ KE ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is kinetic energy?",
+        "opts": [
+          "Energy of motion",
+          "Stored energy",
+          "Energy of color"
+        ]
+      },
+      {
+        "p": "What is potential energy?",
+        "opts": [
+          "Stored energy",
+          "Energy of motion only",
+          "Energy that is destroyed"
+        ]
+      },
+      {
+        "p": "If you double a bike’s speed, its kinetic energy…",
+        "opts": [
+          "becomes four times as big",
+          "stays the same",
+          "is cut in half"
+        ]
+      },
+      {
+        "p": "Two balls roll at the same speed. Which has more kinetic energy?",
+        "opts": [
+          "The bowling ball",
+          "The tennis ball",
+          "They have the same"
+        ]
+      },
+      {
+        "v": "📚",
+        "p": "A book on a high shelf has more potential energy than one on a low shelf because…",
+        "opts": [
+          "it is higher above the ground",
+          "it is heavier",
+          "it is moving"
+        ]
+      },
+      {
+        "v": "🎢",
+        "p": "Where does a roller coaster have the most potential energy?",
+        "opts": [
+          "At the top of the highest hill",
+          "At the bottom",
+          "In the station on flat ground"
+        ]
+      },
+      {
+        "p": "As a ball falls, what happens to its energy?",
+        "opts": [
+          "Potential turns into kinetic",
+          "Kinetic turns into potential",
+          "Energy disappears"
+        ]
+      },
+      {
+        "p": "Which stores elastic potential energy?",
+        "opts": [
+          "A stretched spring",
+          "A moving car",
+          "A burning candle"
+        ]
+      },
+      {
+        "p": "Two magnets pulled apart store energy. What happens when you let go?",
+        "opts": [
+          "They move together as stored energy becomes motion",
+          "Nothing at all",
+          "They get heavier"
+        ]
+      },
+      {
+        "p": "A hockey puck slides and slows down. Where did its kinetic energy go?",
+        "opts": [
+          "Into heat from friction",
+          "It vanished",
+          "Into more mass"
+        ]
+      },
+      {
+        "p": "A pendulum is at its lowest point. It has the most…",
+        "opts": [
+          "kinetic energy",
+          "potential energy",
+          "friction"
+        ]
+      },
+      {
+        "p": "Is energy lost when it changes form?",
+        "opts": [
+          "No, the total amount stays the same",
+          "Yes, always",
+          "Only at night"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Electromagnets",
+    "i": "🧲",
+    "std": "MS-PS2-3, MS-PS2-5",
+    "steps": [
+      {
+        "e": "🏗️",
+        "say": "In scrapyards, a giant crane picks up cars, then drops them. It uses a magnet you can switch off!",
+        "show": "🏗️🧲 on → lift 🚗\noff → drop"
+      },
+      {
+        "e": "🔌",
+        "say": "Electric current flowing through a wire makes a magnetic field around it.",
+        "show": "🔋 → wire ⚡ → 🧲 field",
+        "try": {
+          "p": "Electric current in a wire makes a…",
+          "opts": [
+            "magnetic field",
+            "sound wave",
+            "rainbow"
+          ]
+        }
+      },
+      {
+        "e": "🔩",
+        "say": "Wrap wire in a coil around an iron nail and connect a battery. You built an electromagnet!",
+        "show": "🔩 + 🌀 coil + 🔋 = 🧲",
+        "try": {
+          "p": "An electromagnet needs a coil, iron core and…",
+          "opts": [
+            "electric current",
+            "water",
+            "sunlight"
+          ]
+        }
+      },
+      {
+        "e": "💪",
+        "say": "More coils or more current makes it stronger. Turning off the current turns off the magnet.",
+        "show": "🌀🌀🌀 more coils → stronger\n🔋 off → 🧲 off",
+        "try": {
+          "p": "To make an electromagnet stronger, add…",
+          "opts": [
+            "more coils",
+            "less current",
+            "plastic"
+          ]
+        }
+      },
+      {
+        "e": "🔊",
+        "say": "Electromagnets are in motors, speakers, doorbells and MRI machines.",
+        "show": "🔊 speakers  ⚙️ motors  🔔 bells",
+        "try": {
+          "p": "Which device uses an electromagnet?",
+          "opts": [
+            "an electric motor",
+            "a wooden chair",
+            "a glass cup"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Electricity makes magnetism, and you can switch it on and off.",
+        "show": "⚡ + 🌀 + 🔩 = 🧲 on/off ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is an electromagnet?",
+        "opts": [
+          "A magnet made by electric current",
+          "A magnet made of wood",
+          "A battery"
+        ]
+      },
+      {
+        "p": "What does current flowing in a wire create?",
+        "opts": [
+          "A magnetic field",
+          "Water",
+          "Sand"
+        ]
+      },
+      {
+        "p": "What happens when you switch off the current?",
+        "opts": [
+          "The magnet turns off",
+          "It gets stronger",
+          "It explodes"
+        ]
+      },
+      {
+        "p": "How can you make an electromagnet stronger?",
+        "opts": [
+          "Add more coils of wire",
+          "Remove the battery",
+          "Use a plastic core"
+        ]
+      },
+      {
+        "p": "Which core makes the best electromagnet?",
+        "v": "🔩",
+        "opts": [
+          "Iron",
+          "Plastic",
+          "Wood"
+        ]
+      },
+      {
+        "p": "Increasing the current makes the electromagnet…",
+        "opts": [
+          "stronger",
+          "weaker",
+          "disappear"
+        ]
+      },
+      {
+        "p": "Which device uses an electromagnet?",
+        "opts": [
+          "A speaker",
+          "A pencil",
+          "A spoon"
+        ]
+      },
+      {
+        "p": "Why do scrapyard cranes use electromagnets?",
+        "v": "🏗️",
+        "opts": [
+          "They can drop loads by switching off",
+          "They are made of rubber",
+          "They are invisible"
+        ]
+      },
+      {
+        "p": "How is an electromagnet different from a fridge magnet?",
+        "opts": [
+          "It can be turned on and off",
+          "It never attracts iron",
+          "It is always weaker"
+        ]
+      },
+      {
+        "p": "Electric motors turn electrical energy into…",
+        "opts": [
+          "motion",
+          "sound only",
+          "light only"
+        ]
+      },
+      {
+        "p": "Magnetic force can act…",
+        "opts": [
+          "without touching",
+          "only by touching",
+          "only in water"
+        ]
+      },
+      {
+        "p": "Every magnet has a north and a…",
+        "opts": [
+          "south pole",
+          "east pole",
+          "west pole"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Waves and Their Properties",
+    "i": "🌊",
+    "std": "MS-PS4-1",
+    "steps": [
+      {
+        "e": "🏖️〰️",
+        "say": "Waves roll in at the beach. A wave carries energy, but the water mostly moves up and down.",
+        "show": "〰️ energy ➡️  water ↕️"
+      },
+      {
+        "e": "📏〰️",
+        "say": "Wavelength is the distance from one crest to the next. Amplitude is the wave’s height from rest.",
+        "show": "crest ⌒ to crest ⌒ = wavelength\n↕ = amplitude",
+        "try": {
+          "p": "Distance from crest to crest is the…",
+          "opts": [
+            "wavelength",
+            "amplitude",
+            "frequency"
+          ]
+        }
+      },
+      {
+        "e": "🔊⬆️",
+        "say": "Bigger amplitude means more energy. In sound, a bigger amplitude is louder.",
+        "show": "〰 small = quiet\n⌇ big = loud",
+        "try": {
+          "p": "A louder sound has a bigger…",
+          "opts": [
+            "amplitude",
+            "wavelength only",
+            "color"
+          ]
+        }
+      },
+      {
+        "e": "⏱️🔁",
+        "say": "Frequency is how many waves pass each second. High-frequency sound has a high pitch.",
+        "show": "high freq 〰〰〰 = high pitch\nlow freq ⌒⌒ = low",
+        "try": {
+          "p": "A whistle has a high pitch, so its frequency is…",
+          "opts": [
+            "high",
+            "low",
+            "zero"
+          ]
+        }
+      },
+      {
+        "e": "🧪🌐",
+        "say": "Waves need a medium or not: sound needs matter to travel, but light can cross empty space.",
+        "show": "🔊 needs matter\n💡 travels through space",
+        "try": {
+          "p": "Which can travel through empty space?",
+          "opts": [
+            "light",
+            "sound",
+            "ocean waves"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Waves carry energy, and amplitude, wavelength and frequency describe them.",
+        "show": "amplitude • wavelength • frequency ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What does a wave carry?",
+        "opts": [
+          "Energy",
+          "Only water",
+          "Only sand"
+        ]
+      },
+      {
+        "p": "What is amplitude?",
+        "opts": [
+          "The height of a wave from its resting position",
+          "The distance between crests",
+          "The number of waves per second"
+        ]
+      },
+      {
+        "p": "What is wavelength?",
+        "opts": [
+          "The distance from one crest to the next",
+          "The height of a wave",
+          "The speed of light"
+        ]
+      },
+      {
+        "p": "What is frequency?",
+        "opts": [
+          "How many waves pass a point each second",
+          "How tall a wave is",
+          "How wet a wave is"
+        ]
+      },
+      {
+        "p": "Which wave carries more energy?",
+        "opts": [
+          "One with a bigger amplitude",
+          "One with a smaller amplitude",
+          "They always carry the same"
+        ]
+      },
+      {
+        "v": "🔊",
+        "p": "You turn up the volume. What changes in the sound wave?",
+        "opts": [
+          "Its amplitude gets bigger",
+          "Its color changes",
+          "It stops moving"
+        ]
+      },
+      {
+        "p": "A tiny bird sings a very high note. Its sound has a…",
+        "opts": [
+          "high frequency",
+          "low frequency",
+          "huge wavelength"
+        ]
+      },
+      {
+        "p": "Why can’t astronauts hear sound in empty space?",
+        "opts": [
+          "Sound needs matter to travel through",
+          "Space is too bright",
+          "Their ears are covered by light"
+        ]
+      },
+      {
+        "p": "If frequency goes up, the wavelength…",
+        "opts": [
+          "gets shorter",
+          "gets longer",
+          "stays the same"
+        ]
+      },
+      {
+        "p": "What is the top of a wave called?",
+        "opts": [
+          "Crest",
+          "Trough",
+          "Medium"
+        ]
+      },
+      {
+        "p": "The material a wave travels through is the…",
+        "opts": [
+          "medium",
+          "amplitude",
+          "crest"
+        ]
+      },
+      {
+        "v": "🦆〰️",
+        "p": "A duck bobs up and down as waves pass. What moves across the pond?",
+        "opts": [
+          "Energy",
+          "The duck",
+          "All the water"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Light Waves and Digital Signals",
+    "i": "📶",
+    "std": "MS-PS4-2, MS-PS4-3",
+    "steps": [
+      {
+        "e": "🌈📱",
+        "say": "Light lets you see, and waves carry your video calls. How do waves behave and carry information?",
+        "show": "💡 〰️ 📱"
+      },
+      {
+        "e": "🪞🔁",
+        "say": "When light hits a material it can be reflected, absorbed or transmitted.",
+        "show": "🪞 reflect  ⬛ absorb  🪟 transmit",
+        "try": {
+          "p": "Light passing through clear glass is…",
+          "opts": [
+            "transmitted",
+            "absorbed",
+            "reflected only"
+          ]
+        }
+      },
+      {
+        "e": "🥄💧",
+        "say": "Light bends when it moves from one material to another. This is refraction. A spoon in water looks broken.",
+        "show": "🥄 in 💧 → looks bent",
+        "try": {
+          "p": "Bending of light between materials is…",
+          "opts": [
+            "refraction",
+            "reflection",
+            "absorption"
+          ]
+        }
+      },
+      {
+        "e": "🍎🎨",
+        "say": "We see color because objects reflect some colors and absorb others. A red apple reflects red light.",
+        "show": "🍎 reflects red, absorbs others",
+        "try": {
+          "p": "A green leaf looks green because it…",
+          "opts": [
+            "reflects green light",
+            "absorbs green light",
+            "makes green light"
+          ]
+        }
+      },
+      {
+        "e": "〰️🔢",
+        "say": "Analog signals vary smoothly. Digital signals are coded as 0s and 1s, pulses on or off.",
+        "show": "analog: 〰️\ndigital: ▁▔▁▔ = 0101",
+        "try": {
+          "p": "Digital signals are made of…",
+          "opts": [
+            "0s and 1s",
+            "only smooth curves",
+            "sound only"
+          ]
+        }
+      },
+      {
+        "e": "📡✅",
+        "say": "Digital signals are more reliable. They resist noise, can be copied perfectly and stored easily.",
+        "show": "📶 digital = clear, copies exactly"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Light reflects, absorbs, transmits and bends, and digital waves carry information reliably.",
+        "show": "🪞⬛🪟 + 0101 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "v": "🪞",
+        "p": "A mirror mostly…",
+        "opts": [
+          "reflects light",
+          "absorbs light",
+          "transmits light"
+        ]
+      },
+      {
+        "p": "A black shirt gets hot in the sun because it…",
+        "opts": [
+          "absorbs most light",
+          "reflects most light",
+          "transmits light"
+        ]
+      },
+      {
+        "p": "What is refraction?",
+        "opts": [
+          "Light bending as it passes into a new material",
+          "Light bouncing off a mirror",
+          "Light being absorbed"
+        ]
+      },
+      {
+        "p": "Why does a red apple look red?",
+        "opts": [
+          "It reflects red light",
+          "It absorbs red light",
+          "It makes its own red light"
+        ]
+      },
+      {
+        "p": "Clear window glass mainly…",
+        "opts": [
+          "transmits light",
+          "absorbs all light",
+          "reflects all light"
+        ]
+      },
+      {
+        "v": "🔢",
+        "p": "What is a digital signal?",
+        "opts": [
+          "Information coded as 0s and 1s",
+          "A smooth, changing wave only",
+          "A painting"
+        ]
+      },
+      {
+        "p": "Why do phones and computers use digital signals?",
+        "opts": [
+          "They are more reliable and resist noise",
+          "They are always analog",
+          "They need no energy"
+        ]
+      },
+      {
+        "p": "A vinyl record stores music as a smooth groove. This is…",
+        "opts": [
+          "analog",
+          "digital",
+          "refraction"
+        ]
+      },
+      {
+        "p": "A digital photo can be copied many times and still look the same because…",
+        "opts": [
+          "the 0s and 1s are copied exactly",
+          "it is printed",
+          "light never changes"
+        ]
+      },
+      {
+        "p": "A lens in eyeglasses works by…",
+        "opts": [
+          "refracting light",
+          "absorbing all light",
+          "making sound"
+        ]
+      },
+      {
+        "p": "White light passes through a prism and makes a rainbow. This shows white light is…",
+        "opts": [
+          "a mix of colors",
+          "only red",
+          "not a wave"
+        ]
+      },
+      {
+        "p": "Fiber optic cables send internet data using…",
+        "opts": [
+          "pulses of light",
+          "water",
+          "sound only"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Engineering Design: Keep It Cold",
+    "i": "🛠️",
+    "std": "MS-ETS1-1, MS-ETS1-2, MS-ETS1-3, MS-ETS1-4, MS-PS3-3",
+    "steps": [
+      {
+        "e": "🧊🏜️",
+        "say": "A clinic needs to keep medicine cold for six hours with no fridge. Can you design a cooler?",
+        "show": "💊 + 🌡️ hot → keep cold 6 h"
+      },
+      {
+        "e": "📋⛔",
+        "say": "Define the problem precisely: criteria for success and constraints like cost, size and materials.",
+        "show": "✅ below 8 °C for 6 h\n⛔ under $10, fits a bag",
+        "try": {
+          "p": "Keeping medicine below 8 °C is a…",
+          "opts": [
+            "criterion",
+            "constraint",
+            "model"
+          ]
+        }
+      },
+      {
+        "e": "💡⚖️",
+        "say": "Brainstorm designs, then use a decision matrix to score them against the criteria.",
+        "show": "foam: 9/10  cloth: 4/10  foil+foam: 10/10",
+        "try": {
+          "p": "A decision matrix helps engineers…",
+          "opts": [
+            "compare solutions fairly",
+            "decorate designs",
+            "skip testing"
+          ]
+        }
+      },
+      {
+        "e": "🧪🌡️",
+        "say": "Build prototypes and test them. Measure temperature every hour with the same ice and room.",
+        "show": "⏱️ 0 h 2°C → 6 h 7°C ✅",
+        "try": {
+          "p": "Why keep the same ice and room in every test?",
+          "opts": [
+            "to make the tests fair",
+            "to save time",
+            "to change results"
+          ]
+        }
+      },
+      {
+        "e": "🧩🔧",
+        "say": "Combine the best parts of different designs, like foam walls with a shiny foil layer, and test again.",
+        "show": "foam + foil = best of both"
+      },
+      {
+        "e": "🔁📈",
+        "say": "Iterate: test, analyze data, modify, and retest until the design reaches its optimal performance.",
+        "show": "test → analyze → modify → retest",
+        "try": {
+          "p": "Repeating test and improve cycles is called…",
+          "opts": [
+            "iteration",
+            "conduction",
+            "extinction"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Define, compare, test, combine and iterate. That is how engineers design solutions.",
+        "show": "📋 → 💡 → 🧪 → 🧩 → 🔁 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What are criteria in engineering design?",
+        "opts": [
+          "What a solution must do to succeed",
+          "The limits on a design",
+          "The materials list"
+        ]
+      },
+      {
+        "p": "What are constraints?",
+        "opts": [
+          "Limits like cost, time and materials",
+          "Goals for success",
+          "Test results"
+        ]
+      },
+      {
+        "p": "Why do engineers define a problem precisely?",
+        "opts": [
+          "So they know exactly when a solution works",
+          "To make it harder",
+          "To avoid testing"
+        ]
+      },
+      {
+        "p": "What is a decision matrix?",
+        "opts": [
+          "A table that scores solutions against criteria",
+          "A type of cooler",
+          "A math mistake"
+        ]
+      },
+      {
+        "p": "Why test more than one prototype?",
+        "opts": [
+          "To compare data and find the best features",
+          "To use more money",
+          "To skip analysis"
+        ]
+      },
+      {
+        "p": "Foam slows heat flow. Shiny foil reflects radiation. Combining them…",
+        "opts": [
+          "can make a better cooler",
+          "makes heat flow faster",
+          "has no effect"
+        ]
+      },
+      {
+        "p": "What is iteration?",
+        "opts": [
+          "Repeating cycles of testing and improving",
+          "Building only once",
+          "Choosing the first idea"
+        ]
+      },
+      {
+        "p": "A cooler must cost under $10. This is a…",
+        "opts": [
+          "constraint",
+          "criterion",
+          "variable"
+        ]
+      },
+      {
+        "p": "A prototype’s temperature rose to 12 °C. The goal was 8 °C. What next?",
+        "opts": [
+          "Analyze why and modify the design",
+          "Declare success",
+          "Change the goal to 12 °C"
+        ]
+      },
+      {
+        "p": "Which material is best for the walls of a cooler?",
+        "opts": [
+          "Foam, an insulator",
+          "Thin metal, a conductor",
+          "Glass with holes"
+        ]
+      },
+      {
+        "p": "In a fair test, the engineer changes…",
+        "opts": [
+          "only the design being tested",
+          "the room and ice too",
+          "everything at once"
+        ]
+      },
+      {
+        "p": "Why should engineers consider effects on people and the environment?",
+        "opts": [
+          "Good solutions must be safe and responsible",
+          "They do not matter",
+          "Only cost matters"
+        ]
+      }
+    ]
+  }
 ]

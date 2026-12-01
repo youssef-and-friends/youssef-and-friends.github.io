@@ -1,47 +1,2100 @@
 [
-{"t":"Forces and Motion","steps":[
-{"e":"⚽","say":"You kick a ball and it flies! Pushes and pulls make things move.","show":"🦶 → ⚽ 💨"},
-{"e":"👐","say":"A force is a push or a pull.","show":"👉 push 🛒\n👈 pull 🚪","try":{"p":"Opening a drawer is a…","opts":["pull","push","sound"]}},
-{"e":"⚖️","say":"Balanced forces cancel out. Nothing changes.","show":"🧍→⬛←🧍\nsame push = no move","try":{"p":"Tug-of-war, both teams equal. The rope…","opts":["stays still","flies away","breaks"]}},
-{"e":"💨","say":"Unbalanced forces change motion: start, stop, speed up, or turn.","show":"💪→⬛← 👶\n⬛ moves →","try":{"p":"A bigger push on one side makes it…","opts":["move","stop forever","vanish"]}},
-{"e":"🎢","say":"Some motion repeats in a pattern, so we can predict it.","show":"🎠 swing ↔ ↔ ↔","try":{"p":"A swing moving back and forth is a…","opts":["pattern","accident","force field"]}},
-{"e":"⭐","say":"Great! Pushes and pulls are forces. Unbalanced forces change motion.","show":"⚖️ still  💨 move ✅"}]},
-{"t":"Magnets and Static","steps":[
-{"e":"🧲","say":"Magnets can pull without touching! Let’s see this invisible force.","show":"🧲 ~~~ 📎"},
-{"e":"📎","say":"Magnets attract things made of iron, like paper clips and nails.","show":"🧲 → 📎 ✔\n🧲 → 🪵 ✗","try":{"p":"A magnet picks up…","opts":["an iron nail","a wooden stick","a plastic cup"]}},
-{"e":"↔️","say":"Opposite poles attract. Same poles repel, or push apart.","show":"N S → N S  pull\nN N ← →  push","try":{"p":"North meets north. They…","opts":["push apart","stick","melt"]}},
-{"e":"📏","say":"Closer magnets pull harder. Far away the pull is weak.","show":"🧲📎 strong\n🧲 ——— 📎 weak","try":{"p":"Magnet force is stronger when…","opts":["closer","farther","colder"]}},
-{"e":"🎈","say":"Rub a balloon on your hair. Static electricity makes hair stand up!","show":"🎈 + 💇 → hair ↑","try":{"p":"Static can pull…","opts":["hair","rocks","water away"]}},
-{"e":"🛠️","say":"People use magnets to solve problems, like fridge doors and latches.","show":"🚪🧲 closes tight","try":{"p":"Which uses a magnet?","opts":["fridge door","spoon","pillow"]}},
-{"e":"⭐","say":"Super! Magnets and static push or pull without touching.","show":"🧲🎈 ✅"}]},
-{"t":"Life Cycles","steps":[
-{"e":"🦋","say":"A caterpillar turns into a butterfly! Every living thing has a life cycle.","show":"🥚 → 🐛 → 🛌 → 🦋"},
-{"e":"🔁","say":"A life cycle has birth, growth, reproduction and death.","show":"born → grow → babies → die","try":{"p":"Which is part of every life cycle?","opts":["growth","flying","swimming"]}},
-{"e":"🐸","say":"Frogs change from egg to tadpole to froglet to frog.","show":"🥚 → 🐟 tadpole → 🐸","try":{"p":"A baby frog is called a…","opts":["tadpole","kitten","cub"]}},
-{"e":"🦋","say":"Butterflies go egg, larva, pupa, adult. This is complete metamorphosis.","show":"🥚 → 🐛 larva → pupa → 🦋","try":{"p":"The caterpillar stage is the…","opts":["larva","pupa","egg"]}},
-{"e":"🌱","say":"Plants have life cycles too: seed, sprout, adult plant, flower, new seeds.","show":"🌰 → 🌱 → 🌻 → 🌰","try":{"p":"A plant life cycle starts with a…","opts":["seed","flower pot","leaf"]}},
-{"e":"⭐","say":"Wonderful! Life cycles go round and round.","show":"🔁 🥚🌰 ✅"}]},
-{"t":"Traits and Environment","steps":[
-{"e":"🐱","say":"Why does a kitten have its mom’s stripes? Traits come from parents!","show":"🐈 stripes → 🐱 stripes"},
-{"e":"🧬","say":"Inherited traits come from parents, like eye color or fur color.","show":"👩 brown eyes → 👧 brown eyes","try":{"p":"Eye color is…","opts":["inherited","learned","bought"]}},
-{"e":"🌳","say":"The environment can change traits. A plant in shade may grow tall and thin.","show":"☀️ 🌿 bushy\n🌥️ 🌱 thin","try":{"p":"A dog that eats too much gets heavy. This is from…","opts":["environment","parents only","magic"]}},
-{"e":"🎨","say":"Small differences can help survival. Darker moths hide better on dark trees.","show":"🌑🌳 + 🦋dark = safe","try":{"p":"Why do some animals blend in?","opts":["to hide from predators","to be cold","to sleep"]}},
-{"e":"🐺","say":"Living in groups helps animals survive, like wolves hunting together.","show":"🐺🐺🐺 → 🦌 hunt","try":{"p":"Fish swim in schools to…","opts":["stay safe","get lost","sleep"]}},
-{"e":"🌊","say":"If a habitat changes, some living things survive, some move, some die.","show":"🏞️ dries → 🐟 ✗ 🦎 ✔","try":{"p":"If a pond dries up, fish…","opts":["cannot survive","grow legs fast","fly away"]}},
-{"e":"⭐","say":"Great! Traits come from parents and the environment.","show":"🧬 + 🌳 = traits ✅"}]},
-{"t":"Fossils and Changing Habitats","steps":[
-{"e":"🦖","say":"Dinosaurs lived long ago. How do we know? Fossils!","show":"🦴 → 🦖"},
-{"e":"🪨","say":"A fossil is the remains or print of a living thing from long ago, kept in rock.","show":"🐚 → mud → 🪨 fossil","try":{"p":"Fossils are usually found in…","opts":["rock","clouds","the ocean surface"]}},
-{"e":"🐚","say":"Fossils tell us about old habitats. Sea shells on a mountain mean it was once under the sea.","show":"⛰️ + 🐚 fossil\n= sea long ago 🌊","try":{"p":"Fish fossils in a desert show it was once…","opts":["water","ice cream","a forest fire"]}},
-{"e":"🌴","say":"Palm fossils in a cold place mean it was once warm.","show":"❄️ now  🌴 fossil\n= warm long ago","try":{"p":"Fossils help us learn about…","opts":["the past","tomorrow’s weather","TV shows"]}},
-{"e":"🚧","say":"When habitats change today, people can help, like building bridges for animals.","show":"🛣️ + 🌉 → 🦌 crosses","try":{"p":"Which helps animals when habitats change?","opts":["wildlife bridges","more litter","cutting all trees"]}},
-{"e":"⭐","say":"Awesome! Fossils are clues to Earth’s past habitats.","show":"🦴🐚🪨 = clues ✅"}]},
-{"t":"Weather, Climate and Hazards","steps":[
-{"e":"⛈️","say":"Today is sunny, tomorrow may rain. Let’s learn weather and climate!","show":"☀️ 🌧️ ❄️ 🌪️"},
-{"e":"🌡️","say":"Weather is the air outside today: temperature, rain, wind.","show":"🌡️ 30°C  💨 windy","try":{"p":"Weather tells us about…","opts":["today","the past 100 years","rocks"]}},
-{"e":"📊","say":"We record weather in tables and graphs to find patterns.","show":"Mon ☀️ 31°\nTue 🌧️ 24°","try":{"p":"Graphs help us find weather…","opts":["patterns","fossils","magnets"]}},
-{"e":"🌍","say":"Climate is the usual weather of a place over many years.","show":"🏜️ Egypt: hot, dry\n🧊 Alaska: cold","try":{"p":"Climate is weather over…","opts":["many years","one day","one hour"]}},
-{"e":"🌪️","say":"Hazards like floods and hurricanes can be dangerous.","show":"🌊 flood  🌀 hurricane","try":{"p":"Which is a weather hazard?","opts":["tornado","rainbow","breeze"]}},
-{"e":"🛡️","say":"People reduce harm with storm shelters, levees and warnings.","show":"⚠️ warning → 🏠 shelter","try":{"p":"A levee helps stop…","opts":["floods","snow","sunshine"]}},
-{"e":"⭐","say":"Great! Weather is today, climate is long term, and we can stay safe.","show":"☀️ today  🌍 years ✅"}]}
+  {
+    "t": "Forces and Motion",
+    "i": "⚽",
+    "std": "3-PS2-1, 3-PS2-2",
+    "qs": [
+      {
+        "p": "What is a force?",
+        "opts": [
+          "A push or a pull",
+          "A color",
+          "A sound"
+        ]
+      },
+      {
+        "p": "Both teams pull a rope with exactly the same strength. What happens?",
+        "v": "🪢",
+        "opts": [
+          "The rope stays still",
+          "One team flies away",
+          "The rope disappears"
+        ]
+      },
+      {
+        "p": "What happens when the forces on an object are unbalanced?",
+        "opts": [
+          "Its motion changes",
+          "Nothing ever changes",
+          "It turns invisible"
+        ]
+      },
+      {
+        "p": "You kick a ball. What kind of force did you use?",
+        "v": "⚽",
+        "opts": [
+          "A push",
+          "A pull",
+          "No force"
+        ]
+      },
+      {
+        "p": "You open a drawer toward you. What kind of force is that?",
+        "opts": [
+          "A pull",
+          "A push",
+          "No force"
+        ]
+      },
+      {
+        "p": "What force pulls a dropped ball down to the ground?",
+        "opts": [
+          "Gravity",
+          "Magnetism",
+          "Wind"
+        ]
+      },
+      {
+        "p": "A swing goes back and forth, again and again. What is this an example of?",
+        "opts": [
+          "A motion pattern we can predict",
+          "Random motion",
+          "No motion"
+        ]
+      },
+      {
+        "p": "Why does a ball rolling on grass slow down and stop?",
+        "opts": [
+          "Friction slows it down",
+          "Gravity pushes it up",
+          "The grass pulls it forward"
+        ]
+      },
+      {
+        "p": "A book sits still on a table. What can you say about the forces on it?",
+        "v": "📕",
+        "opts": [
+          "They are balanced",
+          "They are unbalanced",
+          "There are no forces at all"
+        ]
+      },
+      {
+        "p": "How can you make a wagon go faster?",
+        "opts": [
+          "Pull harder",
+          "Pull more softly",
+          "Stop pulling"
+        ]
+      },
+      {
+        "p": "A ball rolling across the floor hits a wall. What happens?",
+        "opts": [
+          "It changes direction",
+          "It speeds up forever",
+          "It turns into a feather"
+        ]
+      },
+      {
+        "p": "A pendulum swings left, then right, then left. Which way will it swing next?",
+        "opts": [
+          "Right",
+          "Up",
+          "Down into the floor"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "⚽",
+        "say": "You kick a ball and it flies! Pushes and pulls make things move.",
+        "show": "🦶 → ⚽ 💨"
+      },
+      {
+        "e": "👐",
+        "say": "A force is a push or a pull.",
+        "show": "👉 push 🛒\n👈 pull 🚪",
+        "try": {
+          "p": "Opening a drawer is a…",
+          "opts": [
+            "pull",
+            "push",
+            "sound"
+          ]
+        }
+      },
+      {
+        "e": "⚖️",
+        "say": "Balanced forces cancel out. Nothing changes.",
+        "show": "🧍→⬛←🧍\nsame push = no move",
+        "try": {
+          "p": "Tug-of-war, both teams equal. The rope…",
+          "opts": [
+            "stays still",
+            "flies away",
+            "breaks"
+          ]
+        }
+      },
+      {
+        "e": "💨",
+        "say": "Unbalanced forces change motion: start, stop, speed up, or turn.",
+        "show": "💪→⬛← 👶\n⬛ moves →",
+        "try": {
+          "p": "A bigger push on one side makes it…",
+          "opts": [
+            "move",
+            "stop forever",
+            "vanish"
+          ]
+        }
+      },
+      {
+        "e": "🎢",
+        "say": "Some motion repeats in a pattern, so we can predict it.",
+        "show": "🎠 swing ↔ ↔ ↔",
+        "try": {
+          "p": "A swing moving back and forth is a…",
+          "opts": [
+            "pattern",
+            "accident",
+            "force field"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Pushes and pulls are forces. Unbalanced forces change motion.",
+        "show": "⚖️ still  💨 move ✅"
+      }
+    ]
+  },
+  {
+    "t": "Patterns of Motion",
+    "i": "🎢",
+    "std": "3-PS2-2",
+    "steps": [
+      {
+        "e": "🛝🔁",
+        "say": "A swing goes back, forth, back, forth. Can you guess where it will be next? Yes, it follows a pattern!",
+        "show": "↔️ ↔️ ↔️ swing"
+      },
+      {
+        "e": "📏⏱️",
+        "say": "Scientists observe and measure motion. They note where an object is and how long it takes.",
+        "show": "⏱️ time  📏 distance",
+        "try": {
+          "p": "To measure motion we use a ruler and a…",
+          "opts": [
+            "timer",
+            "magnet",
+            "paintbrush"
+          ]
+        }
+      },
+      {
+        "e": "🕰️↔️",
+        "say": "A pendulum swings in a steady pattern. Each swing takes about the same time.",
+        "show": "🕰️ tick… tock… same time",
+        "try": {
+          "p": "A pendulum’s swings each take…",
+          "opts": [
+            "about the same time",
+            "longer and longer by magic",
+            "zero time"
+          ]
+        }
+      },
+      {
+        "e": "⚽📈",
+        "say": "A ball rolling down a ramp speeds up the same way each time. We can predict where it stops.",
+        "show": "⛰️ ramp → ⚽ → 🎯 stops here",
+        "try": {
+          "p": "If a motion has a pattern, we can…",
+          "opts": [
+            "predict what happens next",
+            "never know",
+            "change gravity"
+          ]
+        }
+      },
+      {
+        "e": "📊🔍",
+        "say": "Record results in a table. Patterns in the table help you predict future motion.",
+        "show": "Swing 1: 2 s\nSwing 2: 2 s → next: 2 s",
+        "try": {
+          "p": "Swings took 2 s, 2 s, 2 s. The next one takes about…",
+          "opts": [
+            "2 seconds",
+            "10 seconds",
+            "1 minute"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Observe, measure, find the pattern, then predict the next motion.",
+        "show": "👀 → 📏 → 🔁 → 🔮 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is a pattern of motion?",
+        "opts": [
+          "Motion that repeats in a way we can predict",
+          "Motion that never happens",
+          "A picture on a shirt"
+        ]
+      },
+      {
+        "v": "🛝",
+        "p": "Which shows a repeating pattern of motion?",
+        "opts": [
+          "A swing going back and forth",
+          "A rock sitting still",
+          "A ball resting on the floor"
+        ]
+      },
+      {
+        "p": "What tools help us measure motion?",
+        "opts": [
+          "A timer and a ruler",
+          "A spoon and a cup",
+          "A magnet and a balloon"
+        ]
+      },
+      {
+        "p": "Why do scientists look for patterns?",
+        "opts": [
+          "To predict what will happen next",
+          "To make things stop",
+          "To change colors"
+        ]
+      },
+      {
+        "v": "⚽⛰️",
+        "p": "A ball rolls down the same ramp 3 times and stops near the same spot. Where will it stop next time?",
+        "opts": [
+          "Near the same spot",
+          "On the moon",
+          "At the top of the ramp"
+        ]
+      },
+      {
+        "v": "🕰️",
+        "p": "A pendulum is a weight that…",
+        "opts": [
+          "swings back and forth",
+          "spins like a top",
+          "sits still"
+        ]
+      },
+      {
+        "p": "A merry-go-round turns once every 10 seconds. How long will 2 turns take?",
+        "opts": [
+          "20 seconds",
+          "10 seconds",
+          "5 seconds"
+        ]
+      },
+      {
+        "p": "The Earth spins once each day. This pattern causes…",
+        "opts": [
+          "day and night",
+          "rainbows",
+          "earthquakes"
+        ]
+      },
+      {
+        "p": "You record how far a toy car rolls each time. What is this called?",
+        "opts": [
+          "Collecting data",
+          "Guessing",
+          "Painting"
+        ]
+      },
+      {
+        "p": "A seesaw goes up and down again and again. This is…",
+        "opts": [
+          "a pattern of motion",
+          "a chemical change",
+          "a kind of rock"
+        ]
+      },
+      {
+        "p": "A swing goes back and forth 5 times in 10 seconds. One back-and-forth takes about…",
+        "opts": [
+          "2 seconds",
+          "5 seconds",
+          "10 seconds"
+        ]
+      },
+      {
+        "p": "Which is NOT a repeating motion?",
+        "opts": [
+          "A ball that is kicked once into a net",
+          "A clock pendulum",
+          "A swing"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Magnets and Static",
+    "i": "🧲",
+    "std": "3-PS2-3",
+    "qs": [
+      {
+        "p": "What does a magnet attract?",
+        "v": "🧲",
+        "opts": [
+          "Iron and steel",
+          "Wood",
+          "Plastic"
+        ]
+      },
+      {
+        "p": "What are the two ends of a magnet called?",
+        "opts": [
+          "The north pole and the south pole",
+          "The top hat and the bottom hat",
+          "The red light and the green light"
+        ]
+      },
+      {
+        "p": "What happens when a north pole is put near a south pole?",
+        "opts": [
+          "They attract",
+          "They repel",
+          "Nothing happens"
+        ]
+      },
+      {
+        "p": "What happens when two north poles are put near each other?",
+        "opts": [
+          "They push apart",
+          "They pull together",
+          "They melt"
+        ]
+      },
+      {
+        "p": "Is a magnet's pull stronger close up or far away?",
+        "opts": [
+          "Close up",
+          "Far away",
+          "It is the same everywhere"
+        ]
+      },
+      {
+        "p": "Will a magnet pick up a steel paper clip?",
+        "v": "📎",
+        "opts": [
+          "Yes",
+          "No",
+          "Only at night"
+        ]
+      },
+      {
+        "p": "Will a magnet pick up an aluminum soda can?",
+        "v": "🥫",
+        "opts": [
+          "No, aluminum is not magnetic",
+          "Yes, all metals are magnetic",
+          "Only if the can is empty"
+        ]
+      },
+      {
+        "p": "Can a magnet pull through a thin sheet of paper?",
+        "opts": [
+          "Yes",
+          "No",
+          "Only through wood"
+        ]
+      },
+      {
+        "p": "You rub a balloon on your hair, then hold it close to your hair. What happens?",
+        "v": "🎈",
+        "opts": [
+          "Your hair is pulled toward the balloon",
+          "Your hair turns blue",
+          "The balloon pops by itself"
+        ]
+      },
+      {
+        "p": "What force makes a rubbed balloon stick to a wall?",
+        "opts": [
+          "Static electricity",
+          "Wind",
+          "Friction from the floor"
+        ]
+      },
+      {
+        "p": "Which is a good use for a magnet?",
+        "opts": [
+          "Keeping a fridge door closed",
+          "Making a sandwich",
+          "Watering plants"
+        ]
+      },
+      {
+        "p": "Does a magnet have to touch an object to move it?",
+        "opts": [
+          "No, it can pull from a distance",
+          "Yes, always",
+          "Only if the object is wet"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🧲",
+        "say": "Magnets can pull without touching! Let’s see this invisible force.",
+        "show": "🧲 ~~~ 📎"
+      },
+      {
+        "e": "📎",
+        "say": "Magnets attract things made of iron, like paper clips and nails.",
+        "show": "🧲 → 📎 ✔\n🧲 → 🪵 ✗",
+        "try": {
+          "p": "A magnet picks up…",
+          "opts": [
+            "an iron nail",
+            "a wooden stick",
+            "a plastic cup"
+          ]
+        }
+      },
+      {
+        "e": "↔️",
+        "say": "Opposite poles attract. Same poles repel, or push apart.",
+        "show": "N S → N S  pull\nN N ← →  push",
+        "try": {
+          "p": "North meets north. They…",
+          "opts": [
+            "push apart",
+            "stick",
+            "melt"
+          ]
+        }
+      },
+      {
+        "e": "📏",
+        "say": "Closer magnets pull harder. Far away the pull is weak.",
+        "show": "🧲📎 strong\n🧲 ——— 📎 weak",
+        "try": {
+          "p": "Magnet force is stronger when…",
+          "opts": [
+            "closer",
+            "farther",
+            "colder"
+          ]
+        }
+      },
+      {
+        "e": "🎈",
+        "say": "Rub a balloon on your hair. Static electricity makes hair stand up!",
+        "show": "🎈 + 💇 → hair ↑",
+        "try": {
+          "p": "Static can pull…",
+          "opts": [
+            "hair",
+            "rocks",
+            "sunlight"
+          ]
+        }
+      },
+      {
+        "e": "🛠️",
+        "say": "People use magnets to solve problems, like fridge doors and latches.",
+        "show": "🚪🧲 closes tight",
+        "try": {
+          "p": "Which uses a magnet?",
+          "opts": [
+            "fridge door",
+            "spoon",
+            "pillow"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Magnets and static push or pull without touching.",
+        "show": "🧲🎈 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Design with Magnets",
+    "i": "🔧",
+    "std": "3-PS2-4, 3-5-ETS1-1",
+    "steps": [
+      {
+        "e": "🚪💨",
+        "say": "Your cabinet door keeps swinging open. Could a magnet solve this problem?",
+        "show": "🚪 opens… 😩"
+      },
+      {
+        "e": "📋❓",
+        "say": "First define the problem. What must the solution do? These goals are called criteria.",
+        "show": "✅ criteria: door stays shut\n✅ easy to open",
+        "try": {
+          "p": "What the solution must do is called the…",
+          "opts": [
+            "criteria",
+            "constraint",
+            "pole"
+          ]
+        }
+      },
+      {
+        "e": "⛔💲",
+        "say": "Constraints are limits, like cost, size or materials. Our latch must be small and cheap.",
+        "show": "⛔ constraints: small, cheap",
+        "try": {
+          "p": "Only having two magnets to use is a…",
+          "opts": [
+            "constraint",
+            "criterion",
+            "prediction"
+          ]
+        }
+      },
+      {
+        "e": "🧲🚪",
+        "say": "Idea: put a magnet on the door and a steel plate on the frame. The pull keeps it shut.",
+        "show": "🚪🧲 ⇄ ⬛ steel on frame",
+        "try": {
+          "p": "A magnet will stick to a…",
+          "opts": [
+            "steel plate",
+            "wooden board",
+            "plastic cup"
+          ]
+        }
+      },
+      {
+        "e": "🧪📏",
+        "say": "Test it. Is it strong enough to stay shut, but easy to pull open? Change the gap or magnet if not.",
+        "show": "too weak → closer magnet\ntoo strong → smaller magnet"
+      },
+      {
+        "e": "🛠️🌍",
+        "say": "Magnets solve many problems: fridge doors, purse snaps, sorting cans at recycling centers.",
+        "show": "🧊 fridge  👜 snap  ♻️ can sorter",
+        "try": {
+          "p": "A recycling center uses magnets to pull out…",
+          "opts": [
+            "steel cans",
+            "glass bottles",
+            "paper"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Define criteria and constraints, design with magnets, then test and improve.",
+        "show": "📋 → 🧲 → 🧪 → 🔧 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What are criteria in a design problem?",
+        "opts": [
+          "What the solution must do",
+          "The limits on the design",
+          "The magnet’s poles"
+        ]
+      },
+      {
+        "p": "What are constraints?",
+        "opts": [
+          "Limits like cost, size or materials",
+          "Goals the design must meet",
+          "Things magnets attract"
+        ]
+      },
+      {
+        "p": "A latch must keep a door shut. This is a…",
+        "opts": [
+          "criterion",
+          "constraint",
+          "pole"
+        ]
+      },
+      {
+        "p": "The latch must cost less than one dollar. This is a…",
+        "opts": [
+          "constraint",
+          "criterion",
+          "test result"
+        ]
+      },
+      {
+        "v": "🧲🚪",
+        "p": "Which pair would make a good magnetic door latch?",
+        "opts": [
+          "A magnet and a steel plate",
+          "A magnet and a wood block",
+          "Two pieces of plastic"
+        ]
+      },
+      {
+        "p": "Your magnet latch is too weak. What could you try?",
+        "opts": [
+          "A stronger magnet or a smaller gap",
+          "A bigger gap",
+          "Painting the door"
+        ]
+      },
+      {
+        "p": "Your latch is so strong the door is hard to open. What could you try?",
+        "opts": [
+          "A weaker magnet",
+          "A second strong magnet",
+          "Gluing the door shut"
+        ]
+      },
+      {
+        "v": "♻️",
+        "p": "How can magnets help at a recycling center?",
+        "opts": [
+          "They pull steel cans out of the trash",
+          "They melt plastic",
+          "They wash bottles"
+        ]
+      },
+      {
+        "p": "Why do engineers test their design?",
+        "opts": [
+          "To see if it meets the criteria",
+          "To break the rules",
+          "To skip planning"
+        ]
+      },
+      {
+        "p": "Two magnets stick only when opposite poles face. If they push apart, you should…",
+        "opts": [
+          "flip one magnet over",
+          "throw them away",
+          "add water"
+        ]
+      },
+      {
+        "p": "Which problem could a magnet help solve?",
+        "opts": [
+          "Keeping a pencil box lid closed",
+          "Making plants grow",
+          "Making rain fall"
+        ]
+      },
+      {
+        "p": "What is the best order for designing?",
+        "opts": [
+          "Define problem, design, test, improve",
+          "Test, give up, define",
+          "Build first, never test"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Life Cycles",
+    "i": "🦋",
+    "std": "3-LS1-1",
+    "qs": [
+      {
+        "p": "What is the first stage of a butterfly's life cycle?",
+        "v": "🦋",
+        "opts": [
+          "Egg",
+          "Butterfly",
+          "Chrysalis"
+        ]
+      },
+      {
+        "p": "What hatches from a butterfly egg?",
+        "opts": [
+          "A caterpillar",
+          "A tadpole",
+          "A chick"
+        ]
+      },
+      {
+        "p": "What does a caterpillar form before it becomes a butterfly?",
+        "v": "🐛",
+        "opts": [
+          "A chrysalis",
+          "A nest",
+          "A web"
+        ]
+      },
+      {
+        "p": "What is a young frog with a tail that lives in water called?",
+        "v": "🐸",
+        "opts": [
+          "A tadpole",
+          "A caterpillar",
+          "A cub"
+        ]
+      },
+      {
+        "p": "What does a seed grow into first?",
+        "v": "🌱",
+        "opts": [
+          "A seedling",
+          "A fruit",
+          "A tall tree"
+        ]
+      },
+      {
+        "p": "What do all life cycles include?",
+        "opts": [
+          "Birth, growth, reproduction, and death",
+          "Only flying",
+          "Only swimming"
+        ]
+      },
+      {
+        "p": "Which animal does not go through a tadpole stage?",
+        "opts": [
+          "A chicken",
+          "A frog",
+          "A toad"
+        ]
+      },
+      {
+        "p": "What do adult flowering plants make to start new plants?",
+        "opts": [
+          "Seeds",
+          "Shells",
+          "Feathers"
+        ]
+      },
+      {
+        "p": "Where does a tadpole live?",
+        "opts": [
+          "In water",
+          "In a tree",
+          "Underground"
+        ]
+      },
+      {
+        "p": "How does a chicken's life cycle begin?",
+        "v": "🐔",
+        "opts": [
+          "With an egg",
+          "With a tadpole",
+          "With a seed"
+        ]
+      },
+      {
+        "p": "Why do living things reproduce?",
+        "opts": [
+          "To make new living things so their kind continues",
+          "To get bigger",
+          "To change color"
+        ]
+      },
+      {
+        "p": "A butterfly lays eggs. What does this mean for the life cycle?",
+        "opts": [
+          "The cycle starts again",
+          "The eggs turn into rocks",
+          "The cycle ends forever"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🦋",
+        "say": "A caterpillar turns into a butterfly! Every living thing has a life cycle.",
+        "show": "🥚 → 🐛 → 🛌 → 🦋"
+      },
+      {
+        "e": "🔁",
+        "say": "A life cycle has birth, growth, reproduction and death.",
+        "show": "born → grow → babies → die",
+        "try": {
+          "p": "Which is part of every life cycle?",
+          "opts": [
+            "growth",
+            "flying",
+            "swimming"
+          ]
+        }
+      },
+      {
+        "e": "🐸",
+        "say": "Frogs change from egg to tadpole to froglet to frog.",
+        "show": "🥚 → 🐟 tadpole → 🐸",
+        "try": {
+          "p": "A baby frog is called a…",
+          "opts": [
+            "tadpole",
+            "kitten",
+            "cub"
+          ]
+        }
+      },
+      {
+        "e": "🦋",
+        "say": "Butterflies go egg, larva, pupa, adult. This is complete metamorphosis.",
+        "show": "🥚 → 🐛 larva → pupa → 🦋",
+        "try": {
+          "p": "The caterpillar stage is the…",
+          "opts": [
+            "larva",
+            "pupa",
+            "egg"
+          ]
+        }
+      },
+      {
+        "e": "🌱",
+        "say": "Plants have life cycles too: seed, sprout, adult plant, flower, new seeds.",
+        "show": "🌰 → 🌱 → 🌻 → 🌰",
+        "try": {
+          "p": "A plant life cycle starts with a…",
+          "opts": [
+            "seed",
+            "flower pot",
+            "leaf"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Wonderful! Life cycles go round and round.",
+        "show": "🔁 🥚🌰 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Traits and Environment",
+    "i": "🧬",
+    "std": "3-LS3-1, 3-LS3-2",
+    "qs": [
+      {
+        "p": "What is a trait?",
+        "opts": [
+          "A feature, like eye color",
+          "A type of weather",
+          "A tool"
+        ]
+      },
+      {
+        "p": "Where do inherited traits come from?",
+        "v": "👪",
+        "opts": [
+          "Parents",
+          "Friends",
+          "Television"
+        ]
+      },
+      {
+        "p": "Which trait is learned, not inherited?",
+        "opts": [
+          "Riding a bike",
+          "Eye color",
+          "The shape of your nose"
+        ]
+      },
+      {
+        "p": "Puppies from the same litter look a little different. What is this called?",
+        "v": "🐶",
+        "opts": [
+          "Variation",
+          "Gravity",
+          "Erosion"
+        ]
+      },
+      {
+        "p": "A plant gets too little water. How might it grow?",
+        "opts": [
+          "Shorter and weaker",
+          "Taller and stronger",
+          "Exactly the same"
+        ]
+      },
+      {
+        "p": "Flamingos are pink because of what?",
+        "v": "🦩",
+        "opts": [
+          "The food they eat",
+          "Paint from people",
+          "The color of the sky"
+        ]
+      },
+      {
+        "p": "Why is a moth that matches tree bark more likely to survive?",
+        "opts": [
+          "Birds have a hard time seeing it",
+          "It flies faster",
+          "It is louder"
+        ]
+      },
+      {
+        "p": "Which trait helps a polar bear survive in the cold?",
+        "opts": [
+          "Thick fur",
+          "Thin skin",
+          "Bright red color"
+        ]
+      },
+      {
+        "p": "A white rabbit lives in a snowy place. How does its fur help it?",
+        "v": "🐇❄️",
+        "opts": [
+          "Foxes have a harder time finding it",
+          "Foxes find it more easily",
+          "It makes the rabbit faster than a car"
+        ]
+      },
+      {
+        "p": "Can a scar from a cut be passed down to your children?",
+        "opts": [
+          "No",
+          "Yes",
+          "Only in summer"
+        ]
+      },
+      {
+        "p": "A cactus stores water inside its stem. Where does that trait help it survive?",
+        "v": "🌵",
+        "opts": [
+          "In a dry desert",
+          "On the ocean floor",
+          "In a rainy swamp"
+        ]
+      },
+      {
+        "p": "What can happen to living things that cannot survive well in their habitat?",
+        "opts": [
+          "They may move away or die",
+          "They always grow stronger",
+          "They turn into rocks"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🐱",
+        "say": "Why does a kitten have its mom’s stripes? Traits come from parents!",
+        "show": "🐈 stripes → 🐱 stripes"
+      },
+      {
+        "e": "🧬",
+        "say": "Inherited traits come from parents, like eye color or fur color.",
+        "show": "👩 brown eyes → 👧 brown eyes",
+        "try": {
+          "p": "Eye color is…",
+          "opts": [
+            "inherited",
+            "learned",
+            "bought"
+          ]
+        }
+      },
+      {
+        "e": "🌳",
+        "say": "The environment can change traits. A plant in shade may grow tall and thin.",
+        "show": "☀️ 🌿 bushy\n🌥️ 🌱 thin",
+        "try": {
+          "p": "A dog that eats too much gets heavy. This is from…",
+          "opts": [
+            "environment",
+            "parents only",
+            "magic"
+          ]
+        }
+      },
+      {
+        "e": "🎨",
+        "say": "Small differences can help survival. Darker moths hide better on dark trees.",
+        "show": "🌑🌳 + 🦋dark = safe",
+        "try": {
+          "p": "Why do some animals blend in?",
+          "opts": [
+            "to hide from predators",
+            "to be cold",
+            "to sleep"
+          ]
+        }
+      },
+      {
+        "e": "🐺",
+        "say": "Living in groups helps animals survive, like wolves hunting together.",
+        "show": "🐺🐺🐺 → 🦌 hunt",
+        "try": {
+          "p": "Fish swim in schools to…",
+          "opts": [
+            "stay safe",
+            "get lost",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "e": "🌊",
+        "say": "If a habitat changes, some living things survive, some move, some die.",
+        "show": "🏞️ dries → 🐟 ✗ 🦎 ✔",
+        "try": {
+          "p": "If a pond dries up, fish…",
+          "opts": [
+            "cannot survive",
+            "grow legs fast",
+            "fly away"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Traits come from parents and the environment.",
+        "show": "🧬 + 🌳 = traits ✅"
+      }
+    ]
+  },
+  {
+    "t": "Different Traits, Better Chances",
+    "i": "🦋",
+    "std": "3-LS4-2",
+    "steps": [
+      {
+        "e": "🦌🦌",
+        "say": "Look at a herd of deer. They are the same kind, but not exactly alike. Do the differences matter?",
+        "show": "🦌 fast  🦌 slow  🦌 big"
+      },
+      {
+        "e": "🔍🐟",
+        "say": "Animals of the same kind have small differences in traits, like color, size or speed.",
+        "show": "🐟 dark  🐟 light  🐟 spotted",
+        "try": {
+          "p": "Animals of the same kind are…",
+          "opts": [
+            "a little different from each other",
+            "exactly the same",
+            "different kinds"
+          ]
+        }
+      },
+      {
+        "e": "🐛🍃",
+        "say": "Green caterpillars on green leaves are hard for birds to see. They survive more often.",
+        "show": "🐛 green on 🍃 = hidden ✅\n🐛 brown on 🍃 = seen ❌",
+        "try": {
+          "p": "On green leaves, which caterpillar is safer?",
+          "opts": [
+            "the green one",
+            "the bright red one",
+            "the white one"
+          ]
+        }
+      },
+      {
+        "e": "🌵🌱",
+        "say": "Plants vary too. Plants with deeper roots can reach water and survive a dry year.",
+        "show": "🌱 short roots ❌\n🌿 deep roots ✅ dry year",
+        "try": {
+          "p": "In a dry year, which plant does better?",
+          "opts": [
+            "one with deep roots",
+            "one with short roots",
+            "one with no roots"
+          ]
+        }
+      },
+      {
+        "e": "👶🐣",
+        "say": "Survivors have young, and the young often get the helpful trait from their parents.",
+        "show": "✅ survivor → 🐣 gets trait",
+        "try": {
+          "p": "Animals that survive can…",
+          "opts": [
+            "have young with their traits",
+            "change into rocks",
+            "never have young"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Small differences in traits can help some living things survive, find mates and reproduce.",
+        "show": "different traits → better chances ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is variation?",
+        "opts": [
+          "Small differences in traits among the same kind",
+          "Every animal being the same",
+          "A kind of weather"
+        ]
+      },
+      {
+        "v": "🐛🍃",
+        "p": "Why do green caterpillars survive better on green leaves?",
+        "opts": [
+          "Birds have a harder time seeing them",
+          "They are bigger",
+          "They taste better"
+        ]
+      },
+      {
+        "p": "Which trait could help a rabbit escape a fox?",
+        "opts": [
+          "Running faster",
+          "Having a brighter color",
+          "Being slower"
+        ]
+      },
+      {
+        "v": "🦚",
+        "p": "A male peacock has a big, bright tail. How can this help him?",
+        "opts": [
+          "It helps him attract a mate",
+          "It keeps him warm",
+          "It helps him swim"
+        ]
+      },
+      {
+        "p": "In a dry year, which plants are more likely to survive?",
+        "opts": [
+          "Plants with deeper roots",
+          "Plants with tiny roots",
+          "Plants with no leaves"
+        ]
+      },
+      {
+        "v": "❄️🐇",
+        "p": "In snowy places, which hare is harder for a fox to see?",
+        "opts": [
+          "A white hare",
+          "A brown hare",
+          "A black hare"
+        ]
+      },
+      {
+        "p": "Why do helpful traits become more common over time?",
+        "opts": [
+          "Survivors pass them to their young",
+          "Animals buy them",
+          "They come from the weather"
+        ]
+      },
+      {
+        "p": "Which beak would help a bird crack hard seeds?",
+        "opts": [
+          "A thick, strong beak",
+          "A thin, weak beak",
+          "No beak"
+        ]
+      },
+      {
+        "p": "Some cactus plants have more spines. What advantage might this give?",
+        "opts": [
+          "Fewer animals eat them",
+          "They grow faster in the dark",
+          "They make more noise"
+        ]
+      },
+      {
+        "p": "Two dogs of the same breed run at different speeds. This is an example of…",
+        "opts": [
+          "variation",
+          "a habitat",
+          "erosion"
+        ]
+      },
+      {
+        "p": "A trait that helps a living thing survive gives it…",
+        "opts": [
+          "an advantage",
+          "a problem",
+          "no change"
+        ]
+      },
+      {
+        "p": "Which is NOT an advantage?",
+        "opts": [
+          "Bright color on a prey animal that hides in grass",
+          "Camouflage",
+          "Strong legs for running"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Animals Living in Groups",
+    "i": "🐺",
+    "std": "3-LS2-1",
+    "steps": [
+      {
+        "e": "🐜",
+        "say": "One ant cannot carry a big crumb, but many ants can! Some animals live in groups.",
+        "show": "🐜🐜🐜 → 🍞 together"
+      },
+      {
+        "e": "🐺",
+        "say": "Wolves hunt in packs. Working together helps them catch food.",
+        "show": "🐺🐺🐺 pack → 🍖",
+        "try": {
+          "p": "Wolves living together are called a…",
+          "opts": [
+            "pack",
+            "school",
+            "hive"
+          ]
+        }
+      },
+      {
+        "e": "🐟",
+        "say": "Fish swim in schools. Being in a big group helps protect them from enemies.",
+        "show": "🐟🐟🐟🐟 school vs 🦈",
+        "try": {
+          "p": "Fish swim in groups to…",
+          "opts": [
+            "stay safe",
+            "get lost",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "e": "🐝",
+        "say": "Bees live in a hive. Each bee has a job: the queen lays eggs, workers find food.",
+        "show": "🐝 queen 👑 lays eggs\n🐝 workers → 🌸 food",
+        "try": {
+          "p": "In a hive, the queen bee…",
+          "opts": [
+            "lays eggs",
+            "hunts lions",
+            "builds dams"
+          ]
+        }
+      },
+      {
+        "e": "🐘",
+        "say": "Elephants live in herds and care for the babies together.",
+        "show": "🐘🐘🐘 herd protects 🐘 baby",
+        "try": {
+          "p": "Group living helps animals…",
+          "opts": [
+            "survive",
+            "get sick",
+            "get lost"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Groups help animals get food, stay safe and raise young.",
+        "show": "🐺 pack  🐟 school  🐝 hive  🐘 herd ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Why do some animals live in groups?",
+        "opts": [
+          "To help each other survive",
+          "To get lost",
+          "To fight their babies"
+        ]
+      },
+      {
+        "p": "A group of wolves is a…",
+        "v": "🐺",
+        "opts": [
+          "pack",
+          "school",
+          "hive"
+        ]
+      },
+      {
+        "p": "A group of fish is a…",
+        "v": "🐟",
+        "opts": [
+          "school",
+          "herd",
+          "pack"
+        ]
+      },
+      {
+        "p": "Where do honeybees live together?",
+        "opts": [
+          "In a hive",
+          "In a den alone",
+          "In the sea"
+        ]
+      },
+      {
+        "p": "Which bee lays the eggs?",
+        "opts": [
+          "The queen",
+          "The workers",
+          "No bee"
+        ]
+      },
+      {
+        "p": "How does a big school of fish help each fish?",
+        "opts": [
+          "It is harder for enemies to catch one",
+          "It makes them slower",
+          "It makes them hungry"
+        ]
+      },
+      {
+        "p": "Wolves hunting together can…",
+        "opts": [
+          "catch bigger food",
+          "catch nothing",
+          "stop eating"
+        ]
+      },
+      {
+        "p": "A group of elephants is a…",
+        "v": "🐘",
+        "opts": [
+          "herd",
+          "pack",
+          "flock"
+        ]
+      },
+      {
+        "p": "Ants carrying a big crumb together shows…",
+        "v": "🐜",
+        "opts": [
+          "teamwork",
+          "laziness",
+          "sleeping"
+        ]
+      },
+      {
+        "p": "A group of birds is a…",
+        "opts": [
+          "flock",
+          "school",
+          "hive"
+        ]
+      },
+      {
+        "p": "In a herd, adults protect the…",
+        "opts": [
+          "young",
+          "rocks",
+          "trees"
+        ]
+      },
+      {
+        "p": "Do all animals live in groups?",
+        "opts": [
+          "No, some live alone",
+          "Yes, all of them",
+          "Only fish do"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Can It Survive Here?",
+    "i": "🏞️",
+    "std": "3-LS4-3, 3-LS4-4",
+    "steps": [
+      {
+        "e": "🐟🏜️",
+        "say": "Could a fish live in the desert? No way! Every habitat fits some living things better than others.",
+        "show": "🐟 + 🏜️ = ❌"
+      },
+      {
+        "e": "🏡🌍",
+        "say": "In a habitat, some organisms survive well, some survive less well, and some cannot survive at all.",
+        "show": "✅ well  ⚠️ less well  ❌ not at all",
+        "try": {
+          "p": "A cactus in a desert survives…",
+          "opts": [
+            "well",
+            "not at all",
+            "only underwater"
+          ]
+        }
+      },
+      {
+        "e": "🐫🐻‍❄️",
+        "say": "A camel survives well in a hot desert. A polar bear would not survive there at all.",
+        "show": "🏜️ 🐫 ✅  🐻‍❄️ ❌",
+        "try": {
+          "p": "Which animal would NOT survive in a hot desert?",
+          "opts": [
+            "a polar bear",
+            "a camel",
+            "a lizard"
+          ]
+        }
+      },
+      {
+        "e": "🌲⚠️",
+        "say": "A deer can live in a city park, but less well than in a forest. It has less food and space.",
+        "show": "🌲 forest: ✅\n🏙️ park: ⚠️ less well",
+        "try": {
+          "p": "A deer in a small city park survives…",
+          "opts": [
+            "less well",
+            "better than in a forest",
+            "under the sea"
+          ]
+        }
+      },
+      {
+        "e": "🌊🏚️",
+        "say": "When a habitat changes, like a flood or a new road, some plants and animals move, some adapt and some die.",
+        "show": "🏞️ changes → move 🏃  adapt  ❌",
+        "try": {
+          "p": "A forest is cut down. Some animals may…",
+          "opts": [
+            "move to a new place",
+            "turn into trees",
+            "grow wings"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Traits decide how well a living thing survives in a habitat, and changes can help or hurt.",
+        "show": "traits + habitat = survival ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Which survives well in the ocean?",
+        "opts": [
+          "A whale",
+          "A camel",
+          "A cactus"
+        ]
+      },
+      {
+        "v": "🌵",
+        "p": "Why does a cactus survive well in the desert?",
+        "opts": [
+          "It stores water in its thick stem",
+          "It needs lots of rain",
+          "It grows in snow"
+        ]
+      },
+      {
+        "p": "A frog needs water to keep its skin wet. In a dry desert it would survive…",
+        "opts": [
+          "poorly or not at all",
+          "very well",
+          "better than a camel"
+        ]
+      },
+      {
+        "v": "🐻‍❄️",
+        "p": "Which habitat is best for a polar bear?",
+        "opts": [
+          "The cold Arctic",
+          "A hot desert",
+          "A tropical beach"
+        ]
+      },
+      {
+        "p": "What does it mean to survive less well?",
+        "opts": [
+          "To live, but with more trouble finding what it needs",
+          "To live perfectly",
+          "To be a rock"
+        ]
+      },
+      {
+        "p": "A pond dries up. What happens to the fish?",
+        "opts": [
+          "They cannot survive",
+          "They move to the desert",
+          "They grow legs right away"
+        ]
+      },
+      {
+        "p": "A new road splits a forest. What problem can animals have?",
+        "opts": [
+          "Less space and food",
+          "More food than ever",
+          "No problems at all"
+        ]
+      },
+      {
+        "p": "Which trait helps an animal survive in a cold place?",
+        "opts": [
+          "Thick fur",
+          "Thin skin",
+          "No fat"
+        ]
+      },
+      {
+        "p": "Why do some birds fly to a new place when a lake dries up?",
+        "opts": [
+          "To find water and food",
+          "To get lost",
+          "To find snow"
+        ]
+      },
+      {
+        "p": "Which plant would survive best in a dark rainforest floor?",
+        "opts": [
+          "A plant with big leaves to catch dim light",
+          "A cactus",
+          "A plant that needs dry sand"
+        ]
+      },
+      {
+        "p": "When the environment changes, some living things…",
+        "opts": [
+          "move, adapt or die",
+          "all stay exactly the same",
+          "become nonliving"
+        ]
+      },
+      {
+        "p": "People plant trees where a forest was cut. How can this help?",
+        "opts": [
+          "It brings back a habitat for animals",
+          "It makes the land a desert",
+          "It scares all animals away"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Fossils and Changing Habitats",
+    "i": "🦴",
+    "std": "3-LS4-1, 3-LS4-4",
+    "qs": [
+      {
+        "p": "What is a fossil?",
+        "opts": [
+          "The remains or traces of a living thing from long ago",
+          "A new toy",
+          "A kind of cloud"
+        ]
+      },
+      {
+        "p": "Which one is a fossil?",
+        "opts": [
+          "A dinosaur footprint in rock",
+          "A plastic bottle",
+          "A puddle"
+        ]
+      },
+      {
+        "p": "Where are fossils usually found?",
+        "v": "🪨",
+        "opts": [
+          "In rock",
+          "In the clouds",
+          "In ocean waves"
+        ]
+      },
+      {
+        "p": "A fish fossil is found in a desert. What does that tell us?",
+        "v": "🐟🏜️",
+        "opts": [
+          "The area was once covered by water",
+          "Fish used to swim in sand",
+          "Someone dropped it yesterday"
+        ]
+      },
+      {
+        "p": "Fossils of palm trees are found in a very cold place. What does that suggest?",
+        "v": "🌴❄️",
+        "opts": [
+          "The climate there was once warm",
+          "Palm trees love snow",
+          "The climate never changed"
+        ]
+      },
+      {
+        "p": "What can fossils teach us?",
+        "opts": [
+          "What living things were like long ago",
+          "Tomorrow's weather",
+          "How to bake bread"
+        ]
+      },
+      {
+        "p": "We know about dinosaurs mostly from what?",
+        "v": "🦕",
+        "opts": [
+          "Fossils",
+          "Photos taken long ago",
+          "Dinosaurs living in parks today"
+        ]
+      },
+      {
+        "p": "What does extinct mean?",
+        "opts": [
+          "A kind of living thing has died out completely",
+          "An animal is sleeping",
+          "An animal is very big"
+        ]
+      },
+      {
+        "p": "A forest is cut down. What might happen to the animals that lived there?",
+        "opts": [
+          "They may move, struggle, or die",
+          "They all get bigger",
+          "Nothing changes for them"
+        ]
+      },
+      {
+        "p": "How does a wildlife bridge over a highway help animals?",
+        "v": "🌉🦌",
+        "opts": [
+          "It lets them cross safely",
+          "It lets them drive cars",
+          "It takes away their homes"
+        ]
+      },
+      {
+        "p": "What is a scientist who studies fossils called?",
+        "opts": [
+          "A paleontologist",
+          "A pilot",
+          "A chef"
+        ]
+      },
+      {
+        "p": "Some fossils look a lot like animals alive today. What does that tell us?",
+        "opts": [
+          "Some living things today are related to living things from long ago",
+          "All fossils are fake",
+          "Animals never lived long ago"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🦖",
+        "say": "Dinosaurs lived long ago. How do we know? Fossils!",
+        "show": "🦴 → 🦖"
+      },
+      {
+        "e": "🪨",
+        "say": "A fossil is the remains or print of a living thing from long ago, kept in rock.",
+        "show": "🐚 → mud → 🪨 fossil",
+        "try": {
+          "p": "Fossils are usually found in…",
+          "opts": [
+            "rock",
+            "clouds",
+            "the ocean surface"
+          ]
+        }
+      },
+      {
+        "e": "🐚",
+        "say": "Fossils tell us about old habitats. Sea shells on a mountain mean it was once under the sea.",
+        "show": "⛰️ + 🐚 fossil\n= sea long ago 🌊",
+        "try": {
+          "p": "Fish fossils in a desert show it was once…",
+          "opts": [
+            "water",
+            "ice cream",
+            "a forest fire"
+          ]
+        }
+      },
+      {
+        "e": "🌴",
+        "say": "Palm fossils in a cold place mean it was once warm.",
+        "show": "❄️ now  🌴 fossil\n= warm long ago",
+        "try": {
+          "p": "Fossils help us learn about…",
+          "opts": [
+            "the past",
+            "tomorrow’s weather",
+            "TV shows"
+          ]
+        }
+      },
+      {
+        "e": "🚧",
+        "say": "When habitats change today, people can help, like building bridges for animals.",
+        "show": "🛣️ + 🌉 → 🦌 crosses",
+        "try": {
+          "p": "Which helps animals when habitats change?",
+          "opts": [
+            "wildlife bridges",
+            "more litter",
+            "cutting all trees"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Awesome! Fossils are clues to Earth’s past habitats.",
+        "show": "🦴🐚🪨 = clues ✅"
+      }
+    ]
+  },
+  {
+    "t": "Weather, Climate and Hazards",
+    "i": "⛈️",
+    "std": "3-ESS2-1, 3-ESS2-2, 3-ESS3-1",
+    "qs": [
+      {
+        "p": "What is weather?",
+        "opts": [
+          "What the air is like at a certain time and place",
+          "The usual weather over many years",
+          "A kind of rock"
+        ]
+      },
+      {
+        "p": "What is climate?",
+        "opts": [
+          "The usual weather in a place over many years",
+          "Today's weather only",
+          "A thermometer"
+        ]
+      },
+      {
+        "p": "Which tool measures temperature?",
+        "v": "🌡️",
+        "opts": [
+          "A thermometer",
+          "A ruler",
+          "A scale"
+        ]
+      },
+      {
+        "p": "Which tool measures how much rain fell?",
+        "v": "🌧️",
+        "opts": [
+          "A rain gauge",
+          "A magnet",
+          "A clock"
+        ]
+      },
+      {
+        "p": "A place is hot and dry almost every year. What kind of climate does it have?",
+        "v": "🏜️",
+        "opts": [
+          "A desert climate",
+          "A polar climate",
+          "A rainforest climate"
+        ]
+      },
+      {
+        "p": "Which weather hazard has spinning winds shaped like a funnel?",
+        "v": "🌪️",
+        "opts": [
+          "A tornado",
+          "A drizzle",
+          "A rainbow"
+        ]
+      },
+      {
+        "p": "What helps protect a building from lightning?",
+        "v": "⚡",
+        "opts": [
+          "A lightning rod",
+          "A paper roof",
+          "An open window"
+        ]
+      },
+      {
+        "p": "What helps protect a town near a river from flooding?",
+        "opts": [
+          "A flood wall",
+          "A bigger mailbox",
+          "A taller flagpole"
+        ]
+      },
+      {
+        "p": "Why do scientists make graphs of weather data?",
+        "v": "📊",
+        "opts": [
+          "To find patterns and predict weather",
+          "To make art only",
+          "To change the weather"
+        ]
+      },
+      {
+        "p": "In most of the United States, which season is usually the coldest?",
+        "opts": [
+          "Winter",
+          "Summer",
+          "Spring"
+        ]
+      },
+      {
+        "p": "Where do hurricanes form?",
+        "v": "🌀",
+        "opts": [
+          "Over warm ocean water",
+          "Over dry deserts",
+          "On snowy mountains"
+        ]
+      },
+      {
+        "p": "What should you do during a tornado warning?",
+        "opts": [
+          "Go to a safe room on the lowest floor, away from windows",
+          "Go outside to watch",
+          "Stand next to a window"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "⛈️",
+        "say": "Today is sunny, tomorrow may rain. Let’s learn weather and climate!",
+        "show": "☀️ 🌧️ ❄️ 🌪️"
+      },
+      {
+        "e": "🌡️",
+        "say": "Weather is the air outside today: temperature, rain, wind.",
+        "show": "🌡️ 86°F (30°C)  💨 windy",
+        "try": {
+          "p": "Weather tells us about…",
+          "opts": [
+            "today",
+            "the past 100 years",
+            "rocks"
+          ]
+        }
+      },
+      {
+        "e": "📊",
+        "say": "We record weather in tables and graphs to find patterns.",
+        "show": "Mon ☀️ 88°F (31°C)\nTue 🌧️ 75°F (24°C)",
+        "try": {
+          "p": "Graphs help us find weather…",
+          "opts": [
+            "patterns",
+            "fossils",
+            "magnets"
+          ]
+        }
+      },
+      {
+        "e": "🌍",
+        "say": "Climate is the usual weather of a place over many years.",
+        "show": "🏜️ Egypt: hot, dry\n🧊 Alaska: cold",
+        "try": {
+          "p": "Climate is weather over…",
+          "opts": [
+            "many years",
+            "one day",
+            "one hour"
+          ]
+        }
+      },
+      {
+        "e": "🌪️",
+        "say": "Hazards like floods and hurricanes can be dangerous.",
+        "show": "🌊 flood  🌀 hurricane",
+        "try": {
+          "p": "Which is a weather hazard?",
+          "opts": [
+            "tornado",
+            "rainbow",
+            "breeze"
+          ]
+        }
+      },
+      {
+        "e": "🛡️",
+        "say": "People reduce harm with storm shelters, levees and warnings.",
+        "show": "⚠️ warning → 🏠 shelter",
+        "try": {
+          "p": "A levee helps stop…",
+          "opts": [
+            "floods",
+            "snow",
+            "sunshine"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Weather is today, climate is long term, and we can stay safe.",
+        "show": "☀️ today  🌍 years ✅"
+      }
+    ]
+  },
+  {
+    "t": "Weather Hazards: Design Solutions",
+    "i": "🌪️",
+    "std": "3-ESS3-1, 3-5-ETS1-2",
+    "steps": [
+      {
+        "e": "⛈️🏠",
+        "say": "A big storm is coming. How do people keep homes and families safe? Engineers design solutions!",
+        "show": "⛈️ → 🏠 ❓"
+      },
+      {
+        "e": "⚠️🌊",
+        "say": "Weather hazards include floods, strong winds, hurricanes, tornadoes, lightning and heat waves.",
+        "show": "🌊 flood  🌀 hurricane  ⚡ lightning",
+        "try": {
+          "p": "Which is a weather hazard?",
+          "opts": [
+            "a flood",
+            "a rainbow",
+            "a light breeze"
+          ]
+        }
+      },
+      {
+        "e": "🧱🌊",
+        "say": "Flood walls, levees and houses on stilts keep water away from homes.",
+        "show": "🏠 on stilts ⬆ 🌊 below",
+        "try": {
+          "p": "Houses on stilts help protect against…",
+          "opts": [
+            "floods",
+            "heat",
+            "snowmen"
+          ]
+        }
+      },
+      {
+        "e": "⚡📍",
+        "say": "A lightning rod gives lightning a safe path into the ground, away from the building.",
+        "show": "⚡ → 📍 rod → ⬇️ ground",
+        "try": {
+          "p": "A lightning rod sends lightning…",
+          "opts": [
+            "safely into the ground",
+            "into the house",
+            "back to the cloud"
+          ]
+        }
+      },
+      {
+        "e": "🌀🪟",
+        "say": "Storm shutters cover windows in hurricanes. Strong roofs are tied down so wind can’t lift them.",
+        "show": "🪟 + 🛡️ shutters = safe"
+      },
+      {
+        "e": "⚖️🧐",
+        "say": "Engineers compare solutions. Which works best, costs less, and protects the most people?",
+        "show": "🧱 wall: strong, costly\n🌳 wetland: cheap, slow",
+        "try": {
+          "p": "Engineers choose a solution by comparing…",
+          "opts": [
+            "how well it works and its cost",
+            "only its color",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! We cannot stop hazards, but smart designs reduce the harm they cause.",
+        "show": "⚠️ hazard → 🛠️ design → 🏠 safer ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is a weather hazard?",
+        "opts": [
+          "Weather that can cause harm",
+          "Any sunny day",
+          "A weather tool"
+        ]
+      },
+      {
+        "v": "⚡",
+        "p": "What does a lightning rod do?",
+        "opts": [
+          "Carries lightning safely into the ground",
+          "Makes lightning",
+          "Attracts rain"
+        ]
+      },
+      {
+        "p": "Which design protects a town near a river from floods?",
+        "opts": [
+          "A levee or flood wall",
+          "A taller flagpole",
+          "A bigger mailbox"
+        ]
+      },
+      {
+        "v": "🪟🌀",
+        "p": "Why do people put storm shutters on windows?",
+        "opts": [
+          "To stop wind and flying objects from breaking glass",
+          "To let more wind in",
+          "To keep the house dark"
+        ]
+      },
+      {
+        "p": "Why are some houses built on stilts near the coast?",
+        "opts": [
+          "So flood water can flow under them",
+          "So they are closer to the sun",
+          "To keep out birds"
+        ]
+      },
+      {
+        "p": "Which hazard has spinning winds shaped like a funnel?",
+        "opts": [
+          "A tornado",
+          "A heat wave",
+          "A drizzle"
+        ]
+      },
+      {
+        "p": "Why do engineers compare more than one solution?",
+        "opts": [
+          "To choose the one that works best for the cost",
+          "To use more paper",
+          "To make it slower"
+        ]
+      },
+      {
+        "p": "A wall is strong but costs a lot. Planting a wetland is cheaper. What should a town think about?",
+        "opts": [
+          "Cost, how well it works and how long it takes",
+          "Only which one is prettier",
+          "Nothing at all"
+        ]
+      },
+      {
+        "p": "Weather warnings help people by…",
+        "opts": [
+          "giving them time to get safe",
+          "stopping the storm",
+          "making it sunny"
+        ]
+      },
+      {
+        "p": "During a heat wave, which design helps keep people safe?",
+        "opts": [
+          "Cooling centers with shade and water",
+          "Heaters in every room",
+          "Closed windows in cars"
+        ]
+      },
+      {
+        "p": "Can people stop a hurricane from happening?",
+        "opts": [
+          "No, but they can reduce its damage",
+          "Yes, with a big fan",
+          "Yes, by closing windows"
+        ]
+      },
+      {
+        "p": "Strong straps tie a roof to the walls. This protects against…",
+        "opts": [
+          "strong winds",
+          "earthquakes on the moon",
+          "dry soil"
+        ]
+      }
+    ]
+  }
 ]

@@ -57,7 +57,7 @@ for (let g = 1; g <= 6; g++) for (const L of ['ar', 'en']) {
 }
 const LD = path.join(__dirname, 'data-lessons'); const lessonCounts = {};
 for (const subj of ['math', 'science', 'social', 'english', 'arabic', 'islamic']) for (let g = 1; g <= 6; g++) {
-  const whole = ['english', 'arabic', 'islamic'].includes(subj);
+  const whole = true;
   const f = whole ? path.join(LD, `curr-${subj}-g${g}.json`) : path.join(dir, `curr-${subj}-g${g}.json`);
   if (!fs.existsSync(f)) { (whole ? warn : errs).push('missing ' + f); continue; }
   let a; try { a = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { errs.push('parse ' + f + ' ' + e.message); continue; }

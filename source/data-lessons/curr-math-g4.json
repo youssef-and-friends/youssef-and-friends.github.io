@@ -1,46 +1,3102 @@
 [
-{"t":"Multi-Digit Multiplication","steps":[
-{"e":"🚌","say":"23 buses each carry 14 kids. How many kids? Let’s multiply bigger numbers!","show":"23 × 14 = ?"},
-{"e":"🧱","say":"Break the bigger number into place values, then multiply each part.","show":"4 × 236\n= 800 + 120 + 24 = 944","try":{"p":"3 × 125 = ?","opts":["375","365","3125"]}},
-{"e":"🟦","say":"An area model splits both numbers into tens and ones.","show":"23 × 14\n20×10 20×4 3×10 3×4","try":{"p":"Parts of 12 × 15: 10×10, 10×5, 2×10, …","opts":["2×5","1×5","12×5"]}},
-{"e":"➕","say":"Add all the partial products to get the answer.","show":"200 + 80 + 30 + 12\n= 322","try":{"p":"23 × 14 = ?","opts":["322","312","92"]}},
-{"e":"🔟","say":"Multiplying by 10 shifts digits one place left.","show":"34 × 10 = 340\n34 × 20 = 680","try":{"p":"56 × 10 = ?","opts":["560","5,600","66"]}},
-{"e":"⭐","say":"Great! Break apart, multiply each part, then add.","show":"16 × 25 = 400 ✅"}]},
-{"t":"Long Division","steps":[
-{"e":"🎈","say":"96 balloons shared by 4 classes. Long division helps share big numbers.","show":"96 ÷ 4 = ?"},
-{"e":"🪜","say":"Divide one place at a time, starting with the biggest place.","show":"96 ÷ 4\n9 tens ÷ 4 = 2 tens, 1 left","try":{"p":"Which place do you divide first?","opts":["the biggest","the ones","any"]}},
-{"e":"🔁","say":"Bring down, divide, multiply, subtract. Repeat!","show":"16 ones ÷ 4 = 4\n96 ÷ 4 = 24","try":{"p":"84 ÷ 4 = ?","opts":["21","24","12"]}},
-{"e":"🧩","say":"Sometimes some are left over. That is the remainder.","show":"17 ÷ 5 = 3 R2\n5×3=15, 17−15=2","try":{"p":"23 ÷ 4 = ?","opts":["5 R3","6 R1","5 R1"]}},
-{"e":"✅","say":"Check by multiplying back and adding the remainder.","show":"3 × 5 + 2 = 17 ✔","try":{"p":"Check 26 ÷ 3 = 8 R2: 8×3+2 = ?","opts":["26","24","27"]}},
-{"e":"🧠","say":"In word problems, think: what does the remainder mean?","show":"30 kids, 4 per car\n30 ÷ 4 = 7 R2 → 8 cars","try":{"p":"Why 8 cars, not 7?","opts":["2 kids still need a car","7 is wrong math","cars hold 8"]}},
-{"e":"⭐","say":"Well done! Divide, multiply, subtract, bring down.","show":"156 ÷ 6 = 26 ✅"}]},
-{"t":"Factors and Multiples","steps":[
-{"e":"🧱","say":"Can you build 12 blocks into neat rectangles? The side lengths are factors!","show":"12 = 1×12, 2×6, 3×4"},
-{"e":"🔢","say":"Factors are numbers you multiply to make a number.","show":"factors of 12:\n1, 2, 3, 4, 6, 12","try":{"p":"Which is a factor of 15?","opts":["5","4","7"]}},
-{"e":"🦘","say":"Multiples are what you get when you skip count.","show":"multiples of 4:\n4, 8, 12, 16, 20","try":{"p":"Which is a multiple of 6?","opts":["18","16","3"]}},
-{"e":"1️⃣","say":"A prime number has exactly two factors: 1 and itself.","show":"7 → 1, 7  prime\n9 → 1, 3, 9  composite","try":{"p":"Which is prime?","opts":["11","9","15"]}},
-{"e":"🧱","say":"A composite number has more than two factors. 1 is neither prime nor composite.","show":"10 → 1, 2, 5, 10\ncomposite","try":{"p":"Is 20 prime or composite?","opts":["composite","prime","neither"]}},
-{"e":"⭐","say":"Great! Factors multiply to make it, multiples come from skip counting.","show":"3 is a factor of 21 ✅"}]},
-{"t":"Equivalent and Adding Fractions","steps":[
-{"e":"🍕","say":"Half a pizza is the same as 2 of 4 slices. Let’s learn equal fractions and adding them.","show":"1/2 = 2/4"},
-{"e":"✖️","say":"Multiply top and bottom by the same number to get an equivalent fraction.","show":"2/3 × 2/2 = 4/6","try":{"p":"3/4 = ?/8","opts":["6","3","4"]}},
-{"e":"⚖️","say":"To compare, make the bottoms the same or compare to 1/2.","show":"2/3 vs 3/5\n10/15 > 9/15","try":{"p":"Which is bigger: 3/8 or 1/2?","opts":["1/2","3/8","same"]}},
-{"e":"➕","say":"Same bottom? Add the tops and keep the bottom.","show":"2/7 + 3/7 = 5/7","try":{"p":"1/5 + 3/5 = ?","opts":["4/5","4/10","3/5"]}},
-{"e":"🔢","say":"Mixed numbers: add wholes, then fractions.","show":"1 2/5 + 2 1/5\n= 3 3/5","try":{"p":"2 1/4 + 1 2/4 = ?","opts":["3 3/4","3 3/8","1 1/4"]}},
-{"e":"✖️","say":"A whole number times a fraction is repeated adding.","show":"3 × 2/5 = 6/5\n= 1 1/5","try":{"p":"4 × 1/3 = ?","opts":["4/3","4/12","1/12"]}},
-{"e":"⭐","say":"Super! Equal fractions, same bottoms to add, keep the denominator.","show":"5/6 − 2/6 = 3/6 ✅"}]},
-{"t":"Decimals","steps":[
-{"e":"💵","say":"Money uses decimals! $0.75 means 75 hundredths of a dollar.","show":"$0.75 = 75/100"},
-{"e":"🔟","say":"One tenth is 1 of 10 parts. Write it 0.1.","show":"3/10 = 0.3","try":{"p":"7/10 as a decimal","opts":["0.7","7.0","0.07"]}},
-{"e":"💯","say":"One hundredth is 1 of 100 parts. Write it 0.01.","show":"45/100 = 0.45","try":{"p":"9/100 as a decimal","opts":["0.09","0.9","9.0"]}},
-{"e":"🟰","say":"Tenths can be written as hundredths.","show":"0.6 = 0.60\n6/10 = 60/100","try":{"p":"3/10 + 4/100 = ?","opts":["34/100","7/100","7/110"]}},
-{"e":"⚖️","say":"Compare decimals place by place, from left to right.","show":"0.52 vs 0.48\n5 tenths > 4 tenths","try":{"p":"Which is bigger: 0.3 or 0.25?","opts":["0.3","0.25","same"]}},
-{"e":"⭐","say":"Great! Tenths and hundredths are fractions with a dot.","show":"0.8 > 0.75 ✅"}]},
-{"t":"Angles, Lines, and Units","steps":[
-{"e":"📐","say":"Corners of a book, roads that cross, and a ruler’s units are all geometry!","show":"📐 angles  ➖ lines  📏 units"},
-{"e":"➖","say":"Parallel lines never meet. Perpendicular lines make square corners.","show":"= parallel\n⊥ perpendicular","try":{"p":"Train tracks are…","opts":["parallel","perpendicular","curved"]}},
-{"e":"📐","say":"A right angle is 90°. Acute is smaller, obtuse is bigger.","show":"acute < 90° = right < obtuse","try":{"p":"An angle of 120° is…","opts":["obtuse","acute","right"]}},
-{"e":"🧭","say":"Use a protractor to measure angles in degrees. Angles can add up.","show":"30° + 45° = 75°","try":{"p":"Two angles 40° and 50° join. Total?","opts":["90°","10°","80°"]}},
-{"e":"📏","say":"Convert bigger units to smaller ones by multiplying.","show":"1 m = 100 cm\n1 ft = 12 in\n1 kg = 1,000 g","try":{"p":"3 ft = ? in","opts":["36","15","300"]}},
-{"e":"⭐","say":"Awesome! Name lines and angles, and convert units.","show":"2 m = 200 cm ✅"}]}
+ {
+  "t": "Place Value to a Million",
+  "i": "🏙️",
+  "std": "4.NBT.A.1, 4.NBT.A.2, 4.NBT.A.3",
+  "steps": [
+   {
+    "e": "🏟️",
+    "say": "A big stadium holds about 75,000 people. Let’s read huge numbers!",
+    "show": "75,000 fans 🎉"
+   },
+   {
+    "e": "🧱",
+    "say": "Each place is worth 10 times the place to its right.",
+    "show": "700 = 10 × 70",
+    "try": {
+     "p": "How many tens are in 300?",
+     "opts": [
+      "30",
+      "3",
+      "300"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "Read big numbers in groups. Commas split off the thousands.",
+    "show": "482,615\n482 thousand, 615",
+    "try": {
+     "p": "What is the value of 8 in 482,615?",
+     "opts": [
+      "80,000",
+      "8,000",
+      "800"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Compare from the left. The first bigger digit wins.",
+    "show": "56,312 > 56,231",
+    "try": {
+     "p": "Which is greater?",
+     "opts": [
+      "90,001",
+      "89,999",
+      "They are equal"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "To round, look one place to the right. 5 or more rounds up.",
+    "show": "36,742 ➜ 37,000\n(nearest thousand)",
+    "try": {
+     "p": "Round 4,350 to the nearest hundred.",
+     "opts": [
+      "4,400",
+      "4,300",
+      "4,000"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Place value tells what each digit is worth. Read, compare, and round!",
+    "show": "1,000,000 = one million"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is the value of 3 in 735,104?",
+    "opts": [
+     "30,000",
+     "3,000",
+     "300,000"
+    ]
+   },
+   {
+    "p": "Which is the expanded form of 52,406?",
+    "opts": [
+     "50,000 + 2,000 + 400 + 6",
+     "50,000 + 2,000 + 40 + 6",
+     "5,000 + 2,000 + 400 + 6"
+    ]
+   },
+   {
+    "p": "Write six hundred thousand, twenty in numbers.",
+    "opts": [
+     "600,020",
+     "620,000",
+     "600,200"
+    ]
+   },
+   {
+    "p": "Which is greater: 408,999 or 409,000?",
+    "opts": [
+     "409,000",
+     "408,999",
+     "They are equal"
+    ]
+   },
+   {
+    "p": "Which list goes from least to greatest?",
+    "opts": [
+     "2,005; 2,050; 2,500",
+     "2,500; 2,050; 2,005",
+     "2,050; 2,005; 2,500"
+    ]
+   },
+   {
+    "p": "Round 68,492 to the nearest thousand.",
+    "opts": [
+     "68,000",
+     "69,000",
+     "70,000"
+    ]
+   },
+   {
+    "p": "Round 247,500 to the nearest ten thousand.",
+    "opts": [
+     "250,000",
+     "240,000",
+     "247,000"
+    ]
+   },
+   {
+    "p": "Round 1,951 to the nearest hundred.",
+    "opts": [
+     "2,000",
+     "1,900",
+     "1,950"
+    ]
+   },
+   {
+    "p": "How many hundreds are in 5,000?",
+    "opts": [
+     "50",
+     "500",
+     "5"
+    ]
+   },
+   {
+    "p": "4 thousands equal how many hundreds?",
+    "opts": [
+     "40",
+     "400",
+     "4"
+    ]
+   },
+   {
+    "p": "The 7 in 70,000 is how many times the 7 in 7,000?",
+    "opts": [
+     "10 times",
+     "100 times",
+     "The same"
+    ]
+   },
+   {
+    "p": "Which digit is in the ten thousands place of 381,624?",
+    "opts": [
+     "8",
+     "3",
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Adding and Subtracting Multi-Digit Numbers",
+  "i": "🏗️",
+  "std": "4.NBT.B.4",
+  "qs": [
+   {
+    "p": "What is 4,527 + 3,684?",
+    "opts": [
+     "8,211",
+     "7,111",
+     "8,111"
+    ]
+   },
+   {
+    "p": "What is 25,309 + 14,862?",
+    "opts": [
+     "40,171",
+     "39,171",
+     "40,161"
+    ]
+   },
+   {
+    "p": "What is 62,450 + 18,795?",
+    "opts": [
+     "81,245",
+     "80,245",
+     "81,145"
+    ]
+   },
+   {
+    "p": "What is 7,312 − 4,186?",
+    "opts": [
+     "3,126",
+     "3,236",
+     "3,134"
+    ]
+   },
+   {
+    "p": "What is 50,000 − 23,456?",
+    "opts": [
+     "26,544",
+     "27,544",
+     "33,456"
+    ]
+   },
+   {
+    "p": "What is 84,215 − 37,608?",
+    "opts": [
+     "46,607",
+     "47,607",
+     "46,617"
+    ]
+   },
+   {
+    "p": "A stadium has 45,250 seats. 38,975 seats are filled. How many seats are empty?",
+    "opts": [
+     "6,275",
+     "7,275",
+     "84,225"
+    ]
+   },
+   {
+    "p": "A town had 12,846 people. Then 3,517 more people moved in. How many people live there now?",
+    "opts": [
+     "16,363",
+     "9,329",
+     "15,363"
+    ]
+   },
+   {
+    "p": "Which addition checks 6,400 − 2,750 = 3,650?",
+    "opts": [
+     "3,650 + 2,750 = 6,400",
+     "6,400 + 2,750 = 9,150",
+     "3,650 − 2,750 = 900"
+    ]
+   },
+   {
+    "p": "What is the best estimate for 39,870 + 20,105?",
+    "opts": [
+     "about 60,000",
+     "about 50,000",
+     "about 20,000"
+    ]
+   },
+   {
+    "p": "In 5,602 − 1,348, the ones digit 2 is smaller than 8. What do you do?",
+    "opts": [
+     "Regroup 1 ten as 10 ones",
+     "Subtract 2 from 8 instead",
+     "Skip the ones place"
+    ]
+   },
+   {
+    "p": "A library has 9,040 books. It lends out 2,786. How many books are still on the shelves?",
+    "opts": [
+     "6,254",
+     "7,254",
+     "6,354"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "✈️",
+    "say": "An airport had 24,560 travelers on Monday and 31,875 on Tuesday. Let’s add big numbers!",
+    "show": "24,560 + 31,875 = ?"
+   },
+   {
+    "e": "📐",
+    "say": "Line up the digits by place value, ones under ones, all the way to the left.",
+    "show": "  24,560\n+ 31,875",
+    "try": {
+     "p": "In 31,875, which digit is in the thousands place?",
+     "opts": [
+      "1",
+      "3",
+      "8"
+     ]
+    }
+   },
+   {
+    "e": "🔁",
+    "say": "Add each place from right to left. Regroup 10 of one place as 1 of the next place.",
+    "show": "24,560 + 31,875 = 56,435",
+    "try": {
+     "p": "3,658 + 2,475 = ?",
+     "opts": [
+      "6,133",
+      "5,033",
+      "6,033"
+     ]
+    }
+   },
+   {
+    "e": "➖",
+    "say": "To subtract, start at the ones. If a digit is too small, regroup from the next place.",
+    "show": "8,203 − 4,568 = 3,635",
+    "try": {
+     "p": "6,000 − 2,345 = ?",
+     "opts": [
+      "3,655",
+      "4,345",
+      "3,755"
+     ]
+    }
+   },
+   {
+    "e": "✅",
+    "say": "Check subtraction by adding your answer to the number you subtracted.",
+    "show": "3,635 + 4,568 = 8,203 ✔",
+    "try": {
+     "p": "Which checks 9,120 − 3,450 = 5,670?",
+     "opts": [
+      "5,670 + 3,450 = 9,120",
+      "9,120 + 3,450 = 12,570",
+      "5,670 − 3,450 = 2,220"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Estimate first, so you know if your answer makes sense.",
+    "show": "47,812 + 21,950\n≈ 48,000 + 22,000 = 70,000"
+   },
+   {
+    "e": "⭐",
+    "say": "Line up, regroup, check, and estimate. Big numbers are no problem!",
+    "show": "place by place ✅"
+   }
+  ]
+ },
+ {
+  "t": "Multiplicative Comparison",
+  "i": "🐘",
+  "std": "4.OA.A.1, 4.OA.A.2",
+  "qs": [
+   {
+    "p": "Which equation shows that 18 is 3 times as many as 6?",
+    "opts": [
+     "18 = 3 × 6",
+     "18 = 3 + 6",
+     "6 = 18 × 3"
+    ]
+   },
+   {
+    "p": "A red ribbon is 4 feet long. A blue ribbon is 3 times as long. How long is the blue ribbon?",
+    "opts": [
+     "12 feet",
+     "7 feet",
+     "1 foot"
+    ]
+   },
+   {
+    "p": "Lily is 9 years old. Her grandpa is 7 times as old. How old is her grandpa?",
+    "opts": [
+     "63",
+     "16",
+     "2"
+    ]
+   },
+   {
+    "p": "A cat weighs 8 pounds. A dog weighs 5 times as much. How much does the dog weigh?",
+    "opts": [
+     "40 pounds",
+     "13 pounds",
+     "3 pounds"
+    ]
+   },
+   {
+    "p": "56 is 7 times as many as what number?",
+    "opts": [
+     "8",
+     "49",
+     "63"
+    ]
+   },
+   {
+    "p": "A cap costs $6. A jacket costs $42. How many times as much does the jacket cost?",
+    "opts": [
+     "7",
+     "36",
+     "48"
+    ]
+   },
+   {
+    "p": "Which equation means 45 is 9 times as many as 5?",
+    "opts": [
+     "45 = 9 × 5",
+     "45 = 9 + 5",
+     "9 = 45 × 5"
+    ]
+   },
+   {
+    "p": "Tom has 12 marbles. Ana has 3 times as many. How many marbles does Ana have?",
+    "opts": [
+     "36",
+     "15",
+     "4"
+    ]
+   },
+   {
+    "p": "Jan has 20 stickers. That is 4 times as many as Kim has. How many stickers does Kim have?",
+    "opts": [
+     "5",
+     "16",
+     "80"
+    ]
+   },
+   {
+    "p": "Max has 10 cards. Zoe has 6 more cards than Max. How many cards does Zoe have?",
+    "opts": [
+     "16",
+     "60",
+     "4"
+    ]
+   },
+   {
+    "p": "A tree is 32 feet tall. A bush is 4 feet tall. The tree is how many times as tall as the bush?",
+    "opts": [
+     "8",
+     "28",
+     "36"
+    ]
+   },
+   {
+    "p": "Which phrase is a multiplicative comparison?",
+    "opts": [
+     "six times as many apples",
+     "six more apples",
+     "six fewer apples"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🐘",
+    "say": "A baby elephant can weigh many times as much as you. Times as many compares by multiplying!",
+    "show": "times as many = ×"
+   },
+   {
+    "e": "✖️",
+    "say": "35 = 5 × 7 means 35 is 5 times as many as 7. It is also 7 times as many as 5.",
+    "show": "35 = 5 × 7\n35 is 5 times as many as 7",
+    "try": {
+     "p": "24 = 6 × 4. So 24 is 6 times as many as…",
+     "opts": [
+      "4",
+      "6",
+      "24"
+     ]
+    }
+   },
+   {
+    "e": "📊",
+    "say": "Draw a tape diagram. One box for the small amount, then copies of it for the big amount.",
+    "show": "Sam ▭ 3\nAmy ▭▭▭▭ 4 times as many = 12",
+    "try": {
+     "p": "Sam has 3 books. Amy has 4 times as many. How many does Amy have?",
+     "opts": [
+      "12",
+      "7",
+      "1"
+     ]
+    }
+   },
+   {
+    "e": "➗",
+    "say": "To find the smaller amount, divide.",
+    "show": "40 is 8 times as many as ?\n40 ÷ 8 = 5",
+    "try": {
+     "p": "30 is 5 times as many as what number?",
+     "opts": [
+      "6",
+      "25",
+      "150"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Additive comparison asks how many more. Multiplicative comparison asks how many times as many.",
+    "show": "12 is 8 more than 4\n12 is 3 times as many as 4",
+    "try": {
+     "p": "15 is how many times as many as 5?",
+     "opts": [
+      "3",
+      "10",
+      "75"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Times as many: multiply. Looking for the smaller amount: divide!",
+    "show": "big = times × small ✅"
+   }
+  ]
+ },
+ {
+  "t": "Multi-Digit Multiplication",
+  "i": "✖️",
+  "std": "4.NBT.B.5",
+  "qs": [
+   {
+    "p": "What is 6 × 43?",
+    "opts": [
+     "258",
+     "248",
+     "2,418"
+    ]
+   },
+   {
+    "p": "What is 3 × 512?",
+    "opts": [
+     "1,536",
+     "1,526",
+     "1,546"
+    ]
+   },
+   {
+    "p": "What is 7 × 208?",
+    "opts": [
+     "1,456",
+     "1,416",
+     "1,506"
+    ]
+   },
+   {
+    "p": "What is 5 × 1,324?",
+    "opts": [
+     "6,620",
+     "6,520",
+     "5,620"
+    ]
+   },
+   {
+    "p": "What is 24 × 10?",
+    "opts": [
+     "240",
+     "2,400",
+     "34"
+    ]
+   },
+   {
+    "p": "What is 58 × 100?",
+    "opts": [
+     "5,800",
+     "580",
+     "158"
+    ]
+   },
+   {
+    "p": "What is 12 × 15?",
+    "opts": [
+     "180",
+     "170",
+     "150"
+    ]
+   },
+   {
+    "p": "What is 21 × 34?",
+    "opts": [
+     "714",
+     "102",
+     "744"
+    ]
+   },
+   {
+    "p": "What is 46 × 25?",
+    "opts": [
+     "1,150",
+     "1,050",
+     "230"
+    ]
+   },
+   {
+    "p": "What is 30 × 40?",
+    "opts": [
+     "1,200",
+     "120",
+     "70"
+    ]
+   },
+   {
+    "p": "A theater has 18 rows with 24 seats in each row. How many seats are there?",
+    "opts": [
+     "432",
+     "422",
+     "42"
+    ]
+   },
+   {
+    "p": "A box holds 125 pencils. How many pencils are in 6 boxes?",
+    "opts": [
+     "750",
+     "650",
+     "131"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🚌",
+    "say": "23 buses each carry 14 kids. How many kids? Let’s multiply bigger numbers!",
+    "show": "23 × 14 = ?"
+   },
+   {
+    "e": "🧱",
+    "say": "Break the bigger number into place values, then multiply each part.",
+    "show": "4 × 236\n= 800 + 120 + 24 = 944",
+    "try": {
+     "p": "3 × 125 = ?",
+     "opts": [
+      "375",
+      "365",
+      "3125"
+     ]
+    }
+   },
+   {
+    "e": "🟦",
+    "say": "An area model splits both numbers into tens and ones.",
+    "show": "23 × 14\n20×10 20×4 3×10 3×4",
+    "try": {
+     "p": "Parts of 12 × 15: 10×10, 10×5, 2×10, …",
+     "opts": [
+      "2×5",
+      "1×5",
+      "12×5"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Add all the partial products to get the answer.",
+    "show": "200 + 80 + 30 + 12\n= 322",
+    "try": {
+     "p": "23 × 14 = ?",
+     "opts": [
+      "322",
+      "312",
+      "92"
+     ]
+    }
+   },
+   {
+    "e": "🔟",
+    "say": "Multiplying by 10 shifts digits one place left.",
+    "show": "34 × 10 = 340\n34 × 20 = 680",
+    "try": {
+     "p": "56 × 10 = ?",
+     "opts": [
+      "560",
+      "5,600",
+      "66"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Break apart, multiply each part, then add.",
+    "show": "16 × 25 = 400 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Dividing Multi-Digit Numbers",
+  "i": "➗",
+  "std": "4.NBT.B.6, 4.OA.A.3",
+  "qs": [
+   {
+    "p": "What is 96 ÷ 3?",
+    "opts": [
+     "32",
+     "31",
+     "33"
+    ]
+   },
+   {
+    "p": "What is 75 ÷ 5?",
+    "opts": [
+     "15",
+     "14",
+     "25"
+    ]
+   },
+   {
+    "p": "What is 128 ÷ 4?",
+    "opts": [
+     "32",
+     "22",
+     "34"
+    ]
+   },
+   {
+    "p": "What is 846 ÷ 2?",
+    "opts": [
+     "423",
+     "413",
+     "432"
+    ]
+   },
+   {
+    "p": "What is 3,600 ÷ 9?",
+    "opts": [
+     "400",
+     "40",
+     "4,000"
+    ]
+   },
+   {
+    "p": "What is 29 ÷ 4?",
+    "opts": [
+     "7 remainder 1",
+     "6 remainder 5",
+     "7 remainder 2"
+    ]
+   },
+   {
+    "p": "What is 50 ÷ 6?",
+    "opts": [
+     "8 remainder 2",
+     "7 remainder 8",
+     "8 remainder 1"
+    ]
+   },
+   {
+    "p": "What is 125 ÷ 5?",
+    "opts": [
+     "25",
+     "24",
+     "21"
+    ]
+   },
+   {
+    "p": "What is 147 ÷ 7?",
+    "opts": [
+     "21",
+     "20",
+     "27"
+    ]
+   },
+   {
+    "p": "What is 1,204 ÷ 4?",
+    "opts": [
+     "301",
+     "31",
+     "310"
+    ]
+   },
+   {
+    "p": "92 students ride in vans. Each van holds 8 students. How many vans are needed so everyone can ride?",
+    "opts": [
+     "12",
+     "11",
+     "11 remainder 4"
+    ]
+   },
+   {
+    "p": "Sara has 65 stickers. She puts 6 stickers on each page. How many stickers are left over?",
+    "opts": [
+     "5",
+     "10",
+     "1"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🎈",
+    "say": "96 balloons shared by 4 classes. Long division helps share big numbers.",
+    "show": "96 ÷ 4 = ?"
+   },
+   {
+    "e": "🪜",
+    "say": "Divide one place at a time, starting with the biggest place.",
+    "show": "96 ÷ 4\n9 tens ÷ 4 = 2 tens, 1 left",
+    "try": {
+     "p": "Which place do you divide first?",
+     "opts": [
+      "the biggest",
+      "the ones",
+      "any"
+     ]
+    }
+   },
+   {
+    "e": "🧱",
+    "say": "Break the number apart by place value. 96 is 80 + 16. Divide each part, then add.",
+    "show": "80 ÷ 4 = 20, 16 ÷ 4 = 4\n96 ÷ 4 = 20 + 4 = 24",
+    "try": {
+     "p": "84 ÷ 4 = ?",
+     "opts": [
+      "21",
+      "24",
+      "12"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Sometimes some are left over. That is the remainder.",
+    "show": "17 ÷ 5 = 3 R2\n5×3=15, 17−15=2",
+    "try": {
+     "p": "23 ÷ 4 = ?",
+     "opts": [
+      "5 R3",
+      "6 R1",
+      "5 R1"
+     ]
+    }
+   },
+   {
+    "e": "✅",
+    "say": "Check by multiplying back and adding the remainder.",
+    "show": "3 × 5 + 2 = 17 ✔",
+    "try": {
+     "p": "Check 26 ÷ 3 = 8 R2: 8×3+2 = ?",
+     "opts": [
+      "26",
+      "24",
+      "27"
+     ]
+    }
+   },
+   {
+    "e": "🧠",
+    "say": "In word problems, think: what does the remainder mean?",
+    "show": "30 kids, 4 per car\n30 ÷ 4 = 7 R2 → 8 cars",
+    "try": {
+     "p": "Why 8 cars, not 7?",
+     "opts": [
+      "2 kids still need a car",
+      "7 is wrong math",
+      "cars hold 8"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! Split by place value, divide each part, and add the partial quotients.",
+    "show": "156 ÷ 6 = 26 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Factors and Multiples",
+  "i": "🔢",
+  "std": "4.OA.B.4",
+  "qs": [
+   {
+    "p": "Which number is a factor of 18?",
+    "opts": [
+     "6",
+     "4",
+     "36"
+    ]
+   },
+   {
+    "p": "Which number is NOT a factor of 24?",
+    "opts": [
+     "5",
+     "6",
+     "8"
+    ]
+   },
+   {
+    "p": "Which number is a multiple of 7?",
+    "opts": [
+     "42",
+     "17",
+     "27"
+    ]
+   },
+   {
+    "p": "What are all the factors of 10?",
+    "opts": [
+     "1, 2, 5, 10",
+     "2, 5",
+     "1, 10, 20"
+    ]
+   },
+   {
+    "p": "How many factors does 16 have?",
+    "opts": [
+     "5",
+     "4",
+     "3"
+    ]
+   },
+   {
+    "p": "Which number is prime?",
+    "opts": [
+     "13",
+     "15",
+     "21"
+    ]
+   },
+   {
+    "p": "Which number is composite?",
+    "opts": [
+     "9",
+     "7",
+     "11"
+    ]
+   },
+   {
+    "p": "What is the next multiple of 6 after 30?",
+    "opts": [
+     "36",
+     "31",
+     "32"
+    ]
+   },
+   {
+    "p": "Which number is a multiple of both 3 and 4?",
+    "opts": [
+     "12",
+     "14",
+     "7"
+    ]
+   },
+   {
+    "p": "Is 1 prime, composite, or neither?",
+    "opts": [
+     "neither",
+     "prime",
+     "composite"
+    ]
+   },
+   {
+    "p": "Which pair of numbers multiplies to make 36?",
+    "opts": [
+     "4 and 9",
+     "4 and 8",
+     "6 and 7"
+    ]
+   },
+   {
+    "p": "Which number is a factor of every whole number?",
+    "opts": [
+     "1",
+     "0",
+     "2"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🧱",
+    "say": "Can you build 12 blocks into neat rectangles? The side lengths are factors!",
+    "show": "12 = 1×12, 2×6, 3×4"
+   },
+   {
+    "e": "🔢",
+    "say": "Factors are numbers you multiply to make a number.",
+    "show": "factors of 12:\n1, 2, 3, 4, 6, 12",
+    "try": {
+     "p": "Which is a factor of 15?",
+     "opts": [
+      "5",
+      "4",
+      "7"
+     ]
+    }
+   },
+   {
+    "e": "🦘",
+    "say": "Multiples are what you get when you skip count.",
+    "show": "multiples of 4:\n4, 8, 12, 16, 20",
+    "try": {
+     "p": "Which is a multiple of 6?",
+     "opts": [
+      "18",
+      "16",
+      "3"
+     ]
+    }
+   },
+   {
+    "e": "1️⃣",
+    "say": "A prime number has exactly two factors: 1 and itself.",
+    "show": "7 → 1, 7  prime\n9 → 1, 3, 9  composite",
+    "try": {
+     "p": "Which is prime?",
+     "opts": [
+      "11",
+      "9",
+      "15"
+     ]
+    }
+   },
+   {
+    "e": "🧱",
+    "say": "A composite number has more than two factors. 1 is neither prime nor composite.",
+    "show": "10 → 1, 2, 5, 10\ncomposite",
+    "try": {
+     "p": "Is 20 prime or composite?",
+     "opts": [
+      "composite",
+      "prime",
+      "neither"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Factors multiply to make it, multiples come from skip counting.",
+    "show": "3 is a factor of 21 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Patterns and Rules",
+  "i": "🔁",
+  "std": "4.OA.C.5",
+  "steps": [
+   {
+    "e": "🌸",
+    "say": "Tiles, flowers, and songs repeat. Math patterns follow a rule!",
+    "show": "3, 7, 11, 15, …"
+   },
+   {
+    "e": "📏",
+    "say": "Find the rule. What happens each time?",
+    "show": "3, 7, 11, 15\nrule: add 4",
+    "try": {
+     "p": "What is the rule for 5, 10, 15, 20?",
+     "opts": [
+      "add 5",
+      "add 10",
+      "times 2"
+     ]
+    }
+   },
+   {
+    "e": "▶️",
+    "say": "Use the rule to find the next terms.",
+    "show": "start 2, rule × 3\n2, 6, 18, 54",
+    "try": {
+     "p": "Start 1, rule × 2: 1, 2, 4, 8, ?",
+     "opts": [
+      "16",
+      "10",
+      "12"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Look for hidden features. Some patterns are all odd numbers!",
+    "show": "start 1, add 2\n1, 3, 5, 7 ➜ all odd",
+    "try": {
+     "p": "Start 2, add 4. Are the terms odd or even?",
+     "opts": [
+      "Always even",
+      "Always odd",
+      "They switch"
+     ]
+    }
+   },
+   {
+    "e": "🔺",
+    "say": "Shape patterns repeat too. Find the part that repeats.",
+    "show": "▲ ■ ● ▲ ■ ● ▲ …",
+    "try": {
+     "p": "What is the 8th shape?",
+     "opts": [
+      "■",
+      "▲",
+      "●"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Find the rule, extend it, and look for hidden features!",
+    "show": "50, 45, 40, 35 ➜ subtract 5"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What comes next?",
+    "v": "6, 12, 18, 24, ?",
+    "opts": [
+     "30",
+     "28",
+     "36"
+    ]
+   },
+   {
+    "p": "What comes next?",
+    "v": "100, 90, 80, ?",
+    "opts": [
+     "70",
+     "60",
+     "79"
+    ]
+   },
+   {
+    "p": "What comes next?",
+    "v": "2, 4, 8, 16, ?",
+    "opts": [
+     "32",
+     "18",
+     "24"
+    ]
+   },
+   {
+    "p": "What is the rule?",
+    "v": "81, 72, 63, 54",
+    "opts": [
+     "subtract 9",
+     "subtract 8",
+     "divide by 9"
+    ]
+   },
+   {
+    "p": "Start at 4. The rule is add 6. What is the 4th term?",
+    "opts": [
+     "22",
+     "28",
+     "16"
+    ]
+   },
+   {
+    "p": "Start at 5. The rule is add 10. Every term ends in…",
+    "opts": [
+     "5",
+     "0",
+     "1"
+    ]
+   },
+   {
+    "p": "What comes next?",
+    "v": "3, 9, 27, ?",
+    "opts": [
+     "81",
+     "30",
+     "36"
+    ]
+   },
+   {
+    "p": "What is the 10th shape?",
+    "v": "⭐ 🌙 ⭐ 🌙 ⭐ 🌙 …",
+    "opts": [
+     "🌙",
+     "⭐",
+     "☀️"
+    ]
+   },
+   {
+    "p": "The rule is add 9. What number is missing?",
+    "v": "12, ?, 30, 39",
+    "opts": [
+     "21",
+     "20",
+     "24"
+    ]
+   },
+   {
+    "p": "Start at 1, add 3: 1, 4, 7, 10, 13. What do you notice?",
+    "opts": [
+     "Odd and even switch",
+     "All are odd",
+     "All are even"
+    ]
+   },
+   {
+    "p": "Rule: add 25. What comes next?",
+    "v": "25, 50, 75, ?",
+    "opts": [
+     "100",
+     "125",
+     "80"
+    ]
+   },
+   {
+    "p": "Which pattern follows the rule subtract 7?",
+    "opts": [
+     "50, 43, 36, 29",
+     "50, 47, 44, 41",
+     "50, 57, 64, 71"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Equivalent and Adding Fractions",
+  "i": "🍰",
+  "std": "4.NF.A.1, 4.NF.A.2, 4.NF.B.3, 4.NF.B.4",
+  "qs": [
+   {
+    "p": "Which fraction is equal to 3/4?",
+    "opts": [
+     "6/8",
+     "3/8",
+     "4/3"
+    ]
+   },
+   {
+    "p": "Which fraction is equal to 2/5?",
+    "opts": [
+     "4/10",
+     "2/10",
+     "5/2"
+    ]
+   },
+   {
+    "p": "What is 8/12 in simplest form?",
+    "opts": [
+     "2/3",
+     "3/4",
+     "4/8"
+    ]
+   },
+   {
+    "p": "Which is greater, 2/3 or 5/6?",
+    "opts": [
+     "5/6",
+     "2/3",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Which sign makes this true? 1/2 ? 3/8",
+    "v": "1/2 ? 3/8",
+    "opts": [
+     ">",
+     "<",
+     "="
+    ]
+   },
+   {
+    "p": "What is 3/8 + 4/8?",
+    "opts": [
+     "7/8",
+     "7/16",
+     "1/8"
+    ]
+   },
+   {
+    "p": "What is 5/6 − 2/6?",
+    "opts": [
+     "3/6",
+     "7/6",
+     "3/12"
+    ]
+   },
+   {
+    "p": "What is 2/10 + 5/10 + 1/10?",
+    "opts": [
+     "8/10",
+     "8/30",
+     "7/10"
+    ]
+   },
+   {
+    "p": "What is 1 1/4 + 2 2/4?",
+    "opts": [
+     "3 3/4",
+     "3 3/8",
+     "4 3/4"
+    ]
+   },
+   {
+    "p": "Write 7/4 as a mixed number.",
+    "opts": [
+     "1 3/4",
+     "7 1/4",
+     "3 1/4"
+    ]
+   },
+   {
+    "p": "What is 3 × 1/5?",
+    "opts": [
+     "3/5",
+     "3/15",
+     "1/15"
+    ]
+   },
+   {
+    "p": "A pizza has 8 slices. Ben eats 3/8 of it and Amy eats 2/8. What fraction of the pizza is eaten?",
+    "opts": [
+     "5/8",
+     "5/16",
+     "1/8"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🍕",
+    "say": "Half a pizza is the same as 2 of 4 slices. Let’s learn equal fractions and adding them.",
+    "show": "1/2 = 2/4"
+   },
+   {
+    "e": "✖️",
+    "say": "Multiply top and bottom by the same number to get an equivalent fraction.",
+    "show": "2/3 × 2/2 = 4/6",
+    "try": {
+     "p": "3/4 = ?/8",
+     "opts": [
+      "6",
+      "3",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "To compare, make the bottoms the same or compare to 1/2.",
+    "show": "2/3 vs 3/4\n8/12 < 9/12",
+    "try": {
+     "p": "Which is bigger: 3/8 or 1/2?",
+     "opts": [
+      "1/2",
+      "3/8",
+      "same"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Same bottom? Add the tops and keep the bottom.",
+    "show": "2/8 + 3/8 = 5/8",
+    "try": {
+     "p": "1/5 + 3/5 = ?",
+     "opts": [
+      "4/5",
+      "4/10",
+      "3/5"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Mixed numbers: add wholes, then fractions.",
+    "show": "1 2/5 + 2 1/5\n= 3 3/5",
+    "try": {
+     "p": "2 1/4 + 1 2/4 = ?",
+     "opts": [
+      "3 3/4",
+      "3 3/8",
+      "1 1/4"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "A whole number times a fraction is repeated adding.",
+    "show": "3 × 2/5 = 6/5\n= 1 1/5",
+    "try": {
+     "p": "4 × 1/3 = ?",
+     "opts": [
+      "4/3",
+      "4/12",
+      "1/12"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Equal fractions, same bottoms to add, keep the denominator.",
+    "show": "5/6 − 2/6 = 3/6 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Comparing Unlike Fractions",
+  "i": "⚖️",
+  "std": "4.NF.A.1, 4.NF.A.2",
+  "steps": [
+   {
+    "e": "🍰",
+    "say": "Is 2/3 of a cake more than 3/4 of the same cake? Let’s find out!",
+    "show": "2/3 ? 3/4"
+   },
+   {
+    "e": "🔁",
+    "say": "Make common denominators. Multiply top and bottom by the same number.",
+    "show": "2/3 = 8/12\n3/4 = 9/12",
+    "try": {
+     "p": "So 2/3 ? 3/4",
+     "opts": [
+      "<",
+      ">",
+      "="
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Or make common numerators. Then the bigger pieces win.",
+    "show": "2/5 vs 4/6\n4/10 < 4/6",
+    "try": {
+     "p": "Compare 3/4 and 3/8.",
+     "opts": [
+      ">",
+      "<",
+      "="
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Use 1/2 as a benchmark. Is each fraction more or less than half?",
+    "show": "3/8 < 1/2 < 5/6",
+    "try": {
+     "p": "Which fraction is greater than 1/2?",
+     "opts": [
+      "5/8",
+      "2/5",
+      "3/8"
+     ]
+    }
+   },
+   {
+    "e": "✍️",
+    "say": "Record with >, <, or =, and explain why.",
+    "show": "5/6 = 10/12\n10/12 > 7/12",
+    "try": {
+     "p": "Compare 1/4 and 3/12.",
+     "opts": [
+      "=",
+      "<",
+      ">"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Same denominators, same numerators, or benchmark 1/2!",
+    "show": "3/4 > 5/8 because 6/8 > 5/8"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Choose the sign: 1/3 ? 2/12",
+    "opts": [
+     ">",
+     "<",
+     "="
+    ]
+   },
+   {
+    "p": "Choose the sign: 3/5 ? 7/10",
+    "opts": [
+     "<",
+     ">",
+     "="
+    ]
+   },
+   {
+    "p": "Choose the sign: 2/4 ? 5/10",
+    "opts": [
+     "=",
+     ">",
+     "<"
+    ]
+   },
+   {
+    "p": "Choose the sign: 5/8 ? 2/3",
+    "opts": [
+     "<",
+     ">",
+     "="
+    ]
+   },
+   {
+    "p": "Choose the sign: 4/5 ? 4/6",
+    "opts": [
+     ">",
+     "<",
+     "="
+    ]
+   },
+   {
+    "p": "Which fraction is less than 1/2?",
+    "opts": [
+     "3/8",
+     "5/8",
+     "4/6"
+    ]
+   },
+   {
+    "p": "Which fraction is the greatest?",
+    "opts": [
+     "5/6",
+     "2/3",
+     "7/12"
+    ]
+   },
+   {
+    "p": "Which fraction is the smallest?",
+    "opts": [
+     "3/10",
+     "2/5",
+     "1/2"
+    ]
+   },
+   {
+    "p": "What is the least common denominator of 3/4 and 1/6?",
+    "opts": [
+     "12",
+     "10",
+     "7"
+    ]
+   },
+   {
+    "p": "What number goes in the box?",
+    "v": "2/3 = ?/12",
+    "opts": [
+     "8",
+     "6",
+     "2"
+    ]
+   },
+   {
+    "p": "Ali ran 3/4 mile. Mona ran 7/10 mile. Who ran farther?",
+    "opts": [
+     "Ali",
+     "Mona",
+     "They ran the same"
+    ]
+   },
+   {
+    "p": "Why is 4/10 greater than 4/12?",
+    "opts": [
+     "Tenths are bigger pieces than twelfths",
+     "Because 10 is a smaller number than 12",
+     "They are equal"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Decomposing Fractions and Mixed Numbers",
+  "i": "🧩",
+  "std": "4.NF.B.3a, 4.NF.B.3b, 4.NF.B.3c, 4.NF.B.3d",
+  "qs": [
+   {
+    "p": "Which sum equals 3/8?",
+    "opts": [
+     "1/8 + 2/8",
+     "1/8 + 3/8",
+     "2/8 + 2/8"
+    ]
+   },
+   {
+    "p": "Which is another way to write 5/6?",
+    "opts": [
+     "1/6 + 1/6 + 3/6",
+     "2/6 + 2/6",
+     "1/6 + 5/6"
+    ]
+   },
+   {
+    "p": "4/5 = 2/5 + ?",
+    "opts": [
+     "2/5",
+     "4/5",
+     "2/10"
+    ]
+   },
+   {
+    "p": "Write 2 1/3 as a fraction.",
+    "opts": [
+     "7/3",
+     "5/3",
+     "6/3"
+    ]
+   },
+   {
+    "p": "Write 11/4 as a mixed number.",
+    "opts": [
+     "2 3/4",
+     "3 1/4",
+     "2 1/4"
+    ]
+   },
+   {
+    "p": "What is 3 2/5 + 1 4/5?",
+    "opts": [
+     "5 1/5",
+     "4 1/5",
+     "4 6/10"
+    ]
+   },
+   {
+    "p": "What is 4 1/6 − 2 5/6?",
+    "opts": [
+     "1 2/6",
+     "2 4/6",
+     "1 4/6"
+    ]
+   },
+   {
+    "p": "What is 5 − 1 3/8?",
+    "opts": [
+     "3 5/8",
+     "4 3/8",
+     "4 5/8"
+    ]
+   },
+   {
+    "p": "A ribbon is 3 1/4 feet long. Mia cuts off 1 2/4 feet. How much ribbon is left?",
+    "opts": [
+     "1 3/4 feet",
+     "2 1/4 feet",
+     "1 1/4 feet"
+    ]
+   },
+   {
+    "p": "Jo ran 2 3/10 miles on Monday and 1 9/10 miles on Tuesday. How far did she run in all?",
+    "opts": [
+     "4 2/10 miles",
+     "3 2/10 miles",
+     "4 12/10 miles"
+    ]
+   },
+   {
+    "p": "Which sum does NOT equal 4/6?",
+    "opts": [
+     "2/6 + 3/6",
+     "1/6 + 3/6",
+     "2/6 + 2/6"
+    ]
+   },
+   {
+    "p": "1 3/4 = ?/4",
+    "opts": [
+     "7",
+     "4",
+     "13"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🍫",
+    "say": "A chocolate bar has 8 equal pieces. You can split 3 of them up in different ways!",
+    "show": "3/8 = ?"
+   },
+   {
+    "e": "✂️",
+    "say": "Any fraction can be split into a sum of smaller fractions with the same denominator.",
+    "show": "3/8 = 1/8 + 1/8 + 1/8",
+    "try": {
+     "p": "2/5 = 1/5 + ?",
+     "opts": [
+      "1/5",
+      "2/5",
+      "1/10"
+     ]
+    }
+   },
+   {
+    "e": "🔀",
+    "say": "There is more than one way to decompose a fraction.",
+    "show": "5/6 = 2/6 + 3/6\n5/6 = 1/6 + 4/6",
+    "try": {
+     "p": "Which also equals 4/10?",
+     "opts": [
+      "1/10 + 3/10",
+      "2/10 + 1/10",
+      "1/5 + 3/5"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "A mixed number can be split into wholes and a fraction.",
+    "show": "2 1/4 = 4/4 + 4/4 + 1/4\n= 9/4",
+    "try": {
+     "p": "1 2/3 = ?/3",
+     "opts": [
+      "5",
+      "3",
+      "6"
+     ]
+    }
+   },
+   {
+    "e": "➖",
+    "say": "To subtract mixed numbers, you can rename them as fractions first.",
+    "show": "3 1/4 − 1 3/4\n= 13/4 − 7/4 = 6/4 = 1 2/4",
+    "try": {
+     "p": "2 1/3 − 1 2/3 = ?",
+     "opts": [
+      "2/3",
+      "1 1/3",
+      "1 2/3"
+     ]
+    }
+   },
+   {
+    "e": "🚶",
+    "say": "Use it in stories. Ana walked 1 3/4 miles and Ben walked 2 2/4 miles. Together: 4 1/4 miles.",
+    "show": "1 3/4 + 2 2/4 = 3 5/4\n= 4 1/4",
+    "try": {
+     "p": "1 2/4 + 1 3/4 = ?",
+     "opts": [
+      "3 1/4",
+      "2 5/8",
+      "2 1/4"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Break fractions into unit pieces to add, subtract, and rename them!",
+    "show": "7/8 = 4/8 + 3/8 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Multiplying Fractions by Whole Numbers",
+  "i": "✖️",
+  "std": "4.NF.B.4",
+  "steps": [
+   {
+    "e": "🥤",
+    "say": "You drink 1/4 liter of juice 3 times. How much is that in all?",
+    "show": "3 × 1/4 = ?"
+   },
+   {
+    "e": "➕",
+    "say": "Multiplying is repeated adding. Add the same fraction again and again.",
+    "show": "1/4 + 1/4 + 1/4 = 3/4",
+    "try": {
+     "p": "4 × 1/5 = ?",
+     "opts": [
+      "4/5",
+      "4/20",
+      "1/20"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Multiply the whole number by the top. Keep the bottom the same.",
+    "show": "5 × 2/3 = 10/3",
+    "try": {
+     "p": "3 × 2/8 = ?",
+     "opts": [
+      "6/8",
+      "6/24",
+      "5/8"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Change an improper fraction to a mixed number.",
+    "show": "10/3 = 3 1/3\n(10 ÷ 3 = 3 R 1)",
+    "try": {
+     "p": "7/2 as a mixed number is…",
+     "opts": [
+      "3 1/2",
+      "2 1/2",
+      "3 1/7"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "Use it in stories. Find how many groups, then multiply.",
+    "show": "5 bags × 3/4 kg\n= 15/4 = 3 3/4 kg",
+    "try": {
+     "p": "6 kids each eat 1/3 of a pizza. How many pizzas?",
+     "opts": [
+      "2",
+      "6/18",
+      "1/2"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Whole times top, keep the bottom, then make it a mixed number!",
+    "show": "4 × 3/5 = 12/5 = 2 2/5"
+   }
+  ],
+  "qs": [
+   {
+    "p": "2 × 1/3 = ?",
+    "opts": [
+     "2/3",
+     "2/6",
+     "1/6"
+    ]
+   },
+   {
+    "p": "6 × 1/8 = ?",
+    "opts": [
+     "6/8",
+     "6/48",
+     "1/48"
+    ]
+   },
+   {
+    "p": "4 × 2/5 = ?",
+    "opts": [
+     "8/5",
+     "8/20",
+     "6/5"
+    ]
+   },
+   {
+    "p": "3 × 3/4 = ?",
+    "opts": [
+     "9/4",
+     "9/12",
+     "6/4"
+    ]
+   },
+   {
+    "p": "9/4 as a mixed number is…",
+    "opts": [
+     "2 1/4",
+     "4 1/4",
+     "2 1/2"
+    ]
+   },
+   {
+    "p": "5 × 2/3 as a mixed number is…",
+    "opts": [
+     "3 1/3",
+     "2 1/3",
+     "10 1/3"
+    ]
+   },
+   {
+    "p": "8 × 1/2 = ?",
+    "opts": [
+     "4",
+     "8/16",
+     "1/16"
+    ]
+   },
+   {
+    "p": "What fraction goes in the box?",
+    "v": "3 × 2/5 = 2/5 + 2/5 + ?",
+    "opts": [
+     "2/5",
+     "3/5",
+     "6/5"
+    ]
+   },
+   {
+    "p": "A recipe uses 2/3 cup of sugar. You make it 3 times. How much sugar?",
+    "opts": [
+     "2 cups",
+     "6/9 cup",
+     "5/3 cups"
+    ]
+   },
+   {
+    "p": "Omar walks 3/4 mile each day for 4 days. How far does he walk?",
+    "opts": [
+     "3 miles",
+     "12/16 mile",
+     "7/4 miles"
+    ]
+   },
+   {
+    "p": "7 × 1/10 = ?",
+    "opts": [
+     "7/10",
+     "7/70",
+     "1/70"
+    ]
+   },
+   {
+    "p": "Which equals 5 × 1/6?",
+    "opts": [
+     "1/6 + 1/6 + 1/6 + 1/6 + 1/6",
+     "5/30",
+     "6/5"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Line Plots with Fractions",
+  "i": "📈",
+  "std": "4.MD.B.4",
+  "qs": [
+   {
+    "p": "How many plants were measured?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "7",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "p": "Which height is the most common?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "3/4 in",
+     "1/2 in",
+     "1 in"
+    ]
+   },
+   {
+    "p": "How many X marks go above 1/2?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "p": "What is the difference between the tallest and the shortest plant?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "3/4 in",
+     "1 1/4 in",
+     "1/2 in"
+    ]
+   },
+   {
+    "p": "What is the total height of all the 3/4-inch plants?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "2 1/4 in",
+     "3/4 in",
+     "3/12 in"
+    ]
+   },
+   {
+    "p": "How many plants are taller than 1/2 inch?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "4",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "p": "What is the total height of the two 1/2-inch plants?",
+    "v": "Heights (in): 1/4, 1/2, 1/2, 3/4, 3/4, 3/4, 1",
+    "opts": [
+     "1 in",
+     "2/4 in",
+     "1/4 in"
+    ]
+   },
+   {
+    "p": "Which number belongs on a line plot marked in eighths?",
+    "opts": [
+     "3/8",
+     "3/5",
+     "3/10"
+    ]
+   },
+   {
+    "p": "Bugs measured 3/8, 5/8, 5/8, and 7/8 inch. How many bugs are 5/8 inch?",
+    "opts": [
+     "2",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "p": "Bugs measured 3/8, 5/8, 5/8, and 7/8 inch. How much longer is the longest bug than the shortest?",
+    "opts": [
+     "4/8 in",
+     "10/8 in",
+     "4/16 in"
+    ]
+   },
+   {
+    "p": "On a line plot, each X shows…",
+    "opts": [
+     "one measurement",
+     "one inch",
+     "one eighth"
+    ]
+   },
+   {
+    "p": "Three pencils are each 1/2 foot long. They are put end to end. How long is the row?",
+    "opts": [
+     "1 1/2 feet",
+     "3/6 foot",
+     "1/2 foot"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🌱",
+    "say": "Our class measured seedlings. A line plot shows all the heights at once!",
+    "show": "heights in inches"
+   },
+   {
+    "e": "📏",
+    "say": "Draw a number line with fraction marks, like halves, fourths, or eighths.",
+    "show": "0 – 1/4 – 1/2 – 3/4 – 1",
+    "try": {
+     "p": "Which mark is halfway between 1/4 and 3/4?",
+     "opts": [
+      "1/2",
+      "1/8",
+      "1"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "Put one X above the mark for each measurement.",
+    "show": "X X X above 3/4\n= 3 plants are 3/4 in",
+    "try": {
+     "p": "Above 1/2 there are 2 X marks. How many plants are 1/2 inch?",
+     "opts": [
+      "2",
+      "1/2",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Add fractions to answer questions. Two plants of 3/4 inch total 6/4 inches.",
+    "show": "3/4 + 3/4 = 6/4 = 1 2/4",
+    "try": {
+     "p": "1/4 + 2/4 = ?",
+     "opts": [
+      "3/4",
+      "3/8",
+      "2/4"
+     ]
+    }
+   },
+   {
+    "e": "➖",
+    "say": "Subtract to find the difference between the tallest and the shortest.",
+    "show": "1 − 1/4 = 3/4 inch",
+    "try": {
+     "p": "Longest 7/8 in, shortest 2/8 in. Difference?",
+     "opts": [
+      "5/8 in",
+      "9/8 in",
+      "5/16 in"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Mark the fraction line, plot each X, then add or subtract to answer!",
+    "show": "plot → read → solve ✅"
+   }
+  ]
+ },
+ {
+  "t": "Decimals",
+  "i": "💲",
+  "std": "4.NF.C.5, 4.NF.C.6, 4.NF.C.7",
+  "qs": [
+   {
+    "p": "Write 7/10 as a decimal.",
+    "opts": [
+     "0.7",
+     "0.07",
+     "7.10"
+    ]
+   },
+   {
+    "p": "Write 35/100 as a decimal.",
+    "opts": [
+     "0.35",
+     "3.5",
+     "0.035"
+    ]
+   },
+   {
+    "p": "Write 0.09 as a fraction.",
+    "opts": [
+     "9/100",
+     "9/10",
+     "1/9"
+    ]
+   },
+   {
+    "p": "In 5.82, which digit is in the tenths place?",
+    "opts": [
+     "8",
+     "2",
+     "5"
+    ]
+   },
+   {
+    "p": "Which decimal is equal to 0.5?",
+    "opts": [
+     "0.50",
+     "0.05",
+     "5.0"
+    ]
+   },
+   {
+    "p": "Which is greater, 0.4 or 0.38?",
+    "opts": [
+     "0.4",
+     "0.38",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Which is less, 0.71 or 0.17?",
+    "opts": [
+     "0.17",
+     "0.71",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "What is 4/10 + 30/100?",
+    "opts": [
+     "70/100",
+     "34/100",
+     "34/110"
+    ]
+   },
+   {
+    "p": "Which sign makes this true? 0.6 ? 0.60",
+    "v": "0.6 ? 0.60",
+    "opts": [
+     "=",
+     ">",
+     "<"
+    ]
+   },
+   {
+    "p": "How do you write two and six tenths as a decimal?",
+    "opts": [
+     "2.6",
+     "2.06",
+     "26"
+    ]
+   },
+   {
+    "p": "Which number is between 0.2 and 0.3?",
+    "opts": [
+     "0.25",
+     "0.35",
+     "0.02"
+    ]
+   },
+   {
+    "p": "Which list shows the decimals from least to greatest?",
+    "opts": [
+     "0.09, 0.3, 0.52",
+     "0.3, 0.09, 0.52",
+     "0.52, 0.3, 0.09"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "💵",
+    "say": "Money uses decimals! $0.75 means 75 hundredths of a dollar.",
+    "show": "$0.75 = 75/100"
+   },
+   {
+    "e": "🔟",
+    "say": "One tenth is 1 of 10 parts. Write it 0.1.",
+    "show": "3/10 = 0.3",
+    "try": {
+     "p": "7/10 as a decimal",
+     "opts": [
+      "0.7",
+      "7.0",
+      "0.07"
+     ]
+    }
+   },
+   {
+    "e": "💯",
+    "say": "One hundredth is 1 of 100 parts. Write it 0.01.",
+    "show": "45/100 = 0.45",
+    "try": {
+     "p": "9/100 as a decimal",
+     "opts": [
+      "0.09",
+      "0.9",
+      "9.0"
+     ]
+    }
+   },
+   {
+    "e": "🟰",
+    "say": "Tenths can be written as hundredths.",
+    "show": "0.6 = 0.60\n6/10 = 60/100",
+    "try": {
+     "p": "3/10 + 4/100 = ?",
+     "opts": [
+      "34/100",
+      "7/100",
+      "7/110"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Compare decimals place by place, from left to right.",
+    "show": "0.52 vs 0.48\n5 tenths > 4 tenths",
+    "try": {
+     "p": "Which is bigger: 0.3 or 0.25?",
+     "opts": [
+      "0.3",
+      "0.25",
+      "same"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Tenths and hundredths are fractions with a dot.",
+    "show": "0.8 > 0.75 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Points, Lines, Angles, and Units",
+  "i": "📐",
+  "std": "4.G.A.1, 4.MD.C.5, 4.MD.C.7, 4.MD.A.1",
+  "qs": [
+   {
+    "p": "What kind of angle measures 45 degrees?",
+    "opts": [
+     "acute",
+     "obtuse",
+     "right"
+    ]
+   },
+   {
+    "p": "What kind of angle measures 120 degrees?",
+    "opts": [
+     "obtuse",
+     "acute",
+     "right"
+    ]
+   },
+   {
+    "p": "How many degrees are in a right angle?",
+    "opts": [
+     "90",
+     "180",
+     "45"
+    ]
+   },
+   {
+    "p": "What do we call two lines that never meet?",
+    "opts": [
+     "parallel",
+     "perpendicular",
+     "intersecting"
+    ]
+   },
+   {
+    "p": "Two angles together make a right angle. One angle is 35 degrees. What is the other?",
+    "opts": [
+     "55 degrees",
+     "145 degrees",
+     "65 degrees"
+    ]
+   },
+   {
+    "p": "How many degrees are in a straight angle?",
+    "opts": [
+     "180",
+     "90",
+     "360"
+    ]
+   },
+   {
+    "p": "How many inches are in 4 feet?",
+    "opts": [
+     "48",
+     "16",
+     "40"
+    ]
+   },
+   {
+    "p": "How many centimeters are in 3 meters?",
+    "opts": [
+     "300",
+     "30",
+     "3,000"
+    ]
+   },
+   {
+    "p": "How many grams are in 5 kilograms?",
+    "opts": [
+     "5,000",
+     "500",
+     "50"
+    ]
+   },
+   {
+    "p": "A flashlight beam starts at the light and goes on and on. It is like a…",
+    "opts": [
+     "ray",
+     "line segment",
+     "point"
+    ]
+   },
+   {
+    "p": "How many ounces are in 2 pounds?",
+    "opts": [
+     "32",
+     "24",
+     "20"
+    ]
+   },
+   {
+    "p": "Which one has exactly two endpoints?",
+    "opts": [
+     "line segment",
+     "ray",
+     "line"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "📐",
+    "say": "Corners of a book, roads that cross, and a ruler’s units are all geometry!",
+    "show": "📐 angles  ➖ lines  📏 units"
+   },
+   {
+    "e": "✏️",
+    "say": "A point is a dot. A line goes on forever both ways. A segment has two endpoints. A ray has one endpoint.",
+    "show": "• point   ↔ line\n•—• segment   •→ ray",
+    "try": {
+     "p": "How many endpoints does a ray have?",
+     "opts": [
+      "1",
+      "2",
+      "0"
+     ]
+    }
+   },
+   {
+    "e": "➖",
+    "say": "Parallel lines never meet. Perpendicular lines make square corners.",
+    "show": "= parallel\n⊥ perpendicular",
+    "try": {
+     "p": "Train tracks are…",
+     "opts": [
+      "parallel",
+      "perpendicular",
+      "curved"
+     ]
+    }
+   },
+   {
+    "e": "📐",
+    "say": "A right angle is 90°. Acute is smaller, obtuse is bigger.",
+    "show": "acute < 90° = right < obtuse",
+    "try": {
+     "p": "An angle of 120° is…",
+     "opts": [
+      "obtuse",
+      "acute",
+      "right"
+     ]
+    }
+   },
+   {
+    "e": "🧭",
+    "say": "Use a protractor to measure angles in degrees. Angles can add up.",
+    "show": "30° + 45° = 75°",
+    "try": {
+     "p": "Two angles 40° and 50° join. Total?",
+     "opts": [
+      "90°",
+      "10°",
+      "80°"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "Convert bigger units to smaller ones by multiplying.",
+    "show": "1 m = 100 cm\n1 ft = 12 in\n1 kg = 1,000 g",
+    "try": {
+     "p": "3 ft = ? in",
+     "opts": [
+      "36",
+      "15",
+      "300"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Awesome! Name lines and angles, and convert units.",
+    "show": "2 m = 200 cm ✅"
+   }
+  ]
+ },
+ {
+  "t": "Measuring Angles with a Protractor",
+  "i": "🧭",
+  "std": "4.MD.C.5, 4.MD.C.6, 4.MD.C.7",
+  "qs": [
+   {
+    "p": "A protractor measures angles in…",
+    "opts": [
+     "degrees",
+     "inches",
+     "grams"
+    ]
+   },
+   {
+    "p": "Where do you place the center mark of a protractor?",
+    "opts": [
+     "on the vertex",
+     "on the longest ray",
+     "at the 90 mark"
+    ]
+   },
+   {
+    "p": "One ray is on 0. The other ray crosses 40 on the same scale. What is the angle?",
+    "opts": [
+     "40°",
+     "140°",
+     "50°"
+    ]
+   },
+   {
+    "p": "One ray is on 0 of the outer scale. The other ray crosses 150 on the outer scale. What is the angle?",
+    "opts": [
+     "150°",
+     "30°",
+     "60°"
+    ]
+   },
+   {
+    "p": "An angle that turns through 1/4 of a circle measures…",
+    "opts": [
+     "90°",
+     "45°",
+     "180°"
+    ]
+   },
+   {
+    "p": "An angle that turns through 1/2 of a circle measures…",
+    "opts": [
+     "180°",
+     "90°",
+     "360°"
+    ]
+   },
+   {
+    "p": "Angles of 35° and 50° are put together with no gap. How big is the new angle?",
+    "opts": [
+     "85°",
+     "15°",
+     "95°"
+    ]
+   },
+   {
+    "p": "A right angle is split into two parts. One part is 25°. What is the other part?",
+    "opts": [
+     "65°",
+     "75°",
+     "115°"
+    ]
+   },
+   {
+    "p": "Four angles meet at a point and add to 360°. Three of them are 100°, 120°, and 90°. What is the fourth?",
+    "opts": [
+     "50°",
+     "40°",
+     "60°"
+    ]
+   },
+   {
+    "p": "Which angle is acute?",
+    "opts": [
+     "70°",
+     "90°",
+     "110°"
+    ]
+   },
+   {
+    "p": "To draw a 75° angle, after drawing a ray you put the protractor center on its endpoint and…",
+    "opts": [
+     "mark a dot at 75",
+     "mark a dot at 75 inches",
+     "draw a circle"
+    ]
+   },
+   {
+    "p": "A straight angle is split into 3 equal angles. How big is each one?",
+    "opts": [
+     "60°",
+     "90°",
+     "45°"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🍕",
+    "say": "The tip of a pizza slice makes an angle. A protractor measures it in degrees!",
+    "show": "full turn = 360°"
+   },
+   {
+    "e": "📐",
+    "say": "An angle is two rays that share an endpoint, called the vertex. One degree is 1/360 of a full turn.",
+    "show": "1° = 1/360 of a circle",
+    "try": {
+     "p": "How many degrees make a full turn?",
+     "opts": [
+      "360°",
+      "180°",
+      "90°"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Put the center mark of the protractor on the vertex. Line up one ray with 0.",
+    "show": "center on the vertex\none ray on 0°",
+    "try": {
+     "p": "Where does the center mark of the protractor go?",
+     "opts": [
+      "on the vertex",
+      "at the end of a ray",
+      "anywhere"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Read where the other ray crosses. Use the scale that starts at 0 on your first ray.",
+    "show": "ray on 0 → other ray at 60\nangle = 60°",
+    "try": {
+     "p": "One ray is on 0. The other crosses 110 on the same scale. The angle is…",
+     "opts": [
+      "110°",
+      "70°",
+      "10°"
+     ]
+    }
+   },
+   {
+    "e": "✏️",
+    "say": "To draw a 45° angle, draw a ray, put a dot at 45 on the protractor, and join it to the vertex.",
+    "show": "ray → dot at 45 → join",
+    "try": {
+     "p": "Which angle is obtuse?",
+     "opts": [
+      "135°",
+      "45°",
+      "90°"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Angles add up. If a right angle is split and one part is 30°, the other part is 60°.",
+    "show": "90° − 30° = 60°",
+    "try": {
+     "p": "A straight angle of 180° is split. One part is 125°. The other part?",
+     "opts": [
+      "55°",
+      "65°",
+      "305°"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Center on the vertex, one ray on 0, read the right scale!",
+    "show": "measure in degrees ✅"
+   }
+  ]
+ },
+ {
+  "t": "Measurement Word Problems",
+  "i": "🛒",
+  "std": "4.MD.A.2, 4.MD.A.1",
+  "qs": [
+   {
+    "p": "A book costs $6.75 and a pen costs $1.50. How much do they cost together?",
+    "opts": [
+     "$8.25",
+     "$7.25",
+     "$8.75"
+    ]
+   },
+   {
+    "p": "You pay $10.00 for a toy that costs $7.40. How much change do you get?",
+    "opts": [
+     "$2.60",
+     "$3.60",
+     "$3.40"
+    ]
+   },
+   {
+    "p": "School starts at 8:15 and ends at 2:45. How long is the school day?",
+    "opts": [
+     "6 hours 30 minutes",
+     "5 hours 30 minutes",
+     "6 hours 60 minutes"
+    ]
+   },
+   {
+    "p": "A race took 1 hour 25 minutes. How many minutes is that?",
+    "opts": [
+     "85",
+     "125",
+     "65"
+    ]
+   },
+   {
+    "p": "A jug holds 2 liters of juice. You pour out 750 mL. How many milliliters are left?",
+    "opts": [
+     "1,250 mL",
+     "1,750 mL",
+     "1,350 mL"
+    ]
+   },
+   {
+    "p": "A puppy has a mass of 3 kg. It gains 400 g. What is its mass now, in grams?",
+    "opts": [
+     "3,400 g",
+     "3,004 g",
+     "700 g"
+    ]
+   },
+   {
+    "p": "Sam ran 1 3/4 miles. Ana ran 2 1/4 miles. How much farther did Ana run?",
+    "opts": [
+     "2/4 mile",
+     "1/4 mile",
+     "4 miles"
+    ]
+   },
+   {
+    "p": "A board is 5 feet long. You cut off 18 inches. How long is the board now, in inches?",
+    "opts": [
+     "42 in",
+     "32 in",
+     "13 in"
+    ]
+   },
+   {
+    "p": "Each muffin uses 1/3 cup of milk. How much milk do 6 muffins need?",
+    "opts": [
+     "2 cups",
+     "6/18 cup",
+     "1/2 cup"
+    ]
+   },
+   {
+    "p": "Three friends share $4.50 equally. How much does each friend get?",
+    "opts": [
+     "$1.50",
+     "$1.05",
+     "$13.50"
+    ]
+   },
+   {
+    "p": "A bus trip takes 2 1/2 hours. How many minutes is that?",
+    "opts": [
+     "150",
+     "250",
+     "120"
+    ]
+   },
+   {
+    "p": "A 4-meter rope is cut into 8 equal pieces. How long is each piece, in centimeters?",
+    "opts": [
+     "50 cm",
+     "32 cm",
+     "5 cm"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🛒",
+    "say": "Shopping, cooking, and trips all use measurements. Let’s solve real problems!",
+    "show": "$ · miles · hours · liters · kg"
+   },
+   {
+    "e": "💵",
+    "say": "Money: line up the decimal points to add dollars and cents.",
+    "show": "$3.45 + $2.30 = $5.75",
+    "try": {
+     "p": "$4.50 + $1.25 = ?",
+     "opts": [
+      "$5.75",
+      "$5.25",
+      "$6.75"
+     ]
+    }
+   },
+   {
+    "e": "⏰",
+    "say": "Time: count the hours, then the minutes. 60 minutes make 1 hour.",
+    "show": "2:40 → 4:15\n= 1 hour 35 minutes",
+    "try": {
+     "p": "A movie starts at 3:20 and lasts 1 hour 30 minutes. When does it end?",
+     "opts": [
+      "4:50",
+      "4:10",
+      "5:20"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "Change to the same unit first, then add or subtract.",
+    "show": "2 ft + 8 in\n= 24 in + 8 in = 32 in",
+    "try": {
+     "p": "1 meter − 35 cm = ? cm",
+     "opts": [
+      "65",
+      "35",
+      "135"
+     ]
+    }
+   },
+   {
+    "e": "🥤",
+    "say": "Fractions show up too. 3 bottles of 1/2 liter hold 3/2 = 1 1/2 liters.",
+    "show": "3 × 1/2 L = 1 1/2 L",
+    "try": {
+     "p": "4 bags hold 1/4 kg of rice each. How much rice in all?",
+     "opts": [
+      "1 kg",
+      "4/16 kg",
+      "1/4 kg"
+     ]
+    }
+   },
+   {
+    "e": "📊",
+    "say": "A number line diagram helps with distances. From 2 1/2 miles to 4 miles is 1 1/2 miles.",
+    "show": "0 —— 2 1/2 mi —— 4 mi\n4 − 2 1/2 = 1 1/2"
+   },
+   {
+    "e": "⭐",
+    "say": "Same units, careful steps, and check that the answer makes sense!",
+    "show": "read → convert → solve ✅"
+   }
+  ]
+ },
+ {
+  "t": "Area and Perimeter Formulas",
+  "i": "📐",
+  "std": "4.MD.A.3",
+  "steps": [
+   {
+    "e": "🏡",
+    "say": "A garden needs a fence around it and grass inside. Let’s use formulas!",
+    "show": "fence = perimeter\ngrass = area"
+   },
+   {
+    "e": "📏",
+    "say": "Perimeter of a rectangle: add all four sides, or use 2 × (l + w).",
+    "show": "l = 8 m, w = 3 m\nP = 2 × (8 + 3) = 22 m",
+    "try": {
+     "p": "l = 6 m, w = 4 m. What is the perimeter?",
+     "opts": [
+      "20 m",
+      "24 m",
+      "10 m"
+     ]
+    }
+   },
+   {
+    "e": "🟩",
+    "say": "Area of a rectangle: length times width, in square units.",
+    "show": "A = 8 × 3 = 24 m²",
+    "try": {
+     "p": "l = 7 cm, w = 5 cm. What is the area?",
+     "opts": [
+      "35 cm²",
+      "24 cm²",
+      "12 cm²"
+     ]
+    }
+   },
+   {
+    "e": "❓",
+    "say": "Missing side from the area? Divide the area by the side you know.",
+    "show": "A = 48, l = 8\nw = 48 ÷ 8 = 6",
+    "try": {
+     "p": "Area 36 m², width 4 m. What is the length?",
+     "opts": [
+      "9 m",
+      "32 m",
+      "144 m"
+     ]
+    }
+   },
+   {
+    "e": "🔙",
+    "say": "Missing side from the perimeter? Halve it, then subtract the known side.",
+    "show": "P = 30, l = 10\n30 ÷ 2 = 15, 15 − 10 = 5",
+    "try": {
+     "p": "P = 20 cm, l = 7 cm. What is the width?",
+     "opts": [
+      "3 cm",
+      "13 cm",
+      "6 cm"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Perimeter goes around. Area fills inside. Use the formulas!",
+    "show": "P = 2 × (l + w)   A = l × w"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A rectangle is 9 m by 2 m. What is its perimeter?",
+    "opts": [
+     "22 m",
+     "18 m",
+     "11 m"
+    ]
+   },
+   {
+    "p": "A rectangle is 9 m by 2 m. What is its area?",
+    "opts": [
+     "18 m²",
+     "22 m²",
+     "11 m²"
+    ]
+   },
+   {
+    "p": "A square has 5 cm sides. What is its perimeter?",
+    "opts": [
+     "20 cm",
+     "25 cm",
+     "10 cm"
+    ]
+   },
+   {
+    "p": "A square has 5 cm sides. What is its area?",
+    "opts": [
+     "25 cm²",
+     "20 cm²",
+     "10 cm²"
+    ]
+   },
+   {
+    "p": "Area is 42 ft² and length is 7 ft. What is the width?",
+    "opts": [
+     "6 ft",
+     "35 ft",
+     "49 ft"
+    ]
+   },
+   {
+    "p": "Perimeter is 26 m and width is 5 m. What is the length?",
+    "opts": [
+     "8 m",
+     "21 m",
+     "16 m"
+    ]
+   },
+   {
+    "p": "A room is 12 m by 10 m. How much carpet covers the floor?",
+    "opts": [
+     "120 m²",
+     "44 m²",
+     "22 m²"
+    ]
+   },
+   {
+    "p": "A field is 50 m by 30 m. How long is the fence around it?",
+    "opts": [
+     "160 m",
+     "1,500 m",
+     "80 m"
+    ]
+   },
+   {
+    "p": "Area is measured in…",
+    "opts": [
+     "square units",
+     "plain units",
+     "cubic units"
+    ]
+   },
+   {
+    "p": "A square has a perimeter of 36 cm. How long is each side?",
+    "opts": [
+     "9 cm",
+     "6 cm",
+     "18 cm"
+    ]
+   },
+   {
+    "p": "Which has the bigger area: 6 × 4 or 5 × 5?",
+    "opts": [
+     "5 × 5",
+     "6 × 4",
+     "They are the same"
+    ]
+   },
+   {
+    "p": "What is the formula for the area of a rectangle?",
+    "opts": [
+     "l × w",
+     "2 × (l + w)",
+     "l + w"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Symmetry and Classifying Shapes",
+  "i": "🦋",
+  "std": "4.G.A.2, 4.G.A.3",
+  "steps": [
+   {
+    "e": "🦋",
+    "say": "A butterfly’s wings match perfectly. That is symmetry!",
+    "show": "🦋 left side = right side"
+   },
+   {
+    "e": "🪞",
+    "say": "A line of symmetry folds a shape into two matching halves.",
+    "show": "■ has 4 lines\n▭ has 2 lines",
+    "try": {
+     "p": "How many lines of symmetry does a circle have?",
+     "opts": [
+      "Infinitely many",
+      "Exactly 2",
+      "None"
+     ]
+    }
+   },
+   {
+    "e": "🔤",
+    "say": "Letters can have symmetry too.",
+    "show": "A ➜ 1 line   H ➜ 2 lines\nF ➜ 0 lines",
+    "try": {
+     "p": "Which letter has a line of symmetry?",
+     "opts": [
+      "M",
+      "F",
+      "G"
+     ]
+    }
+   },
+   {
+    "e": "📐",
+    "say": "Sort triangles by their angles: right, acute, or obtuse.",
+    "show": "right = 90°   acute < 90°\nobtuse > 90°",
+    "try": {
+     "p": "A triangle has a 120° angle. It is…",
+     "opts": [
+      "obtuse",
+      "acute",
+      "right"
+     ]
+    }
+   },
+   {
+    "e": "🛤️",
+    "say": "Sort shapes by parallel sides and perpendicular sides.",
+    "show": "rectangle: 2 pairs ∥\n4 right angles ⟂",
+    "try": {
+     "p": "Which shape has no parallel sides?",
+     "opts": [
+      "triangle",
+      "rectangle",
+      "square"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Fold to find symmetry. Use angles and sides to sort shapes!",
+    "show": "🦋 symmetry   📐 angles   🛤️ parallel"
+   }
+  ],
+  "qs": [
+   {
+    "p": "How many lines of symmetry does a square have?",
+    "opts": [
+     "4",
+     "2",
+     "1"
+    ]
+   },
+   {
+    "p": "How many lines of symmetry does a rectangle that is not a square have?",
+    "opts": [
+     "2",
+     "4",
+     "0"
+    ]
+   },
+   {
+    "p": "How many lines of symmetry does an equilateral triangle have?",
+    "opts": [
+     "3",
+     "1",
+     "0"
+    ]
+   },
+   {
+    "p": "Which letter has no line of symmetry?",
+    "opts": [
+     "R",
+     "A",
+     "T"
+    ]
+   },
+   {
+    "p": "Which letter has a horizontal line of symmetry?",
+    "opts": [
+     "B",
+     "A",
+     "N"
+    ]
+   },
+   {
+    "p": "A triangle with all angles less than 90° is…",
+    "opts": [
+     "acute",
+     "obtuse",
+     "right"
+    ]
+   },
+   {
+    "p": "A triangle with one 90° angle is…",
+    "opts": [
+     "right",
+     "acute",
+     "obtuse"
+    ]
+   },
+   {
+    "p": "Perpendicular lines meet at…",
+    "opts": [
+     "right angles",
+     "no point at all",
+     "a 45° angle only"
+    ]
+   },
+   {
+    "p": "How many pairs of parallel sides does a parallelogram have?",
+    "opts": [
+     "2",
+     "1",
+     "0"
+    ]
+   },
+   {
+    "p": "Which shape always has 4 right angles?",
+    "opts": [
+     "rectangle",
+     "rhombus",
+     "parallelogram"
+    ]
+   },
+   {
+    "p": "When a shape is folded and both halves match, the fold is a…",
+    "opts": [
+     "line of symmetry",
+     "right angle",
+     "parallel line"
+    ]
+   },
+   {
+    "p": "Can a triangle have two right angles?",
+    "opts": [
+     "No",
+     "Yes",
+     "Only big triangles"
+    ]
+   }
+  ]
+ }
 ]

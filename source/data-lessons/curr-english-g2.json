@@ -11,7 +11,7 @@
    },
    {
     "e": "👯",
-    "say": "In a vowel team, two vowels make one long sound. Often the first one says its name.",
+    "say": "A vowel team is two or three letters that make one vowel sound. Often the first vowel says its name.",
     "show": "ai → rain   ay → play\nee → tree  ea → leaf",
     "try": {
      "p": "Which word has a vowel team?",
@@ -24,7 +24,7 @@
    },
    {
     "e": "⛵",
-    "say": "More teams: oa and ow say long o. Igh says long i.",
+    "say": "More teams: oa and ow can say long o, and igh says long i.",
     "show": "oa → goat   ow → snow\nigh → night",
     "try": {
      "p": "What sound does oa make in coat?",
@@ -32,6 +32,19 @@
       "long o",
       "short o",
       "long a"
+     ]
+    }
+   },
+   {
+    "e": "🐄",
+    "say": "Some teams make two different sounds: ow in snow and cow, ea in leaf and bread.",
+    "show": "ow → snow, cow\nea → leaf, bread",
+    "try": {
+     "p": "Which word has ow like in cow?",
+     "opts": [
+      "how",
+      "snow",
+      "grow"
      ]
     }
    },
@@ -71,7 +84,7 @@
    {
     "p": "What is a vowel team?",
     "opts": [
-     "Two vowels making one sound",
+     "Letters that team up for one vowel sound",
      "Two consonants together",
      "A vowel with silent e far away"
     ]
@@ -85,11 +98,11 @@
     ]
    },
    {
-    "p": "Which word has ee?",
+    "p": "In which word does ea say short e?",
     "opts": [
-     "sheep",
-     "shop",
-     "ship"
+     "bread",
+     "leaf",
+     "team"
     ]
    },
    {
@@ -149,7 +162,7 @@
     ]
    },
    {
-    "p": "Fill in: The b_ _ t floats.",
+    "p": "Fill in: The b_ _ t sails on the sea.",
     "opts": [
      "oa",
      "ai",
@@ -167,669 +180,348 @@
   ]
  },
  {
-  "t": "Syllables in Long Words",
-  "i": "✂️",
-  "std": "RF.2.3c, RF.2.3d",
+  "t": "Reading Stories: Characters and Lessons",
+  "i": "📖",
+  "std": "RL.2.1, RL.2.2, RL.2.3, RL.2.5",
   "steps": [
    {
-    "e": "👏",
-    "say": "Clap your name! Each clap is one beat, called a syllable.",
-    "show": "Yous-sef = 👏👏"
+    "e": "🦊",
+    "say": "Good readers think while they read. Let’s become story detectives!",
+    "show": "who? where? what? why? 🕵️"
    },
    {
-    "e": "🥁",
-    "say": "A syllable is a word part with one vowel sound. Clap to count them.",
-    "show": "cat = 1\nrab-bit = 2\nba-na-na = 3",
+    "e": "🗣️",
+    "say": "Ask and answer who, what, where, when, why and how questions as you read.",
+    "show": "Who? The fox.\nWhere? In the forest.",
     "try": {
-     "p": "How many syllables in rabbit?",
+     "p": "Which question asks about the place?",
      "opts": [
-      "2",
-      "1",
-      "3"
+      "Where?",
+      "Who?",
+      "Why?"
      ]
     }
    },
    {
-    "e": "✂️",
-    "say": "Split between two consonants in the middle of a word.",
-    "show": "nap-kin   bas-ket\nmuf-fin",
+    "e": "⚡",
+    "say": "Most stories have a problem, and the characters try to solve it. The solution often comes at the end.",
+    "show": "Problem: kite is stuck\nSolution: a ladder",
     "try": {
-     "p": "How do you split napkin?",
+     "p": "How the problem gets fixed is the…",
      "opts": [
-      "nap-kin",
-      "na-pkin",
-      "napk-in"
+      "solution",
+      "setting",
+      "title"
      ]
     }
    },
    {
-    "e": "🔤",
-    "say": "Read each part, then blend them together to say the long word.",
-    "show": "pic + nic = picnic\nsun + set = sunset",
+    "e": "😮",
+    "say": "Characters react to events. Notice how they feel and what they do.",
+    "show": "Lost her toy → sad 😢\nFound it → happy 😀",
     "try": {
-     "p": "Blend: in + sect",
+     "p": "Rami wins a prize. He probably feels…",
      "opts": [
-      "insect",
-      "inset",
-      "insist"
-     ]
-    }
-   },
-   {
-    "e": "🧩",
-    "say": "Common endings like -ing, -ful and -less are syllables too.",
-    "show": "jump-ing  help-ful\nhope-less",
-    "try": {
-     "p": "How many syllables in helpful?",
-     "opts": [
-      "2",
-      "3",
-      "1"
-     ]
-    }
-   },
-   {
-    "e": "⭐",
-    "say": "Great! Clap, split and blend to read big words with ease.",
-    "show": "fan-tas-tic = 3 👏👏👏"
-   }
-  ],
-  "qs": [
-   {
-    "p": "What is a syllable?",
-    "opts": [
-     "A word part with one vowel sound",
-     "A whole sentence",
-     "A capital letter"
-    ]
-   },
-   {
-    "p": "How many syllables in dog?",
-    "opts": [
-     "1",
-     "2",
-     "3"
-    ]
-   },
-   {
-    "p": "How many syllables in pencil?",
-    "opts": [
-     "2",
-     "1",
-     "3"
-    ]
-   },
-   {
-    "p": "How many syllables in elephant?",
-    "opts": [
-     "3",
-     "2",
-     "4"
-    ]
-   },
-   {
-    "p": "How do you split basket?",
-    "opts": [
-     "bas-ket",
-     "ba-sket",
-     "bask-et"
-    ]
-   },
-   {
-    "p": "How do you split muffin?",
-    "opts": [
-     "muf-fin",
-     "mu-ffin",
-     "muff-in"
-    ]
-   },
-   {
-    "p": "Blend: rob + in",
-    "opts": [
-     "robin",
-     "robbing",
-     "ribbon"
-    ]
-   },
-   {
-    "p": "Blend: kit + ten",
-    "opts": [
-     "kitten",
-     "kitchen",
-     "kitty"
-    ]
-   },
-   {
-    "p": "Which word has 2 syllables?",
-    "opts": [
-     "sunset",
-     "sun",
-     "butterfly"
-    ]
-   },
-   {
-    "p": "How many syllables in reading?",
-    "opts": [
-     "2",
-     "1",
-     "3"
-    ]
-   },
-   {
-    "p": "Which ending is a syllable in careful?",
-    "opts": [
-     "-ful",
-     "-re",
-     "-c"
-    ]
-   },
-   {
-    "p": "How can you count syllables?",
-    "opts": [
-     "Clap the beats",
-     "Count the letters",
-     "Count the words"
-    ]
-   }
-  ]
- },
- {
-  "t": "Compound Words",
-  "i": "🌻",
-  "std": "L.2.4d",
-  "steps": [
-   {
-    "e": "☀️",
-    "say": "The sun is bright and a flower is pretty. Put them together and you get sunflower!",
-    "show": "sun + flower = sunflower 🌻"
-   },
-   {
-    "e": "🧱",
-    "say": "A compound word is two small words joined to make one new word.",
-    "show": "rain + bow = rainbow",
-    "try": {
-     "p": "Which is a compound word?",
-     "opts": [
-      "football",
-      "foot",
-      "ball game"
-     ]
-    }
-   },
-   {
-    "e": "🔍",
-    "say": "Split a compound word to find the two words inside it.",
-    "show": "cupcake → cup + cake",
-    "try": {
-     "p": "What two words make bedroom?",
-     "opts": [
-      "bed + room",
-      "be + droom",
-      "bedr + oom"
+      "proud",
+      "bored",
+      "angry"
      ]
     }
    },
    {
     "e": "💡",
-    "say": "The small words help you guess the meaning.",
-    "show": "birdhouse =\na house for a bird",
+    "say": "Fables and folktales teach a lesson, called the moral or central message.",
+    "show": "Ant works, grasshopper plays.\nLesson: plan ahead.",
     "try": {
-     "p": "What is a toothbrush?",
+     "p": "What is the moral of a story?",
      "opts": [
-      "A brush for teeth",
-      "A tooth that is sore",
-      "A brush for hair"
-     ]
-    }
-   },
-   {
-    "e": "🧩",
-    "say": "Many compounds share a word: sun, snow, play.",
-    "show": "snowman  snowball\nsnowflake",
-    "try": {
-     "p": "Snow + man = ?",
-     "opts": [
-      "snowman",
-      "snowmen",
-      "manysnow"
+      "The lesson it teaches",
+      "The first word",
+      "The pictures"
      ]
     }
    },
    {
     "e": "⭐",
-    "say": "Great job! Two little words can build one big new word.",
-    "show": "sun + flower = sunflower ✅"
+    "say": "Great detective work! Ask questions, find the problem, and learn the lesson.",
+    "show": "problem → solution → lesson"
    }
   ],
   "qs": [
    {
-    "p": "What is a compound word?",
+    "p": "Which question asks about a character?",
     "opts": [
-     "Two words joined into one",
-     "A word with a prefix",
-     "A very short word"
+     "Who?",
+     "Where?",
+     "When?"
     ]
    },
    {
-    "p": "Which is a compound word?",
+    "p": "Which question asks about time?",
     "opts": [
-     "butterfly",
-     "butter",
-     "flying"
+     "When?",
+     "Who?",
+     "What color?"
     ]
    },
    {
-    "p": "Which is NOT a compound word?",
+    "p": "What usually happens in the middle of a story?",
     "opts": [
-     "happy",
-     "doghouse",
-     "sunlight"
+     "The characters try to solve the problem",
+     "The title",
+     "The author’s name"
     ]
    },
    {
-    "p": "What two words make pancake?",
+    "p": "What is a solution?",
     "opts": [
-     "pan + cake",
-     "pa + ncake",
-     "panc + ake"
+     "How the problem is solved",
+     "Who is in the story",
+     "Where it happens"
     ]
    },
    {
-    "p": "What two words make starfish?",
+    "p": "Mia’s cat ran away. What is the problem?",
     "opts": [
-     "star + fish",
-     "sta + rfish",
-     "st + arfish"
+     "The cat ran away",
+     "Mia likes cats",
+     "The cat is orange"
     ]
    },
    {
-    "p": "Play + ground = ?",
+    "p": "What is a moral?",
     "opts": [
-     "playground",
-     "playing",
-     "groundplay"
+     "A lesson the story teaches",
+     "A type of picture",
+     "A list of characters"
     ]
    },
    {
-    "p": "Rain + coat = ?",
+    "p": "The ant saved food; the grasshopper played. Lesson?",
     "opts": [
-     "raincoat",
-     "rainy",
-     "coatrain"
+     "Work hard and plan ahead",
+     "Always play all day",
+     "Ants are small"
     ]
    },
    {
-    "p": "What is a bookshelf?",
+    "p": "Zain dropped his ice cream. He probably feels…",
     "opts": [
-     "A shelf for books",
-     "A book about shelves",
-     "A book cover"
+     "upset",
+     "excited",
+     "proud"
     ]
    },
    {
-    "p": "What is a seashell?",
+    "p": "What does the beginning of a story do?",
     "opts": [
-     "A shell from the sea",
-     "A sea made of shells",
-     "A ship"
+     "Introduces characters and setting",
+     "Gives the solution",
+     "Lists the glossary"
     ]
    },
    {
-    "p": "Which word joins with ball to make a word?",
+    "p": "What does the ending often show?",
     "opts": [
-     "basket",
-     "sky",
-     "jump"
+     "How things turned out",
+     "The table of contents",
+     "The heading"
     ]
    },
    {
-    "p": "Which word can join with sun?",
+    "p": "A tale passed down long ago that teaches a lesson is a…",
     "opts": [
-     "shine",
-     "run",
-     "blue"
+     "folktale",
+     "recipe",
+     "news report"
     ]
    },
    {
-    "p": "How many small words are in a compound word?",
+    "p": "Good readers find answers by…",
     "opts": [
-     "2",
-     "1",
-     "5"
+     "looking back in the text",
+     "guessing without reading",
+     "skipping pages"
     ]
    }
   ]
  },
  {
-  "t": "Prefixes and Suffixes",
-  "i": "🧩",
-  "std": "L.2.4b, L.2.4c",
+  "t": "Reading Smoothly and Tricky Words",
+  "i": "🗣️",
+  "std": "RF.2.3f, RF.2.4a, RF.2.4b, RF.2.4c",
   "steps": [
    {
-    "e": "🔒",
-    "say": "Lock the door, then unlock it! Adding un changed the meaning.",
-    "show": "lock → unlock"
+    "e": "🗣️",
+    "say": "Reading aloud is like singing a song: smooth, clear and full of feeling!",
+    "show": "smooth • clear • with feeling"
    },
    {
-    "e": "⬅️",
-    "say": "A prefix goes at the beginning of a word. Un means not, re means again.",
-    "show": "un + happy = unhappy\nre + read = reread",
+    "e": "🧩",
+    "say": "Some common words have tricky spellings. Learn them by heart: said, could, would, because, people.",
+    "show": "said • could • would\nbecause • people",
     "try": {
-     "p": "What does unkind mean?",
+     "p": "Which word is spelled right?",
      "opts": [
-      "not kind",
-      "kind again",
-      "very kind"
+      "because",
+      "becuz",
+      "becaus"
      ]
     }
    },
    {
-    "e": "➡️",
-    "say": "A suffix goes at the end of a word. It changes the meaning too.",
-    "show": "help + ful = helpful\nfear + less = fearless",
+    "e": "🔍",
+    "say": "Notice the tricky part. In could, the l is silent. In said, ai says short e.",
+    "show": "c-ou-l-d → silent l\ns-ai-d → /sed/",
     "try": {
-     "p": "Where does a suffix go?",
+     "p": "Which letter is silent in would?",
      "opts": [
-      "At the end",
-      "At the start",
-      "In the middle"
+      "l",
+      "w",
+      "d"
      ]
     }
    },
    {
-    "e": "📏",
-    "say": "-ful means full of. -less means without. -er can mean a person who does it.",
-    "show": "joyful = full of joy\nteacher = one who teaches",
+    "e": "🎯",
+    "say": "Read with a purpose. Know why you are reading: to learn, to enjoy or to find an answer.",
+    "show": "learn 📘  enjoy 😊  find ❓",
     "try": {
-     "p": "What does careless mean?",
+     "p": "You read a recipe to…",
      "opts": [
-      "without care",
-      "full of care",
-      "care again"
+      "learn how to cook",
+      "fall asleep",
+      "count pages"
+     ]
+    }
+   },
+   {
+    "e": "🎭",
+    "say": "Read with expression at a steady speed. Pause at commas and stop at periods.",
+    "show": "We ran, jumped, and laughed.",
+    "try": {
+     "p": "At a comma, a good reader…",
+     "opts": [
+      "pauses briefly",
+      "stops for a long time",
+      "shouts"
      ]
     }
    },
    {
     "e": "🔁",
-    "say": "Find the base word first, then add the meaning of the prefix or suffix.",
-    "show": "re + tell → tell again",
+    "say": "Use context to check yourself. If a word does not fit, reread and fix it.",
+    "show": "The horse ate hay. ✅\nThe house ate hay. ❌",
     "try": {
-     "p": "What is the base word in replay?",
+     "p": "You read: The house ate hay. What should you do?",
      "opts": [
-      "play",
-      "re",
-      "lay"
+      "Reread and fix it",
+      "Keep going",
+      "Skip the page"
      ]
     }
    },
    {
     "e": "⭐",
-    "say": "Super! Prefixes go first, suffixes go last, and both change meaning.",
-    "show": "un- re-  base  -ful -less -er"
+    "say": "Great reading! Know tricky words, read with purpose and expression, and fix mistakes.",
+    "show": "tricky words • purpose • expression"
    }
   ],
   "qs": [
    {
-    "p": "What is a prefix?",
+    "p": "Which tricky word is spelled right?",
     "opts": [
-     "A part added at the start",
-     "A part added at the end",
-     "A whole sentence"
+     "people",
+     "peeple",
+     "pepole"
     ]
    },
    {
-    "p": "What does un- mean?",
-    "opts": [
-     "not",
-     "again",
-     "full of"
-    ]
-   },
-   {
-    "p": "What does re- mean?",
+    "p": "Which is spelled right?",
     "opts": [
      "again",
-     "not",
-     "without"
+     "agen",
+     "agian"
     ]
    },
    {
-    "p": "What does rewrite mean?",
+    "p": "Fill in: She ___ she was happy.",
     "opts": [
-     "write again",
-     "not write",
-     "full of writing"
+     "said",
+     "sed",
+     "sayed"
     ]
    },
    {
-    "p": "What does unhappy mean?",
+    "p": "Fill in: ___ you help me, please?",
     "opts": [
-     "not happy",
-     "happy again",
-     "very happy"
+     "Could",
+     "Cood",
+     "Culd"
     ]
    },
    {
-    "p": "What does -ful mean?",
+    "p": "Which letter is silent in could?",
     "opts": [
-     "full of",
-     "without",
-     "again"
+     "l",
+     "c",
+     "d"
     ]
    },
    {
-    "p": "What does -less mean?",
+    "p": "Why would you read a map?",
     "opts": [
-     "without",
-     "full of",
-     "not yet"
+     "to find a place",
+     "to hear a song",
+     "to taste food"
     ]
    },
    {
-    "p": "What does painless mean?",
+    "p": "What should you do at a period?",
     "opts": [
-     "without pain",
-     "full of pain",
-     "pain again"
+     "come to a stop",
+     "read faster",
+     "skip a line"
     ]
    },
    {
-    "p": "A person who paints is a…",
+    "p": "How should a question sound when you read it?",
     "opts": [
-     "painter",
-     "repaint",
-     "painful"
+     "like you are asking",
+     "flat and bored",
+     "like shouting"
     ]
    },
    {
-    "p": "What is the base word in thankful?",
+    "p": "You read: The cat sat on the map. The picture shows a mat. What helps you fix it?",
     "opts": [
-     "thank",
-     "ful",
-     "than"
+     "The picture and the words around it",
+     "The page number",
+     "The title only"
     ]
    },
    {
-    "p": "Add a prefix to make it mean not fair.",
+    "p": "Rereading a passage helps you…",
     "opts": [
-     "unfair",
-     "fairful",
-     "refair"
+     "read smoothly and understand",
+     "forget it",
+     "read slower each time"
     ]
    },
    {
-    "p": "Which word has a suffix?",
+    "p": "Which tricky word means for the reason that?",
     "opts": [
-     "playful",
-     "replay",
-     "play"
-    ]
-   }
-  ]
- },
- {
-  "t": "Synonyms and Antonyms",
-  "i": "🔄",
-  "std": "L.2.5",
-  "steps": [
-   {
-    "e": "😊",
-    "say": "You can feel happy, glad or joyful. Many words can mean almost the same thing!",
-    "show": "happy = glad = joyful"
-   },
-   {
-    "e": "🤝",
-    "say": "Synonyms are words that mean the same or almost the same.",
-    "show": "big → large\nquick → fast",
-    "try": {
-     "p": "A synonym for small?",
-     "opts": [
-      "little",
-      "huge",
-      "tall"
-     ]
-    }
-   },
-   {
-    "e": "🔄",
-    "say": "Antonyms are opposites. They mean very different things.",
-    "show": "hot ↔ cold\nup ↔ down",
-    "try": {
-     "p": "An antonym for open?",
-     "opts": [
-      "closed",
-      "wide",
-      "door"
-     ]
-    }
-   },
-   {
-    "e": "🌡️",
-    "say": "Some synonyms are stronger. Hot, then boiling. Big, then gigantic.",
-    "show": "warm → hot → boiling",
-    "try": {
-     "p": "Which word is stronger than big?",
-     "opts": [
-      "gigantic",
-      "little",
-      "nice"
-     ]
-    }
-   },
-   {
-    "e": "✍️",
-    "say": "Use synonyms so your writing does not repeat the same word.",
-    "show": "The cake was good.\nThe cake was delicious!",
-    "try": {
-     "p": "A better word for good food?",
-     "opts": [
-      "tasty",
-      "bad",
-      "loud"
-     ]
-    }
-   },
-   {
-    "e": "⭐",
-    "say": "Well done! Synonyms are the same, antonyms are opposite.",
-    "show": "same 🤝  •  opposite 🔄"
-   }
-  ],
-  "qs": [
-   {
-    "p": "What are synonyms?",
-    "opts": [
-     "Words that mean the same",
-     "Words that are opposites",
-     "Words that rhyme"
+     "because",
+     "before",
+     "become"
     ]
    },
    {
-    "p": "What are antonyms?",
+    "p": "Fill in: She ___ her homework every day.",
     "opts": [
-     "Words with opposite meanings",
-     "Words that mean the same",
-     "Two words joined"
-    ]
-   },
-   {
-    "p": "A synonym for begin?",
-    "opts": [
-     "start",
-     "stop",
-     "end"
-    ]
-   },
-   {
-    "p": "A synonym for shout?",
-    "opts": [
-     "yell",
-     "whisper",
-     "sleep"
-    ]
-   },
-   {
-    "p": "A synonym for sad?",
-    "opts": [
-     "unhappy",
-     "glad",
-     "funny"
-    ]
-   },
-   {
-    "p": "An antonym for day?",
-    "opts": [
-     "night",
-     "sun",
-     "morning"
-    ]
-   },
-   {
-    "p": "An antonym for full?",
-    "opts": [
-     "empty",
-     "heavy",
-     "big"
-    ]
-   },
-   {
-    "p": "An antonym for fast?",
-    "opts": [
-     "slow",
-     "quick",
-     "run"
-    ]
-   },
-   {
-    "p": "Hot and cold are…",
-    "opts": [
-     "antonyms",
-     "synonyms",
-     "compound words"
-    ]
-   },
-   {
-    "p": "Big and large are…",
-    "opts": [
-     "synonyms",
-     "antonyms",
-     "prefixes"
-    ]
-   },
-   {
-    "p": "Which is stronger than tired?",
-    "opts": [
-     "exhausted",
-     "sleepy",
-     "awake"
-    ]
-   },
-   {
-    "p": "Which pair are antonyms?",
-    "opts": [
-     "win, lose",
-     "smart, clever",
-     "jump, hop"
+     "does",
+     "duz",
+     "dus"
     ]
    }
   ]
@@ -1002,669 +694,181 @@
   ]
  },
  {
-  "t": "Irregular Past Tense Verbs",
-  "i": "🕰️",
-  "std": "L.2.1d",
+  "t": "Syllables in Long Words",
+  "i": "✂️",
+  "std": "RF.2.3c, RF.2.3d",
   "steps": [
    {
-    "e": "🕰️",
-    "say": "Yesterday you ate breakfast and went to school. Ate and went tell about the past!",
-    "show": "eat → ate\ngo → went"
+    "e": "👏",
+    "say": "Clap your name! Each clap is one beat, called a syllable.",
+    "show": "Yous-sef = 👏👏"
    },
    {
-    "e": "✅",
-    "say": "Regular verbs add ed for the past: play becomes played.",
-    "show": "jump → jumped\nlook → looked",
+    "e": "🥁",
+    "say": "A syllable is a word part with one vowel sound. Clap to count them.",
+    "show": "cat = 1\nrab-bit = 2\nba-na-na = 3",
     "try": {
-     "p": "Past tense of walk?",
+     "p": "How many syllables in rabbit?",
      "opts": [
-      "walked",
-      "walk",
-      "walkt"
+      "2",
+      "1",
+      "3"
      ]
     }
    },
    {
-    "e": "🔀",
-    "say": "Irregular verbs change their spelling in the past. They do not add ed.",
-    "show": "run → ran\nsee → saw",
+    "e": "✂️",
+    "say": "Split between two consonants in the middle of a word.",
+    "show": "nap-kin   bas-ket\nmuf-fin",
     "try": {
-     "p": "Past tense of run?",
+     "p": "How do you split napkin?",
      "opts": [
-      "ran",
-      "runned",
-      "runs"
+      "nap-kin",
+      "na-pkin",
+      "napk-in"
      ]
     }
    },
    {
-    "e": "📋",
-    "say": "Learn the common ones by heart.",
-    "show": "sit → sat   come → came\nmake → made  tell → told",
+    "e": "🐯",
+    "say": "Some syllables end with a vowel that says its name: pa-per, ti-ger. Vowel teams stay together: sea-son.",
+    "show": "pa-per   ti-ger\nsea-son",
     "try": {
-     "p": "Past tense of sit?",
+     "p": "How do you split paper?",
      "opts": [
-      "sat",
-      "sitted",
-      "sits"
+      "pa-per",
+      "pap-er",
+      "p-aper"
      ]
     }
    },
    {
-    "e": "👂",
-    "say": "Say it aloud: if goed sounds wrong, it is wrong! The past of go is went.",
-    "show": "❌ goed   ✅ went",
+    "e": "🔤",
+    "say": "Read each part, then blend them together to say the long word.",
+    "show": "pic + nic = picnic\nsun + set = sunset",
     "try": {
-     "p": "Past tense of give?",
+     "p": "Blend: in + sect",
      "opts": [
-      "gave",
-      "gived",
-      "gives"
+      "insect",
+      "inset",
+      "insist"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Common endings like -ing, -ful and -less are syllables too.",
+    "show": "jump-ing  help-ful\nhope-less",
+    "try": {
+     "p": "How many syllables in helpful?",
+     "opts": [
+      "2",
+      "3",
+      "1"
      ]
     }
    },
    {
     "e": "⭐",
-    "say": "Great! Some verbs add ed, but irregular verbs change their shape.",
-    "show": "eat→ate  see→saw  go→went"
+    "say": "Great! Clap, split and blend to read big words with ease.",
+    "show": "fan-tas-tic = 3 👏👏👏"
    }
   ],
   "qs": [
    {
-    "p": "What is an irregular verb?",
+    "p": "What is a syllable?",
     "opts": [
-     "A verb that changes spelling in the past",
-     "A verb that always adds ed",
-     "A naming word"
-    ]
-   },
-   {
-    "p": "Past tense of eat?",
-    "opts": [
-     "ate",
-     "eated",
-     "eats"
-    ]
-   },
-   {
-    "p": "Past tense of go?",
-    "opts": [
-     "went",
-     "goed",
-     "goes"
-    ]
-   },
-   {
-    "p": "Past tense of see?",
-    "opts": [
-     "saw",
-     "seed",
-     "sees"
-    ]
-   },
-   {
-    "p": "Past tense of make?",
-    "opts": [
-     "made",
-     "maked",
-     "makes"
-    ]
-   },
-   {
-    "p": "Past tense of tell?",
-    "opts": [
-     "told",
-     "telled",
-     "tells"
-    ]
-   },
-   {
-    "p": "Past tense of come?",
-    "opts": [
-     "came",
-     "comed",
-     "comes"
-    ]
-   },
-   {
-    "p": "Past tense of write?",
-    "opts": [
-     "wrote",
-     "writed",
-     "writes"
-    ]
-   },
-   {
-    "p": "Yesterday I ___ a bird.",
-    "opts": [
-     "saw",
-     "see",
-     "seeing"
-    ]
-   },
-   {
-    "p": "Last week we ___ to the beach.",
-    "opts": [
-     "went",
-     "go",
-     "goes"
-    ]
-   },
-   {
-    "p": "Which verb is regular?",
-    "opts": [
-     "play",
-     "sing",
-     "swim"
-    ]
-   },
-   {
-    "p": "She ___ a song yesterday.",
-    "opts": [
-     "sang",
-     "sing",
-     "singed"
-    ]
-   }
-  ]
- },
- {
-  "t": "Adjectives and Adverbs",
-  "i": "✨",
-  "std": "L.2.1e",
-  "steps": [
-   {
-    "e": "🐆",
-    "say": "A cheetah is fast and it runs quickly. Fast describes the cheetah, quickly describes how it runs!",
-    "show": "fast cheetah\nruns quickly"
-   },
-   {
-    "e": "🎨",
-    "say": "An adjective describes a noun. It tells what kind or how many.",
-    "show": "a shiny car\nthree apples",
-    "try": {
-     "p": "Find the adjective: a soft pillow",
-     "opts": [
-      "soft",
-      "pillow",
-      "a"
-     ]
-    }
-   },
-   {
-    "e": "🏃",
-    "say": "An adverb describes a verb. It tells how, when or where.",
-    "show": "She sings loudly.\nloudly → how she sings",
-    "try": {
-     "p": "Find the adverb: He walks slowly.",
-     "opts": [
-      "slowly",
-      "walks",
-      "He"
-     ]
-    }
-   },
-   {
-    "e": "🔚",
-    "say": "Many adverbs end in -ly. Add ly to an adjective to make one.",
-    "show": "quiet → quietly\nsoft → softly",
-    "try": {
-     "p": "Make an adverb from sad.",
-     "opts": [
-      "sadly",
-      "sadder",
-      "sadness"
-     ]
-    }
-   },
-   {
-    "e": "🤔",
-    "say": "Choose: describing a thing? Adjective. Describing an action? Adverb.",
-    "show": "a careful boy\nHe drives carefully.",
-    "try": {
-     "p": "The turtle moves ___.",
-     "opts": [
-      "slowly",
-      "slow",
-      "slowness"
-     ]
-    }
-   },
-   {
-    "e": "⭐",
-    "say": "Awesome! Adjectives describe nouns, adverbs describe verbs.",
-    "show": "noun ← adjective\nverb ← adverb"
-   }
-  ],
-  "qs": [
-   {
-    "p": "What does an adjective describe?",
-    "opts": [
-     "A noun",
-     "A verb",
-     "A period"
-    ]
-   },
-   {
-    "p": "What does an adverb describe?",
-    "opts": [
-     "A verb",
-     "A noun",
-     "A capital"
-    ]
-   },
-   {
-    "p": "Find the adjective: The tall tree.",
-    "opts": [
-     "tall",
-     "tree",
-     "The"
-    ]
-   },
-   {
-    "p": "Find the adverb: The baby sleeps quietly.",
-    "opts": [
-     "quietly",
-     "baby",
-     "sleeps"
-    ]
-   },
-   {
-    "p": "Many adverbs end in…",
-    "opts": [
-     "-ly",
-     "-ed",
-     "-s"
-    ]
-   },
-   {
-    "p": "Make an adverb from brave.",
-    "opts": [
-     "bravely",
-     "braver",
-     "bravest"
-    ]
-   },
-   {
-    "p": "The dog barked ___.",
-    "opts": [
-     "loudly",
-     "loud",
-     "louder"
-    ]
-   },
-   {
-    "p": "She is a ___ runner.",
-    "opts": [
-     "quick",
-     "quickly",
-     "quickness"
-    ]
-   },
-   {
-    "p": "Which word tells how?",
-    "opts": [
-     "happily",
-     "happy",
-     "happiness"
-    ]
-   },
-   {
-    "p": "Which word is an adjective?",
-    "opts": [
-     "green",
-     "greenly",
-     "grow"
-    ]
-   },
-   {
-    "p": "Write ___ so I can read it.",
-    "opts": [
-     "neatly",
-     "neat",
-     "neater"
-    ]
-   },
-   {
-    "p": "In He ran fast, fast is…",
-    "opts": [
-     "an adverb",
-     "a noun",
-     "a pronoun"
-    ]
-   }
-  ]
- },
- {
-  "t": "Capitals, Commas and Apostrophes",
-  "i": "✏️",
-  "std": "L.2.2a, L.2.2b, L.2.2c, L.2.1f",
-  "steps": [
-   {
-    "e": "✉️",
-    "say": "When you write a letter to Grandma, little marks help her read it the right way.",
-    "show": "Dear Grandma,"
-   },
-   {
-    "e": "🔠",
-    "say": "Use capitals for names, places, days, months and holidays.",
-    "show": "Monday, May, Cairo, Eid",
-    "try": {
-     "p": "Which is written correctly?",
-     "opts": [
-      "We visit Cairo in May.",
-      "We visit cairo in may.",
-      "we visit Cairo in May."
-     ]
-    }
-   },
-   {
-    "e": "🔸",
-    "say": "Use a comma in dates, and after the greeting and closing of a letter.",
-    "show": "June 5, 2026\nDear Ali,  Love, Sara",
-    "try": {
-     "p": "Which date is correct?",
-     "opts": [
-      "March 3, 2026",
-      "March, 3 2026",
-      "March 3 2026,"
-     ]
-    }
-   },
-   {
-    "e": "🧷",
-    "say": "A contraction squeezes two words into one. An apostrophe takes the place of missing letters.",
-    "show": "do not → don’t\nI am → I’m",
-    "try": {
-     "p": "What is the contraction for can not?",
-     "opts": [
-      "can’t",
-      "cann’t",
-      "ca’nt"
-     ]
-    }
-   },
-   {
-    "e": "🐶",
-    "say": "An apostrophe plus s shows that something belongs to someone.",
-    "show": "the dog’s bone\nMom’s car",
-    "try": {
-     "p": "The hat belongs to Sam. It is…",
-     "opts": [
-      "Sam’s hat",
-      "Sams hat",
-      "Sam hat’s"
-     ]
-    }
-   },
-   {
-    "e": "⭐",
-    "say": "Great! Capitals for names, commas in dates and letters, apostrophes for short words and owners.",
-    "show": "Cairo  •  May 1, 2026  •  it’s"
-   }
-  ],
-  "qs": [
-   {
-    "p": "Which needs a capital letter?",
-    "opts": [
-     "Friday",
-     "dog",
-     "happy"
-    ]
-   },
-   {
-    "p": "Which is written correctly?",
-    "opts": [
-     "My birthday is in July.",
-     "My birthday is in july.",
-     "my Birthday is in July."
-    ]
-   },
-   {
-    "p": "Which holiday is written correctly?",
-    "opts": [
-     "Eid",
-     "eid",
-     "eID"
-    ]
-   },
-   {
-    "p": "Which date is correct?",
-    "opts": [
-     "October 6, 2026",
-     "October, 6 2026",
-     "october 6 2026"
-    ]
-   },
-   {
-    "p": "Which greeting is correct?",
-    "opts": [
-     "Dear Omar,",
-     "Dear Omar.",
-     "dear omar"
-    ]
-   },
-   {
-    "p": "What does an apostrophe replace in a contraction?",
-    "opts": [
-     "Missing letters",
+     "A word part with one vowel sound",
      "A whole sentence",
-     "A capital"
+     "A capital letter"
     ]
    },
    {
-    "p": "Contraction for it is?",
+    "p": "How many syllables in dog?",
     "opts": [
-     "it’s",
-     "its’",
-     "i’ts"
+     "1",
+     "2",
+     "3"
     ]
    },
    {
-    "p": "Contraction for we are?",
+    "p": "How many syllables in pencil?",
     "opts": [
-     "we’re",
-     "were",
-     "w’are"
+     "2",
+     "1",
+     "3"
     ]
    },
    {
-    "p": "Contraction for did not?",
+    "p": "How many syllables in elephant?",
     "opts": [
-     "didn’t",
-     "did’nt",
-     "dint"
+     "3",
+     "2",
+     "4"
     ]
    },
    {
-    "p": "What does isn’t mean?",
+    "p": "How do you split basket?",
     "opts": [
-     "is not",
-     "it is",
-     "I am not"
+     "bas-ket",
+     "ba-sket",
+     "bask-et"
     ]
    },
    {
-    "p": "The cat has a toy. It is the…",
+    "p": "How do you split tiger?",
     "opts": [
-     "cat’s toy",
-     "cats toy",
-     "cat toy’s"
+     "ti-ger",
+     "tig-er",
+     "t-iger"
     ]
    },
    {
-    "p": "Join them: I have a dog. I have a cat.",
+    "p": "Blend: rob + in",
     "opts": [
-     "I have a dog and a cat.",
-     "I have a dog I have a cat.",
-     "I have and a dog a cat."
-    ]
-   }
-  ]
- },
- {
-  "t": "Reading Stories: Characters and Lessons",
-  "i": "📖",
-  "std": "RL.2.1, RL.2.2, RL.2.3, RL.2.5",
-  "steps": [
-   {
-    "e": "🦊",
-    "say": "Good readers think while they read. Let’s become story detectives!",
-    "show": "who? where? what? why? 🕵️"
-   },
-   {
-    "e": "🗣️",
-    "say": "Ask and answer who, what, where, when, why and how questions as you read.",
-    "show": "Who? The fox.\nWhere? In the forest.",
-    "try": {
-     "p": "Which question asks about the place?",
-     "opts": [
-      "Where?",
-      "Who?",
-      "Why?"
-     ]
-    }
-   },
-   {
-    "e": "⚡",
-    "say": "Every story has a problem in the middle and a solution at the end.",
-    "show": "Problem: kite is stuck\nSolution: a ladder",
-    "try": {
-     "p": "How the problem gets fixed is the…",
-     "opts": [
-      "solution",
-      "setting",
-      "title"
-     ]
-    }
-   },
-   {
-    "e": "😮",
-    "say": "Characters react to events. Notice how they feel and what they do.",
-    "show": "Lost her toy → sad 😢\nFound it → happy 😀",
-    "try": {
-     "p": "Rami wins a prize. He probably feels…",
-     "opts": [
-      "proud",
-      "bored",
-      "angry"
-     ]
-    }
-   },
-   {
-    "e": "💡",
-    "say": "Fables and folktales teach a lesson, called the moral or central message.",
-    "show": "Ant works, grasshopper plays.\nLesson: plan ahead.",
-    "try": {
-     "p": "What is the moral of a story?",
-     "opts": [
-      "The lesson it teaches",
-      "The first word",
-      "The pictures"
-     ]
-    }
-   },
-   {
-    "e": "⭐",
-    "say": "Great detective work! Ask questions, find the problem, and learn the lesson.",
-    "show": "problem → solution → lesson"
-   }
-  ],
-  "qs": [
-   {
-    "p": "Which question asks about a character?",
-    "opts": [
-     "Who?",
-     "Where?",
-     "When?"
+     "robin",
+     "robbing",
+     "ribbon"
     ]
    },
    {
-    "p": "Which question asks about time?",
+    "p": "Blend: mu + sic",
     "opts": [
-     "When?",
-     "Who?",
-     "What color?"
+     "music",
+     "magic",
+     "mussed"
     ]
    },
    {
-    "p": "What usually happens in the middle of a story?",
+    "p": "Which word has 2 syllables?",
     "opts": [
-     "A problem",
-     "The title",
-     "The author’s name"
+     "sunset",
+     "sun",
+     "butterfly"
     ]
    },
    {
-    "p": "What is a solution?",
+    "p": "How many syllables in reading?",
     "opts": [
-     "How the problem is solved",
-     "Who is in the story",
-     "Where it happens"
+     "2",
+     "1",
+     "3"
     ]
    },
    {
-    "p": "Mia’s cat ran away. What is the problem?",
+    "p": "Which ending is a syllable in careful?",
     "opts": [
-     "The cat ran away",
-     "Mia likes cats",
-     "The cat is orange"
+     "-ful",
+     "-re",
+     "-c"
     ]
    },
    {
-    "p": "What is a moral?",
+    "p": "How can you count syllables?",
     "opts": [
-     "A lesson the story teaches",
-     "A type of picture",
-     "A list of characters"
-    ]
-   },
-   {
-    "p": "The ant saved food; the grasshopper played. Lesson?",
-    "opts": [
-     "Work hard and plan ahead",
-     "Always play all day",
-     "Ants are small"
-    ]
-   },
-   {
-    "p": "Zain dropped his ice cream. He probably feels…",
-    "opts": [
-     "upset",
-     "excited",
-     "proud"
-    ]
-   },
-   {
-    "p": "What does the beginning of a story do?",
-    "opts": [
-     "Introduces characters and setting",
-     "Gives the solution",
-     "Lists the glossary"
-    ]
-   },
-   {
-    "p": "What does the ending often show?",
-    "opts": [
-     "How things turned out",
-     "The table of contents",
-     "The heading"
-    ]
-   },
-   {
-    "p": "A tale passed down long ago that teaches a lesson is a…",
-    "opts": [
-     "folktale",
-     "recipe",
-     "news report"
-    ]
-   },
-   {
-    "p": "Good readers find answers by…",
-    "opts": [
-     "looking back in the text",
-     "guessing without reading",
-     "skipping pages"
+     "Clap the beats",
+     "Count the letters",
+     "Count the words"
     ]
    }
   ]
@@ -1837,9 +1041,2062 @@
   ]
  },
  {
+  "t": "Irregular Past Tense Verbs",
+  "i": "🕰️",
+  "std": "L.2.1d",
+  "steps": [
+   {
+    "e": "🕰️",
+    "say": "Yesterday you ate breakfast and went to school. Ate and went tell about the past!",
+    "show": "eat → ate\ngo → went"
+   },
+   {
+    "e": "✅",
+    "say": "Regular verbs add ed for the past: play becomes played.",
+    "show": "jump → jumped\nlook → looked",
+    "try": {
+     "p": "Past tense of walk?",
+     "opts": [
+      "walked",
+      "walk",
+      "walkt"
+     ]
+    }
+   },
+   {
+    "e": "🔀",
+    "say": "Irregular verbs change their spelling in the past. They do not add ed.",
+    "show": "run → ran\nsee → saw",
+    "try": {
+     "p": "Past tense of run?",
+     "opts": [
+      "ran",
+      "runned",
+      "runs"
+     ]
+    }
+   },
+   {
+    "e": "📋",
+    "say": "Learn the common ones by heart.",
+    "show": "sit → sat   come → came\nmake → made  tell → told",
+    "try": {
+     "p": "Past tense of sit?",
+     "opts": [
+      "sat",
+      "sitted",
+      "sits"
+     ]
+    }
+   },
+   {
+    "e": "👂",
+    "say": "Say it aloud: if goed sounds wrong, it is wrong! The past of go is went.",
+    "show": "❌ goed   ✅ went",
+    "try": {
+     "p": "Past tense of give?",
+     "opts": [
+      "gave",
+      "gived",
+      "gives"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Some verbs add ed, but irregular verbs change their shape.",
+    "show": "eat→ate  see→saw  go→went"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is an irregular verb?",
+    "opts": [
+     "A verb that changes spelling in the past",
+     "A verb that always adds ed",
+     "A naming word"
+    ]
+   },
+   {
+    "p": "Past tense of eat?",
+    "opts": [
+     "ate",
+     "eated",
+     "eats"
+    ]
+   },
+   {
+    "p": "Past tense of go?",
+    "opts": [
+     "went",
+     "goed",
+     "goes"
+    ]
+   },
+   {
+    "p": "Past tense of see?",
+    "opts": [
+     "saw",
+     "seed",
+     "sees"
+    ]
+   },
+   {
+    "p": "Past tense of make?",
+    "opts": [
+     "made",
+     "maked",
+     "makes"
+    ]
+   },
+   {
+    "p": "Past tense of tell?",
+    "opts": [
+     "told",
+     "telled",
+     "tells"
+    ]
+   },
+   {
+    "p": "Past tense of come?",
+    "opts": [
+     "came",
+     "comed",
+     "comes"
+    ]
+   },
+   {
+    "p": "Past tense of write?",
+    "opts": [
+     "wrote",
+     "writed",
+     "writes"
+    ]
+   },
+   {
+    "p": "Yesterday I ___ a bird.",
+    "opts": [
+     "saw",
+     "see",
+     "seeing"
+    ]
+   },
+   {
+    "p": "Last week we ___ to the beach.",
+    "opts": [
+     "went",
+     "go",
+     "goes"
+    ]
+   },
+   {
+    "p": "Which verb is regular?",
+    "opts": [
+     "play",
+     "sing",
+     "swim"
+    ]
+   },
+   {
+    "p": "She ___ a song yesterday.",
+    "opts": [
+     "sang",
+     "sing",
+     "singed"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Compound Words",
+  "i": "🌻",
+  "std": "L.2.4d",
+  "steps": [
+   {
+    "e": "☀️",
+    "say": "The sun is bright and a flower is pretty. Put them together and you get sunflower!",
+    "show": "sun + flower = sunflower 🌻"
+   },
+   {
+    "e": "🧱",
+    "say": "A compound word is two small words joined to make one new word.",
+    "show": "rain + bow = rainbow",
+    "try": {
+     "p": "Which is a compound word?",
+     "opts": [
+      "football",
+      "footing",
+      "ball"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Split a compound word to find the two words inside it.",
+    "show": "cupcake → cup + cake",
+    "try": {
+     "p": "What two words make bedroom?",
+     "opts": [
+      "bed + room",
+      "be + droom",
+      "bedr + oom"
+     ]
+    }
+   },
+   {
+    "e": "💡",
+    "say": "The small words help you guess the meaning.",
+    "show": "birdhouse =\na house for a bird",
+    "try": {
+     "p": "What is a toothbrush?",
+     "opts": [
+      "A brush for teeth",
+      "A tooth that is sore",
+      "A brush for hair"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Many compounds share a word: sun, snow, play.",
+    "show": "snowman  snowball\nsnowflake",
+    "try": {
+     "p": "Snow + man = ?",
+     "opts": [
+      "snowman",
+      "snowmen",
+      "manysnow"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great job! Two little words can build one big new word.",
+    "show": "sun + flower = sunflower ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a compound word?",
+    "opts": [
+     "Two words joined into one",
+     "A word with a prefix",
+     "A very short word"
+    ]
+   },
+   {
+    "p": "Which is a compound word?",
+    "opts": [
+     "butterfly",
+     "butter",
+     "flying"
+    ]
+   },
+   {
+    "p": "Which is NOT a compound word?",
+    "opts": [
+     "happy",
+     "doghouse",
+     "sunlight"
+    ]
+   },
+   {
+    "p": "What two words make pancake?",
+    "opts": [
+     "pan + cake",
+     "pa + ncake",
+     "panc + ake"
+    ]
+   },
+   {
+    "p": "What two words make starfish?",
+    "opts": [
+     "star + fish",
+     "sta + rfish",
+     "st + arfish"
+    ]
+   },
+   {
+    "p": "Play + ground = ?",
+    "opts": [
+     "playground",
+     "playing",
+     "groundplay"
+    ]
+   },
+   {
+    "p": "Rain + coat = ?",
+    "opts": [
+     "raincoat",
+     "rainy",
+     "coatrain"
+    ]
+   },
+   {
+    "p": "What is a bookshelf?",
+    "opts": [
+     "A shelf for books",
+     "A book about shelves",
+     "A book cover"
+    ]
+   },
+   {
+    "p": "What is a seashell?",
+    "opts": [
+     "A shell from the sea",
+     "A sea made of shells",
+     "A ship"
+    ]
+   },
+   {
+    "p": "Which word joins with ball to make a word?",
+    "opts": [
+     "basket",
+     "sky",
+     "jump"
+    ]
+   },
+   {
+    "p": "Which word can join with sun?",
+    "opts": [
+     "shine",
+     "run",
+     "blue"
+    ]
+   },
+   {
+    "p": "How many small words are in a compound word?",
+    "opts": [
+     "2",
+     "1",
+     "5"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Poems, Songs and Characters’ Voices",
+  "i": "🎵",
+  "std": "RL.2.4, RL.2.6",
+  "steps": [
+   {
+    "e": "🎵",
+    "say": "Songs and poems have a beat you can clap and sounds that are fun to say!",
+    "show": "Twinkle, twinkle, little star"
+   },
+   {
+    "e": "🥁",
+    "say": "Rhythm is the beat of a poem. Clap along to feel it.",
+    "show": "TWIN-kle, TWIN-kle",
+    "try": {
+     "p": "The beat of a poem is its…",
+     "opts": [
+      "rhythm",
+      "title",
+      "page"
+     ]
+    }
+   },
+   {
+    "e": "🎶",
+    "say": "Rhyming words end with the same sound, like star and far.",
+    "show": "star • far • car",
+    "try": {
+     "p": "Which word rhymes with bee?",
+     "opts": [
+      "tree",
+      "bed",
+      "bat"
+     ]
+    }
+   },
+   {
+    "e": "🐍",
+    "say": "Alliteration repeats the same first sound, like silly snakes slide.",
+    "show": "Big bears bounce.",
+    "try": {
+     "p": "Which shows alliteration?",
+     "opts": [
+      "Fat frogs flip.",
+      "The frog sat.",
+      "A frog is green."
+     ]
+    }
+   },
+   {
+    "e": "🔁",
+    "say": "Repeated lines give a poem rhythm and meaning, and make it easy to remember.",
+    "show": "Row, row, row your boat",
+    "try": {
+     "p": "Repeated lines help you…",
+     "opts": [
+      "remember the poem",
+      "forget the poem",
+      "skip lines"
+     ]
+    }
+   },
+   {
+    "e": "🗣️",
+    "say": "Characters see things differently. Read each one’s words in a voice that fits.",
+    "show": "Wolf: I’m hungry! 🐺\nPig: Go away! 🐷",
+    "try": {
+     "p": "How should you read a scared pig’s words?",
+     "opts": [
+      "in a scared voice",
+      "in a sleepy voice",
+      "in a bored voice"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Feel the rhythm, hear the rhymes and repeats, and give each character a voice.",
+    "show": "rhythm • rhyme • voices"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which word rhymes with cake?",
+    "opts": [
+     "lake",
+     "lick",
+     "kite"
+    ]
+   },
+   {
+    "p": "Which word rhymes with moon?",
+    "opts": [
+     "spoon",
+     "man",
+     "mean"
+    ]
+   },
+   {
+    "p": "What is rhythm?",
+    "opts": [
+     "the beat of a poem",
+     "the title",
+     "the cover"
+    ]
+   },
+   {
+    "p": "Which line has alliteration?",
+    "opts": [
+     "Peter picked pink peaches.",
+     "Peter ate a peach.",
+     "I like fruit."
+    ]
+   },
+   {
+    "p": "Which line has alliteration?",
+    "opts": [
+     "Six slippery seals swim.",
+     "The seal swims.",
+     "Seals are wet."
+    ]
+   },
+   {
+    "p": "Why do poems and songs repeat lines?",
+    "opts": [
+     "to add meaning and rhythm",
+     "to fill the page",
+     "by mistake"
+    ]
+   },
+   {
+    "p": "In a story, two characters may…",
+    "opts": [
+     "feel differently about the same thing",
+     "always agree",
+     "never talk"
+    ]
+   },
+   {
+    "p": "The mouse squeaked, Please let me go! How should you read it?",
+    "opts": [
+     "in a small, worried voice",
+     "in a loud, happy voice",
+     "in a sleepy voice"
+    ]
+   },
+   {
+    "p": "The lion roared, I am king! How should you read it?",
+    "opts": [
+     "in a big, proud voice",
+     "in a tiny voice",
+     "in a sad voice"
+    ]
+   },
+   {
+    "p": "Which pair rhymes?",
+    "opts": [
+     "fish, dish",
+     "fish, fan",
+     "fish, fork"
+    ]
+   },
+   {
+    "p": "What makes a poem fun to read aloud?",
+    "opts": [
+     "its rhythm and sounds",
+     "its page numbers",
+     "its glossary"
+    ]
+   },
+   {
+    "p": "Why read characters’ words in different voices?",
+    "opts": [
+     "to show their different points of view",
+     "to make it shorter",
+     "to skip words"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Myself, Ourselves and Building Sentences",
+  "i": "🪞",
+  "std": "L.2.1c, L.2.1f, L.2.3a",
+  "steps": [
+   {
+    "e": "🪞",
+    "say": "Look in a mirror and you see yourself! Some pronouns point back like a mirror.",
+    "show": "I see myself. 🪞"
+   },
+   {
+    "e": "🙋",
+    "say": "Reflexive pronouns end in -self or -selves: myself, himself, herself, itself, ourselves, themselves.",
+    "show": "-self → one\n-selves → more than one",
+    "try": {
+     "p": "We made the cake by ___.",
+     "opts": [
+      "ourselves",
+      "ourself",
+      "us"
+     ]
+    }
+   },
+   {
+    "e": "✅",
+    "say": "Use them when the person doing the action is also the one receiving it.",
+    "show": "Sara taught herself to swim.",
+    "try": {
+     "p": "He hurt ___.",
+     "opts": [
+      "himself",
+      "hisself",
+      "he"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Build sentences: add details to make them longer and clearer.",
+    "show": "The boy watched the movie.\n→ The little boy watched\nthe funny movie.",
+    "try": {
+     "p": "Which sentence adds details?",
+     "opts": [
+      "The tall girl ran fast.",
+      "The girl ran.",
+      "Ran."
+     ]
+    }
+   },
+   {
+    "e": "🔀",
+    "say": "You can also move the parts of a sentence around and keep the same meaning.",
+    "show": "The boy watched the movie.\n→ The movie was watched by the boy."
+   },
+   {
+    "e": "🎩",
+    "say": "Formal English is for school and reports. Informal English is for friends and family.",
+    "show": "Formal: Hello, Mr. Ali.\nInformal: Hi, Sam!",
+    "try": {
+     "p": "Which is formal?",
+     "opts": [
+      "Good morning, Ms. Hana.",
+      "Hey! What’s up?",
+      "Yo, teacher!"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Use -self words, build and move sentences, and choose formal or informal English.",
+    "show": "myself • expand • formal"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which is a reflexive pronoun?",
+    "opts": [
+     "themselves",
+     "them",
+     "they"
+    ]
+   },
+   {
+    "p": "I made this card ___.",
+    "opts": [
+     "myself",
+     "me",
+     "mine"
+    ]
+   },
+   {
+    "p": "The kids cleaned the room by ___.",
+    "opts": [
+     "themselves",
+     "themself",
+     "theirselves"
+    ]
+   },
+   {
+    "p": "The cat licked ___.",
+    "opts": [
+     "itself",
+     "it",
+     "its"
+    ]
+   },
+   {
+    "p": "Did you hurt ___?",
+    "opts": [
+     "yourself",
+     "you",
+     "your"
+    ]
+   },
+   {
+    "p": "Which reflexive pronoun is for more than one person?",
+    "opts": [
+     "ourselves",
+     "myself",
+     "herself"
+    ]
+   },
+   {
+    "p": "Which sentence adds the most details?",
+    "opts": [
+     "The happy dog chased a red ball.",
+     "The dog chased.",
+     "A dog."
+    ]
+   },
+   {
+    "p": "The bird sang. Which adds a detail about how?",
+    "opts": [
+     "The bird sang sweetly.",
+     "The bird.",
+     "Sang the bird."
+    ]
+   },
+   {
+    "p": "Lina painted the picture. Which sentence means the same?",
+    "opts": [
+     "The picture was painted by Lina.",
+     "Lina was painted by the picture.",
+     "The picture painted Lina."
+    ]
+   },
+   {
+    "p": "Which is informal?",
+    "opts": [
+     "See ya later!",
+     "Thank you for your help.",
+     "Good afternoon, sir."
+    ]
+   },
+   {
+    "p": "Where should you use formal English?",
+    "opts": [
+     "in a school report",
+     "in a joke with a friend",
+     "in a note to your brother"
+    ]
+   },
+   {
+    "p": "Which is formal?",
+    "opts": [
+     "May I please have some water?",
+     "Gimme water!",
+     "Water, now!"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Prefixes and Suffixes",
+  "i": "🧩",
+  "std": "L.2.4b, L.2.4c",
+  "steps": [
+   {
+    "e": "🔒",
+    "say": "Lock the door, then unlock it! Adding un changed the meaning.",
+    "show": "lock → unlock"
+   },
+   {
+    "e": "⬅️",
+    "say": "A prefix goes at the beginning of a word. Un means not, re means again.",
+    "show": "un + happy = unhappy\nre + read = reread",
+    "try": {
+     "p": "What does unkind mean?",
+     "opts": [
+      "not kind",
+      "kind again",
+      "very kind"
+     ]
+    }
+   },
+   {
+    "e": "➡️",
+    "say": "A suffix goes at the end of a word. It changes the meaning too.",
+    "show": "help + ful = helpful\nfear + less = fearless",
+    "try": {
+     "p": "Where does a suffix go?",
+     "opts": [
+      "At the end",
+      "At the start",
+      "In the middle"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "-ful means full of. -less means without. -er can mean a person who does it.",
+    "show": "joyful = full of joy\nteacher = one who teaches",
+    "try": {
+     "p": "What does careless mean?",
+     "opts": [
+      "without care",
+      "full of care",
+      "care again"
+     ]
+    }
+   },
+   {
+    "e": "🔁",
+    "say": "Find the base word first, then add the meaning of the prefix or suffix.",
+    "show": "re + tell → tell again",
+    "try": {
+     "p": "What is the base word in replay?",
+     "opts": [
+      "play",
+      "re",
+      "lay"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Prefixes go first, suffixes go last, and both change meaning.",
+    "show": "un- re-  base  -ful -less -er"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a prefix?",
+    "opts": [
+     "A part added at the start",
+     "A part added at the end",
+     "A whole sentence"
+    ]
+   },
+   {
+    "p": "What does un- mean?",
+    "opts": [
+     "not",
+     "again",
+     "full of"
+    ]
+   },
+   {
+    "p": "What does re- mean?",
+    "opts": [
+     "again",
+     "not",
+     "without"
+    ]
+   },
+   {
+    "p": "What does rewrite mean?",
+    "opts": [
+     "write again",
+     "not write",
+     "full of writing"
+    ]
+   },
+   {
+    "p": "What does unhappy mean?",
+    "opts": [
+     "not happy",
+     "happy again",
+     "very happy"
+    ]
+   },
+   {
+    "p": "What does -ful mean?",
+    "opts": [
+     "full of",
+     "without",
+     "again"
+    ]
+   },
+   {
+    "p": "What does -less mean?",
+    "opts": [
+     "without",
+     "full of",
+     "not yet"
+    ]
+   },
+   {
+    "p": "What does painless mean?",
+    "opts": [
+     "without pain",
+     "full of pain",
+     "pain again"
+    ]
+   },
+   {
+    "p": "A person who paints is a…",
+    "opts": [
+     "painter",
+     "repaint",
+     "painful"
+    ]
+   },
+   {
+    "p": "What is the base word in thankful?",
+    "opts": [
+     "thank",
+     "ful",
+     "than"
+    ]
+   },
+   {
+    "p": "Add a prefix to make it mean not fair.",
+    "opts": [
+     "unfair",
+     "fairful",
+     "refair"
+    ]
+   },
+   {
+    "p": "Which word has a suffix?",
+    "opts": [
+     "playful",
+     "replay",
+     "play"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Nonfiction: Questions, Connections and Reasons",
+  "i": "🧪",
+  "std": "RI.2.1, RI.2.3, RI.2.4, RI.2.6, RI.2.8, RI.2.9",
+  "steps": [
+   {
+    "e": "🧪",
+    "say": "Fact texts answer big questions. Let’s read them like scientists!",
+    "show": "who? what? how? why?"
+   },
+   {
+    "e": "❓",
+    "say": "Ask and answer who, what, where, when, why and how questions about the text.",
+    "show": "How do seeds travel?\nby wind, water and animals",
+    "try": {
+     "p": "Which question asks for a reason?",
+     "opts": [
+      "Why?",
+      "Where?",
+      "Who?"
+     ]
+    }
+   },
+   {
+    "e": "🔗",
+    "say": "Connect steps and events: first, next, then. One thing can lead to the next.",
+    "show": "seed → sprout → plant → flower",
+    "try": {
+     "p": "What comes after the sprout?",
+     "opts": [
+      "a plant",
+      "a seed",
+      "nothing"
+     ]
+    }
+   },
+   {
+    "e": "🔤",
+    "say": "Find word meanings with clues. Science words are often explained nearby.",
+    "show": "A larva, a baby insect,\nhatches from an egg.",
+    "try": {
+     "p": "What is a larva?",
+     "opts": [
+      "a baby insect",
+      "a kind of tree",
+      "a rock"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Ask: what does the author want to answer, explain or describe? That is the purpose.",
+    "show": "Purpose: to explain\nhow bees make honey",
+    "try": {
+     "p": "A text called How Bees Make Honey wants to…",
+     "opts": [
+      "explain",
+      "make you laugh",
+      "sell honey"
+     ]
+    }
+   },
+   {
+    "e": "🧱",
+    "say": "Authors give reasons for their points. You can compare the key points of two texts on one topic.",
+    "show": "Point: Bees are helpful.\nReason: They help crops grow.",
+    "try": {
+     "p": "Which is a reason for: Trees help us?",
+     "opts": [
+      "They give us shade and clean air",
+      "They are green",
+      "They are tall"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super scientist! Ask questions, connect events, find meanings and check the reasons.",
+    "show": "ask • connect • purpose • reasons"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Camels can go many days without water. How long can camels go without water?",
+    "opts": [
+     "many days",
+     "one hour",
+     "no time"
+    ]
+   },
+   {
+    "p": "Rain soaks into the soil. Roots drink it up. What happens after the rain soaks in?",
+    "opts": [
+     "Roots drink it",
+     "The sun sets",
+     "The soil flies away"
+    ]
+   },
+   {
+    "p": "Which word shows time order?",
+    "opts": [
+     "then",
+     "because",
+     "very"
+    ]
+   },
+   {
+    "p": "A volcano, a mountain that can erupt, sends out lava. What is a volcano?",
+    "opts": [
+     "a mountain that can erupt",
+     "a river",
+     "a cloud"
+    ]
+   },
+   {
+    "p": "What is an author’s purpose?",
+    "opts": [
+     "the reason the author wrote",
+     "the book’s title",
+     "the last page"
+    ]
+   },
+   {
+    "p": "A text about how to brush your teeth wants to…",
+    "opts": [
+     "explain how",
+     "tell a fairy tale",
+     "sell a toothbrush"
+    ]
+   },
+   {
+    "p": "Exercise is good for you. It makes your heart strong. What is the reason?",
+    "opts": [
+     "It makes your heart strong",
+     "Exercise is good",
+     "Hearts are red"
+    ]
+   },
+   {
+    "p": "Two texts about sharks both say sharks have many teeth. That is a point they…",
+    "opts": [
+     "share",
+     "disagree on",
+     "skip"
+    ]
+   },
+   {
+    "p": "Text A: owls hunt at night. Text B: owls see well in the dark. Together they show…",
+    "opts": [
+     "owls are good night hunters",
+     "owls sleep at night",
+     "owls eat grass"
+    ]
+   },
+   {
+    "p": "Which question asks for a time?",
+    "opts": [
+     "When did dinosaurs live?",
+     "Where did dinosaurs live?",
+     "What did dinosaurs eat?"
+    ]
+   },
+   {
+    "p": "A strong reason is…",
+    "opts": [
+     "a fact that supports the point",
+     "a guess",
+     "a joke"
+    ]
+   },
+   {
+    "p": "What should you do after reading two texts on one topic?",
+    "opts": [
+     "compare their key points",
+     "pick the longest",
+     "forget one"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Adjectives and Adverbs",
+  "i": "✨",
+  "std": "L.2.1e",
+  "steps": [
+   {
+    "e": "🐆",
+    "say": "A cheetah is fast and it runs quickly. Fast describes the cheetah, quickly describes how it runs!",
+    "show": "fast cheetah\nruns quickly"
+   },
+   {
+    "e": "🎨",
+    "say": "An adjective describes a noun. It tells what kind or how many.",
+    "show": "a shiny car\nthree apples",
+    "try": {
+     "p": "Find the adjective: a soft pillow",
+     "opts": [
+      "soft",
+      "pillow",
+      "a"
+     ]
+    }
+   },
+   {
+    "e": "🏃",
+    "say": "An adverb describes a verb. It tells how, when or where.",
+    "show": "She sings loudly.\nloudly → how she sings",
+    "try": {
+     "p": "Find the adverb: He walks slowly.",
+     "opts": [
+      "slowly",
+      "walks",
+      "He"
+     ]
+    }
+   },
+   {
+    "e": "🔚",
+    "say": "Many adverbs end in -ly. Add ly to an adjective to make one.",
+    "show": "quiet → quietly\nsoft → softly",
+    "try": {
+     "p": "Make an adverb from sad.",
+     "opts": [
+      "sadly",
+      "sadder",
+      "sadness"
+     ]
+    }
+   },
+   {
+    "e": "🤔",
+    "say": "Choose: describing a thing? Adjective. Describing an action? Adverb.",
+    "show": "a careful boy\nHe drives carefully.",
+    "try": {
+     "p": "The turtle moves ___.",
+     "opts": [
+      "slowly",
+      "slow",
+      "slowness"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Awesome! Adjectives describe nouns, adverbs describe verbs.",
+    "show": "noun ← adjective\nverb ← adverb"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What does an adjective describe?",
+    "opts": [
+     "A noun",
+     "A verb",
+     "A period"
+    ]
+   },
+   {
+    "p": "What does an adverb describe?",
+    "opts": [
+     "A verb",
+     "A noun",
+     "A capital"
+    ]
+   },
+   {
+    "p": "Find the adjective: The tall tree.",
+    "opts": [
+     "tall",
+     "tree",
+     "The"
+    ]
+   },
+   {
+    "p": "Find the adverb: The baby sleeps quietly.",
+    "opts": [
+     "quietly",
+     "baby",
+     "sleeps"
+    ]
+   },
+   {
+    "p": "Many adverbs end in…",
+    "opts": [
+     "-ly",
+     "-ed",
+     "-s"
+    ]
+   },
+   {
+    "p": "Make an adverb from brave.",
+    "opts": [
+     "bravely",
+     "braver",
+     "bravest"
+    ]
+   },
+   {
+    "p": "The dog barked ___.",
+    "opts": [
+     "loudly",
+     "loud",
+     "louder"
+    ]
+   },
+   {
+    "p": "She is a ___ runner.",
+    "opts": [
+     "quick",
+     "quickly",
+     "quickness"
+    ]
+   },
+   {
+    "p": "Which word tells how?",
+    "opts": [
+     "happily",
+     "happy",
+     "happiness"
+    ]
+   },
+   {
+    "p": "Which word is an adjective?",
+    "opts": [
+     "green",
+     "greenly",
+     "grow"
+    ]
+   },
+   {
+    "p": "Write ___ so I can read it.",
+    "opts": [
+     "neatly",
+     "neat",
+     "neater"
+    ]
+   },
+   {
+    "p": "In He ran fast, fast is…",
+    "opts": [
+     "an adverb",
+     "a noun",
+     "a pronoun"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Spelling Patterns and the Dictionary",
+  "i": "📕",
+  "std": "L.2.2d, L.2.2e, L.2.4e",
+  "steps": [
+   {
+    "e": "📕",
+    "say": "Good spellers use patterns they already know, and they check a dictionary when they are not sure.",
+    "show": "pattern → new word"
+   },
+   {
+    "e": "🔁",
+    "say": "If you can spell cage, you can spell page and stage. Same pattern, new word!",
+    "show": "cage → page, stage\nboy → toy, joy",
+    "try": {
+     "p": "If you can spell boy, you can spell…",
+     "opts": [
+      "toy",
+      "tie",
+      "tow"
+     ]
+    }
+   },
+   {
+    "e": "🧱",
+    "say": "After a short vowel, the /j/ sound is often spelled dge. After a long vowel, it is ge.",
+    "show": "badge • bridge\ncage • huge",
+    "try": {
+     "p": "Which is spelled right?",
+     "opts": [
+      "badge",
+      "bage",
+      "badj"
+     ]
+    }
+   },
+   {
+    "e": "🪙",
+    "say": "Use oi inside a word, and oy at the end of a word.",
+    "show": "boil • coin\nboy • enjoy",
+    "try": {
+     "p": "Fill in: c_ _ n",
+     "opts": [
+      "oi",
+      "oy",
+      "ou"
+     ]
+    }
+   },
+   {
+    "e": "🔤",
+    "say": "Dictionaries list words in ABC order. Look at the first letter, then the next one.",
+    "show": "ant, bat, cat\nbat, bed, bug",
+    "try": {
+     "p": "Which word comes first in ABC order?",
+     "opts": [
+      "ant",
+      "bee",
+      "cat"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "A dictionary or a glossary shows how to spell a word and tells what it means.",
+    "show": "hatch: to come out of an egg",
+    "try": {
+     "p": "Where can you check a word’s meaning?",
+     "opts": [
+      "a dictionary",
+      "a calendar",
+      "a clock"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Use spelling patterns, then check a dictionary or glossary.",
+    "show": "pattern • ABC order • meaning"
+   }
+  ],
+  "qs": [
+   {
+    "p": "If you can spell make, you can spell…",
+    "opts": [
+     "cake",
+     "cook",
+     "kick"
+    ]
+   },
+   {
+    "p": "If you can spell coin, you can spell…",
+    "opts": [
+     "join",
+     "june",
+     "gone"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "toy",
+     "toi",
+     "tooy"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "point",
+     "poynt",
+     "pont"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "bridge",
+     "brige",
+     "bridj"
+    ]
+   },
+   {
+    "p": "Which is spelled right?",
+    "opts": [
+     "stage",
+     "stadge",
+     "stayj"
+    ]
+   },
+   {
+    "p": "Which word comes first in ABC order?",
+    "opts": [
+     "dog",
+     "fish",
+     "goat"
+    ]
+   },
+   {
+    "p": "Which word comes first in ABC order?",
+    "opts": [
+     "bat",
+     "bed",
+     "bus"
+    ]
+   },
+   {
+    "p": "What does a glossary tell you?",
+    "opts": [
+     "what key words in a book mean",
+     "who drew the book",
+     "the price"
+    ]
+   },
+   {
+    "p": "Where is a glossary usually found?",
+    "opts": [
+     "at the back of a book",
+     "on the cover",
+     "on every page"
+    ]
+   },
+   {
+    "p": "If you can spell night, you can spell…",
+    "opts": [
+     "light",
+     "lit",
+     "let"
+    ]
+   },
+   {
+    "p": "You are not sure how to spell elephant. What can you do?",
+    "opts": [
+     "check a dictionary",
+     "guess and move on",
+     "skip the word"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Synonyms and Antonyms",
+  "i": "🔄",
+  "std": "L.2.5",
+  "steps": [
+   {
+    "e": "😊",
+    "say": "You can feel happy, glad or joyful. Many words can mean almost the same thing!",
+    "show": "happy = glad = joyful"
+   },
+   {
+    "e": "🤝",
+    "say": "Synonyms are words that mean the same or almost the same.",
+    "show": "big → large\nquick → fast",
+    "try": {
+     "p": "A synonym for small?",
+     "opts": [
+      "little",
+      "huge",
+      "tall"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Antonyms are opposites. They mean very different things.",
+    "show": "hot ↔ cold\nup ↔ down",
+    "try": {
+     "p": "An antonym for open?",
+     "opts": [
+      "closed",
+      "wide",
+      "door"
+     ]
+    }
+   },
+   {
+    "e": "🌡️",
+    "say": "Some synonyms are stronger. Hot, then boiling. Big, then gigantic.",
+    "show": "warm → hot → boiling",
+    "try": {
+     "p": "Which word is stronger than big?",
+     "opts": [
+      "gigantic",
+      "little",
+      "nice"
+     ]
+    }
+   },
+   {
+    "e": "✍️",
+    "say": "Use synonyms so your writing does not repeat the same word.",
+    "show": "The cake was good.\nThe cake was delicious!",
+    "try": {
+     "p": "A better word for good food?",
+     "opts": [
+      "tasty",
+      "bad",
+      "loud"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! Synonyms are the same, antonyms are opposite.",
+    "show": "same 🤝  •  opposite 🔄"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What are synonyms?",
+    "opts": [
+     "Words that mean the same",
+     "Words that are opposites",
+     "Words that rhyme"
+    ]
+   },
+   {
+    "p": "What are antonyms?",
+    "opts": [
+     "Words with opposite meanings",
+     "Words that mean the same",
+     "Two words joined"
+    ]
+   },
+   {
+    "p": "A synonym for begin?",
+    "opts": [
+     "start",
+     "stop",
+     "end"
+    ]
+   },
+   {
+    "p": "A synonym for shout?",
+    "opts": [
+     "yell",
+     "whisper",
+     "sleep"
+    ]
+   },
+   {
+    "p": "A synonym for sad?",
+    "opts": [
+     "unhappy",
+     "glad",
+     "funny"
+    ]
+   },
+   {
+    "p": "An antonym for day?",
+    "opts": [
+     "night",
+     "sun",
+     "morning"
+    ]
+   },
+   {
+    "p": "An antonym for full?",
+    "opts": [
+     "empty",
+     "heavy",
+     "big"
+    ]
+   },
+   {
+    "p": "An antonym for fast?",
+    "opts": [
+     "slow",
+     "quick",
+     "run"
+    ]
+   },
+   {
+    "p": "Hot and cold are…",
+    "opts": [
+     "antonyms",
+     "synonyms",
+     "compound words"
+    ]
+   },
+   {
+    "p": "Big and large are…",
+    "opts": [
+     "synonyms",
+     "antonyms",
+     "prefixes"
+    ]
+   },
+   {
+    "p": "Which is stronger than tired?",
+    "opts": [
+     "exhausted",
+     "sleepy",
+     "awake"
+    ]
+   },
+   {
+    "p": "Which pair are antonyms?",
+    "opts": [
+     "win, lose",
+     "smart, clever",
+     "jump, hop"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Context Clues and Real-Life Word Meanings",
+  "i": "🔍",
+  "std": "L.2.4a, L.2.5a, L.2.6",
+  "steps": [
+   {
+    "e": "🔍",
+    "say": "When you meet a new word, the sentence around it can help you, like a map!",
+    "show": "new word + clues = meaning"
+   },
+   {
+    "e": "💡",
+    "say": "Read the whole sentence. The other words give clues to the meaning.",
+    "show": "The baby was drowsy and\nsoon fell asleep.",
+    "try": {
+     "p": "What does drowsy mean?",
+     "opts": [
+      "sleepy",
+      "hungry",
+      "noisy"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Sometimes the clue is an opposite. Look for but or not.",
+    "show": "Ali was timid,\nbut his sister was brave.",
+    "try": {
+     "p": "What does timid mean?",
+     "opts": [
+      "shy",
+      "brave",
+      "tall"
+     ]
+    }
+   },
+   {
+    "e": "🌶️",
+    "say": "Connect words to real life. Foods can be spicy, juicy, crunchy or sour.",
+    "show": "spicy 🌶️  juicy 🍉\ncrunchy 🥕",
+    "try": {
+     "p": "Which food is juicy?",
+     "opts": [
+      "a watermelon",
+      "a cracker",
+      "a rock"
+     ]
+    }
+   },
+   {
+    "e": "🗣️",
+    "say": "Use the new words you learn when you talk and write. They make your ideas clear.",
+    "show": "I felt delighted\nwhen I won.",
+    "try": {
+     "p": "Which sentence uses a strong describing word?",
+     "opts": [
+      "The view was spectacular.",
+      "The view was there.",
+      "View."
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great word detective! Use clues in the sentence and connect words to your life.",
+    "show": "clues • opposites • real life"
+   }
+  ],
+  "qs": [
+   {
+    "p": "The puppy was so frisky that it never stopped jumping. What does frisky mean?",
+    "opts": [
+     "playful and lively",
+     "sleepy",
+     "sick"
+    ]
+   },
+   {
+    "p": "The road was bumpy, not smooth. What does bumpy mean?",
+    "opts": [
+     "full of bumps",
+     "very smooth",
+     "very long"
+    ]
+   },
+   {
+    "p": "Mom was cross when the vase broke. What does cross mean here?",
+    "opts": [
+     "angry",
+     "a plus sign",
+     "to walk over"
+    ]
+   },
+   {
+    "p": "The soup was bland; it had no salt or spice. What does bland mean?",
+    "opts": [
+     "without much taste",
+     "very hot",
+     "very sweet"
+    ]
+   },
+   {
+    "p": "Which food is crunchy?",
+    "opts": [
+     "a carrot",
+     "soup",
+     "jelly"
+    ]
+   },
+   {
+    "p": "Which food is spicy?",
+    "opts": [
+     "hot chili sauce",
+     "plain milk",
+     "water"
+    ]
+   },
+   {
+    "p": "Which place is noisy?",
+    "opts": [
+     "a busy market",
+     "a library",
+     "a bedroom at night"
+    ]
+   },
+   {
+    "p": "Which thing breaks easily?",
+    "opts": [
+     "a glass vase",
+     "a rubber ball",
+     "a pillow"
+    ]
+   },
+   {
+    "p": "Clues that show an opposite often use…",
+    "opts": [
+     "but or not",
+     "and or also",
+     "first or next"
+    ]
+   },
+   {
+    "p": "The giant’s shoes were huge. Which word is the best clue for huge?",
+    "opts": [
+     "giant’s",
+     "the",
+     "were"
+    ]
+   },
+   {
+    "p": "Which sentence describes with strong words?",
+    "opts": [
+     "The tiny kitten purred softly.",
+     "The cat is there.",
+     "It is a cat."
+    ]
+   },
+   {
+    "p": "When you meet a new word, you should first…",
+    "opts": [
+     "reread the sentence for clues",
+     "skip it",
+     "close the book"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Comparing Stories and Pictures",
+  "i": "🏰",
+  "std": "RL.2.7, RL.2.9",
+  "steps": [
+   {
+    "e": "🏰",
+    "say": "Some stories are told in many ways around the world, like Cinderella tales!",
+    "show": "same story, new places 🌍"
+   },
+   {
+    "e": "🖼️",
+    "say": "Pictures give clues about the characters, the setting and the plot.",
+    "show": "a frown 😟 → sad\ndark sky 🌩️ → storm",
+    "try": {
+     "p": "A picture shows a girl smiling. She probably feels…",
+     "opts": [
+      "happy",
+      "angry",
+      "scared"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "Use the words and the pictures together to understand the whole story.",
+    "show": "words + pictures = full story",
+    "try": {
+     "p": "Where can you learn about the setting?",
+     "opts": [
+      "the words and the pictures",
+      "only the title",
+      "only the last page"
+     ]
+    }
+   },
+   {
+    "e": "👠",
+    "say": "Two versions of a story share a plot but change some details.",
+    "show": "Cinderella: glass slipper\nThe Egyptian Cinderella:\nrose-red slipper",
+    "try": {
+     "p": "What stays the same in both tales?",
+     "opts": [
+      "a kind girl wins in the end",
+      "the slipper’s color",
+      "the country"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Compare: how are the characters, settings and endings alike, and how are they different?",
+    "show": "alike 🤝 • different ↔️",
+    "try": {
+     "p": "Both stories end happily. That is a way they are…",
+     "opts": [
+      "alike",
+      "different",
+      "unknown"
+     ]
+    }
+   },
+   {
+    "e": "🌍",
+    "say": "Each culture adds its own places, clothes and customs to a story.",
+    "show": "France: a palace ball\nEgypt: a pharaoh’s court"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Use pictures as clues, and compare versions of the same story.",
+    "show": "pictures • versions • compare"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What can pictures in a story show?",
+    "opts": [
+     "how characters feel",
+     "the page count",
+     "the price"
+    ]
+   },
+   {
+    "p": "A picture shows rain and gray clouds. What is the weather?",
+    "opts": [
+     "stormy",
+     "sunny",
+     "snowy"
+    ]
+   },
+   {
+    "p": "Two Cinderella stories both have a kind girl. That is a way they are…",
+    "opts": [
+     "alike",
+     "different",
+     "made up"
+    ]
+   },
+   {
+    "p": "One Cinderella loses a glass slipper; another loses a rose-red slipper. That is a…",
+    "opts": [
+     "difference",
+     "way they are alike",
+     "title"
+    ]
+   },
+   {
+    "p": "Where does The Egyptian Cinderella take place?",
+    "opts": [
+     "Egypt",
+     "France",
+     "China"
+    ]
+   },
+   {
+    "p": "Why can two versions of a story be different?",
+    "opts": [
+     "They come from different places and authors",
+     "They are the same book",
+     "They have no pictures"
+    ]
+   },
+   {
+    "p": "What helps you compare two stories?",
+    "opts": [
+     "looking at characters, settings and endings",
+     "counting pages",
+     "reading only titles"
+    ]
+   },
+   {
+    "p": "A picture shows a boy hugging a puppy. What does it show?",
+    "opts": [
+     "The boy loves the puppy",
+     "The boy is angry",
+     "The puppy is lost"
+    ]
+   },
+   {
+    "p": "In both stories, the hero gets help from magic. That is…",
+    "opts": [
+     "a way they are alike",
+     "a difference",
+     "the setting"
+    ]
+   },
+   {
+    "p": "Story A ends in a palace; Story B ends on a farm. These are different…",
+    "opts": [
+     "settings",
+     "characters",
+     "authors"
+    ]
+   },
+   {
+    "p": "Who are usually in Cinderella stories?",
+    "opts": [
+     "a kind girl and a prince or king",
+     "a dragon and a robot",
+     "two pirates"
+    ]
+   },
+   {
+    "p": "Why use both the words and the pictures?",
+    "opts": [
+     "to understand the story better",
+     "to read faster",
+     "to skip pages"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Capitals, Commas and Apostrophes",
+  "i": "✏️",
+  "std": "L.2.2a, L.2.2b, L.2.2c, L.2.1f",
+  "steps": [
+   {
+    "e": "✉️",
+    "say": "When you write a letter to Grandma, little marks help her read it the right way.",
+    "show": "Dear Grandma,"
+   },
+   {
+    "e": "🔠",
+    "say": "Use capitals for names, places, days, months, holidays and product names.",
+    "show": "Monday, May, Cairo, Eid\nproduct: Lego bricks",
+    "try": {
+     "p": "Which is written correctly?",
+     "opts": [
+      "We visit Cairo in May.",
+      "We visit cairo in may.",
+      "we visit Cairo in May."
+     ]
+    }
+   },
+   {
+    "e": "🔸",
+    "say": "Use a comma in dates, and after the greeting and closing of a letter.",
+    "show": "June 5, 2026\nDear Ali,  Love, Sara",
+    "try": {
+     "p": "Which date is correct?",
+     "opts": [
+      "March 3, 2026",
+      "March, 3 2026",
+      "March 3 2026,"
+     ]
+    }
+   },
+   {
+    "e": "🧷",
+    "say": "A contraction squeezes two words into one. An apostrophe takes the place of missing letters.",
+    "show": "do not → don’t\nI am → I’m",
+    "try": {
+     "p": "What is the contraction for cannot?",
+     "opts": [
+      "can’t",
+      "cann’t",
+      "ca’nt"
+     ]
+    }
+   },
+   {
+    "e": "🐶",
+    "say": "An apostrophe plus s shows that something belongs to someone.",
+    "show": "the dog’s bone\nMom’s car",
+    "try": {
+     "p": "The hat belongs to Sam. It is…",
+     "opts": [
+      "Sam’s hat",
+      "Sams hat",
+      "Sam hat’s"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Capitals for names, commas in dates and letters, apostrophes for short words and owners.",
+    "show": "Cairo  •  May 1, 2026  •  it’s"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which needs a capital letter?",
+    "opts": [
+     "Friday",
+     "dog",
+     "happy"
+    ]
+   },
+   {
+    "p": "Which is written correctly?",
+    "opts": [
+     "My birthday is in July.",
+     "My birthday is in july.",
+     "my Birthday is in July."
+    ]
+   },
+   {
+    "p": "Which holiday is written correctly?",
+    "opts": [
+     "Eid",
+     "eid",
+     "eID"
+    ]
+   },
+   {
+    "p": "Which date is correct?",
+    "opts": [
+     "October 6, 2026",
+     "October, 6 2026",
+     "october 6 2026"
+    ]
+   },
+   {
+    "p": "Which greeting is correct?",
+    "opts": [
+     "Dear Omar,",
+     "Dear Omar.",
+     "dear omar"
+    ]
+   },
+   {
+    "p": "What does an apostrophe replace in a contraction?",
+    "opts": [
+     "Missing letters",
+     "A whole sentence",
+     "A capital"
+    ]
+   },
+   {
+    "p": "Contraction for it is?",
+    "opts": [
+     "it’s",
+     "its’",
+     "i’ts"
+    ]
+   },
+   {
+    "p": "Contraction for we are?",
+    "opts": [
+     "we’re",
+     "were",
+     "w’are"
+    ]
+   },
+   {
+    "p": "Contraction for did not?",
+    "opts": [
+     "didn’t",
+     "did’nt",
+     "dint"
+    ]
+   },
+   {
+    "p": "What does isn’t mean?",
+    "opts": [
+     "is not",
+     "it is",
+     "I am not"
+    ]
+   },
+   {
+    "p": "The cat has a toy. It is the…",
+    "opts": [
+     "cat’s toy",
+     "cats toy",
+     "cat toy’s"
+    ]
+   },
+   {
+    "p": "Join them: I have a dog. I have a cat.",
+    "opts": [
+     "I have a dog and a cat.",
+     "I have a dog I have a cat.",
+     "I have and a dog a cat."
+    ]
+   }
+  ]
+ },
+ {
   "t": "Writing: Opinion, Narrative and How-To",
   "i": "📝",
-  "std": "W.2.1, W.2.2, W.2.3",
+  "std": "W.2.1, W.2.2, W.2.3, W.2.5",
   "steps": [
    {
     "e": "🖊️",
@@ -1999,6 +3256,186 @@
      "restates your opinion",
      "starts a new story",
      "lists materials"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Research, Sharing and Speaking",
+  "i": "🎤",
+  "std": "W.2.6, W.2.7, W.2.8, SL.2.1, SL.2.4",
+  "steps": [
+   {
+    "e": "🎤",
+    "say": "Writers find facts, share their work and speak so others can learn!",
+    "show": "research • share • speak"
+   },
+   {
+    "e": "📚",
+    "say": "Research means reading several books on one topic and writing down facts.",
+    "show": "Topic: penguins 🐧\nFact 1 • Fact 2 • Fact 3",
+    "try": {
+     "p": "To research penguins, you…",
+     "opts": [
+      "read about penguins",
+      "draw a cat",
+      "ask about cars"
+     ]
+    }
+   },
+   {
+    "e": "📝",
+    "say": "Use your memories or gather facts from books to answer a question.",
+    "show": "Question: What do penguins eat?\nAnswer: fish",
+    "try": {
+     "p": "Gathering facts helps you…",
+     "opts": [
+      "answer a question",
+      "skip writing",
+      "guess"
+     ]
+    }
+   },
+   {
+    "e": "💻",
+    "say": "With help, use a computer to type and publish your writing for others to read.",
+    "show": "draft → type 💻 → publish",
+    "try": {
+     "p": "Publishing means…",
+     "opts": [
+      "sharing your writing with others",
+      "throwing it away",
+      "starting over"
+     ]
+    }
+   },
+   {
+    "e": "👂",
+    "say": "In a discussion, take turns, listen carefully and link your ideas to what others say.",
+    "show": "I agree with Sam because…",
+    "try": {
+     "p": "Which builds on a friend’s idea?",
+     "opts": [
+      "I agree, and also…",
+      "Whatever.",
+      "I’m bored."
+     ]
+    }
+   },
+   {
+    "e": "🗣️",
+    "say": "When you tell a story or report, use facts and details and speak in clear, full sentences.",
+    "show": "speak clearly • full sentences",
+    "try": {
+     "p": "Speaking in full sentences helps listeners…",
+     "opts": [
+      "understand you",
+      "fall asleep",
+      "leave"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great job! Research, publish, discuss and speak clearly.",
+    "show": "find • share • listen • speak"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is research?",
+    "opts": [
+     "finding facts about a topic",
+     "making up facts",
+     "copying a friend"
+    ]
+   },
+   {
+    "p": "Where can you find facts about whales?",
+    "opts": [
+     "in a book about whales",
+     "in a song about cars",
+     "in a cookbook"
+    ]
+   },
+   {
+    "p": "How many sources should you use for research?",
+    "opts": [
+     "more than one",
+     "none",
+     "only pictures"
+    ]
+   },
+   {
+    "p": "What do you write when you research?",
+    "opts": [
+     "notes with facts",
+     "jokes",
+     "random words"
+    ]
+   },
+   {
+    "p": "How can you publish your writing?",
+    "opts": [
+     "type it and share it",
+     "hide it",
+     "tear it"
+    ]
+   },
+   {
+    "p": "In a class discussion, you should…",
+    "opts": [
+     "take turns speaking",
+     "interrupt",
+     "talk to yourself"
+    ]
+   },
+   {
+    "p": "Which shows good listening?",
+    "opts": [
+     "looking at the speaker",
+     "looking out the window",
+     "talking at the same time"
+    ]
+   },
+   {
+    "p": "To link your idea to a friend’s idea, you can say…",
+    "opts": [
+     "I agree because…",
+     "Stop talking.",
+     "Who cares?"
+    ]
+   },
+   {
+    "p": "If you do not understand, you can…",
+    "opts": [
+     "ask a question to learn more",
+     "walk away",
+     "laugh"
+    ]
+   },
+   {
+    "p": "When you tell a story to the class, you should…",
+    "opts": [
+     "speak clearly in full sentences",
+     "whisper",
+     "turn around"
+    ]
+   },
+   {
+    "p": "A good report includes…",
+    "opts": [
+     "facts and details",
+     "only feelings",
+     "nothing true"
+    ]
+   },
+   {
+    "p": "What can help you write about something you did?",
+    "opts": [
+     "your memories and notes",
+     "a guess",
+     "a ball"
     ]
    }
   ]

@@ -1,45 +1,2629 @@
 [
-{"t":"Urban, Suburban and Rural","steps":[
-{"e":"🏙️","say":"Some people live in busy cities, some on quiet farms. Let’s explore three kinds of communities!","show":"🏙️ 🏘️ 🚜"},
-{"e":"🏙️","say":"Urban means a city. Tall buildings, many people, busy streets.","show":"🏙️ 🚇 🚕 lots of people","try":{"p":"Cairo is an … area","opts":["urban","rural","suburban"]}},
-{"e":"🏘️","say":"Suburban means near a city. Houses with yards, quieter streets.","show":"🏘️ 🌳 🚗 near city","try":{"p":"Houses with yards near a city are…","opts":["suburban","urban","rural"]}},
-{"e":"🚜","say":"Rural means countryside. Farms, open land, few people.","show":"🚜 🐄 🌾 open land","try":{"p":"A farm with cows is…","opts":["rural","urban","suburban"]}},
-{"e":"🔄","say":"Communities depend on each other. Farms grow food for cities.","show":"🚜 🌾 → 🚚 → 🏙️","try":{"p":"Cities get food mostly from…","opts":["rural farms","skyscrapers","subways"]}},
-{"e":"⭐","say":"Great! Urban is city, suburban is near city, rural is countryside.","show":"🏙️🏘️🚜 ✅"}]},
-{"t":"Producers and Consumers","steps":[
-{"e":"🍞","say":"A baker makes bread, and you buy it. Everyone is a producer or consumer!","show":"👨‍🍳 → 🍞 → 🧒"},
-{"e":"🏭","say":"Producers make goods or give services.","show":"🧑‍🌾 grows 🍎\n👩‍🔧 fixes 🚗","try":{"p":"A farmer is a…","opts":["producer","consumer only","customer"]}},
-{"e":"🛍️","say":"Consumers buy and use goods and services.","show":"🧒 buys 🍎 = consumer","try":{"p":"When you buy juice, you are a…","opts":["consumer","producer","factory"]}},
-{"e":"🔁","say":"People are both! A baker sells bread, then buys shoes.","show":"👨‍🍳 sells 🍞\n👨‍🍳 buys 👟","try":{"p":"Can one person be both?","opts":["yes","no","only kids"]}},
-{"e":"💵","say":"Money helps us trade. Long ago people traded goods directly, called barter.","show":"🐔 ⇄ 🌽 barter\n💵 → 🍞 money","try":{"p":"Trading goods without money is…","opts":["barter","saving","voting"]}},
-{"e":"⭐","say":"Super! Producers make, consumers use, and we are often both.","show":"🏭 ⇄ 🛍️ ✅"}]},
-{"t":"Map Skills","steps":[
-{"e":"🧭","say":"Let’s become map explorers! Maps help us find our way anywhere.","show":"🗺️ + 🧭 = explorer"},
-{"e":"🧭","say":"Cardinal directions: north, south, east and west.","show":"   N\nW ✚ E\n   S","try":{"p":"The sun rises in the…","opts":["east","west","north"]}},
-{"e":"↗️","say":"In-between directions: northeast, northwest, southeast, southwest.","show":"NW ↖ ↗ NE\nSW ↙ ↘ SE","try":{"p":"Between north and east is…","opts":["northeast","southwest","northwest"]}},
-{"e":"📏","say":"A map scale shows real distance. One inch can mean one mile.","show":"|——| = 1 mile","try":{"p":"A map scale helps find…","opts":["distance","weather","time"]}},
-{"e":"🌍","say":"Earth has 7 continents and 5 oceans.","show":"🌍 7 continents\n🌊 5 oceans","try":{"p":"How many continents are there?","opts":["7","5","10"]}},
-{"e":"🗺️","say":"Egypt is in Africa. The United States is in North America.","show":"🇪🇬 Africa\n🇺🇸 North America","try":{"p":"Egypt is on which continent?","opts":["Africa","Europe","Asia only"]}},
-{"e":"⭐","say":"Great! Directions, scale and continents make you a map pro.","show":"🧭📏🌍 ✅"}]},
-{"t":"Government and Voting","steps":[
-{"e":"🗳️","say":"How does a class pick a game? You can vote! Governments use voting too.","show":"✋✋✋ vs ✋ → 🗳️"},
-{"e":"🏛️","say":"A government makes laws and keeps people safe.","show":"🏛️ → 📜 laws → 🛡️","try":{"p":"Governments make…","opts":["laws","toys","weather"]}},
-{"e":"🗳️","say":"In voting, each person gets one vote. The choice with most votes wins.","show":"🍕 7 votes  🍔 4 votes\n→ 🍕 wins","try":{"p":"In a vote, the winner gets the…","opts":["most votes","fewest votes","loudest voice"]}},
-{"e":"🇺🇸","say":"In the US, adults 18 and older can vote for leaders.","show":"🧑 18+ → 🗳️","try":{"p":"US citizens can vote at age…","opts":["18","6","10"]}},
-{"e":"🎩","say":"Leaders: the president leads the country, the governor leads a state, the mayor leads a city.","show":"🇺🇸 president\n🏞️ governor\n🏙️ mayor","try":{"p":"Who leads a city?","opts":["mayor","president","governor"]}},
-{"e":"⭐","say":"Awesome! Governments make laws, and voting lets people choose.","show":"🏛️🗳️ ✅"}]},
-{"t":"Communities Long Ago","steps":[
-{"e":"🏚️","say":"What was your town like 100 years ago? Let’s travel back in time!","show":"⏪ 1925  ▶️ today"},
-{"e":"🕯️","say":"Long ago, homes used candles and lamps. Now we have electric lights.","show":"🕯️ → 💡","try":{"p":"Before electric lights people used…","opts":["candles","phones","TVs"]}},
-{"e":"🏫","say":"Schools were sometimes one room for all ages, with slates to write on.","show":"🏫 one room\n🪨 slate","try":{"p":"Kids long ago wrote on…","opts":["slates","tablets","laptops"]}},
-{"e":"🐎","say":"People traveled by horse, wagon and train. Now we have cars and planes.","show":"🐎🚂 → 🚗✈️","try":{"p":"Which is newer?","opts":["airplane","wagon","horse"]}},
-{"e":"📸","say":"We learn about the past from old photos, letters and stories from elders.","show":"📸 ✉️ 👴 stories","try":{"p":"An old photo is a…","opts":["clue about the past","future plan","toy"]}},
-{"e":"⭐","say":"Great! Communities change, and clues help us learn their history.","show":"⏪ → ▶️ ✅"}]},
-{"t":"Inspiring Americans","steps":[
-{"e":"🌟","say":"Some people made America better with courage and ideas. Let’s meet them!","show":"🌟 heroes of history"},
-{"e":"🎩","say":"Abraham Lincoln was president and worked to end slavery.","show":"🎩 Lincoln\n16th president","try":{"p":"Lincoln worked to end…","opts":["slavery","school","sports"]}},
-{"e":"🗣️","say":"Martin Luther King Jr. spoke for equal rights using peaceful protest.","show":"🗣️ MLK Jr.\nI have a dream","try":{"p":"MLK Jr. wanted…","opts":["equal rights","more war","no schools"]}},
-{"e":"🚌","say":"Rosa Parks refused to give up her bus seat. She helped change unfair laws.","show":"🚌 Rosa Parks 1955","try":{"p":"Rosa Parks is known for…","opts":["her bus seat stand","flying a plane","inventing the phone"]}},
-{"e":"🔬","say":"George Washington Carver found many uses for peanuts and helped farmers.","show":"🥜 Carver → 300+ uses","try":{"p":"Carver studied…","opts":["peanuts","planets","pianos"]}},
-{"e":"⭐","say":"Wonderful! Brave people can change the world. You can too!","show":"🎩🗣️🚌🥜 ✅"}]}
+ {
+  "t": "Urban, Suburban and Rural",
+  "i": "🏙️",
+  "std": "C3 Geography D2.Geo.2.K-2",
+  "qs": [
+   {
+    "p": "What is an urban community?",
+    "v": "🏙️",
+    "opts": [
+     "A city",
+     "A farm area",
+     "A forest"
+    ]
+   },
+   {
+    "p": "Which kind of community has farms and open land?",
+    "v": "🚜",
+    "opts": [
+     "Rural",
+     "Urban",
+     "Suburban"
+    ]
+   },
+   {
+    "p": "Which kind of community is near a city and has many houses with yards?",
+    "v": "🏡",
+    "opts": [
+     "Suburban",
+     "Rural",
+     "Urban"
+    ]
+   },
+   {
+    "p": "Where would you most likely see skyscrapers?",
+    "opts": [
+     "In an urban community",
+     "On a rural farm",
+     "In the middle of a desert"
+    ]
+   },
+   {
+    "p": "Which kind of community usually has the fewest people?",
+    "opts": [
+     "Rural",
+     "Urban",
+     "A big city downtown"
+    ]
+   },
+   {
+    "p": "How do many people in cities get around?",
+    "v": "🚇",
+    "opts": [
+     "By bus, train and subway",
+     "By tractor",
+     "By horse only"
+    ]
+   },
+   {
+    "p": "Cairo is a huge, busy city. What kind of community is it?",
+    "opts": [
+     "Urban",
+     "Rural",
+     "Suburban"
+    ]
+   },
+   {
+    "p": "What might you see in a rural community?",
+    "v": "🐄",
+    "opts": [
+     "Cows and fields of crops",
+     "Subway trains",
+     "Many skyscrapers"
+    ]
+   },
+   {
+    "p": "What do all communities have?",
+    "opts": [
+     "Homes and people who work",
+     "Subways",
+     "Farms"
+    ]
+   },
+   {
+    "p": "Where are suburbs usually found?",
+    "opts": [
+     "Near a city",
+     "On an island far from everyone",
+     "At the bottom of the ocean"
+    ]
+   },
+   {
+    "p": "Why might a family choose to live in a suburb?",
+    "opts": [
+     "To have a yard but still be near the city",
+     "To live on a big farm",
+     "To live in a skyscraper"
+    ]
+   },
+   {
+    "p": "What is a community?",
+    "v": "🤝",
+    "opts": [
+     "A place where people live, work and play",
+     "A single house",
+     "A kind of animal"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🏙️",
+    "say": "Some people live in busy cities, some on quiet farms. Let’s explore three kinds of communities!",
+    "show": "🏙️ 🏘️ 🚜"
+   },
+   {
+    "e": "🏙️",
+    "say": "Urban means a city. Tall buildings, many people, busy streets.",
+    "show": "🏙️ 🚇 🚕 lots of people",
+    "try": {
+     "p": "Cairo is an … area",
+     "opts": [
+      "urban",
+      "rural",
+      "suburban"
+     ]
+    }
+   },
+   {
+    "e": "🏘️",
+    "say": "Suburban means near a city. Houses with yards, quieter streets.",
+    "show": "🏘️ 🌳 🚗 near city",
+    "try": {
+     "p": "Houses with yards near a city are…",
+     "opts": [
+      "suburban",
+      "urban",
+      "rural"
+     ]
+    }
+   },
+   {
+    "e": "🚜",
+    "say": "Rural means countryside. Farms, open land, few people.",
+    "show": "🚜 🐄 🌾 open land",
+    "try": {
+     "p": "A farm with cows is…",
+     "opts": [
+      "rural",
+      "urban",
+      "suburban"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Communities depend on each other. Farms grow food for cities.",
+    "show": "🚜 🌾 → 🚚 → 🏙️",
+    "try": {
+     "p": "Cities get food mostly from…",
+     "opts": [
+      "rural farms",
+      "skyscrapers",
+      "subways"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Urban is city, suburban is near city, rural is countryside.",
+    "show": "🏙️🏘️🚜 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Map Skills",
+  "i": "🧭",
+  "std": "C3 Geography D2.Geo.3.K-2",
+  "qs": [
+   {
+    "p": "What does a compass rose show?",
+    "v": "🧭",
+    "opts": [
+     "Directions on a map",
+     "The time of day",
+     "The weather"
+    ]
+   },
+   {
+    "p": "What does a map key explain?",
+    "v": "🔑",
+    "opts": [
+     "What the map symbols mean",
+     "How far away the Moon is",
+     "Who drew the map"
+    ]
+   },
+   {
+    "p": "What is the direction between north and east?",
+    "opts": [
+     "Northeast",
+     "Southwest",
+     "Northwest"
+    ]
+   },
+   {
+    "p": "What does a map scale help you find?",
+    "v": "📏",
+    "opts": [
+     "The real distance between places",
+     "The weather",
+     "The time"
+    ]
+   },
+   {
+    "p": "On a map, 1 inch stands for 1 mile. Two inches stand for about…",
+    "opts": [
+     "2 miles",
+     "1 mile",
+     "10 miles"
+    ]
+   },
+   {
+    "p": "On a map grid, what does C4 mean?",
+    "v": "🔢",
+    "opts": [
+     "Column C, row 4",
+     "Four Cs",
+     "Row C, page 4"
+    ]
+   },
+   {
+    "p": "Why do maps have grids?",
+    "opts": [
+     "To help find places quickly",
+     "To make maps heavy",
+     "To show the weather"
+    ]
+   },
+   {
+    "p": "The library is in square A2. Where do you look?",
+    "opts": [
+     "Column A, row 2",
+     "Column B, row 1",
+     "Column A, row 1"
+    ]
+   },
+   {
+    "p": "Which map would help you find the hospital in your town?",
+    "v": "🏥",
+    "opts": [
+     "A community map",
+     "A map of the Moon",
+     "A world weather map"
+    ]
+   },
+   {
+    "p": "On most maps, which direction is at the top?",
+    "v": "⬆️",
+    "opts": [
+     "North",
+     "South",
+     "West"
+    ]
+   },
+   {
+    "p": "The sun sets in the…",
+    "v": "🌇",
+    "opts": [
+     "West",
+     "East",
+     "North"
+    ]
+   },
+   {
+    "p": "What is another name for a map key?",
+    "opts": [
+     "A legend",
+     "A compass",
+     "A globe"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🧭",
+    "say": "Let’s become map explorers! Maps help us find our way anywhere.",
+    "show": "🗺️ + 🧭 = explorer"
+   },
+   {
+    "e": "🧭",
+    "say": "Cardinal directions: north, south, east and west.",
+    "show": "   N\nW ✚ E\n   S",
+    "try": {
+     "p": "The sun rises in the…",
+     "opts": [
+      "east",
+      "west",
+      "north"
+     ]
+    }
+   },
+   {
+    "e": "↗️",
+    "say": "In-between directions: northeast, northwest, southeast, southwest.",
+    "show": "NW ↖ ↗ NE\nSW ↙ ↘ SE",
+    "try": {
+     "p": "Between north and east is…",
+     "opts": [
+      "northeast",
+      "southwest",
+      "northwest"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "A map scale shows real distance. One inch can mean one mile.",
+    "show": "|——| = 1 mile",
+    "try": {
+     "p": "A map scale helps find…",
+     "opts": [
+      "distance",
+      "weather",
+      "time"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "A map grid has letters and numbers. B2 means go to column B, then row 2.",
+    "show": "grid: B2 = 🏫\ncolumn B + row 2",
+    "try": {
+     "p": "On a grid, B2 means…",
+     "opts": [
+      "column B, row 2",
+      "two Bs",
+      "row B, page 2"
+     ]
+    }
+   },
+   {
+    "e": "🏘️",
+    "say": "A community map shows streets, a school, a park and a hospital. Use directions to find them.",
+    "show": "🏫 north of 🌳 park\n🏥 east of 🏠",
+    "try": {
+     "p": "The park is south of the school. The school is… of the park.",
+     "opts": [
+      "north",
+      "south",
+      "west"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Directions, grids, scale and keys make you a map pro.",
+    "show": "🧭 🔢 📏 🔑 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Continents and Oceans",
+  "i": "🌎",
+  "std": "C3 Geography D2.Geo.2.K-2",
+  "steps": [
+   {
+    "e": "🌍",
+    "say": "Look at a globe. Most of it is blue water, and the big pieces of land are continents.",
+    "show": "🌍 blue = water\n🟫 land = continents"
+   },
+   {
+    "e": "🗺️",
+    "say": "There are seven continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America.",
+    "show": "7 continents 🗺️",
+    "try": {
+     "p": "How many continents are there?",
+     "opts": [
+      "7",
+      "5",
+      "10"
+     ]
+    }
+   },
+   {
+    "e": "🐫",
+    "say": "Egypt is in Africa. The United States is in North America. Asia is the biggest continent.",
+    "show": "🇪🇬 Africa  🇺🇸 North America\n🏔️ Asia = biggest",
+    "try": {
+     "p": "Egypt is on which continent?",
+     "opts": [
+      "Africa",
+      "Europe",
+      "South America"
+     ]
+    }
+   },
+   {
+    "e": "🌊",
+    "say": "There are five oceans: Pacific, Atlantic, Indian, Arctic and Southern.",
+    "show": "🌊 5 oceans",
+    "try": {
+     "p": "How many oceans are there?",
+     "opts": [
+      "5",
+      "7",
+      "2"
+     ]
+    }
+   },
+   {
+    "e": "🐋",
+    "say": "The Pacific is the biggest and deepest ocean. Antarctica is the coldest continent.",
+    "show": "🐋 Pacific = biggest\n🐧 Antarctica = coldest",
+    "try": {
+     "p": "Which is the biggest ocean?",
+     "opts": [
+      "Pacific",
+      "Atlantic",
+      "Arctic"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Seven continents of land and five oceans of water make up our world map.",
+    "show": "7 🟫 + 5 🌊 = 🌍"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a continent?",
+    "opts": [
+     "a very large piece of land",
+     "a small lake",
+     "a city"
+    ]
+   },
+   {
+    "p": "How many continents are there?",
+    "v": "🗺️",
+    "opts": [
+     "7",
+     "5",
+     "9"
+    ]
+   },
+   {
+    "p": "How many oceans are there?",
+    "v": "🌊",
+    "opts": [
+     "5",
+     "7",
+     "3"
+    ]
+   },
+   {
+    "p": "Which continent is Egypt on?",
+    "v": "🇪🇬",
+    "opts": [
+     "Africa",
+     "Asia",
+     "Australia"
+    ]
+   },
+   {
+    "p": "Which continent is the United States on?",
+    "v": "🇺🇸",
+    "opts": [
+     "North America",
+     "South America",
+     "Europe"
+    ]
+   },
+   {
+    "p": "Which is the biggest continent?",
+    "opts": [
+     "Asia",
+     "Australia",
+     "Europe"
+    ]
+   },
+   {
+    "p": "Which is the biggest ocean?",
+    "v": "🐋",
+    "opts": [
+     "Pacific",
+     "Indian",
+     "Arctic"
+    ]
+   },
+   {
+    "p": "Which continent is the coldest and covered in ice?",
+    "v": "🐧",
+    "opts": [
+     "Antarctica",
+     "Africa",
+     "South America"
+    ]
+   },
+   {
+    "p": "Which one is an ocean?",
+    "opts": [
+     "Atlantic",
+     "Asia",
+     "Europe"
+    ]
+   },
+   {
+    "p": "Which one is a continent?",
+    "opts": [
+     "South America",
+     "Indian",
+     "Pacific"
+    ]
+   },
+   {
+    "p": "On a globe, what does the blue show?",
+    "opts": [
+     "water",
+     "land",
+     "mountains"
+    ]
+   },
+   {
+    "p": "Which ocean is near the North Pole?",
+    "opts": [
+     "Arctic",
+     "Indian",
+     "Southern"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Weather, Climate and Natural Disasters",
+  "i": "🌪️",
+  "std": "C3 Geography D2.Geo.4.K-2",
+  "qs": [
+   {
+    "p": "What is climate?",
+    "v": "📅",
+    "opts": [
+     "The usual weather of a place over many years",
+     "The weather this minute",
+     "A kind of storm"
+    ]
+   },
+   {
+    "p": "What is weather?",
+    "opts": [
+     "What the air outside is like right now",
+     "The pattern over 100 years",
+     "A map of a city"
+    ]
+   },
+   {
+    "p": "Which place has a hot, dry desert climate?",
+    "v": "🏜️",
+    "opts": [
+     "Egypt",
+     "Antarctica",
+     "Alaska"
+    ]
+   },
+   {
+    "p": "Which place has a very cold climate?",
+    "opts": [
+     "Antarctica",
+     "Egypt’s deserts",
+     "A tropical beach"
+    ]
+   },
+   {
+    "p": "What is a tornado?",
+    "v": "🌪️",
+    "opts": [
+     "A spinning column of strong wind",
+     "A big wave of sand",
+     "A gentle rain"
+    ]
+   },
+   {
+    "p": "A huge storm with strong winds and rain that forms over a warm ocean is a…",
+    "v": "🌀",
+    "opts": [
+     "Hurricane",
+     "Rainbow",
+     "Drought"
+    ]
+   },
+   {
+    "p": "What happens in an earthquake?",
+    "opts": [
+     "The ground shakes",
+     "Snow falls in summer",
+     "The sun gets bigger"
+    ]
+   },
+   {
+    "p": "What is a flood?",
+    "v": "🌊",
+    "opts": [
+     "When water covers land that is usually dry",
+     "A very dry season",
+     "A kind of wind"
+    ]
+   },
+   {
+    "p": "What belongs in an emergency kit?",
+    "opts": [
+     "Water, food and a flashlight",
+     "Only toys",
+     "Ice cream"
+    ]
+   },
+   {
+    "p": "What is a drought?",
+    "opts": [
+     "A long time with little or no rain",
+     "A big snowstorm",
+     "A flood"
+    ]
+   },
+   {
+    "p": "Why do families make an emergency plan?",
+    "opts": [
+     "To know what to do and stay safe",
+     "To miss school",
+     "To make storms come"
+    ]
+   },
+   {
+    "p": "How do communities help after a disaster?",
+    "opts": [
+     "They share food and help rebuild",
+     "They hide all supplies",
+     "They stop talking"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🌦️",
+    "say": "Today’s weather can change by tomorrow. But each place also has a usual pattern called climate.",
+    "show": "weather = today\nclimate = usual"
+   },
+   {
+    "e": "📅",
+    "say": "Weather is the air outside right now. Climate is the usual weather of a place over many years.",
+    "show": "☀️ weather = now\n📅 climate = many years",
+    "try": {
+     "p": "Climate means a place’s…",
+     "opts": [
+      "usual weather over many years",
+      "weather this minute",
+      "map key"
+     ]
+    }
+   },
+   {
+    "e": "🏜️",
+    "say": "Egypt has a hot, dry desert climate. Alaska has a cold climate with long winters.",
+    "show": "🇪🇬 hot + dry 🏜️\n🏔️ Alaska cold ❄️",
+    "try": {
+     "p": "What is Egypt’s climate like?",
+     "opts": [
+      "hot and dry",
+      "icy all year",
+      "rainy every day"
+     ]
+    }
+   },
+   {
+    "e": "🌪️",
+    "say": "Natural disasters are dangerous events like hurricanes, tornadoes, floods and earthquakes. A drought is a long time without rain.",
+    "show": "🌀 hurricane 🌪️ tornado\n🌊 flood ☀️ drought",
+    "try": {
+     "p": "Which is a natural disaster?",
+     "opts": [
+      "a hurricane",
+      "a birthday",
+      "a picnic"
+     ]
+    }
+   },
+   {
+    "e": "🎒",
+    "say": "Families get ready with a plan and a kit: water, food, a flashlight and first-aid supplies.",
+    "show": "🎒 💧 🥫 🔦 🩹"
+   },
+   {
+    "e": "🤝",
+    "say": "After a disaster, communities help each other. Helpers rebuild homes and share food.",
+    "show": "🤝 help + 🏗️ rebuild",
+    "try": {
+     "p": "After a disaster, neighbors should…",
+     "opts": [
+      "help each other",
+      "ignore each other",
+      "laugh"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Weather changes every day, climate is the usual pattern, and being prepared keeps us safe.",
+    "show": "🌦️ + 📅 + 🎒 = safe ✅"
+   }
+  ]
+ },
+ {
+  "t": "Natural Resources",
+  "i": "🌳",
+  "std": "C3 Geography D2.Geo.5.K-2",
+  "steps": [
+   {
+    "e": "🥛",
+    "say": "The water you drink and the wood in your table come from nature!",
+    "show": "💧 water  🪵 wood"
+   },
+   {
+    "e": "🌳",
+    "say": "A natural resource is something from nature that people use, like water, soil, trees and air.",
+    "show": "💧 🌱 🌳 🌬️ = natural resources",
+    "try": {
+     "p": "Which is a natural resource?",
+     "opts": [
+      "water",
+      "a TV",
+      "a toy car"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Some resources can grow back or come back, like trees and sunlight. They are renewable.",
+    "show": "🌳 cut → 🌱 plant again",
+    "try": {
+     "p": "Which resource can grow back?",
+     "opts": [
+      "trees",
+      "oil",
+      "coal"
+     ]
+    }
+   },
+   {
+    "e": "🛢️",
+    "say": "Some resources take millions of years to form, like oil and coal. When used up, they are gone.",
+    "show": "🛢️ oil  ⚫ coal = used up",
+    "try": {
+     "p": "Oil takes how long to form?",
+     "opts": [
+      "millions of years",
+      "one day",
+      "one week"
+     ]
+    }
+   },
+   {
+    "e": "🚰",
+    "say": "We conserve resources when we use them carefully and do not waste them.",
+    "show": "conserve = use carefully 🚰"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Nature gives us resources. Let’s use them wisely so they last.",
+    "show": "🌍 → 💧🌳🌬️ → use wisely",
+    "try": {
+     "p": "What does conserve mean?",
+     "opts": [
+      "use carefully, don’t waste",
+      "use as much as you want",
+      "throw away"
+     ]
+    }
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a natural resource?",
+    "opts": [
+     "something from nature people use",
+     "something made in a factory",
+     "a kind of game"
+    ]
+   },
+   {
+    "p": "Which is a natural resource?",
+    "v": "🌳",
+    "opts": [
+     "trees",
+     "plastic toys",
+     "a bicycle"
+    ]
+   },
+   {
+    "p": "Paper and wood come from…",
+    "v": "🪵",
+    "opts": [
+     "trees",
+     "rocks",
+     "oil"
+    ]
+   },
+   {
+    "p": "Farmers grow food in…",
+    "v": "🌱",
+    "opts": [
+     "soil",
+     "glass",
+     "metal"
+    ]
+   },
+   {
+    "p": "Which resource can grow back?",
+    "opts": [
+     "trees",
+     "coal",
+     "oil"
+    ]
+   },
+   {
+    "p": "Which resource can be used up and gone?",
+    "v": "🛢️",
+    "opts": [
+     "oil",
+     "sunlight",
+     "wind"
+    ]
+   },
+   {
+    "p": "Which resource do all living things need to drink?",
+    "v": "💧",
+    "opts": [
+     "water",
+     "sand",
+     "coal"
+    ]
+   },
+   {
+    "p": "What does conserve mean?",
+    "opts": [
+     "use carefully",
+     "waste",
+     "break"
+    ]
+   },
+   {
+    "p": "Which way conserves water?",
+    "opts": [
+     "take shorter showers",
+     "leave the tap on",
+     "water the street"
+    ]
+   },
+   {
+    "p": "Which is NOT a natural resource?",
+    "opts": [
+     "a plastic chair",
+     "air",
+     "soil"
+    ]
+   },
+   {
+    "p": "After cutting trees, people can…",
+    "opts": [
+     "plant new trees",
+     "cut more",
+     "burn the forest"
+    ]
+   },
+   {
+    "p": "The Nile gives Egypt which important resource?",
+    "v": "🏞️",
+    "opts": [
+     "water",
+     "coal",
+     "gold"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "First Communities: Native Americans",
+  "i": "🪶",
+  "std": "C3 History D2.His.2.K-2; Geography D2.Geo.6.K-2",
+  "qs": [
+   {
+    "p": "Who were the first people to live in North America?",
+    "v": "🪶",
+    "opts": [
+     "Native Americans",
+     "The Pilgrims",
+     "Explorers from Spain"
+    ]
+   },
+   {
+    "p": "How long have Native Americans lived in North America?",
+    "opts": [
+     "Thousands of years",
+     "About ten years",
+     "Only since last year"
+    ]
+   },
+   {
+    "p": "What kind of home did the Haudenosaunee build?",
+    "v": "🏠",
+    "opts": [
+     "Longhouses",
+     "Igloos",
+     "Skyscrapers"
+    ]
+   },
+   {
+    "p": "What is another name for the Haudenosaunee?",
+    "opts": [
+     "The Iroquois",
+     "The Lakota",
+     "The Pilgrims"
+    ]
+   },
+   {
+    "p": "Which animal did the Lakota hunt on the Great Plains?",
+    "v": "🦬",
+    "opts": [
+     "Bison",
+     "Camels",
+     "Penguins"
+    ]
+   },
+   {
+    "p": "Why was a tipi useful?",
+    "v": "⛺",
+    "opts": [
+     "It could be taken down and moved",
+     "It was made of glass",
+     "It floated on water"
+    ]
+   },
+   {
+    "p": "What are the Three Sisters?",
+    "v": "🌽",
+    "opts": [
+     "Corn, beans and squash",
+     "Three rivers",
+     "Three queens"
+    ]
+   },
+   {
+    "p": "Where did Native Americans get what they needed?",
+    "opts": [
+     "From the land, plants and animals around them",
+     "From big supermarkets",
+     "From factories far away"
+    ]
+   },
+   {
+    "p": "Do Native American nations still live today?",
+    "opts": [
+     "Yes, and they keep their traditions",
+     "No, they all disappeared",
+     "Only in cartoons"
+    ]
+   },
+   {
+    "p": "Were all Native American communities the same?",
+    "opts": [
+     "No, each had its own language and ways",
+     "Yes, all were exactly alike",
+     "Yes, they all lived in one town"
+    ]
+   },
+   {
+    "p": "In a Haudenosaunee longhouse, who lived together?",
+    "opts": [
+     "Many related families",
+     "Only one person",
+     "Only animals"
+    ]
+   },
+   {
+    "p": "How did the Lakota use bison?",
+    "opts": [
+     "For food, clothing and tipi covers",
+     "As pets only",
+     "To pull airplanes"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🪶",
+    "say": "Long before cities and cars, Native American communities lived all across North America.",
+    "show": "🪶 the first communities"
+   },
+   {
+    "e": "🌎",
+    "say": "Native Americans were the first people to live in America, thousands of years ago.",
+    "show": "⏳ thousands of years\n🪶 first Americans",
+    "try": {
+     "p": "Who were the first people in America?",
+     "opts": [
+      "Native Americans",
+      "the Pilgrims",
+      "astronauts"
+     ]
+    }
+   },
+   {
+    "e": "🏠",
+    "say": "The Haudenosaunee, also called the Iroquois, built longhouses where many families lived together.",
+    "show": "🌲 Haudenosaunee\n🏠 longhouse",
+    "try": {
+     "p": "Haudenosaunee families lived in…",
+     "opts": [
+      "longhouses",
+      "tall towers",
+      "igloos"
+     ]
+    }
+   },
+   {
+    "e": "🦬",
+    "say": "On the Great Plains, the Lakota hunted bison and lived in tipis they could move.",
+    "show": "🦬 Lakota  ⛺ tipi"
+   },
+   {
+    "e": "🌽",
+    "say": "Many Native communities farmed corn, beans and squash, called the Three Sisters.",
+    "show": "🌽 corn · beans · 🎃 squash",
+    "try": {
+     "p": "Corn, beans and squash are called…",
+     "opts": [
+      "the Three Sisters",
+      "the Three Rivers",
+      "the Big Three"
+     ]
+    }
+   },
+   {
+    "e": "🤝",
+    "say": "Native American nations still live today. They keep their languages, stories and traditions.",
+    "show": "🪶 long ago + today"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Native Americans built the first communities, using the land around them.",
+    "show": "🏠 🦬 🌽 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Communities Long Ago",
+  "i": "⏳",
+  "std": "C3 History D2.His.2.K-2",
+  "qs": [
+   {
+    "p": "Long ago, how did many people wash clothes?",
+    "v": "🧺",
+    "opts": [
+     "By hand, with a washboard and tub",
+     "With a washing machine",
+     "With a robot"
+    ]
+   },
+   {
+    "p": "What was a one-room schoolhouse?",
+    "v": "🏫",
+    "opts": [
+     "A school where all ages learned in one room",
+     "A school with a thousand rooms",
+     "A school for adults only"
+    ]
+   },
+   {
+    "p": "What can teach us about the past?",
+    "v": "📷",
+    "opts": [
+     "Old photos, letters and stories",
+     "Tomorrow's weather report",
+     "A brand new toy"
+    ]
+   },
+   {
+    "p": "Long ago, how did many families cook?",
+    "v": "🔥",
+    "opts": [
+     "Over a fire or on a wood stove",
+     "With a microwave",
+     "With a robot chef"
+    ]
+   },
+   {
+    "p": "Which is a way many families travel today that people did not have about 150 years ago?",
+    "v": "🚗",
+    "opts": [
+     "Cars",
+     "Walking",
+     "Horses"
+    ]
+   },
+   {
+    "p": "About 150 years ago, where did families often get news?",
+    "v": "📰",
+    "opts": [
+     "From newspapers and letters",
+     "From smartphones",
+     "From television"
+    ]
+   },
+   {
+    "p": "Do communities change over time?",
+    "opts": [
+     "Yes",
+     "No",
+     "Only on holidays"
+    ]
+   },
+   {
+    "p": "What is history?",
+    "v": "📜",
+    "opts": [
+     "The story of the past",
+     "A list of tomorrow's chores",
+     "A kind of food"
+    ]
+   },
+   {
+    "p": "Long ago, where did many people get water?",
+    "v": "🪣",
+    "opts": [
+     "From a well or a river",
+     "From a faucet in every house",
+     "From a vending machine"
+    ]
+   },
+   {
+    "p": "Who could tell you how your community looked long ago?",
+    "v": "👵",
+    "opts": [
+     "An older person who lived there",
+     "A newborn baby",
+     "A goldfish"
+    ]
+   },
+   {
+    "p": "What is a museum?",
+    "v": "🏛️",
+    "opts": [
+     "A place that keeps and shows objects from the past",
+     "A place to buy groceries",
+     "A place to park cars"
+    ]
+   },
+   {
+    "p": "Which one is from long ago?",
+    "opts": [
+     "A one-room schoolhouse",
+     "A video game console",
+     "A laptop computer"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🏚️",
+    "say": "What was your town like about 150 years ago? Let’s travel back in time!",
+    "show": "⏪ about 150 years ago  ▶️ today"
+   },
+   {
+    "e": "🕯️",
+    "say": "Long ago, homes used candles and lamps. Now we have electric lights.",
+    "show": "🕯️ → 💡",
+    "try": {
+     "p": "Before electric lights people used…",
+     "opts": [
+      "candles",
+      "phones",
+      "TVs"
+     ]
+    }
+   },
+   {
+    "e": "🏫",
+    "say": "Schools were sometimes one room for all ages, with slates to write on.",
+    "show": "🏫 one room\n🪨 slate",
+    "try": {
+     "p": "Kids long ago wrote on…",
+     "opts": [
+      "slates",
+      "tablets",
+      "laptops"
+     ]
+    }
+   },
+   {
+    "e": "🐎",
+    "say": "People traveled by horse, wagon and train. Now we have cars and planes.",
+    "show": "🐎🚂 → 🚗✈️",
+    "try": {
+     "p": "Which is newer?",
+     "opts": [
+      "airplane",
+      "wagon",
+      "horse"
+     ]
+    }
+   },
+   {
+    "e": "📸",
+    "say": "We learn about the past from old photos, letters and stories from elders.",
+    "show": "📸 ✉️ 👴 stories",
+    "try": {
+     "p": "An old photo is a…",
+     "opts": [
+      "clue about the past",
+      "future plan",
+      "toy"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Communities change, and clues help us learn their history.",
+    "show": "⏪ → ▶️ ✅"
+   }
+  ]
+ },
+ {
+  "t": "Transportation and Communication",
+  "i": "🚂",
+  "std": "C3 History D2.His.2.K-2",
+  "steps": [
+   {
+    "e": "🚗",
+    "say": "How did you get to school today? Car, bus or walking? That is transportation!",
+    "show": "🚶 🚗 🚌 → 🏫"
+   },
+   {
+    "e": "🐴",
+    "say": "Transportation is how people and things move. Long ago people used horses, camels and boats with sails.",
+    "show": "long ago: 🐴 🐫 ⛵",
+    "try": {
+     "p": "Which was used for travel long ago?",
+     "opts": [
+      "a camel",
+      "a jet plane",
+      "an electric car"
+     ]
+    }
+   },
+   {
+    "e": "✈️",
+    "say": "Later came trains, cars and airplanes. The Wright brothers made the first powered airplane flight in 1903.",
+    "show": "🚂 → 🚗 → ✈️ (1903)",
+    "try": {
+     "p": "Which is the fastest way to cross an ocean today?",
+     "opts": [
+      "an airplane",
+      "a horse",
+      "walking"
+     ]
+    }
+   },
+   {
+    "e": "✉️",
+    "say": "Communication is how people share messages. Long ago, people wrote letters and waited many days.",
+    "show": "✉️ letter = slow 🐢",
+    "try": {
+     "p": "Communication means…",
+     "opts": [
+      "sharing messages",
+      "moving boxes",
+      "cooking food"
+     ]
+    }
+   },
+   {
+    "e": "📱",
+    "say": "Then came the telephone. Now we use video calls and email to talk across the world in seconds.",
+    "show": "☎️ → 📱 → 💻 = fast ⚡"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Moving and talking got faster over time. Then and now are very different!",
+    "show": "then 🐴✉️  now ✈️📱",
+    "try": {
+     "p": "Which is from now, not long ago?",
+     "opts": [
+      "a video call",
+      "a horse cart",
+      "a letter by camel"
+     ]
+    }
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is transportation?",
+    "opts": [
+     "how people and things move",
+     "how people share messages",
+     "a kind of food"
+    ]
+   },
+   {
+    "p": "What is communication?",
+    "opts": [
+     "how people share messages",
+     "how people move",
+     "a type of building"
+    ]
+   },
+   {
+    "p": "Which is a way to travel from long ago?",
+    "v": "🐫",
+    "opts": [
+     "riding a camel",
+     "flying a jet",
+     "driving an electric car"
+    ]
+   },
+   {
+    "p": "Who made the first powered airplane flight?",
+    "v": "✈️",
+    "opts": [
+     "the Wright brothers",
+     "Thomas Edison",
+     "a farmer"
+    ]
+   },
+   {
+    "p": "Which moves on rails?",
+    "v": "🚂",
+    "opts": [
+     "a train",
+     "a ship",
+     "a plane"
+    ]
+   },
+   {
+    "p": "Which moves on water?",
+    "opts": [
+     "a boat",
+     "a bus",
+     "a bike"
+    ]
+   },
+   {
+    "p": "Long ago, a letter took…",
+    "v": "✉️",
+    "opts": [
+     "many days",
+     "one second",
+     "no time"
+    ]
+   },
+   {
+    "p": "Which lets you see and talk to grandma far away?",
+    "opts": [
+     "a video call",
+     "a sailboat",
+     "a wagon"
+    ]
+   },
+   {
+    "p": "Which is the newest?",
+    "opts": [
+     "a smartphone",
+     "a letter",
+     "a telegraph"
+    ]
+   },
+   {
+    "p": "Which is a kind of communication?",
+    "opts": [
+     "email",
+     "a car",
+     "a road"
+    ]
+   },
+   {
+    "p": "Over time, travel became…",
+    "opts": [
+     "faster",
+     "slower",
+     "impossible"
+    ]
+   },
+   {
+    "p": "Which is transportation?",
+    "v": "🚌",
+    "opts": [
+     "a bus",
+     "a phone",
+     "a letter"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Government and Voting",
+  "i": "🗳️",
+  "std": "C3 Civics D2.Civ.1.K-2",
+  "qs": [
+   {
+    "p": "What is a government?",
+    "v": "🏛️",
+    "opts": [
+     "A group that makes laws and runs a community or country",
+     "A sports team",
+     "A shopping mall"
+    ]
+   },
+   {
+    "p": "What is a law?",
+    "v": "📜",
+    "opts": [
+     "A rule everyone in a community must follow",
+     "A kind of game",
+     "A song"
+    ]
+   },
+   {
+    "p": "How do Americans choose their leaders?",
+    "v": "🗳️",
+    "opts": [
+     "By voting",
+     "By drawing pictures",
+     "By racing"
+    ]
+   },
+   {
+    "p": "Who leads a city?",
+    "v": "🏙️",
+    "opts": [
+     "A mayor",
+     "A governor",
+     "A king"
+    ]
+   },
+   {
+    "p": "Who leads a state?",
+    "opts": [
+     "A governor",
+     "A mayor",
+     "A principal"
+    ]
+   },
+   {
+    "p": "Who leads the whole United States?",
+    "opts": [
+     "The President",
+     "A mayor",
+     "A governor"
+    ]
+   },
+   {
+    "p": "What do taxes help pay for?",
+    "v": "💰",
+    "opts": [
+     "Schools, parks and roads",
+     "Only toys for kids",
+     "Nothing at all"
+    ]
+   },
+   {
+    "p": "When a class votes, how is the winner usually chosen?",
+    "v": "✋",
+    "opts": [
+     "The choice with the most votes wins",
+     "The tallest person picks",
+     "The last person to talk picks"
+    ]
+   },
+   {
+    "p": "How old must U.S. citizens be to vote?",
+    "opts": [
+     "18",
+     "10",
+     "50"
+    ]
+   },
+   {
+    "p": "Where does the President live and work?",
+    "v": "🏠",
+    "opts": [
+     "The White House",
+     "The Statue of Liberty",
+     "The Liberty Bell"
+    ]
+   },
+   {
+    "p": "In which city is the White House?",
+    "opts": [
+     "Washington, D.C.",
+     "New York City",
+     "Los Angeles"
+    ]
+   },
+   {
+    "p": "What is a citizen?",
+    "opts": [
+     "A member of a community or country",
+     "A kind of building",
+     "A kind of map"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🗳️",
+    "say": "How does a class pick a game? You can vote! Governments use voting too.",
+    "show": "✋✋✋ vs ✋ → 🗳️"
+   },
+   {
+    "e": "🏛️",
+    "say": "A government makes laws and keeps people safe.",
+    "show": "🏛️ → 📜 laws → 🛡️",
+    "try": {
+     "p": "Governments make…",
+     "opts": [
+      "laws",
+      "toys",
+      "weather"
+     ]
+    }
+   },
+   {
+    "e": "🗳️",
+    "say": "In voting, each person gets one vote. The choice with most votes wins.",
+    "show": "🍕 7 votes  🍔 4 votes\n→ 🍕 wins",
+    "try": {
+     "p": "In a vote, the winner gets the…",
+     "opts": [
+      "most votes",
+      "fewest votes",
+      "loudest voice"
+     ]
+    }
+   },
+   {
+    "e": "🇺🇸",
+    "say": "In the US, adults 18 and older can vote for leaders.",
+    "show": "🧑 18+ → 🗳️",
+    "try": {
+     "p": "US citizens can vote at age…",
+     "opts": [
+      "18",
+      "6",
+      "10"
+     ]
+    }
+   },
+   {
+    "e": "🎩",
+    "say": "Leaders: the president leads the country, the governor leads a state, the mayor leads a city.",
+    "show": "🇺🇸 president\n🏞️ governor\n🏙️ mayor",
+    "try": {
+     "p": "Who leads a city?",
+     "opts": [
+      "mayor",
+      "president",
+      "governor"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Awesome! Governments make laws, and voting lets people choose.",
+    "show": "🏛️🗳️ ✅"
+   }
+  ]
+ },
+ {
+  "t": "Making Our Community Better",
+  "i": "🤲",
+  "std": "C3 Inquiry D1.1.K-2; Civics D2.Civ.6.K-2, D2.Civ.14.K-2; Taking Action D4.7.K-2",
+  "qs": [
+   {
+    "p": "What is a volunteer?",
+    "v": "🙋",
+    "opts": [
+     "Someone who helps without being paid",
+     "Someone who never helps",
+     "A type of car"
+    ]
+   },
+   {
+    "p": "What is a petition?",
+    "opts": [
+     "A letter many people sign to ask for a change",
+     "A kind of pet",
+     "A birthday card"
+    ]
+   },
+   {
+    "p": "Which is a right people have in a community?",
+    "opts": [
+     "To be safe",
+     "To break laws",
+     "To take others’ things"
+    ]
+   },
+   {
+    "p": "Which is a responsibility of a good citizen?",
+    "opts": [
+     "Obeying laws",
+     "Littering in the park",
+     "Ignoring neighbors"
+    ]
+   },
+   {
+    "p": "The park is full of trash. What could your class do?",
+    "v": "🗑️",
+    "opts": [
+     "Hold a clean-up day",
+     "Throw more trash",
+     "Never go to the park"
+    ]
+   },
+   {
+    "p": "Who could get a petition asking for a new crosswalk?",
+    "opts": [
+     "The mayor or city leaders",
+     "A movie star",
+     "Your pet goldfish"
+    ]
+   },
+   {
+    "p": "What is the first step to solving a community problem?",
+    "opts": [
+     "Find and understand the problem",
+     "Give up",
+     "Blame someone"
+    ]
+   },
+   {
+    "p": "How can kids help neighbors?",
+    "opts": [
+     "Help carry groceries for an older neighbor",
+     "Make loud noise at night",
+     "Pick their flowers"
+    ]
+   },
+   {
+    "p": "Planting trees in a community helps…",
+    "v": "🌳",
+    "opts": [
+     "Make cleaner air and shade",
+     "Make more litter",
+     "Block all roads"
+    ]
+   },
+   {
+    "p": "Why do people build libraries and parks?",
+    "opts": [
+     "To make the community better for everyone",
+     "To make people bored",
+     "To stop people meeting"
+    ]
+   },
+   {
+    "p": "Can kids make a difference in their community?",
+    "opts": [
+     "Yes, by helping and speaking up",
+     "No, never",
+     "Only grown-ups can do anything"
+    ]
+   },
+   {
+    "p": "Collecting food for families in need is an example of…",
+    "opts": [
+     "Volunteering",
+     "Littering",
+     "Voting for president"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🤔",
+    "say": "Big question: how can kids help make a community better?",
+    "show": "❓ How can I help?"
+   },
+   {
+    "e": "📜",
+    "say": "Citizens have rights, like being safe, and responsibilities, like obeying laws and helping others.",
+    "show": "rights ✅ + responsibilities 🧹",
+    "try": {
+     "p": "Which is a responsibility?",
+     "opts": [
+      "obeying laws",
+      "eating candy",
+      "staying up late"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "First, find a problem. Maybe the park has litter, or a street is hard to cross safely.",
+    "show": "🔍 problem: 🗑️ litter in 🌳"
+   },
+   {
+    "e": "🙋",
+    "say": "Volunteers help without being paid. They clean parks, plant trees and help neighbors.",
+    "show": "🙋 volunteer = help for free",
+    "try": {
+     "p": "A volunteer works…",
+     "opts": [
+      "without pay to help others",
+      "only for money",
+      "never"
+     ]
+    }
+   },
+   {
+    "e": "✍️",
+    "say": "A petition is a letter many people sign to ask leaders for a change, like a new crosswalk.",
+    "show": "✍️✍️✍️ petition → 🏛️ mayor",
+    "try": {
+     "p": "A petition asks…",
+     "opts": [
+      "leaders for a change",
+      "a friend to play",
+      "a dog to sit"
+     ]
+    }
+   },
+   {
+    "e": "📚",
+    "say": "Over time, people made communities better by building libraries and parks and working for fair rules.",
+    "show": "📚 library 🌳 park ⚖️ fair rules"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Find a problem, make a plan, then volunteer or speak up. Kids can make a difference!",
+    "show": "🔍 → 🤝 → ✍️ → 🏘️ ✅"
+   }
+  ]
+ },
+ {
+  "t": "Inspiring Americans",
+  "i": "🌟",
+  "std": "C3 History D2.His.3.K-2",
+  "qs": [
+   {
+    "p": "Who was the 16th President of the United States?",
+    "v": "🎩",
+    "opts": [
+     "Abraham Lincoln",
+     "George Washington",
+     "Thomas Edison"
+    ]
+   },
+   {
+    "p": "Who helped many enslaved people escape on the Underground Railroad?",
+    "v": "🌟",
+    "opts": [
+     "Harriet Tubman",
+     "Helen Keller",
+     "Neil Armstrong"
+    ]
+   },
+   {
+    "p": "What did Rosa Parks refuse to give up?",
+    "v": "🚌",
+    "opts": [
+     "Her seat on a bus",
+     "Her library book",
+     "Her lunch"
+    ]
+   },
+   {
+    "p": "Who gave speeches about a dream that all people would be treated equally?",
+    "v": "🎤",
+    "opts": [
+     "Martin Luther King Jr.",
+     "Neil Armstrong",
+     "Thomas Edison"
+    ]
+   },
+   {
+    "p": "Who was the first person to walk on the Moon?",
+    "v": "🚀",
+    "opts": [
+     "Neil Armstrong",
+     "Harriet Tubman",
+     "George Washington"
+    ]
+   },
+   {
+    "p": "Helen Keller could not see or hear. What did she learn to do?",
+    "v": "📖",
+    "opts": [
+     "Read and write",
+     "Fly a plane",
+     "Drive a race car"
+    ]
+   },
+   {
+    "p": "In what year did Neil Armstrong walk on the Moon?",
+    "v": "🌙",
+    "opts": [
+     "1969",
+     "1776",
+     "2010"
+    ]
+   },
+   {
+    "p": "Which Shoshone woman guided the Lewis and Clark expedition?",
+    "opts": [
+     "Sacagawea",
+     "Sally Ride",
+     "Maya Lin"
+    ]
+   },
+   {
+    "p": "What did Martin Luther King Jr. believe in?",
+    "opts": [
+     "Fairness and peace",
+     "Fighting and anger",
+     "Unfair rules"
+    ]
+   },
+   {
+    "p": "César Chávez worked for fair treatment of…",
+    "v": "🍇",
+    "opts": [
+     "Farm workers",
+     "Astronauts",
+     "Kings and queens"
+    ]
+   },
+   {
+    "p": "Who was the first American woman to fly in space?",
+    "v": "🚀",
+    "opts": [
+     "Sally Ride",
+     "Harriet Tubman",
+     "Helen Keller"
+    ]
+   },
+   {
+    "p": "Why do we learn about inspiring Americans?",
+    "opts": [
+     "They show how one person can make a difference",
+     "They were all famous athletes",
+     "They all lived on the Moon"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🌟",
+    "say": "Some people made America better with courage and ideas. Let’s meet them!",
+    "show": "🌟 heroes of history"
+   },
+   {
+    "e": "🎩",
+    "say": "Abraham Lincoln was president and worked to end slavery.",
+    "show": "🎩 Lincoln\n16th president",
+    "try": {
+     "p": "Lincoln worked to end…",
+     "opts": [
+      "slavery",
+      "school",
+      "sports"
+     ]
+    }
+   },
+   {
+    "e": "🗣️",
+    "say": "Martin Luther King Jr. spoke for equal rights using peaceful protest.",
+    "show": "🗣️ MLK Jr.\nI have a dream",
+    "try": {
+     "p": "MLK Jr. wanted…",
+     "opts": [
+      "equal rights",
+      "more war",
+      "no schools"
+     ]
+    }
+   },
+   {
+    "e": "🚌",
+    "say": "Rosa Parks refused to give up her bus seat. She helped change unfair laws.",
+    "show": "🚌 Rosa Parks 1955",
+    "try": {
+     "p": "Rosa Parks is known for…",
+     "opts": [
+      "her bus seat stand",
+      "flying a plane",
+      "inventing the phone"
+     ]
+    }
+   },
+   {
+    "e": "🥜",
+    "say": "George Washington Carver found many uses for peanuts. César Chávez worked for fair pay for farm workers.",
+    "show": "🥜 Carver   🍇 Chávez",
+    "try": {
+     "p": "César Chávez helped…",
+     "opts": [
+      "farm workers",
+      "astronauts",
+      "kings"
+     ]
+    }
+   },
+   {
+    "e": "🚀",
+    "say": "Sacagawea guided explorers. Sally Ride was the first American woman in space. Maya Lin designs famous memorials.",
+    "show": "🗺️ Sacagawea  🚀 Sally Ride\n🏛️ Maya Lin",
+    "try": {
+     "p": "Who was the first American woman in space?",
+     "opts": [
+      "Sally Ride",
+      "Rosa Parks",
+      "Helen Keller"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Wonderful! Americans from many backgrounds made the country better. You can too!",
+    "show": "🎩 🗣️ 🚌 🥜 🚀 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Producers and Consumers",
+  "i": "🏭",
+  "std": "C3 Economics D2.Eco.3.K-2, D2.Eco.4.K-2",
+  "qs": [
+   {
+    "p": "What is a producer?",
+    "v": "👩‍🌾",
+    "opts": [
+     "Someone who makes goods or provides services",
+     "Someone who only buys things",
+     "Someone who sleeps all day"
+    ]
+   },
+   {
+    "p": "What is a consumer?",
+    "v": "🛍️",
+    "opts": [
+     "Someone who buys and uses goods and services",
+     "Someone who grows all the food",
+     "Someone who only builds roads"
+    ]
+   },
+   {
+    "p": "A baker makes bread. Is the baker a producer or a consumer?",
+    "v": "🍞",
+    "opts": [
+     "A producer",
+     "A consumer",
+     "Neither"
+    ]
+   },
+   {
+    "p": "You buy a sandwich and eat it. What are you?",
+    "v": "🥪",
+    "opts": [
+     "A consumer",
+     "A producer",
+     "A factory"
+    ]
+   },
+   {
+    "p": "Can a person be both a producer and a consumer?",
+    "opts": [
+     "Yes",
+     "No",
+     "Only on Sundays"
+    ]
+   },
+   {
+    "p": "What comes first when making bread?",
+    "v": "🌾",
+    "opts": [
+     "Growing wheat on a farm",
+     "Eating the bread",
+     "Buying the bread at a store"
+    ]
+   },
+   {
+    "p": "What is a factory?",
+    "v": "🏭",
+    "opts": [
+     "A building where goods are made",
+     "A place to swim",
+     "A kind of farm animal"
+    ]
+   },
+   {
+    "p": "What does it mean to trade?",
+    "v": "🔄",
+    "opts": [
+     "To give something to get something else",
+     "To throw something away",
+     "To hide something"
+    ]
+   },
+   {
+    "p": "What makes trading easier?",
+    "v": "💵",
+    "opts": [
+     "Money",
+     "Rocks",
+     "Leaves"
+    ]
+   },
+   {
+    "p": "A barber cuts hair. What does the barber provide?",
+    "v": "💈",
+    "opts": [
+     "A service",
+     "A good",
+     "A crop"
+    ]
+   },
+   {
+    "p": "A farmer sells milk to a store. Who is the producer?",
+    "v": "🐄",
+    "opts": [
+     "The farmer",
+     "The shopper",
+     "The milk carton"
+    ]
+   },
+   {
+    "p": "Where do consumers often buy goods?",
+    "v": "🏪",
+    "opts": [
+     "At stores and markets",
+     "At the bottom of a lake",
+     "Inside a cloud"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🍞",
+    "say": "A baker makes bread, and you buy it. Everyone is a producer or consumer!",
+    "show": "👨‍🍳 → 🍞 → 🧒"
+   },
+   {
+    "e": "🏭",
+    "say": "Producers make goods or give services.",
+    "show": "🧑‍🌾 grows 🍎\n👩‍🔧 fixes 🚗",
+    "try": {
+     "p": "A farmer is a…",
+     "opts": [
+      "producer",
+      "consumer only",
+      "customer"
+     ]
+    }
+   },
+   {
+    "e": "🛍️",
+    "say": "Consumers buy and use goods and services.",
+    "show": "🧒 buys 🍎 = consumer",
+    "try": {
+     "p": "When you buy juice, you are a…",
+     "opts": [
+      "consumer",
+      "producer",
+      "factory"
+     ]
+    }
+   },
+   {
+    "e": "🔁",
+    "say": "People are both! A baker sells bread, then buys shoes.",
+    "show": "👨‍🍳 sells 🍞\n👨‍🍳 buys 👟",
+    "try": {
+     "p": "Can one person be both?",
+     "opts": [
+      "yes",
+      "no",
+      "only kids"
+     ]
+    }
+   },
+   {
+    "e": "💵",
+    "say": "Money helps us trade. Long ago people traded goods directly, called barter.",
+    "show": "🐔 ⇄ 🌽 barter\n💵 → 🍞 money",
+    "try": {
+     "p": "Trading goods without money is…",
+     "opts": [
+      "barter",
+      "saving",
+      "voting"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Producers make, consumers use, and we are often both.",
+    "show": "🏭 ⇄ 🛍️ ✅"
+   }
+  ]
+ },
+ {
+  "t": "Saving and Spending",
+  "i": "🐷",
+  "std": "C3 Economics D2.Eco.10.K-2, D2.Eco.9.K-2",
+  "steps": [
+   {
+    "e": "🎁",
+    "say": "Imagine you got money on Eid. What will you do with it?",
+    "show": "💵 → ?"
+   },
+   {
+    "e": "🛍️",
+    "say": "Spending means using money to buy things.",
+    "show": "💵 → 🛍️ spend",
+    "try": {
+     "p": "Buying a book is…",
+     "opts": [
+      "spending",
+      "saving",
+      "earning"
+     ]
+    }
+   },
+   {
+    "e": "🐷",
+    "say": "Saving means keeping money to use later, so you can buy something bigger.",
+    "show": "💵 + 💵 + 💵 → 🚲",
+    "try": {
+     "p": "Why do people save?",
+     "opts": [
+      "to buy something later",
+      "to lose it",
+      "to throw it"
+     ]
+    }
+   },
+   {
+    "e": "🏦",
+    "say": "A bank is a safe place to keep money until you need it.",
+    "show": "🏦 = safe 🔒",
+    "try": {
+     "p": "A bank is a…",
+     "opts": [
+      "safe place for money",
+      "toy shop",
+      "park"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "We make choices. Buy needs first, then wants, and save some too.",
+    "show": "1️⃣ needs 2️⃣ save 3️⃣ wants"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Spend some, save some, and choose wisely.",
+    "show": "🛍️ spend + 🐷 save = 😊",
+    "try": {
+     "p": "What is a smart choice?",
+     "opts": [
+      "save some money for later",
+      "spend it all at once",
+      "hide it and forget"
+     ]
+    }
+   }
+  ],
+  "qs": [
+   {
+    "p": "What does spending mean?",
+    "v": "🛍️",
+    "opts": [
+     "using money to buy things",
+     "keeping money for later",
+     "finding money"
+    ]
+   },
+   {
+    "p": "What does saving mean?",
+    "v": "🐷",
+    "opts": [
+     "keeping money to use later",
+     "buying candy",
+     "losing money"
+    ]
+   },
+   {
+    "p": "Where can you keep money safe?",
+    "v": "🏦",
+    "opts": [
+     "a bank",
+     "a sandbox",
+     "a trash can"
+    ]
+   },
+   {
+    "p": "Why might you save money?",
+    "opts": [
+     "to buy something bigger later",
+     "to make it disappear",
+     "to make it heavy"
+    ]
+   },
+   {
+    "p": "You want a bike. What should you do?",
+    "v": "🚲",
+    "opts": [
+     "save money over time",
+     "spend it on candy",
+     "give up"
+    ]
+   },
+   {
+    "p": "Which should a family buy first?",
+    "opts": [
+     "needs like food",
+     "a fancy toy",
+     "a game"
+    ]
+   },
+   {
+    "p": "A goal is…",
+    "opts": [
+     "something you plan to get",
+     "a kind of coin",
+     "a store"
+    ]
+   },
+   {
+    "p": "You have money and see a toy you don’t need. You can…",
+    "opts": [
+     "think first, then choose",
+     "grab it right away",
+     "cry"
+    ]
+   },
+   {
+    "p": "Coins in a piggy bank are being…",
+    "opts": [
+     "saved",
+     "spent",
+     "earned"
+    ]
+   },
+   {
+    "p": "Paying for lunch is…",
+    "opts": [
+     "spending",
+     "saving",
+     "borrowing"
+    ]
+   },
+   {
+    "p": "Making a choice means…",
+    "opts": [
+     "picking one thing over another",
+     "getting everything",
+     "never deciding"
+    ]
+   },
+   {
+    "p": "A smart money plan is to…",
+    "opts": [
+     "spend some and save some",
+     "spend everything",
+     "never buy food"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Cultures and Traditions",
+  "i": "🎎",
+  "std": "C3 Geography D2.Geo.6.K-2; History D2.His.4.K-2",
+  "steps": [
+   {
+    "e": "🌙",
+    "say": "In Ramadan, many families in Egypt hang lanterns and break the fast together. That is a tradition!",
+    "show": "🏮 fanous + 🍲 iftar"
+   },
+   {
+    "e": "📜",
+    "say": "A tradition is something people do again and again, passed from grandparents to children.",
+    "show": "👵 → 👩 → 🧒 tradition",
+    "try": {
+     "p": "A tradition is passed down from…",
+     "opts": [
+      "older family members",
+      "the TV",
+      "strangers"
+     ]
+    }
+   },
+   {
+    "e": "🎉",
+    "say": "Muslims celebrate Eid al-Fitr after Ramadan with prayer, new clothes and visits.",
+    "show": "🌙 Eid al-Fitr\n🕌 prayer 👕 new clothes",
+    "try": {
+     "p": "Eid al-Fitr comes after…",
+     "opts": [
+      "Ramadan",
+      "winter",
+      "school"
+     ]
+    }
+   },
+   {
+    "e": "🪔",
+    "say": "Other cultures have their own: Hindus light lamps for Diwali, and many Americans share a meal on Thanksgiving.",
+    "show": "🪔 Diwali  🦃 Thanksgiving",
+    "try": {
+     "p": "Thanksgiving is a holiday in…",
+     "opts": [
+      "the United States",
+      "Japan",
+      "Egypt"
+     ]
+    }
+   },
+   {
+    "e": "🎄",
+    "say": "Christians celebrate Christmas; Coptic Christians in Egypt celebrate it on January 7. Jewish families celebrate Hanukkah and Passover.",
+    "show": "🎄 Coptic Christmas: Jan 7\n🕎 Hanukkah  🫓 Passover"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Traditions include food, music, clothes and stories. Learning about them helps us respect each other.",
+    "show": "traditions = 🌍 ❤️ respect",
+    "try": {
+     "p": "Why learn about other traditions?",
+     "opts": [
+      "to understand and respect others",
+      "to make fun",
+      "to copy homework"
+     ]
+    }
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is a tradition?",
+    "opts": [
+     "something people do again and again over time",
+     "a new toy",
+     "a type of weather"
+    ]
+   },
+   {
+    "p": "Who usually passes traditions to children?",
+    "v": "👵",
+    "opts": [
+     "parents and grandparents",
+     "the mail carrier",
+     "the weather"
+    ]
+   },
+   {
+    "p": "In Ramadan, many Egyptian families hang…",
+    "v": "🏮",
+    "opts": [
+     "lanterns",
+     "pumpkins",
+     "stockings"
+    ]
+   },
+   {
+    "p": "Which holiday comes after Ramadan?",
+    "opts": [
+     "Eid al-Fitr",
+     "Thanksgiving",
+     "Diwali"
+    ]
+   },
+   {
+    "p": "What do many people wear on Eid?",
+    "v": "👕",
+    "opts": [
+     "new clothes",
+     "pajamas all day",
+     "costumes of monsters"
+    ]
+   },
+   {
+    "p": "Diwali is a festival of…",
+    "v": "🪔",
+    "opts": [
+     "lights",
+     "snow",
+     "kites"
+    ]
+   },
+   {
+    "p": "Thanksgiving is celebrated in…",
+    "v": "🦃",
+    "opts": [
+     "the United States",
+     "Egypt",
+     "China"
+    ]
+   },
+   {
+    "p": "Which is part of a tradition?",
+    "opts": [
+     "special food",
+     "a broken chair",
+     "a cloud"
+    ]
+   },
+   {
+    "p": "A classmate shares a holiday you don’t know. You should…",
+    "opts": [
+     "listen and ask questions",
+     "laugh",
+     "say it’s silly"
+    ]
+   },
+   {
+    "p": "When do Coptic Christians in Egypt celebrate Christmas?",
+    "v": "🎄",
+    "opts": [
+     "January 7",
+     "July 4",
+     "October 31"
+    ]
+   },
+   {
+    "p": "Iftar is the meal that…",
+    "opts": [
+     "breaks the fast at sunset",
+     "starts the school day",
+     "is eaten at midnight only"
+    ]
+   },
+   {
+    "p": "Hanukkah and Passover are holidays of which religion?",
+    "v": "🕎",
+    "opts": [
+     "Judaism",
+     "Hinduism",
+     "Buddhism"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Egypt and the World",
+  "i": "🇪🇬",
+  "std": "C3 Geography D2.Geo.3.K-2 (Egypt focus by design)",
+  "steps": [
+   {
+    "e": "🏠",
+    "say": "You live in Egypt! Let’s find Egypt on the world map.",
+    "show": "📍 Egypt 🇪🇬"
+   },
+   {
+    "e": "🌍",
+    "say": "Egypt is in the northeast corner of Africa. A part called Sinai is in Asia.",
+    "show": "🌍 Africa ↗ Egypt\n🏜️ Sinai = Asia",
+    "try": {
+     "p": "Egypt is mostly on which continent?",
+     "opts": [
+      "Africa",
+      "Europe",
+      "South America"
+     ]
+    }
+   },
+   {
+    "e": "🏙️",
+    "say": "The capital of Egypt is Cairo. People in Egypt speak Arabic and use the Egyptian pound.",
+    "show": "🏙️ Cairo = capital\n🗣️ Arabic  💷 pound",
+    "try": {
+     "p": "What is the capital of Egypt?",
+     "opts": [
+      "Cairo",
+      "Alexandria",
+      "Aswan"
+     ]
+    }
+   },
+   {
+    "e": "🏞️",
+    "say": "The Nile River flows north through Egypt into the Mediterranean Sea. The Red Sea is to the east.",
+    "show": "🏞️ Nile ⬆️ north\n🌊 Mediterranean · Red Sea",
+    "try": {
+     "p": "Which way does the Nile flow?",
+     "opts": [
+      "north",
+      "south",
+      "west"
+     ]
+    }
+   },
+   {
+    "e": "🚢",
+    "say": "The Suez Canal joins the Mediterranean and Red Seas. Ships from all over the world pass through it.",
+    "show": "🌊 Med ── Suez ── Red 🌊\n🚢 world ships"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Egypt is in Africa, links to Asia, and connects the world through the Suez Canal.",
+    "show": "🇪🇬 Africa + Asia + 🚢 world",
+    "try": {
+     "p": "What does the Suez Canal join?",
+     "opts": [
+      "the Mediterranean and Red Seas",
+      "two deserts",
+      "two mountains"
+     ]
+    }
+   }
+  ],
+  "qs": [
+   {
+    "p": "Egypt is mostly in which continent?",
+    "v": "🌍",
+    "opts": [
+     "Africa",
+     "Asia",
+     "North America"
+    ]
+   },
+   {
+    "p": "Which part of Egypt is in Asia?",
+    "opts": [
+     "Sinai",
+     "Cairo",
+     "Luxor"
+    ]
+   },
+   {
+    "p": "What is the capital of Egypt?",
+    "v": "🏙️",
+    "opts": [
+     "Cairo",
+     "Giza",
+     "Port Said"
+    ]
+   },
+   {
+    "p": "What language do most people in Egypt speak?",
+    "opts": [
+     "Arabic",
+     "Spanish",
+     "Chinese"
+    ]
+   },
+   {
+    "p": "What money is used in Egypt?",
+    "v": "💷",
+    "opts": [
+     "the Egyptian pound",
+     "the dollar",
+     "the yen"
+    ]
+   },
+   {
+    "p": "Which long river flows through Egypt?",
+    "v": "🏞️",
+    "opts": [
+     "the Nile",
+     "the Amazon",
+     "the Mississippi"
+    ]
+   },
+   {
+    "p": "Which sea is north of Egypt?",
+    "opts": [
+     "the Mediterranean Sea",
+     "the Red Sea",
+     "the Black Sea"
+    ]
+   },
+   {
+    "p": "Which sea is east of Egypt?",
+    "opts": [
+     "the Red Sea",
+     "the Mediterranean Sea",
+     "the Caribbean Sea"
+    ]
+   },
+   {
+    "p": "Why is the Suez Canal important?",
+    "v": "🚢",
+    "opts": [
+     "ships from the world pass through it",
+     "it is a big desert",
+     "it makes rain"
+    ]
+   },
+   {
+    "p": "Which famous old buildings are in Giza?",
+    "v": "🔺",
+    "opts": [
+     "the Pyramids",
+     "the Eiffel Tower",
+     "the Great Wall"
+    ]
+   },
+   {
+    "p": "Which country is to the south of Egypt?",
+    "opts": [
+     "Sudan",
+     "France",
+     "Brazil"
+    ]
+   },
+   {
+    "p": "The colors of Egypt’s flag are…",
+    "opts": [
+     "red, white and black",
+     "blue and yellow",
+     "green and orange"
+    ]
+   }
+  ]
+ }
 ]

@@ -1,265 +1,3270 @@
 [
-{"t":"Theme and Objective Summary","i":"🧭","std":"RL.6.2","steps":[
-{"e":"🎞️","say":"Sixth graders dig deeper. How does a theme grow, detail by detail, through a whole story?","show":"Details → theme"},
-{"e":"💡","say":"A theme is a message about life. Authors develop it through characters’ choices and key details.","show":"Courage means acting despite fear.","try":{"p":"Which is a theme statement?","opts":["Courage means acting despite fear.","Courage","Fear is a word."]}},
-{"e":"🧵","say":"Track the theme: note key details at the start, during the conflict, and at the ending.","show":"start → conflict → ending","try":{"p":"A theme is often clearest in…","opts":["how the conflict is resolved","the first word","the cover art"]}},
-{"e":"🧊","say":"An objective summary is neutral. It leaves out your opinions and judgments.","show":"✅ Zain leaves the village.\n❌ Poor Zain, sadly…","try":{"p":"Which belongs in an objective summary?","opts":["The girl leaves the village.","The girl is annoying.","I loved the ending."]}},
-{"e":"✂️","say":"Keep it short: the main events and the central message, in your own words.","show":"Main events + central idea"},
-{"e":"🔄","say":"One text can have several themes. Support each one with evidence from the text.","show":"Theme 1 + evidence\nTheme 2 + evidence","try":{"p":"How many themes can one story have?","opts":["more than one","only one","none"]}},
-{"e":"⭐","say":"Excellent! Trace the theme through the details, and summarize without opinions.","show":"Theme traced • Summary neutral ✅"}],
-"qs":[
-{"p":"Objective means…","opts":["without personal opinion","full of feelings","very long"]},
-{"p":"Which sentence is NOT objective?","opts":["The hero foolishly trusts the stranger.","The hero trusts a stranger.","The stranger steals the map."]},
-{"p":"A theme is…","opts":["a message about life","a list of events","the main character"]},
-{"v":"A proud king ignores all advice and loses his kingdom.","p":"What is the theme?","opts":["Pride can lead to downfall.","Kings wear crowns.","Kingdoms are large."]},
-{"p":"How do authors develop a theme?","opts":["through characters’ choices and events","through page numbers","through the title only"]},
-{"p":"A summary should include…","opts":["the main events and central idea","every line of dialogue","your rating"]},
-{"p":"Can a story have more than one theme?","opts":["Yes","No","Only poems can"]},
-{"p":"Loyalty, by itself, is a…","opts":["topic","full theme statement","plot"]},
-{"p":"Which is the best evidence for a theme?","opts":["a character’s key decision","the number of chapters","the font"]},
-{"p":"An objective summary is usually…","opts":["much shorter than the text","longer than the text","exactly as long as the text"]},
-{"v":"After failing twice, Nour changes how she studies and passes.","p":"What is the theme?","opts":["Learning from mistakes leads to success.","Tests are hard.","Nour likes school."]},
-{"p":"Which word should you avoid in an objective summary?","opts":["amazing","leaves","finds"]}]},
-
-{"t":"Plot and Character Development","i":"🎢","std":"RL.6.3","steps":[
-{"e":"🎢","say":"A plot is like a roller coaster: a slow climb, a big drop, then a smooth ride home.","show":"Plot = a roller coaster"},
-{"e":"📈","say":"The plot has five parts: exposition, rising action, climax, falling action and resolution.","show":"Exposition → Rising → Climax\n→ Falling → Resolution","try":{"p":"The turning point of a story is the…","opts":["climax","exposition","resolution"]}},
-{"e":"⚔️","say":"Conflict drives the plot. It can be against another person, nature, society or oneself.","show":"vs person • nature • society • self","try":{"p":"A girl struggles with her fear of speaking. Conflict type?","opts":["character vs self","character vs nature","character vs society"]}},
-{"e":"🦋","say":"A dynamic character changes during the story. A static character stays the same.","show":"shy → confident = dynamic","try":{"p":"A character who stays the same is…","opts":["static","dynamic","the climax"]}},
-{"e":"🔍","say":"Authors reveal characters through what they say, do and think, and how others react to them.","show":"Says • Does • Thinks • Others react"},
-{"e":"🔗","say":"Each episode builds on the last, pushing the characters toward the resolution.","show":"event → reaction → new event"},
-{"e":"⭐","say":"Great! Follow the conflict through each plot stage and watch how characters change.","show":"conflict + change = story ✅"}],
-"qs":[
-{"p":"The exposition introduces…","opts":["the characters and setting","the climax","the ending"]},
-{"p":"Rising action…","opts":["builds tension","ends the story","names the author"]},
-{"p":"The resolution…","opts":["settles the conflict","starts the conflict","is the title"]},
-{"v":"A sailor battles a huge storm.","p":"Which conflict?","opts":["character vs nature","character vs self","character vs society"]},
-{"v":"A boy fights an unfair rule in his town.","p":"Which conflict?","opts":["character vs society","character vs nature","character vs self"]},
-{"p":"A dynamic character…","opts":["changes during the story","never changes","is always the villain"]},
-{"p":"Falling action comes right after the…","opts":["climax","exposition","title"]},
-{"p":"Which sentence reveals character through action?","opts":["She gave her last coin to a hungry man.","She is twelve.","Her name is Hana."]},
-{"p":"Conflict is…","opts":["a struggle between opposing forces","the setting","the narrator"]},
-{"v":"Tarek lies, gets caught, and decides to always tell the truth.","p":"Tarek is a…","opts":["dynamic character","static character","narrator"]},
-{"p":"Why do authors show how others react to a character?","opts":["to reveal what the character is like","to fill space","to change the setting"]},
-{"p":"Which order is correct?","opts":["exposition, rising action, climax","climax, exposition, rising action","resolution, climax, exposition"]}]},
-
-{"t":"Point of View and the Narrator","i":"🎙️","std":"RL.6.6","steps":[
-{"e":"🎙️","say":"Same story, different storyteller, totally different feeling! Let’s explore point of view.","show":"Who tells it changes it"},
-{"e":"👤","say":"First person: the narrator is a character and says I. Third person: an outside voice says he, she or they.","show":"I ran. / She ran.","try":{"p":"I couldn’t believe my eyes. Which point of view?","opts":["first person","third person limited","third person omniscient"]}},
-{"e":"🧠","say":"Third person limited knows one character’s mind. Third person omniscient knows every mind.","show":"limited 🧠 / omniscient 🧠🧠🧠"},
-{"e":"🎭","say":"Authors develop the narrator’s point of view: their attitudes, beliefs and feelings.","show":"Point of view = attitude + beliefs","try":{"p":"A narrator who calls school a prison shows a…","opts":["negative attitude","neutral attitude","joyful attitude"]}},
-{"e":"❓","say":"An unreliable narrator may hide facts or misunderstand events. Read the clues carefully!","show":"Trust, but check the clues","try":{"p":"A narrator who misremembers events may be…","opts":["unreliable","omniscient","second person"]}},
-{"e":"🔄","say":"Retold by a different character, the same event can take on a new meaning.","show":"The wolf’s version vs the pigs’"},
-{"e":"⭐","say":"Well done! Always ask who is telling the story and how that shapes what you see.","show":"Who tells? What do they think? ✅"}],
-"qs":[
-{"p":"Point of view is…","opts":["the perspective a story is told from","the setting","the theme"]},
-{"v":"Laila wondered why her brother looked so worried.","p":"Which point of view?","opts":["third person limited","first person","second person"]},
-{"v":"Everyone at the table had a secret: Ziad feared failing, and Mona hid a gift.","p":"Which point of view?","opts":["third person omniscient","first person","third person limited"]},
-{"p":"First-person pronouns are…","opts":["I, me, my","he, she, they","you, your"]},
-{"p":"An unreliable narrator…","opts":["may not tell the full truth","knows everything","is the reader"]},
-{"p":"A narrator’s attitude toward events shows their…","opts":["point of view","word count","setting"]},
-{"p":"Why might an author choose first person?","opts":["to share one character’s feelings closely","to show every character’s thoughts","to avoid having a narrator"]},
-{"p":"Omniscient means…","opts":["all-knowing","one-eyed","silent"]},
-{"p":"Changing the narrator can change…","opts":["how events are understood","the alphabet","the page size"]},
-{"p":"In third person limited, we know the thoughts of…","opts":["one character","every character","no one"]},
-{"v":"Honestly, I’m the best player on the team. Coach just doesn’t see it.","p":"This narrator may be…","opts":["biased","omniscient","objective"]},
-{"p":"Second person uses the pronoun…","opts":["you","I","they"]}]},
-
-{"t":"Poetry Structure and Figurative Language","i":"🪶","std":"RL.6.4, RL.6.5, L.6.5a","steps":[
-{"e":"🎶","say":"Poets choose every line break on purpose. Let’s see how structure shapes meaning.","show":"Structure + images = meaning"},
-{"e":"🧱","say":"A stanza is like a paragraph. Each stanza adds a part to the poem’s overall message.","show":"Stanza 1: a problem\nStanza 2: a change","try":{"p":"In a poem, a stanza is like a…","opts":["paragraph","chapter title","single word"]}},
-{"e":"📐","say":"Forms differ: a haiku has three lines of 5, 7 and 5 syllables; free verse has no fixed rhyme or rhythm.","show":"Haiku: 5-7-5\nFree verse: no set rules","try":{"p":"How many lines does a haiku have?","opts":["3","5","14"]}},
-{"e":"🔊","say":"Sound devices: alliteration repeats beginning sounds; onomatopoeia imitates real sounds.","show":"Silly snakes slide\nBuzz! Crash! Pop!","try":{"p":"Which word is onomatopoeia?","opts":["sizzle","silent","seven"]}},
-{"e":"🌊","say":"Simile, metaphor, personification and hyperbole must be read in context to find their meaning.","show":"Time is a thief.\n→ time slips away","try":{"p":"Time is a thief means…","opts":["time slips away from us","clocks steal things","thieves are fast"]}},
-{"e":"💭","say":"Ask: What picture or feeling does this create, and how does it build the theme?","show":"Image → feeling → theme"},
-{"e":"⭐","say":"Brilliant! Structure, sound and figurative language all work together in a poem.","show":"stanza • sound • figure ✅"}],
-"qs":[
-{"v":"Her words were daggers.","p":"Which device?","opts":["metaphor","simile","onomatopoeia"]},
-{"v":"The old house groaned in the wind.","p":"Which device?","opts":["personification","hyperbole","alliteration"]},
-{"v":"I waited forever in that line!","p":"Which device?","opts":["hyperbole","simile","haiku"]},
-{"v":"brave as a lion","p":"Which device?","opts":["simile","metaphor","personification"]},
-{"v":"Peter Piper picked peppers.","p":"Which device?","opts":["alliteration","onomatopoeia","hyperbole"]},
-{"p":"The syllable pattern of a haiku is…","opts":["5-7-5","7-5-7","10-10-10"]},
-{"p":"Free verse…","opts":["has no fixed rhyme or rhythm","must always rhyme","always has 3 lines"]},
-{"p":"How does a stanza fit into a poem?","opts":["It adds a part to the overall meaning","It is the poem’s title","It only ends the poem"]},
-{"p":"Which word is onomatopoeia?","opts":["boom","quiet","big"]},
-{"v":"Her heart was a drum during the exam.","p":"What does it mean?","opts":["She was very nervous","She played music","She was asleep"]},
-{"p":"Figurative language is…","opts":["not meant literally","always literal","a type of rhyme"]},
-{"p":"Line breaks in a poem help…","opts":["control pace and emphasis","add page numbers","list the characters"]}]},
-
-{"t":"Connotation, Denotation and Word Relationships","i":"🎨","std":"L.6.5b, L.6.5c","steps":[
-{"e":"🎨","say":"Words have colors! Thrifty and stingy both mean careful with money, but they feel very different.","show":"thrifty 🙂 vs stingy 😠"},
-{"e":"📖","say":"Denotation is a word’s exact dictionary meaning.","show":"home: a place where one lives","try":{"p":"Denotation is…","opts":["the dictionary meaning","the feeling a word gives","the spelling"]}},
-{"e":"💗","say":"Connotation is the feeling a word carries: positive, negative or neutral.","show":"home ❤️ • house 😐","try":{"p":"Which word has a positive connotation?","opts":["confident","arrogant","bossy"]}},
-{"e":"⚖️","say":"Writers choose words carefully, because connotation changes how readers feel.","show":"curious 🙂 / nosy 😠","try":{"p":"Which word sounds most negative?","opts":["cheap","inexpensive","affordable"]}},
-{"e":"🔗","say":"Word relationships like part to whole and item to category help you understand words.","show":"wheel : car (part/whole)\nrose : flower (item/category)","try":{"p":"Finger is to hand as page is to…","opts":["book","pen","read"]}},
-{"e":"📏","say":"Words with similar meanings can differ in strength.","show":"warm → hot → scorching"},
-{"e":"⭐","say":"Super! Denotation is the meaning. Connotation is the feeling. Choose both wisely.","show":"meaning + feeling = word choice ✅"}],
-"qs":[
-{"p":"Connotation is…","opts":["the feeling a word suggests","the dictionary definition","the word’s origin"]},
-{"p":"Which word is more positive?","opts":["slim","skinny","bony"]},
-{"p":"Which word sounds negative?","opts":["stubborn","determined","persistent"]},
-{"p":"Which word is the most neutral?","opts":["said","snapped","whined"]},
-{"v":"The child was curious about the box.","p":"If curious becomes nosy, the tone becomes…","opts":["more negative","more positive","exactly the same"]},
-{"p":"Fragrance and stench both denote…","opts":["a smell","a color","a sound"]},
-{"p":"Which word has a positive connotation?","opts":["fragrance","stench","reek"]},
-{"p":"Hot is to cold as up is to…","opts":["down","high","warm"]},
-{"p":"Robin is to bird as oak is to…","opts":["tree","leaf","wood"]},
-{"p":"Which word is the strongest?","opts":["furious","annoyed","upset"]},
-{"p":"Why do writers care about connotation?","opts":["to shape how readers feel","to spell correctly","to make words shorter"]},
-{"v":"An ad calls a tiny apartment cozy.","p":"Why does it say cozy?","opts":["It sounds more positive than cramped","It is the dictionary word for tiny","It is a neutral word"]}]},
-
-{"t":"Greek and Latin Roots, Affixes and Context Clues","i":"🔑","std":"L.6.4a, L.6.4b, L.6.4c","steps":[
-{"e":"🔑","say":"One root can unlock dozens of words. Let’s build your word-detective toolkit!","show":"1 root → many words"},
-{"e":"🏛️","say":"Greek roots: chron means time, geo means earth, logy means study of, and phon means sound.","show":"chronology • geology • phonics","try":{"p":"Geology is the study of…","opts":["the earth","time","sound"]}},
-{"e":"📜","say":"Latin roots: aud means hear, dict means say, scrib means write, and vis means see.","show":"audience • predict • scribble • vision","try":{"p":"Dictate has to do with…","opts":["saying","seeing","hearing"]}},
-{"e":"🧩","say":"Prefixes like pre-, mis- and inter-, and suffixes like -ous and -tion, change meaning.","show":"mis + understand = understand wrongly","try":{"p":"Prehistoric means…","opts":["before written history","after history","without history"]}},
-{"e":"🔦","say":"Context clues include definitions, examples, contrasts and the overall meaning of the sentence.","show":"Tom was candid, or honest, about it.","try":{"p":"Candid means…","opts":["honest","angry","hidden"]}},
-{"e":"📕","say":"Confirm your guess in a dictionary, and check the word’s part of speech.","show":"guess → check the dictionary ✅"},
-{"e":"⭐","say":"Great work! Roots, prefixes, suffixes and context clues together crack hard words.","show":"root + affix + context ✅"}],
-"qs":[
-{"p":"The root chron means…","opts":["time","earth","light"]},
-{"p":"Audible means…","opts":["able to be heard","able to be seen","able to be written"]},
-{"p":"Inscribe has to do with…","opts":["writing","hearing","walking"]},
-{"p":"Visible means…","opts":["can be seen","can be heard","can be carried"]},
-{"p":"In interact, inter- means…","opts":["between","before","not"]},
-{"p":"In joyous, -ous means…","opts":["full of","without","again"]},
-{"p":"Misplace means…","opts":["put in the wrong place","place again","place before"]},
-{"v":"Unlike his loquacious sister, Adam rarely speaks.","p":"Loquacious means…","opts":["talkative","quiet","short"]},
-{"v":"Reptiles, such as snakes and lizards, are cold-blooded.","p":"Which type of context clue?","opts":["example","contrast","definition"]},
-{"p":"A chronometer measures…","opts":["time","earth","sound"]},
-{"p":"In telephone, phon means…","opts":["sound","far","light"]},
-{"p":"After guessing a word’s meaning from context, you should…","opts":["check it in a dictionary","never check it","replace it with a random word"]}]},
-
-{"t":"Pronoun Case and Vague Pronouns","i":"🙋","std":"L.6.1a–d","steps":[
-{"e":"🙋","say":"Pronouns save us from repeating names. But they must be the right ones!","show":"Mona → she, her, hers"},
-{"e":"👆","say":"Subjective case pronouns do the action: I, he, she, we, they.","show":"She and I won the prize.","try":{"p":"___ and I went to the park.","opts":["He","Him","His"]}},
-{"e":"🎯","say":"Objective case pronouns receive the action or follow a preposition: me, him, her, us, them.","show":"Coach thanked him and me.","try":{"p":"The gift is for you and ___.","opts":["me","I","myself"]}},
-{"e":"🏷️","say":"Possessive pronouns show ownership: mine, his, hers, its, theirs. They never take an apostrophe.","show":"its = belonging to it\nit’s = it is","try":{"p":"The dog wagged ___ tail.","opts":["its","it’s","its’"]}},
-{"e":"🪞","say":"Intensive pronouns like myself and themselves add emphasis to a noun or pronoun.","show":"I myself built the robot."},
-{"e":"🌫️","say":"Avoid vague pronouns. Readers must know exactly who or what a pronoun means.","show":"Sam told Ali he won. ❌ who?\nSam told Ali that Ali won. ✅","try":{"p":"Which sentence is clearer?","opts":["Sara told Mai that Mai was late.","Sara told Mai she was late.","She told her she was late."]}},
-{"e":"⭐","say":"Excellent! Pick the right case, keep person and number steady, and make every pronoun clear.","show":"right case • clear • consistent ✅"}],
-"qs":[
-{"v":"Between you and ___, this is easy.","p":"Choose the pronoun.","opts":["me","I","myself"]},
-{"v":"Omar and ___ cooked dinner.","p":"Choose the pronoun.","opts":["I","me","myself"]},
-{"p":"Which pronoun is in the subjective case?","opts":["they","them","their"]},
-{"p":"Which pronoun is in the objective case?","opts":["us","we","our"]},
-{"p":"Possessive pronouns like hers and theirs never use…","opts":["an apostrophe","the letter s","a vowel"]},
-{"v":"The students finished the project ___.","p":"Choose the intensive pronoun.","opts":["themselves","theirselves","them"]},
-{"v":"When Dad met Uncle Sami, he smiled.","p":"Why is this sentence vague?","opts":["We don’t know who smiled","It has no verb","It is too long"]},
-{"v":"They say it will rain tomorrow.","p":"Which revision is clearest?","opts":["The weather report says it will rain tomorrow.","They says it will rain tomorrow.","Them say it will rain tomorrow."]},
-{"p":"Which sentence has an incorrect shift in person?","opts":["If students practice, you get better.","If students practice, they get better.","If you practice, you get better."]},
-{"p":"It’s means…","opts":["it is","belonging to it","its own"]},
-{"v":"Mona gave the book to ___.","p":"Choose the pronoun.","opts":["her","she","hers"]},
-{"p":"Which sentence is correct?","opts":["The coach gave Ali and me a medal.","The coach gave Ali and I a medal.","The coach gave Ali and myself a medal."]}]},
-
-{"t":"Sentence Variety and Punctuation","i":"🎼","std":"L.6.3a, L.6.2a","steps":[
-{"e":"🎼","say":"Good writing has rhythm, like music. Mixing sentence types keeps readers interested.","show":"Short. A longer sentence flows. Short!"},
-{"e":"🧱","say":"A simple sentence has one independent clause. A compound sentence joins two with a comma and conjunction.","show":"I ran. / I ran, and I won.","try":{"p":"Which is a compound sentence?","opts":["It rained, so we stayed in.","It rained.","Because it rained."]}},
-{"e":"🏗️","say":"A complex sentence joins an independent clause and a dependent clause.","show":"When it rained, we stayed in.","try":{"p":"Which is a dependent clause?","opts":["because I was tired","I was tired","I slept"]}},
-{"e":"🎨","say":"Vary how sentences begin: with a phrase, a clause or an adverb.","show":"Quietly, … / After lunch, …\nAlthough …"},
-{"e":"✂️","say":"Use commas, parentheses or dashes to set off extra, nonessential information.","show":"My aunt, a doctor, lives in Giza.","try":{"p":"Which sentence sets off extra information correctly?","opts":["Cairo, Egypt’s capital, is huge.","Cairo Egypt’s capital, is huge.","Cairo, Egypt’s capital is huge."]}},
-{"e":"🚫","say":"Fix fragments and run-ons. Every sentence needs a subject, a verb and a complete thought.","show":"Running home. ❌ fragment\nI ran home. ✅"},
-{"e":"⭐","say":"Fantastic! Mix simple, compound and complex sentences, and punctuate extra details.","show":"simple • compound • complex ✅"}],
-"qs":[
-{"p":"A simple sentence has…","opts":["one independent clause","two independent clauses","no verb"]},
-{"v":"I like tea, but my sister likes juice.","p":"Which sentence type?","opts":["compound","simple","complex"]},
-{"v":"Although it was late, we kept reading.","p":"Which sentence type?","opts":["complex","simple","compound"]},
-{"p":"Why do writers vary their sentences?","opts":["to keep writing interesting and clear","only to make it longer","to confuse readers"]},
-{"p":"Which is a fragment?","opts":["After the game.","The game ended.","We won the game."]},
-{"p":"Which is a run-on?","opts":["I was hungry I ate.","I was hungry, so I ate.","I was hungry. I ate."]},
-{"p":"Commas around a nonrestrictive element show…","opts":["extra information","the main verb","a list"]},
-{"p":"Which uses dashes correctly?","opts":["My bike—a gift from Dad—is red.","My—bike a gift from Dad is red.","My bike a gift—from Dad is red."]},
-{"p":"Which is correct?","opts":["Our teacher, Ms. Nadia, smiled.","Our teacher Ms., Nadia smiled.","Our, teacher Ms. Nadia smiled."]},
-{"p":"Which sentence begins with a prepositional phrase?","opts":["Under the bridge, the cat hid.","The cat hid.","The cat hid under the bridge."]},
-{"p":"FANBOYS words join clauses in a…","opts":["compound sentence","fragment","simple sentence"]},
-{"p":"Parentheses can hold…","opts":["extra, less important information","the main idea","the subject"]}]},
-
-{"t":"Central Idea, Author’s Purpose and Text Structure","i":"🏛️","std":"RI.6.2, RI.6.5, RI.6.6","steps":[
-{"e":"📰","say":"Every article has a heart: its central idea. Let’s find it and see how the text is built.","show":"Central idea = the heart ❤️"},
-{"e":"🎯","say":"The central idea is what the whole text is mostly about. Key details support it.","show":"Details → central idea","try":{"p":"The central idea is…","opts":["what the whole text is mostly about","one small fact","the title only"]}},
-{"e":"🧭","say":"Authors write to inform, explain, persuade or entertain. Look for clues to their purpose and point of view.","show":"Purpose? Point of view?","try":{"p":"A speech urging people to save water mainly aims to…","opts":["persuade","entertain","give a recipe"]}},
-{"e":"🏗️","say":"Five common structures: chronological, compare and contrast, cause and effect, problem and solution, description.","show":"time • compare • cause\nproblem • description"},
-{"e":"🔬","say":"Analyze how one sentence, paragraph or section fits into the whole text.","show":"Paragraph 3 → gives an example","try":{"p":"A paragraph full of statistics mainly…","opts":["supports the central idea with evidence","tells a joke","changes the topic"]}},
-{"e":"🔍","say":"Text features like headings, captions and diagrams point you to key ideas.","show":"Headings • Captions • Diagrams"},
-{"e":"⭐","say":"Well done! Find the central idea, the purpose, and how each part supports the whole.","show":"idea • purpose • structure ✅"}],
-"qs":[
-{"p":"The central idea is supported by…","opts":["key details","the author’s photo","page numbers"]},
-{"p":"An author’s point of view is…","opts":["the author’s attitude toward the topic","the narrator of a story","the setting"]},
-{"v":"In 1922, the tomb was found. Years later, its treasures toured the world.","p":"Which structure?","opts":["chronological","compare and contrast","description"]},
-{"v":"Cutting down forests causes soil erosion.","p":"Which structure?","opts":["cause and effect","chronological","compare and contrast"]},
-{"p":"A heading helps readers…","opts":["predict a section’s topic","find the price","read faster only"]},
-{"p":"A caption explains…","opts":["a picture or graphic","the whole book","the author’s life"]},
-{"p":"To find the central idea, ask…","opts":["What is this text mostly about?","How many pages are there?","Who drew the pictures?"]},
-{"v":"Solar power is cleaner than coal, but it costs more to set up.","p":"Which structure?","opts":["compare and contrast","chronological","description"]},
-{"p":"An author who often uses must and should is likely trying to…","opts":["persuade","entertain","tell a story"]},
-{"p":"Why would an author include a quote from an expert?","opts":["to add credible support","to fill space","to change the topic"]},
-{"p":"Which signal words point to problem and solution?","opts":["one solution is","first, then","similarly"]},
-{"p":"A summary of an informational text is…","opts":["objective and brief","full of opinions","longer than the text"]}]},
-
-{"t":"Claims, Evidence and Comparing Sources","i":"⚖️","std":"RI.6.8, RI.6.9, RI.6.1","steps":[
-{"e":"🕵️","say":"Not every argument is strong. Smart readers test claims like detectives.","show":"Claim? Proof? Trust?"},
-{"e":"📢","say":"A claim is the author’s main argument. Reasons explain why it should be believed.","show":"Claim: Homework should be limited.","try":{"p":"Which one is a claim?","opts":["Schools should start later.","School starts at 8.","Schools have bells."]}},
-{"e":"📊","say":"Evidence includes facts, statistics, examples and expert quotes. Ask: Is it relevant? Is it enough?","show":"Relevant? Sufficient? Credible?","try":{"p":"Which evidence is most credible?","opts":["a quote from a doctor","an anonymous post","a rumor"]}},
-{"e":"🚩","say":"A claim with no evidence is unsupported, and that makes the argument weak.","show":"Everyone agrees! ❌ no proof","try":{"p":"Everyone knows it’s true is…","opts":["unsupported","strong evidence","a statistic"]}},
-{"e":"📚","say":"Compare two authors writing about the same event. Notice what each includes or leaves out.","show":"Memoir vs biography"},
-{"e":"📝","say":"Cite textual evidence: quote or paraphrase, then explain how it supports your answer.","show":"According to the text, …"},
-{"e":"⭐","say":"Great! Find the claim, test the evidence, and compare sources before you decide.","show":"claim • evidence • compare ✅"}],
-"qs":[
-{"p":"A claim is…","opts":["the author’s main argument","a random fact","the conclusion only"]},
-{"p":"Relevant evidence…","opts":["directly supports the claim","is about another topic","is a guess"]},
-{"p":"Sufficient evidence means…","opts":["enough evidence","no evidence","one opinion"]},
-{"p":"Which statement is unsupported?","opts":["Everyone knows video games ruin kids.","A study of students found that more sleep improved test scores.","Doctors recommend that children get plenty of sleep."]},
-{"p":"A biography is written by…","opts":["someone else about a person","the person themselves","nobody"]},
-{"p":"A memoir is written by…","opts":["the person who lived the events","a stranger","a reporter only"]},
-{"p":"When citing evidence, you should…","opts":["quote or paraphrase, then explain it","copy it without explaining","make it up"]},
-{"v":"The author says plastic harms oceans and shows photos of trapped turtles.","p":"The photos are…","opts":["evidence","the claim","a counterclaim"]},
-{"p":"Which phrase introduces evidence?","opts":["According to the article,","Once upon a time,","In my dreams,"]},
-{"p":"Which source is most credible?","opts":["a government science website","an anonymous meme","a gossip blog"]},
-{"p":"Evaluating an argument means checking…","opts":["whether reasons and evidence support the claim","the font","the length"]},
-{"p":"Two sources disagree. A good reader…","opts":["checks which has stronger evidence","picks the shorter one","ignores both"]}]},
-
-{"t":"Writing Argument and Informative Essays","i":"📝","std":"W.6.1, W.6.2, W.6.8","steps":[
-{"e":"📝","say":"Two big essays: an argument convinces the reader; an informative essay explains a topic.","show":"Argument = convince\nInformative = explain"},
-{"e":"📢","say":"An argument states a clear claim, then gives reasons backed by relevant evidence.","show":"Claim → Reasons → Evidence","try":{"p":"An argument must begin with…","opts":["a clear claim","a joke","a list of sources"]}},
-{"e":"🔗","say":"Use transitions and a formal style. End with a conclusion that follows from your argument.","show":"Furthermore • Therefore • As a result","try":{"p":"Which sentence uses formal style?","opts":["This policy benefits students.","This rule is super cool lol.","Whatever, it’s fine."]}},
-{"e":"💡","say":"An informative essay introduces a topic and develops it with facts, definitions and examples.","show":"Topic → facts • definitions • examples","try":{"p":"An informative essay mainly…","opts":["explains a topic","argues one side","tells a story"]}},
-{"e":"🗂️","say":"Organize ideas into an introduction, body paragraphs and a conclusion, using precise words.","show":"Intro → Body paragraphs → Conclusion"},
-{"e":"📚","say":"Cite your sources: quote or paraphrase, name the source, and list it at the end.","show":"Source: author, title, date","try":{"p":"Copying a source without credit is…","opts":["plagiarism","paraphrasing","citing"]}},
-{"e":"⭐","say":"Excellent! Claim and evidence to convince, facts and definitions to explain, sources always credited.","show":"convince • explain • cite ✅"}],
-"qs":[
-{"p":"The purpose of an argument essay is…","opts":["to convince with reasons and evidence","to entertain with a story","to describe a picture"]},
-{"p":"The purpose of an informative essay is…","opts":["to explain a topic","to persuade","to tell a fairy tale"]},
-{"p":"Which is a strong claim?","opts":["Our school should start a recycling program.","Recycling is a word.","I like bins."]},
-{"p":"Formal style avoids…","opts":["slang","facts","topic sentences"]},
-{"p":"Which transition shows a result?","opts":["Therefore","For instance","Meanwhile"]},
-{"p":"A body paragraph usually starts with…","opts":["a topic sentence","the conclusion","a list of sources"]},
-{"p":"A paraphrase must…","opts":["use your own words and still credit the source","copy the exact words without credit","change the facts"]},
-{"p":"A list of sources goes…","opts":["at the end","in the title","in the first sentence"]},
-{"p":"Definitions in an informative essay help…","opts":["explain key terms","persuade the reader","entertain"]},
-{"p":"A conclusion should…","opts":["follow from and support the ideas","introduce a new topic","contradict the claim"]},
-{"v":"Claim: Students need more sleep.","p":"Which evidence is relevant?","opts":["Doctors say sleep helps children focus and learn.","My cat sleeps a lot.","Beds come in many sizes."]},
-{"p":"Which word is the most precise?","opts":["sprinted","went","moved"]}]},
-
-{"t":"Narrative Writing and Editing","i":"🖋️","std":"W.6.3, W.6.5, L.6.2b","steps":[
-{"e":"🖋️","say":"Every great story you love was revised many times. Let’s write and polish our own!","show":"Draft → Revise → Edit → Publish"},
-{"e":"🎬","say":"Hook readers right away: introduce the narrator and characters, and set the scene with action.","show":"The door creaked open…","try":{"p":"Which is the strongest hook?","opts":["The ground shook under my feet.","This story is about me.","Hello, my name is Sam."]}},
-{"e":"💬","say":"Use narrative techniques: dialogue, pacing and description bring the story to life.","show":"Dialogue • Pacing • Description","try":{"p":"Slowing down an exciting moment is called…","opts":["pacing","rhyme","citing"]}},
-{"e":"👀","say":"Show, don’t tell. Use sensory details and precise words so readers can picture it.","show":"She was scared. ❌\nHer hands shook. ✅","try":{"p":"Which sentence shows instead of tells?","opts":["My teeth chattered in the icy wind.","I was cold.","It was a cold day."]}},
-{"e":"⏩","say":"Use transitions to show changes in time, and end with a conclusion that reflects on the events.","show":"Later that night… / Finally…"},
-{"e":"🔧","say":"Revise for ideas and order. Edit for spelling, punctuation and pronouns. Peer feedback helps!","show":"Revise = ideas\nEdit = mistakes","try":{"p":"Fixing spelling is part of…","opts":["editing","revising ideas","brainstorming"]}},
-{"e":"⭐","say":"Wonderful! Hook, show, pace and reflect, then revise and edit until it shines.","show":"hook • show • pace • polish ✅"}],
-"qs":[
-{"p":"A narrative tells…","opts":["a story with characters and events","an argument","a list of facts"]},
-{"p":"Sensory details appeal to…","opts":["the five senses","math skills","the table of contents"]},
-{"p":"Dialogue is…","opts":["characters’ spoken words","the setting","the conclusion"]},
-{"p":"Which transition shows a time shift?","opts":["The next morning,","Therefore,","For example,"]},
-{"p":"Show, don’t tell means…","opts":["use details that let readers picture it","state feelings plainly","skip the details"]},
-{"p":"Pacing controls…","opts":["how fast or slow the story moves","the font size","the spelling"]},
-{"p":"Revising focuses on…","opts":["ideas, order and word choice","only commas","the cover"]},
-{"p":"Editing focuses on…","opts":["spelling, grammar and punctuation","new plot ideas","the theme"]},
-{"p":"A good narrative conclusion…","opts":["reflects on what happened","starts a new conflict","lists sources"]},
-{"p":"Which word is spelled correctly?","opts":["necessary","neccessary","necesary"]},
-{"v":"Their going to the market.","p":"Which word should replace Their?","opts":["They’re","There","Thier"]},
-{"p":"Peer feedback means…","opts":["a classmate gives suggestions","the teacher gives a grade","you publish the story"]}]}
+ {
+  "t": "Citing Evidence in Literature",
+  "i": "🔎",
+  "std": "RL.6.1",
+  "steps": [
+   {
+    "e": "⚖️",
+    "say": "In sixth grade, every answer about a story needs proof from the text, like a lawyer in court.",
+    "show": "claim + evidence + explanation"
+   },
+   {
+    "e": "💡",
+    "say": "An inference is a logical conclusion drawn from text clues plus your own knowledge.",
+    "show": "Clue: he hid the letter\nInference: he has a secret",
+    "try": {
+     "p": "Rana checks the clock and taps her foot. She is probably…",
+     "opts": [
+      "impatient",
+      "sleepy",
+      "joyful"
+     ]
+    }
+   },
+   {
+    "e": "💬",
+    "say": "Cite evidence by quoting exact words in quotation marks, or by paraphrasing in your own words.",
+    "show": "The narrator says, “I never\nlooked back.”",
+    "try": {
+     "p": "A paraphrase uses…",
+     "opts": [
+      "your own words",
+      "the author’s exact words",
+      "no source at all"
+     ]
+    }
+   },
+   {
+    "e": "📌",
+    "say": "Choose the strongest evidence: the line that most directly proves your point.",
+    "show": "Strong: “She slammed the door.”\nWeak: “It was Monday.”",
+    "try": {
+     "p": "Which line best shows that Hany is angry?",
+     "opts": [
+      "“Hany clenched his fists and shouted.”",
+      "“Hany wore a blue shirt.”",
+      "“Hany lived near the river.”"
+     ]
+    }
+   },
+   {
+    "e": "🔗",
+    "say": "Explain your evidence. Tell how it supports your inference; never just drop in a quote.",
+    "show": "This shows that…"
+   },
+   {
+    "e": "🧾",
+    "say": "Support both what the text says directly and what you infer from it.",
+    "show": "explicit: stated\ninferred: suggested",
+    "try": {
+     "p": "Information the text states directly is…",
+     "opts": [
+      "explicit",
+      "inferred",
+      "invented"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Excellent! Infer, cite the strongest evidence, and explain how it proves your idea.",
+    "show": "infer • cite • explain ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Textual evidence is…",
+    "opts": [
+     "details from the text that support an idea",
+     "your opinion",
+     "a summary of another book"
+    ]
+   },
+   {
+    "v": "Mariam’s hands trembled as she opened the results envelope.",
+    "p": "What can you infer?",
+    "opts": [
+     "Mariam is nervous",
+     "Mariam is bored",
+     "Mariam is sleepy"
+    ]
+   },
+   {
+    "p": "Which phrase introduces cited evidence?",
+    "opts": [
+     "In paragraph 3, the author writes,",
+     "I just feel that",
+     "Everyone knows"
+    ]
+   },
+   {
+    "p": "Why explain a quote after citing it?",
+    "opts": [
+     "to show how it supports your point",
+     "to make the answer longer",
+     "to change the topic"
+    ]
+   },
+   {
+    "p": "The strongest evidence is…",
+    "opts": [
+     "the detail that most directly proves the point",
+     "the longest quote",
+     "the first sentence of the book"
+    ]
+   },
+   {
+    "p": "Explicit information is…",
+    "opts": [
+     "stated directly in the text",
+     "only hinted at",
+     "made up by the reader"
+    ]
+   },
+   {
+    "v": "The garden Grandpa once loved was now full of weeds.",
+    "p": "What can you infer?",
+    "opts": [
+     "Grandpa can no longer care for it",
+     "Grandpa planted the weeds on purpose",
+     "The garden is brand new"
+    ]
+   },
+   {
+    "p": "A quotation must be copied…",
+    "opts": [
+     "exactly, inside quotation marks",
+     "with your own changes",
+     "without any marks"
+    ]
+   },
+   {
+    "p": "An inference must be…",
+    "opts": [
+     "supported by clues in the text",
+     "a wild guess",
+     "stated word for word"
+    ]
+   },
+   {
+    "p": "Which sentence is a paraphrase?",
+    "opts": [
+     "The narrator says she never felt at home there.",
+     "“I never felt at home there,” she said.",
+     "I loved this part of the story."
+    ]
+   },
+   {
+    "p": "Several pieces of strong evidence…",
+    "opts": [
+     "make an inference more convincing",
+     "make it weaker",
+     "are never allowed"
+    ]
+   },
+   {
+    "p": "Citing evidence in an answer about a story is like…",
+    "opts": [
+     "showing proof in a court case",
+     "drawing a picture",
+     "guessing a riddle"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Theme and Objective Summary",
+  "i": "🧭",
+  "std": "RL.6.2",
+  "steps": [
+   {
+    "e": "🎞️",
+    "say": "Sixth graders dig deeper. How does a theme grow, detail by detail, through a whole story?",
+    "show": "Details → theme"
+   },
+   {
+    "e": "💡",
+    "say": "A theme is a message about life. Authors develop it through characters’ choices and key details.",
+    "show": "Courage means acting despite fear.",
+    "try": {
+     "p": "Which is a theme statement?",
+     "opts": [
+      "Courage means acting despite fear.",
+      "Courage",
+      "Fear is a word."
+     ]
+    }
+   },
+   {
+    "e": "🧵",
+    "say": "Track the theme: note key details at the start, during the conflict, and at the ending.",
+    "show": "start → conflict → ending",
+    "try": {
+     "p": "A theme is often clearest in…",
+     "opts": [
+      "how the conflict is resolved",
+      "the first word",
+      "the cover art"
+     ]
+    }
+   },
+   {
+    "e": "🧊",
+    "say": "An objective summary is neutral. It leaves out your opinions and judgments.",
+    "show": "✅ Zain leaves the village.\n❌ Poor Zain, sadly…",
+    "try": {
+     "p": "Which belongs in an objective summary?",
+     "opts": [
+      "The girl leaves the village.",
+      "The girl is annoying.",
+      "I loved the ending."
+     ]
+    }
+   },
+   {
+    "e": "✂️",
+    "say": "Keep it short: the main events and the central message, in your own words.",
+    "show": "Main events + central idea"
+   },
+   {
+    "e": "🔄",
+    "say": "One text can have several themes. Support each one with evidence from the text.",
+    "show": "Theme 1 + evidence\nTheme 2 + evidence",
+    "try": {
+     "p": "How many themes can one story have?",
+     "opts": [
+      "more than one",
+      "only one",
+      "none"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Excellent! Trace the theme through the details, and summarize without opinions.",
+    "show": "Theme traced • Summary neutral ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Objective means…",
+    "opts": [
+     "without personal opinion",
+     "full of feelings",
+     "very long"
+    ]
+   },
+   {
+    "p": "Which sentence is NOT objective?",
+    "opts": [
+     "The hero foolishly trusts the stranger.",
+     "The hero trusts a stranger.",
+     "The stranger steals the map."
+    ]
+   },
+   {
+    "p": "A theme is…",
+    "opts": [
+     "a message about life",
+     "a list of events",
+     "the main character"
+    ]
+   },
+   {
+    "v": "A proud king ignores all advice and loses his kingdom.",
+    "p": "What is the theme?",
+    "opts": [
+     "Pride can lead to downfall.",
+     "Kings wear crowns.",
+     "Kingdoms are large."
+    ]
+   },
+   {
+    "p": "How do authors develop a theme?",
+    "opts": [
+     "through characters’ choices and events",
+     "through page numbers",
+     "through the title only"
+    ]
+   },
+   {
+    "p": "A summary should include…",
+    "opts": [
+     "the main events and central idea",
+     "every line of dialogue",
+     "your rating"
+    ]
+   },
+   {
+    "p": "Can a story have more than one theme?",
+    "opts": [
+     "Yes",
+     "No",
+     "Only poems can"
+    ]
+   },
+   {
+    "p": "Loyalty, by itself, is a…",
+    "opts": [
+     "topic",
+     "full theme statement",
+     "plot"
+    ]
+   },
+   {
+    "p": "Which is the best evidence for a theme?",
+    "opts": [
+     "a character’s key decision",
+     "the number of chapters",
+     "the font"
+    ]
+   },
+   {
+    "p": "An objective summary is usually…",
+    "opts": [
+     "much shorter than the text",
+     "longer than the text",
+     "exactly as long as the text"
+    ]
+   },
+   {
+    "v": "After failing twice, Nour changes how she studies and passes.",
+    "p": "What is the theme?",
+    "opts": [
+     "Learning from mistakes leads to success.",
+     "Tests are hard.",
+     "Nour likes school."
+    ]
+   },
+   {
+    "p": "Which word should you avoid in an objective summary?",
+    "opts": [
+     "amazing",
+     "leaves",
+     "finds"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Pronoun Case and Vague Pronouns",
+  "i": "🙋",
+  "std": "L.6.1a, L.6.1b, L.6.1c, L.6.1d",
+  "steps": [
+   {
+    "e": "🙋",
+    "say": "Pronouns save us from repeating names. But they must be the right ones!",
+    "show": "Mona → she, her, hers"
+   },
+   {
+    "e": "👆",
+    "say": "Subjective case pronouns do the action: I, you, he, she, it, we, they.",
+    "show": "She and I won the prize.",
+    "try": {
+     "p": "___ and I went to the park.",
+     "opts": [
+      "He",
+      "Him",
+      "His"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Objective case pronouns receive the action or follow a preposition: me, you, him, her, it, us, them. You and it never change form.",
+    "show": "Coach thanked him and me.",
+    "try": {
+     "p": "The gift is for you and ___.",
+     "opts": [
+      "me",
+      "I",
+      "myself"
+     ]
+    }
+   },
+   {
+    "e": "🏷️",
+    "say": "Possessive pronouns show ownership: mine, his, hers, its, theirs. They never take an apostrophe.",
+    "show": "its = belonging to it\nit’s = it is",
+    "try": {
+     "p": "The team won ___ final game.",
+     "opts": [
+      "its",
+      "it’s",
+      "its’"
+     ]
+    }
+   },
+   {
+    "e": "🪞",
+    "say": "Intensive pronouns like myself and themselves add emphasis to a noun or pronoun.",
+    "show": "I myself built the robot."
+   },
+   {
+    "e": "🌫️",
+    "say": "Avoid vague pronouns. Readers must know exactly who or what a pronoun means.",
+    "show": "Sam told Ali he won. ❌ who?\nSam told Ali that Ali won. ✅",
+    "try": {
+     "p": "Which sentence is clearer?",
+     "opts": [
+      "Sara told Mai that Mai was late.",
+      "Sara told Mai she was late.",
+      "She told her she was late."
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Excellent! Pick the right case, keep person and number steady, and make every pronoun clear.",
+    "show": "right case • clear • consistent ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "Between you and ___, this is easy.",
+    "p": "Choose the pronoun.",
+    "opts": [
+     "me",
+     "I",
+     "myself"
+    ]
+   },
+   {
+    "v": "Omar and ___ cooked dinner.",
+    "p": "Choose the pronoun.",
+    "opts": [
+     "I",
+     "me",
+     "myself"
+    ]
+   },
+   {
+    "p": "Which pronoun is in the subjective case?",
+    "opts": [
+     "they",
+     "them",
+     "their"
+    ]
+   },
+   {
+    "p": "Which pronoun is in the objective case?",
+    "opts": [
+     "us",
+     "we",
+     "our"
+    ]
+   },
+   {
+    "p": "Possessive pronouns like hers and theirs never use…",
+    "opts": [
+     "an apostrophe",
+     "the letter s",
+     "a vowel"
+    ]
+   },
+   {
+    "v": "The students finished the project ___.",
+    "p": "Choose the intensive pronoun.",
+    "opts": [
+     "themselves",
+     "theirselves",
+     "them"
+    ]
+   },
+   {
+    "v": "When Dad met Uncle Sami, he smiled.",
+    "p": "Why is this sentence vague?",
+    "opts": [
+     "We don’t know who smiled",
+     "It has no verb",
+     "It is too long"
+    ]
+   },
+   {
+    "v": "They say it will rain tomorrow.",
+    "p": "Which revision is clearest?",
+    "opts": [
+     "The weather report says it will rain tomorrow.",
+     "They says it will rain tomorrow.",
+     "Them say it will rain tomorrow."
+    ]
+   },
+   {
+    "p": "Which sentence has an incorrect shift in person?",
+    "opts": [
+     "If students practice, you get better.",
+     "If students practice, they get better.",
+     "If you practice, you get better."
+    ]
+   },
+   {
+    "p": "It’s means…",
+    "opts": [
+     "it is",
+     "belonging to it",
+     "its own"
+    ]
+   },
+   {
+    "v": "Mona gave the book to ___.",
+    "p": "Choose the pronoun.",
+    "opts": [
+     "her",
+     "she",
+     "hers"
+    ]
+   },
+   {
+    "p": "Which sentence is correct?",
+    "opts": [
+     "The coach gave Ali and me a medal.",
+     "The coach gave Ali and I a medal.",
+     "The coach gave Ali and myself a medal."
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Plot and Character Development",
+  "i": "🎢",
+  "std": "RL.6.3",
+  "steps": [
+   {
+    "e": "🎢",
+    "say": "A plot is like a roller coaster: a slow climb, a big drop, then a smooth ride home.",
+    "show": "Plot = a roller coaster"
+   },
+   {
+    "e": "📈",
+    "say": "The plot has five parts: exposition, rising action, climax, falling action and resolution.",
+    "show": "Exposition → Rising → Climax\n→ Falling → Resolution",
+    "try": {
+     "p": "The turning point of a story is the…",
+     "opts": [
+      "climax",
+      "exposition",
+      "resolution"
+     ]
+    }
+   },
+   {
+    "e": "⚔️",
+    "say": "Conflict drives the plot. It can be against another person, nature, society or oneself.",
+    "show": "vs person • nature • society • self",
+    "try": {
+     "p": "A girl struggles with her fear of speaking. Conflict type?",
+     "opts": [
+      "character vs self",
+      "character vs nature",
+      "character vs society"
+     ]
+    }
+   },
+   {
+    "e": "🦋",
+    "say": "A dynamic character changes during the story. A static character stays the same.",
+    "show": "shy → confident = dynamic",
+    "try": {
+     "p": "A character who stays the same is…",
+     "opts": [
+      "static",
+      "dynamic",
+      "the climax"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Authors reveal characters through what they say, do and think, and how others react to them.",
+    "show": "Says • Does • Thinks • Others react"
+   },
+   {
+    "e": "🔗",
+    "say": "Each episode builds on the last, pushing the characters toward the resolution.",
+    "show": "event → reaction → new event"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Follow the conflict through each plot stage and watch how characters change.",
+    "show": "conflict + change = story ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "The exposition introduces…",
+    "opts": [
+     "the characters and setting",
+     "the climax",
+     "the ending"
+    ]
+   },
+   {
+    "p": "Rising action…",
+    "opts": [
+     "builds tension",
+     "ends the story",
+     "names the author"
+    ]
+   },
+   {
+    "p": "The resolution…",
+    "opts": [
+     "settles the conflict",
+     "starts the conflict",
+     "is the title"
+    ]
+   },
+   {
+    "v": "A sailor battles a huge storm.",
+    "p": "Which conflict?",
+    "opts": [
+     "character vs nature",
+     "character vs self",
+     "character vs society"
+    ]
+   },
+   {
+    "v": "A boy fights an unfair rule in his town.",
+    "p": "Which conflict?",
+    "opts": [
+     "character vs society",
+     "character vs nature",
+     "character vs self"
+    ]
+   },
+   {
+    "p": "A dynamic character…",
+    "opts": [
+     "changes during the story",
+     "never changes",
+     "is always the villain"
+    ]
+   },
+   {
+    "p": "Falling action comes right after the…",
+    "opts": [
+     "climax",
+     "exposition",
+     "title"
+    ]
+   },
+   {
+    "p": "Which sentence reveals character through action?",
+    "opts": [
+     "She gave her last coin to a hungry man.",
+     "She is twelve.",
+     "Her name is Hana."
+    ]
+   },
+   {
+    "p": "Conflict is…",
+    "opts": [
+     "a struggle between opposing forces",
+     "the setting",
+     "the narrator"
+    ]
+   },
+   {
+    "v": "Tarek lies, gets caught, and decides to always tell the truth.",
+    "p": "Tarek is a…",
+    "opts": [
+     "dynamic character",
+     "static character",
+     "narrator"
+    ]
+   },
+   {
+    "p": "Why do authors show how others react to a character?",
+    "opts": [
+     "to reveal what the character is like",
+     "to fill space",
+     "to change the setting"
+    ]
+   },
+   {
+    "p": "Which order is correct?",
+    "opts": [
+     "exposition, rising action, climax",
+     "climax, exposition, rising action",
+     "resolution, climax, exposition"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Central Idea, Author’s Purpose and How Sections Work",
+  "i": "🏛️",
+  "std": "RI.6.2, RI.6.5, RI.6.6",
+  "steps": [
+   {
+    "e": "📰",
+    "say": "Every article has a heart: its central idea. Let’s find it and see how the text is built.",
+    "show": "Central idea = the heart ❤️"
+   },
+   {
+    "e": "🎯",
+    "say": "The central idea is what the whole text is mostly about. Key details support it.",
+    "show": "Details → central idea",
+    "try": {
+     "p": "The central idea is…",
+     "opts": [
+      "what the whole text is mostly about",
+      "one small fact",
+      "the title only"
+     ]
+    }
+   },
+   {
+    "e": "🧭",
+    "say": "Authors write to inform, explain, persuade or entertain. Look for clues to their purpose and point of view.",
+    "show": "Purpose? Point of view?",
+    "try": {
+     "p": "A speech urging people to save water mainly aims to…",
+     "opts": [
+      "persuade",
+      "entertain",
+      "give a recipe"
+     ]
+    }
+   },
+   {
+    "e": "🏗️",
+    "say": "Each section has a job: introducing, giving background, offering an example, or concluding.",
+    "show": "Intro → Background → Example\n→ Conclusion"
+   },
+   {
+    "e": "🔬",
+    "say": "Analyze how one sentence, paragraph or section fits into the whole text.",
+    "show": "Paragraph 3 → gives an example",
+    "try": {
+     "p": "A paragraph full of statistics mainly…",
+     "opts": [
+      "supports the central idea with evidence",
+      "tells a joke",
+      "changes the topic"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Text features like headings, captions and diagrams point you to key ideas.",
+    "show": "Headings • Captions • Diagrams"
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! Find the central idea, the purpose, and how each part supports the whole.",
+    "show": "idea • purpose • structure ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "The central idea is supported by…",
+    "opts": [
+     "key details",
+     "the author’s photo",
+     "page numbers"
+    ]
+   },
+   {
+    "p": "An author’s point of view is…",
+    "opts": [
+     "the author’s attitude toward the topic",
+     "the narrator of a story",
+     "the setting"
+    ]
+   },
+   {
+    "v": "Paragraph 1 asks: Why do bees matter? Paragraph 2 gives facts about pollination.",
+    "p": "What does paragraph 2 do?",
+    "opts": [
+     "answers the question with evidence",
+     "changes the topic",
+     "tells a joke"
+    ]
+   },
+   {
+    "p": "In an article about drought, a paragraph telling one farmer’s story mainly…",
+    "opts": [
+     "gives a real example of the central idea",
+     "changes the central idea",
+     "lists the sources"
+    ]
+   },
+   {
+    "p": "A heading helps readers…",
+    "opts": [
+     "predict a section’s topic",
+     "find the price",
+     "read faster only"
+    ]
+   },
+   {
+    "p": "A caption explains…",
+    "opts": [
+     "a picture or graphic",
+     "the whole book",
+     "the author’s life"
+    ]
+   },
+   {
+    "p": "To find the central idea, ask…",
+    "opts": [
+     "What is this text mostly about?",
+     "How many pages are there?",
+     "Who drew the pictures?"
+    ]
+   },
+   {
+    "p": "Why might a history article include a timeline section?",
+    "opts": [
+     "to show the order of key events",
+     "to persuade readers to buy something",
+     "to add a poem"
+    ]
+   },
+   {
+    "p": "An author who often uses must and should is likely trying to…",
+    "opts": [
+     "persuade",
+     "entertain",
+     "tell a story"
+    ]
+   },
+   {
+    "p": "Why would an author include a quote from an expert?",
+    "opts": [
+     "to add credible support",
+     "to fill space",
+     "to change the topic"
+    ]
+   },
+   {
+    "p": "The last section of an article usually…",
+    "opts": [
+     "sums up or reflects on the central idea",
+     "introduces the topic",
+     "lists unrelated facts"
+    ]
+   },
+   {
+    "p": "A summary of an informational text is…",
+    "opts": [
+     "objective and brief",
+     "full of opinions",
+     "longer than the text"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Greek and Latin Roots, Affixes and Context Clues",
+  "i": "🔑",
+  "std": "L.6.4a, L.6.4b, L.6.4c, L.6.4d",
+  "steps": [
+   {
+    "e": "🔑",
+    "say": "One root can unlock dozens of words. Let’s build your word-detective toolkit!",
+    "show": "1 root → many words"
+   },
+   {
+    "e": "🏛️",
+    "say": "Greek roots: chron means time, geo means earth, logy means study of, and phon means sound.",
+    "show": "chronology • geology • phonics",
+    "try": {
+     "p": "Geology is the study of…",
+     "opts": [
+      "the earth",
+      "time",
+      "sound"
+     ]
+    }
+   },
+   {
+    "e": "📜",
+    "say": "Latin roots: aud means hear, dict means say, scrib means write, and vis means see.",
+    "show": "audience • predict • scribble • vision",
+    "try": {
+     "p": "Dictate has to do with…",
+     "opts": [
+      "saying",
+      "seeing",
+      "hearing"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Prefixes like pre-, mis- and inter-, and suffixes like -ous and -tion, change meaning.",
+    "show": "mis + understand = understand wrongly",
+    "try": {
+     "p": "Prehistoric means…",
+     "opts": [
+      "before written history",
+      "after history",
+      "without history"
+     ]
+    }
+   },
+   {
+    "e": "🔦",
+    "say": "Context clues include definitions, examples, contrasts and the overall meaning of the sentence.",
+    "show": "Tom was candid, or honest, about it.",
+    "try": {
+     "p": "Candid means…",
+     "opts": [
+      "honest",
+      "angry",
+      "hidden"
+     ]
+    }
+   },
+   {
+    "e": "📕",
+    "say": "Confirm your guess in a dictionary, and check the word’s part of speech.",
+    "show": "guess → check the dictionary ✅"
+   },
+   {
+    "e": "⭐",
+    "say": "Great work! Roots, prefixes, suffixes and context clues together crack hard words.",
+    "show": "root + affix + context ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "The root chron means…",
+    "opts": [
+     "time",
+     "earth",
+     "light"
+    ]
+   },
+   {
+    "p": "Audible means…",
+    "opts": [
+     "able to be heard",
+     "able to be seen",
+     "able to be written"
+    ]
+   },
+   {
+    "p": "Inscribe has to do with…",
+    "opts": [
+     "writing",
+     "hearing",
+     "walking"
+    ]
+   },
+   {
+    "p": "Visible means…",
+    "opts": [
+     "can be seen",
+     "can be heard",
+     "can be carried"
+    ]
+   },
+   {
+    "p": "In interact, inter- means…",
+    "opts": [
+     "between",
+     "before",
+     "not"
+    ]
+   },
+   {
+    "p": "In joyous, -ous means…",
+    "opts": [
+     "full of",
+     "without",
+     "again"
+    ]
+   },
+   {
+    "p": "Misplace means…",
+    "opts": [
+     "put in the wrong place",
+     "place again",
+     "place before"
+    ]
+   },
+   {
+    "v": "Unlike his loquacious sister, Adam rarely speaks.",
+    "p": "Loquacious means…",
+    "opts": [
+     "talkative",
+     "quiet",
+     "short"
+    ]
+   },
+   {
+    "v": "Reptiles, such as snakes and lizards, are cold-blooded.",
+    "p": "Which type of context clue?",
+    "opts": [
+     "example",
+     "contrast",
+     "definition"
+    ]
+   },
+   {
+    "p": "A chronometer measures…",
+    "opts": [
+     "time",
+     "earth",
+     "sound"
+    ]
+   },
+   {
+    "p": "In telephone, phon means…",
+    "opts": [
+     "sound",
+     "far",
+     "light"
+    ]
+   },
+   {
+    "p": "After guessing a word’s meaning from context, you should…",
+    "opts": [
+     "check it in a dictionary",
+     "never check it",
+     "replace it with a random word"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Point of View and the Narrator",
+  "i": "🎙️",
+  "std": "RL.6.6",
+  "steps": [
+   {
+    "e": "🎙️",
+    "say": "Same story, different storyteller, totally different feeling! Let’s explore point of view.",
+    "show": "Who tells it changes it"
+   },
+   {
+    "e": "👤",
+    "say": "First person: the narrator is a character and says I. Third person: an outside voice says he, she or they.",
+    "show": "I ran. / She ran.",
+    "try": {
+     "p": "I couldn’t believe my eyes. Which point of view?",
+     "opts": [
+      "first person",
+      "third person limited",
+      "third person omniscient"
+     ]
+    }
+   },
+   {
+    "e": "🧠",
+    "say": "Third person limited knows one character’s mind. Third person omniscient knows every mind.",
+    "show": "limited 🧠 / omniscient 🧠🧠🧠"
+   },
+   {
+    "e": "🎭",
+    "say": "Authors develop the narrator’s point of view: their attitudes, beliefs and feelings.",
+    "show": "Point of view = attitude + beliefs",
+    "try": {
+     "p": "A narrator who calls school a prison shows a…",
+     "opts": [
+      "negative attitude",
+      "neutral attitude",
+      "joyful attitude"
+     ]
+    }
+   },
+   {
+    "e": "❓",
+    "say": "An unreliable narrator may hide facts or misunderstand events. Read the clues carefully!",
+    "show": "Trust, but check the clues",
+    "try": {
+     "p": "A narrator who misremembers events may be…",
+     "opts": [
+      "unreliable",
+      "omniscient",
+      "second person"
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Retold by a different character, the same event can take on a new meaning.",
+    "show": "The wolf’s version vs the pigs’"
+   },
+   {
+    "e": "⭐",
+    "say": "Well done! Always ask who is telling the story and how that shapes what you see.",
+    "show": "Who tells? What do they think? ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Point of view is…",
+    "opts": [
+     "the perspective a story is told from",
+     "the setting",
+     "the theme"
+    ]
+   },
+   {
+    "v": "Laila wondered why her brother looked so worried.",
+    "p": "Which point of view?",
+    "opts": [
+     "third person limited",
+     "first person",
+     "second person"
+    ]
+   },
+   {
+    "v": "Everyone at the table had a secret: Ziad feared failing, and Mona hid a gift.",
+    "p": "Which point of view?",
+    "opts": [
+     "third person omniscient",
+     "first person",
+     "third person limited"
+    ]
+   },
+   {
+    "p": "First-person pronouns are…",
+    "opts": [
+     "I, me, my",
+     "he, she, they",
+     "you, your"
+    ]
+   },
+   {
+    "p": "An unreliable narrator…",
+    "opts": [
+     "may not tell the full truth",
+     "knows everything",
+     "is the reader"
+    ]
+   },
+   {
+    "p": "A narrator’s attitude toward events shows their…",
+    "opts": [
+     "point of view",
+     "word count",
+     "setting"
+    ]
+   },
+   {
+    "p": "Why might an author choose first person?",
+    "opts": [
+     "to share one character’s feelings closely",
+     "to show every character’s thoughts",
+     "to avoid having a narrator"
+    ]
+   },
+   {
+    "p": "Omniscient means…",
+    "opts": [
+     "all-knowing",
+     "one-eyed",
+     "silent"
+    ]
+   },
+   {
+    "p": "Changing the narrator can change…",
+    "opts": [
+     "how events are understood",
+     "the alphabet",
+     "the page size"
+    ]
+   },
+   {
+    "p": "In third person limited, we know the thoughts of…",
+    "opts": [
+     "one character",
+     "every character",
+     "no one"
+    ]
+   },
+   {
+    "v": "Honestly, I’m the best player on the team. Coach just doesn’t see it.",
+    "p": "This narrator may be…",
+    "opts": [
+     "biased",
+     "omniscient",
+     "objective"
+    ]
+   },
+   {
+    "p": "Second person uses the pronoun…",
+    "opts": [
+     "you",
+     "I",
+     "they"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "How Ideas Are Introduced and Developed",
+  "i": "🌱",
+  "std": "RI.6.3",
+  "steps": [
+   {
+    "e": "🌱",
+    "say": "Informational texts grow an idea like a plant: plant it, feed it, watch it grow.",
+    "show": "introduce → illustrate → elaborate"
+   },
+   {
+    "e": "🚪",
+    "say": "Authors introduce a key person, event or idea, often with a hook, a question or a surprising fact.",
+    "show": "Did you know a 15-year-old\ninvented braille?",
+    "try": {
+     "p": "An article opens with a surprising fact. Its purpose is to…",
+     "opts": [
+      "introduce the topic and hook readers",
+      "conclude the article",
+      "list the sources"
+     ]
+    }
+   },
+   {
+    "e": "🖼️",
+    "say": "To illustrate, authors show the idea with examples or anecdotes, which are short true stories.",
+    "show": "Anecdote: one girl’s first day\nat a new school",
+    "try": {
+     "p": "An anecdote is…",
+     "opts": [
+      "a short true story that makes a point",
+      "a chart",
+      "a definition"
+     ]
+    }
+   },
+   {
+    "e": "🔬",
+    "say": "To elaborate, authors add more detail: facts, explanations, quotes and reasons.",
+    "show": "more facts • quotes • reasons",
+    "try": {
+     "p": "Adding statistics to explain an idea is…",
+     "opts": [
+      "elaborating",
+      "introducing",
+      "concluding"
+     ]
+    }
+   },
+   {
+    "e": "🧭",
+    "say": "Track how the key idea grows from paragraph to paragraph.",
+    "show": "¶1 idea  ¶2 example  ¶3 deeper"
+   },
+   {
+    "e": "📖",
+    "say": "Biographies develop a person by showing key events, choices and their effects.",
+    "show": "childhood → challenge → success"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Notice how authors introduce, illustrate and elaborate on key ideas.",
+    "show": "introduce • illustrate • elaborate ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Illustrating an idea means…",
+    "opts": [
+     "showing it with examples or anecdotes",
+     "drawing in the margins",
+     "removing details"
+    ]
+   },
+   {
+    "p": "Elaborating on an idea means…",
+    "opts": [
+     "adding more detail and explanation",
+     "changing the topic",
+     "making it shorter"
+    ]
+   },
+   {
+    "p": "Which is an anecdote?",
+    "opts": [
+     "a short story about a scientist’s first failed experiment",
+     "a table of numbers",
+     "a glossary entry"
+    ]
+   },
+   {
+    "p": "Authors usually introduce a key idea in the…",
+    "opts": [
+     "opening paragraph",
+     "index",
+     "copyright page"
+    ]
+   },
+   {
+    "v": "An article says recycling saves resources, then describes one town that cut its trash in half.",
+    "p": "The story about the town…",
+    "opts": [
+     "illustrates the idea with an example",
+     "introduces a new topic",
+     "concludes the article"
+    ]
+   },
+   {
+    "p": "A biography usually develops a person through…",
+    "opts": [
+     "key events in their life",
+     "made-up adventures",
+     "rhymes"
+    ]
+   },
+   {
+    "p": "Which detail elaborates on the idea that bees are important?",
+    "opts": [
+     "Bees pollinate many crops that people eat.",
+     "Bees are yellow and black.",
+     "I saw a bee once."
+    ]
+   },
+   {
+    "p": "Why do authors use anecdotes?",
+    "opts": [
+     "to make ideas real and memorable",
+     "to fill pages",
+     "to confuse readers"
+    ]
+   },
+   {
+    "p": "Tracking an idea through a text means noticing…",
+    "opts": [
+     "how it grows from part to part",
+     "only the title",
+     "the font"
+    ]
+   },
+   {
+    "p": "Which opening best introduces an article about sleep?",
+    "opts": [
+     "Most people spend about a third of their lives asleep.",
+     "Sleep.",
+     "This is an article."
+    ]
+   },
+   {
+    "p": "A quote from an expert in the middle of an article usually…",
+    "opts": [
+     "elaborates on and supports the idea",
+     "gives the title",
+     "ends the article"
+    ]
+   },
+   {
+    "p": "Introduce, illustrate and elaborate describe…",
+    "opts": [
+     "how an idea is developed",
+     "types of poems",
+     "parts of a sentence"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Sentence Variety, Style and Tone",
+  "i": "🎼",
+  "std": "L.6.3a, L.6.3b, L.6.2a",
+  "steps": [
+   {
+    "e": "🎼",
+    "say": "Good writing has rhythm, like music. Mixing sentence types keeps readers interested.",
+    "show": "Short. A longer sentence flows. Short!"
+   },
+   {
+    "e": "🧱",
+    "say": "A simple sentence has one independent clause. A compound sentence joins two with a comma and conjunction.",
+    "show": "I ran. / I ran, and I won.",
+    "try": {
+     "p": "Which is a compound sentence?",
+     "opts": [
+      "It rained, so we stayed in.",
+      "It rained.",
+      "Because it rained."
+     ]
+    }
+   },
+   {
+    "e": "🏗️",
+    "say": "A complex sentence joins an independent clause and a dependent clause.",
+    "show": "When it rained, we stayed in.",
+    "try": {
+     "p": "Which is a dependent clause?",
+     "opts": [
+      "because I was tired",
+      "I was tired",
+      "I slept"
+     ]
+    }
+   },
+   {
+    "e": "🎨",
+    "say": "Vary how sentences begin: with a phrase, a clause or an adverb.",
+    "show": "Quietly, … / After lunch, …\nAlthough …"
+   },
+   {
+    "e": "✂️",
+    "say": "Use commas, parentheses or dashes to set off extra, nonessential information.",
+    "show": "My aunt, a doctor, lives in Giza.",
+    "try": {
+     "p": "Which sentence sets off extra information correctly?",
+     "opts": [
+      "Cairo, Egypt’s capital, is huge.",
+      "Cairo Egypt’s capital, is huge.",
+      "Cairo, Egypt’s capital is huge."
+     ]
+    }
+   },
+   {
+    "e": "🎚️",
+    "say": "Keep your style and tone steady. Don’t jump from formal to slangy in the same piece.",
+    "show": "The study shows… ✅\n…and it’s totally wild lol ❌",
+    "try": {
+     "p": "Which sentence fits a formal science report?",
+     "opts": [
+      "The results suggest plants need light.",
+      "Plants need light, duh!",
+      "Light is, like, super important."
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Fantastic! Mix sentence types, punctuate extra details, and keep one steady tone.",
+    "show": "simple • compound • complex ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A simple sentence has…",
+    "opts": [
+     "one independent clause",
+     "two independent clauses",
+     "no verb"
+    ]
+   },
+   {
+    "v": "I like tea, but my sister likes juice.",
+    "p": "Which sentence type?",
+    "opts": [
+     "compound",
+     "simple",
+     "complex"
+    ]
+   },
+   {
+    "v": "Although it was late, we kept reading.",
+    "p": "Which sentence type?",
+    "opts": [
+     "complex",
+     "simple",
+     "compound"
+    ]
+   },
+   {
+    "p": "Why do writers vary their sentences?",
+    "opts": [
+     "to keep writing interesting and clear",
+     "only to make it longer",
+     "to confuse readers"
+    ]
+   },
+   {
+    "p": "Which sentence keeps a formal tone in a report?",
+    "opts": [
+     "The museum offers free tours on Fridays.",
+     "The museum is awesome, trust me.",
+     "Yo, the tours are free on Fridays."
+    ]
+   },
+   {
+    "v": "Dear Principal, I respectfully request a longer lunch break. Lunch is way too short, dude.",
+    "p": "What is wrong with this letter?",
+    "opts": [
+     "the tone shifts to informal",
+     "it has no verb",
+     "it is too formal"
+    ]
+   },
+   {
+    "p": "Commas around a nonrestrictive element show…",
+    "opts": [
+     "extra information",
+     "the main verb",
+     "a list"
+    ]
+   },
+   {
+    "p": "Which uses dashes correctly?",
+    "opts": [
+     "My bike—a gift from Dad—is red.",
+     "My—bike a gift from Dad is red.",
+     "My bike a gift—from Dad is red."
+    ]
+   },
+   {
+    "p": "Which is correct?",
+    "opts": [
+     "Our teacher, Ms. Nadia, smiled.",
+     "Our teacher Ms., Nadia smiled.",
+     "Our, teacher Ms. Nadia smiled."
+    ]
+   },
+   {
+    "p": "Which sentence begins with a prepositional phrase?",
+    "opts": [
+     "Under the bridge, the cat hid.",
+     "The cat hid.",
+     "The cat hid under the bridge."
+    ]
+   },
+   {
+    "p": "FANBOYS words join clauses in a…",
+    "opts": [
+     "compound sentence",
+     "fragment",
+     "simple sentence"
+    ]
+   },
+   {
+    "p": "Parentheses can hold…",
+    "opts": [
+     "extra, less important information",
+     "the main idea",
+     "the subject"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Poetry Structure and Figurative Language",
+  "i": "🪶",
+  "std": "RL.6.4, RL.6.5, L.6.5a",
+  "steps": [
+   {
+    "e": "🎶",
+    "say": "Poets choose every line break on purpose. Let’s see how structure shapes meaning.",
+    "show": "Structure + images = meaning"
+   },
+   {
+    "e": "🧱",
+    "say": "A stanza is like a paragraph. Each stanza adds a part to the poem’s overall message.",
+    "show": "Stanza 1: a problem\nStanza 2: a change",
+    "try": {
+     "p": "In a poem, a stanza is like a…",
+     "opts": [
+      "paragraph",
+      "chapter title",
+      "single word"
+     ]
+    }
+   },
+   {
+    "e": "📐",
+    "say": "Forms differ: a haiku has three lines of 5, 7 and 5 syllables; free verse has no fixed rhyme or rhythm.",
+    "show": "Haiku: 5-7-5\nFree verse: no set rules",
+    "try": {
+     "p": "How many lines does a haiku have?",
+     "opts": [
+      "3",
+      "5",
+      "14"
+     ]
+    }
+   },
+   {
+    "e": "🔊",
+    "say": "Sound devices: alliteration repeats beginning sounds; onomatopoeia imitates real sounds.",
+    "show": "Silly snakes slide\nBuzz! Crash! Pop!",
+    "try": {
+     "p": "Which word is onomatopoeia?",
+     "opts": [
+      "sizzle",
+      "silent",
+      "seven"
+     ]
+    }
+   },
+   {
+    "e": "🌊",
+    "say": "Simile, metaphor, personification and hyperbole must be read in context to find their meaning.",
+    "show": "Time is a thief.\n→ time slips away",
+    "try": {
+     "p": "Time is a thief means…",
+     "opts": [
+      "time slips away from us",
+      "clocks steal things",
+      "thieves are fast"
+     ]
+    }
+   },
+   {
+    "e": "💭",
+    "say": "Ask: What picture or feeling does this create, and how does it build the theme?",
+    "show": "Image → feeling → theme"
+   },
+   {
+    "e": "⭐",
+    "say": "Brilliant! Structure, sound and figurative language all work together in a poem.",
+    "show": "stanza • sound • figure ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "Her words were daggers.",
+    "p": "Which device?",
+    "opts": [
+     "metaphor",
+     "simile",
+     "onomatopoeia"
+    ]
+   },
+   {
+    "v": "The old house groaned in the wind.",
+    "p": "Which device?",
+    "opts": [
+     "personification",
+     "hyperbole",
+     "alliteration"
+    ]
+   },
+   {
+    "v": "I waited forever in that line!",
+    "p": "Which device?",
+    "opts": [
+     "hyperbole",
+     "simile",
+     "haiku"
+    ]
+   },
+   {
+    "v": "brave as a lion",
+    "p": "Which device?",
+    "opts": [
+     "simile",
+     "metaphor",
+     "personification"
+    ]
+   },
+   {
+    "v": "Peter Piper picked peppers.",
+    "p": "Which device?",
+    "opts": [
+     "alliteration",
+     "onomatopoeia",
+     "hyperbole"
+    ]
+   },
+   {
+    "p": "The syllable pattern of a haiku is…",
+    "opts": [
+     "5-7-5",
+     "7-5-7",
+     "10-10-10"
+    ]
+   },
+   {
+    "p": "Free verse…",
+    "opts": [
+     "has no fixed rhyme or rhythm",
+     "must always rhyme",
+     "always has 3 lines"
+    ]
+   },
+   {
+    "p": "How does a stanza fit into a poem?",
+    "opts": [
+     "It adds a part to the overall meaning",
+     "It is the poem’s title",
+     "It only ends the poem"
+    ]
+   },
+   {
+    "p": "Which word is onomatopoeia?",
+    "opts": [
+     "boom",
+     "quiet",
+     "big"
+    ]
+   },
+   {
+    "v": "Her heart was a drum during the exam.",
+    "p": "What does it mean?",
+    "opts": [
+     "She was very nervous",
+     "She played music",
+     "She was asleep"
+    ]
+   },
+   {
+    "p": "Figurative language is…",
+    "opts": [
+     "not meant literally",
+     "always literal",
+     "a type of rhyme"
+    ]
+   },
+   {
+    "p": "Line breaks in a poem help…",
+    "opts": [
+     "control pace and emphasis",
+     "add page numbers",
+     "list the characters"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Drama: Scenes and Stage Directions",
+  "i": "🎭",
+  "std": "RL.6.3, RL.6.5",
+  "steps": [
+   {
+    "e": "🎭",
+    "say": "A play comes alive on stage. Reading one means imagining the actors, sets and voices.",
+    "show": "script → stage"
+   },
+   {
+    "e": "📜",
+    "say": "A script lists the cast, then gives the dialogue. Acts and scenes divide the plot.",
+    "show": "Act 1 → Scene 1, Scene 2\nAct 2 → Scene 1",
+    "try": {
+     "p": "The smaller parts inside an act are…",
+     "opts": [
+      "scenes",
+      "stanzas",
+      "chapters"
+     ]
+    }
+   },
+   {
+    "e": "🎬",
+    "say": "Stage directions describe the setting, movement, sound and how lines are spoken.",
+    "show": "[Lights dim. Thunder.]\nSAMI: [nervously] Hello?",
+    "try": {
+     "p": "[Lights dim. Thunder.] is a…",
+     "opts": [
+      "stage direction",
+      "line of dialogue",
+      "cast list"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Each scene adds to the plot: it may introduce the conflict, raise tension, or resolve it.",
+    "show": "Scene 1: conflict\nScene 3: climax  Scene 5: end",
+    "try": {
+     "p": "A scene where the conflict is settled is part of the…",
+     "opts": [
+      "resolution",
+      "exposition",
+      "rising action"
+     ]
+    }
+   },
+   {
+    "e": "🦋",
+    "say": "In drama, characters are revealed through dialogue, their actions, and how others react.",
+    "show": "says • does • others react"
+   },
+   {
+    "e": "🗣️",
+    "say": "A monologue is one character speaking alone at length. An aside is a short remark only the audience hears.",
+    "show": "monologue = long speech\naside = to the audience",
+    "try": {
+     "p": "A character whispers a secret thought to the audience. This is an…",
+     "opts": [
+      "aside",
+      "act",
+      "cast list"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Read the directions, follow each scene’s job, and watch the characters change.",
+    "show": "acts • scenes • directions ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A script is…",
+    "opts": [
+     "the written text of a play",
+     "the theater building",
+     "a poem’s rhyme"
+    ]
+   },
+   {
+    "p": "Stage directions are usually written in…",
+    "opts": [
+     "brackets or italics",
+     "quotation marks",
+     "the title"
+    ]
+   },
+   {
+    "v": "MONA: [slamming the door] Fine. Go without me!",
+    "p": "What does the stage direction show?",
+    "opts": [
+     "Mona is angry",
+     "Mona is calm",
+     "Mona is sleepy"
+    ]
+   },
+   {
+    "p": "A monologue is…",
+    "opts": [
+     "a long speech by one character",
+     "a list of characters",
+     "a scene change"
+    ]
+   },
+   {
+    "p": "An aside is heard by…",
+    "opts": [
+     "the audience, not the other characters",
+     "every character on stage",
+     "no one at all"
+    ]
+   },
+   {
+    "p": "What does a new scene often signal?",
+    "opts": [
+     "a change in time or place",
+     "the end of the play",
+     "a new playwright"
+    ]
+   },
+   {
+    "p": "How does a scene of rising action add to the plot?",
+    "opts": [
+     "it builds tension toward the climax",
+     "it lists the cast",
+     "it ends the story"
+    ]
+   },
+   {
+    "p": "The list of characters at the start of a play is the…",
+    "opts": [
+     "cast of characters",
+     "index",
+     "glossary"
+    ]
+   },
+   {
+    "p": "Characters in a play are revealed mostly through…",
+    "opts": [
+     "dialogue and actions",
+     "footnotes",
+     "ticket prices"
+    ]
+   },
+   {
+    "p": "Why does a playwright include stage directions?",
+    "opts": [
+     "to guide the actors, set and sound",
+     "to list sources",
+     "to make lines rhyme"
+    ]
+   },
+   {
+    "v": "Scene 1: Two friends argue. Scene 2: One saves the other from a fire.",
+    "p": "Scene 2 most likely…",
+    "opts": [
+     "changes the friends’ relationship",
+     "repeats Scene 1 exactly",
+     "introduces the characters for the first time"
+    ]
+   },
+   {
+    "p": "A playwright is…",
+    "opts": [
+     "the author of a play",
+     "the main actor",
+     "the theater owner"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Connotation, Denotation and Word Relationships",
+  "i": "🎨",
+  "std": "L.6.5b, L.6.5c",
+  "steps": [
+   {
+    "e": "🎨",
+    "say": "Words have colors! Thrifty and stingy both mean careful with money, but they feel very different.",
+    "show": "thrifty 🙂 vs stingy 😠"
+   },
+   {
+    "e": "📖",
+    "say": "Denotation is a word’s exact dictionary meaning.",
+    "show": "home: a place where one lives",
+    "try": {
+     "p": "Denotation is…",
+     "opts": [
+      "the dictionary meaning",
+      "the feeling a word gives",
+      "the spelling"
+     ]
+    }
+   },
+   {
+    "e": "💗",
+    "say": "Connotation is the feeling a word carries: positive, negative or neutral.",
+    "show": "home ❤️ • house 😐",
+    "try": {
+     "p": "Which word has a positive connotation?",
+     "opts": [
+      "confident",
+      "arrogant",
+      "bossy"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Writers choose words carefully, because connotation changes how readers feel.",
+    "show": "curious 🙂 / nosy 😠",
+    "try": {
+     "p": "Which word sounds most negative?",
+     "opts": [
+      "cheap",
+      "inexpensive",
+      "affordable"
+     ]
+    }
+   },
+   {
+    "e": "🔗",
+    "say": "Word relationships like part to whole and item to category help you understand words.",
+    "show": "wheel : car (part/whole)\nrose : flower (item/category)",
+    "try": {
+     "p": "Finger is to hand as page is to…",
+     "opts": [
+      "book",
+      "pen",
+      "read"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "Words with similar meanings can differ in strength.",
+    "show": "warm → hot → scorching"
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Denotation is the meaning. Connotation is the feeling. Choose both wisely.",
+    "show": "meaning + feeling = word choice ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Connotation is…",
+    "opts": [
+     "the feeling a word suggests",
+     "the dictionary definition",
+     "the word’s origin"
+    ]
+   },
+   {
+    "p": "Which word is more positive?",
+    "opts": [
+     "slim",
+     "skinny",
+     "bony"
+    ]
+   },
+   {
+    "p": "Which word sounds negative?",
+    "opts": [
+     "stubborn",
+     "determined",
+     "persistent"
+    ]
+   },
+   {
+    "p": "Which word is the most neutral?",
+    "opts": [
+     "said",
+     "snapped",
+     "whined"
+    ]
+   },
+   {
+    "v": "The child was curious about the box.",
+    "p": "If curious becomes nosy, the tone becomes…",
+    "opts": [
+     "more negative",
+     "more positive",
+     "exactly the same"
+    ]
+   },
+   {
+    "p": "Fragrance and stench both denote…",
+    "opts": [
+     "a smell",
+     "a color",
+     "a sound"
+    ]
+   },
+   {
+    "p": "Which word has a positive connotation?",
+    "opts": [
+     "fragrance",
+     "stench",
+     "reek"
+    ]
+   },
+   {
+    "p": "Hot is to cold as up is to…",
+    "opts": [
+     "down",
+     "high",
+     "warm"
+    ]
+   },
+   {
+    "p": "Robin is to bird as oak is to…",
+    "opts": [
+     "tree",
+     "leaf",
+     "wood"
+    ]
+   },
+   {
+    "p": "Which word is the strongest?",
+    "opts": [
+     "furious",
+     "annoyed",
+     "upset"
+    ]
+   },
+   {
+    "p": "Why do writers care about connotation?",
+    "opts": [
+     "to shape how readers feel",
+     "to spell correctly",
+     "to make words shorter"
+    ]
+   },
+   {
+    "v": "An ad calls a tiny apartment cozy.",
+    "p": "Why does it say cozy?",
+    "opts": [
+     "It sounds more positive than cramped",
+     "It is the dictionary word for tiny",
+     "It is a neutral word"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Technical Words, Charts and Video",
+  "i": "📊",
+  "std": "RI.6.4, RI.6.7",
+  "steps": [
+   {
+    "e": "🧩",
+    "say": "Articles mix words, charts, maps and videos. Putting them together gives you the full story.",
+    "show": "text + chart + video = 🧠"
+   },
+   {
+    "e": "🔧",
+    "say": "Technical words have special meanings in a subject, like current in science or cell in biology.",
+    "show": "current (science) =\na flow of electricity",
+    "try": {
+     "p": "In a science text, current most likely means…",
+     "opts": [
+      "a flow of electricity or water",
+      "happening right now",
+      "a kind of fruit"
+     ]
+    }
+   },
+   {
+    "e": "🎨",
+    "say": "Figurative and connotative words show the author’s attitude, even in nonfiction.",
+    "show": "a flood of complaints\n= very many",
+    "try": {
+     "p": "A wave of new ideas means…",
+     "opts": [
+      "many new ideas at once",
+      "ideas about the sea",
+      "wet ideas"
+     ]
+    }
+   },
+   {
+    "e": "📈",
+    "say": "Charts and graphs show numbers visually. Read the title, labels and key first.",
+    "show": "title • labels • key",
+    "try": {
+     "p": "What should you read first on a graph?",
+     "opts": [
+      "the title and labels",
+      "the smallest number",
+      "nothing"
+     ]
+    }
+   },
+   {
+    "e": "🎥",
+    "say": "Maps and videos can show what words cannot, like location or movement.",
+    "show": "map 🗺️ = where\nvideo 🎥 = how it moves"
+   },
+   {
+    "e": "🔗",
+    "say": "Integrate: combine what the text, chart and video each show to understand the topic.",
+    "show": "text: why  chart: how much\nvideo: how it looks",
+    "try": {
+     "p": "The text explains why ice melts; the chart shows how much melted. Together they give…",
+     "opts": [
+      "a fuller understanding",
+      "the same fact twice",
+      "no new information"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Excellent! Decode technical words and combine every format for the whole picture.",
+    "show": "words • charts • media ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A technical word is…",
+    "opts": [
+     "a word with a special meaning in a subject",
+     "a misspelled word",
+     "a slang word"
+    ]
+   },
+   {
+    "v": "Under the microscope, the cell divided into two new cells.",
+    "p": "Here, cell means…",
+    "opts": [
+     "the smallest unit of a living thing",
+     "a prison room",
+     "a phone"
+    ]
+   },
+   {
+    "p": "Connotative words in an article can show…",
+    "opts": [
+     "the author’s attitude",
+     "the page number",
+     "the chart’s key"
+    ]
+   },
+   {
+    "p": "A line graph is best for showing…",
+    "opts": [
+     "change over time",
+     "a story’s theme",
+     "a character’s feelings"
+    ]
+   },
+   {
+    "p": "The key on a map or chart explains…",
+    "opts": [
+     "what the symbols or colors mean",
+     "who wrote the article",
+     "the conclusion"
+    ]
+   },
+   {
+    "p": "Integrating information means…",
+    "opts": [
+     "combining facts from different formats",
+     "reading only the pictures",
+     "ignoring the chart"
+    ]
+   },
+   {
+    "p": "Which format best shows where countries are?",
+    "opts": [
+     "a map",
+     "a poem",
+     "a quote"
+    ]
+   },
+   {
+    "p": "A video about volcanoes can show…",
+    "opts": [
+     "how lava moves",
+     "spelling rules",
+     "the index"
+    ]
+   },
+   {
+    "v": "The author calls the new vaccine a giant leap for medicine.",
+    "p": "This figurative phrase suggests…",
+    "opts": [
+     "a big step forward",
+     "a jumping contest",
+     "a small mistake"
+    ]
+   },
+   {
+    "p": "The labels on a graph’s axes tell…",
+    "opts": [
+     "what is being measured",
+     "the author’s opinion",
+     "the plot"
+    ]
+   },
+   {
+    "p": "If a chart and the text seem to disagree, you should…",
+    "opts": [
+     "check the sources and data carefully",
+     "believe the longer one",
+     "ignore both"
+    ]
+   },
+   {
+    "p": "In geography, the mouth of a river is…",
+    "opts": [
+     "where it flows into the sea or a lake",
+     "where it starts in the hills",
+     "a bridge over it"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Claims, Evidence and Comparing Sources",
+  "i": "⚖️",
+  "std": "RI.6.8, RI.6.9, RI.6.1",
+  "steps": [
+   {
+    "e": "🕵️",
+    "say": "Not every argument is strong. Smart readers test claims like detectives.",
+    "show": "Claim? Proof? Trust?"
+   },
+   {
+    "e": "📢",
+    "say": "A claim is the author’s main argument. Reasons explain why it should be believed.",
+    "show": "Claim: Homework should be limited.",
+    "try": {
+     "p": "Which one is a claim?",
+     "opts": [
+      "Schools should start later.",
+      "School starts at 8.",
+      "Schools have bells."
+     ]
+    }
+   },
+   {
+    "e": "📊",
+    "say": "Evidence includes facts, statistics, examples and expert quotes. Ask: Is it relevant? Is it enough?",
+    "show": "Relevant? Sufficient? Credible?",
+    "try": {
+     "p": "Which evidence is most credible?",
+     "opts": [
+      "a quote from a doctor",
+      "an anonymous post",
+      "a rumor"
+     ]
+    }
+   },
+   {
+    "e": "🚩",
+    "say": "A claim with no evidence is unsupported, and that makes the argument weak.",
+    "show": "Everyone agrees! ❌ no proof",
+    "try": {
+     "p": "Everyone knows it’s true is…",
+     "opts": [
+      "unsupported",
+      "strong evidence",
+      "a statistic"
+     ]
+    }
+   },
+   {
+    "e": "📚",
+    "say": "Compare two authors writing about the same event. Notice what each includes or leaves out.",
+    "show": "Memoir vs biography"
+   },
+   {
+    "e": "📝",
+    "say": "Cite textual evidence: quote or paraphrase, then explain how it supports your answer.",
+    "show": "According to the text, …"
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Find the claim, test the evidence, and compare sources before you decide.",
+    "show": "claim • evidence • compare ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A claim is…",
+    "opts": [
+     "the author’s main argument",
+     "a random fact",
+     "the conclusion only"
+    ]
+   },
+   {
+    "p": "Relevant evidence…",
+    "opts": [
+     "directly supports the claim",
+     "is about another topic",
+     "is a guess"
+    ]
+   },
+   {
+    "p": "Sufficient evidence means…",
+    "opts": [
+     "enough evidence",
+     "no evidence",
+     "one opinion"
+    ]
+   },
+   {
+    "p": "Which statement is unsupported?",
+    "opts": [
+     "Everyone knows video games ruin kids.",
+     "A study of students found that more sleep improved test scores.",
+     "Doctors recommend that children get plenty of sleep."
+    ]
+   },
+   {
+    "p": "A biography is written by…",
+    "opts": [
+     "someone else about a person",
+     "the person themselves",
+     "nobody"
+    ]
+   },
+   {
+    "p": "A memoir is written by…",
+    "opts": [
+     "the person who lived the events",
+     "a stranger",
+     "a reporter only"
+    ]
+   },
+   {
+    "p": "When citing evidence, you should…",
+    "opts": [
+     "quote or paraphrase, then explain it",
+     "copy it without explaining",
+     "make it up"
+    ]
+   },
+   {
+    "v": "The author says plastic harms oceans and shows photos of trapped turtles.",
+    "p": "The photos are…",
+    "opts": [
+     "evidence",
+     "the claim",
+     "a counterclaim"
+    ]
+   },
+   {
+    "p": "Which phrase introduces evidence?",
+    "opts": [
+     "According to the article,",
+     "Once upon a time,",
+     "In my dreams,"
+    ]
+   },
+   {
+    "p": "Which source is most credible?",
+    "opts": [
+     "a government science website",
+     "an anonymous meme",
+     "a gossip blog"
+    ]
+   },
+   {
+    "p": "Evaluating an argument means checking…",
+    "opts": [
+     "whether reasons and evidence support the claim",
+     "the font",
+     "the length"
+    ]
+   },
+   {
+    "p": "Two sources disagree. A good reader…",
+    "opts": [
+     "checks which has stronger evidence",
+     "picks the shorter one",
+     "ignores both"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Comparing Genres and Media",
+  "i": "🎧",
+  "std": "RL.6.7, RL.6.9",
+  "steps": [
+   {
+    "e": "🎧",
+    "say": "Reading a story, hearing it, and watching it each feel different. Smart readers notice why.",
+    "show": "read 📖  listen 🎧  watch 🎬"
+   },
+   {
+    "e": "📖",
+    "say": "When you read, you picture the scenes yourself and can slow down or reread.",
+    "show": "Read = your own imagination",
+    "try": {
+     "p": "What does reading let you do most easily?",
+     "opts": [
+      "picture scenes in your own way",
+      "hear the actors’ voices",
+      "see camera angles"
+     ]
+    }
+   },
+   {
+    "e": "🎬",
+    "say": "Audio and video add voices, music, sound and images that shape what you notice.",
+    "show": "voice • music • camera angle",
+    "try": {
+     "p": "A close-up of a face in a film mostly helps show…",
+     "opts": [
+      "a character’s emotion",
+      "the setting’s history",
+      "the page number"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Compare what you imagine while reading with what you see and hear in the film or audio version.",
+    "show": "book: thoughts 💭\nfilm: sights and sounds 🎥"
+   },
+   {
+    "e": "📚",
+    "say": "Texts in different genres can share a theme, like a poem and a story both about hope.",
+    "show": "poem + story\n→ same theme: hope",
+    "try": {
+     "p": "A poem and a myth both show courage. They share a…",
+     "opts": [
+      "theme",
+      "genre",
+      "length"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Compare how each genre handles the topic: historical fiction uses real details of the past; fantasy uses magic.",
+    "show": "historical fiction 🏛️\nfantasy 🐉",
+    "try": {
+     "p": "Which genre mixes real past events with made-up characters?",
+     "opts": [
+      "historical fiction",
+      "fantasy",
+      "science fiction"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Compare genres by theme, and notice what each medium adds or leaves out.",
+    "show": "genre • medium • theme ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "An audio version of a story adds…",
+    "opts": [
+     "voices and sound effects",
+     "pictures",
+     "footnotes"
+    ]
+   },
+   {
+    "p": "What can a film show that a printed book cannot?",
+    "opts": [
+     "moving images and music",
+     "a character’s thoughts in words",
+     "page numbers"
+    ]
+   },
+   {
+    "p": "When you read, your imagination creates…",
+    "opts": [
+     "the images",
+     "the soundtrack",
+     "the camera angles"
+    ]
+   },
+   {
+    "p": "Comparing a poem and a story on the same topic means looking at…",
+    "opts": [
+     "how each develops the theme",
+     "which one is longer",
+     "which has more pictures"
+    ]
+   },
+   {
+    "p": "A fantasy story usually includes…",
+    "opts": [
+     "magic or impossible events",
+     "only real historical facts",
+     "a list of sources"
+    ]
+   },
+   {
+    "p": "Historical fiction is…",
+    "opts": [
+     "a made-up story set in a real past time",
+     "a true diary",
+     "a story set in the future"
+    ]
+   },
+   {
+    "v": "In the film, low, dark music plays as the hero enters the cave.",
+    "p": "What does the music help create?",
+    "opts": [
+     "suspense",
+     "humor",
+     "a new character"
+    ]
+   },
+   {
+    "p": "Why might a film leave out scenes from a book?",
+    "opts": [
+     "to fit the story into a set running time",
+     "to add more chapters",
+     "because books have no scenes"
+    ]
+   },
+   {
+    "p": "Two texts in different genres can…",
+    "opts": [
+     "share the same theme",
+     "never be compared",
+     "only be poems"
+    ]
+   },
+   {
+    "p": "Listening to a story read aloud helps you notice…",
+    "opts": [
+     "the reader’s tone and expression",
+     "the font size",
+     "the illustrations"
+    ]
+   },
+   {
+    "p": "Which question compares genres?",
+    "opts": [
+     "How does the poem show hope differently from the story?",
+     "How many pages is the story?",
+     "Who sells the book?"
+    ]
+   },
+   {
+    "p": "A myth and a modern novel can both teach…",
+    "opts": [
+     "a similar life lesson",
+     "the exact same plot",
+     "only science facts"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Standard English and Academic Words",
+  "i": "🎓",
+  "std": "L.6.1e, L.6.6",
+  "steps": [
+   {
+    "e": "🎓",
+    "say": "You talk one way with friends and another way in a report. Knowing the difference is a power!",
+    "show": "chat 💬 vs report 📄"
+   },
+   {
+    "e": "📏",
+    "say": "Standard English follows the grammar rules used in school writing and formal speech.",
+    "show": "Standard: She doesn’t know.\nNonstandard: She don’t know.",
+    "try": {
+     "p": "Which sentence is standard English?",
+     "opts": [
+      "He doesn’t like rice.",
+      "He don’t like rice.",
+      "He no like rice."
+     ]
+    }
+   },
+   {
+    "e": "🔄",
+    "say": "Spot nonstandard English in your own and others’ writing, and revise it for formal work.",
+    "show": "Me and him went ❌\nHe and I went ✅",
+    "try": {
+     "p": "Revise for formal writing: Me and Ali went home.",
+     "opts": [
+      "Ali and I went home.",
+      "Me and Ali goes home.",
+      "Ali and me went home."
+     ]
+    }
+   },
+   {
+    "e": "💬",
+    "say": "Informal English is fine in a text to a friend, and dialogue can show how characters really talk.",
+    "show": "text to a friend: gonna 👍\nessay: going to ✅"
+   },
+   {
+    "e": "📚",
+    "say": "Academic words appear across subjects: analyze, evaluate, significant, interpret.",
+    "show": "analyze • evaluate\nsignificant • interpret",
+    "try": {
+     "p": "To evaluate means to…",
+     "opts": [
+      "judge the value or quality of something",
+      "copy something",
+      "skip something"
+     ]
+    }
+   },
+   {
+    "e": "🔬",
+    "say": "Domain words belong to one subject: ratio in math, ecosystem in science, democracy in social studies.",
+    "show": "math: ratio  science: ecosystem\nsocial studies: democracy",
+    "try": {
+     "p": "Ecosystem belongs to which subject?",
+     "opts": [
+      "science",
+      "music",
+      "art"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Brilliant! Use standard English for formal work, and keep growing your academic word bank.",
+    "show": "standard • academic • domain ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which sentence uses standard English?",
+    "opts": [
+     "We were at the park.",
+     "We was at the park.",
+     "We is at the park."
+    ]
+   },
+   {
+    "p": "Which sentence needs revising for formal writing?",
+    "opts": [
+     "Him and me finished the project.",
+     "He and I finished the project.",
+     "They finished the project."
+    ]
+   },
+   {
+    "p": "Where is informal English acceptable?",
+    "opts": [
+     "in a text message to a friend",
+     "in a science report",
+     "in a letter to the mayor"
+    ]
+   },
+   {
+    "p": "To interpret means to…",
+    "opts": [
+     "explain the meaning of something",
+     "ignore it",
+     "measure it"
+    ]
+   },
+   {
+    "p": "A significant event is…",
+    "opts": [
+     "important",
+     "tiny",
+     "funny"
+    ]
+   },
+   {
+    "p": "Which is a math domain word?",
+    "opts": [
+     "ratio",
+     "sonnet",
+     "habitat"
+    ]
+   },
+   {
+    "p": "Which is a social studies domain word?",
+    "opts": [
+     "democracy",
+     "denominator",
+     "photosynthesis"
+    ]
+   },
+   {
+    "v": "I ain’t got no homework.",
+    "p": "Standard English version?",
+    "opts": [
+     "I don’t have any homework.",
+     "I ain’t got any homework.",
+     "I don’t got no homework."
+    ]
+   },
+   {
+    "p": "Why might an author give a character nonstandard speech?",
+    "opts": [
+     "to make the dialogue realistic",
+     "because the author made a mistake",
+     "to follow formal rules"
+    ]
+   },
+   {
+    "p": "Which formal word best replaces got: She got first place.",
+    "opts": [
+     "won",
+     "gotted",
+     "getting"
+    ]
+   },
+   {
+    "p": "Analyze means to…",
+    "opts": [
+     "examine something in detail",
+     "guess quickly",
+     "draw a picture"
+    ]
+   },
+   {
+    "p": "Which sentence is the most formal?",
+    "opts": [
+     "The results indicate a clear pattern.",
+     "The results are kinda clear.",
+     "Results? Pretty clear, ya know."
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Writing Argument and Informative Essays",
+  "i": "📝",
+  "std": "W.6.1, W.6.2, W.6.8",
+  "steps": [
+   {
+    "e": "📝",
+    "say": "Two big essays: an argument convinces the reader; an informative essay explains a topic.",
+    "show": "Argument = convince\nInformative = explain"
+   },
+   {
+    "e": "📢",
+    "say": "An argument states a clear claim, then gives reasons backed by relevant evidence.",
+    "show": "Claim → Reasons → Evidence",
+    "try": {
+     "p": "An argument must include…",
+     "opts": [
+      "a clear claim",
+      "a joke",
+      "a list of sources"
+     ]
+    }
+   },
+   {
+    "e": "🔗",
+    "say": "Use transitions and a formal style. End with a conclusion that follows from your argument.",
+    "show": "Furthermore • Therefore • As a result",
+    "try": {
+     "p": "Which sentence uses formal style?",
+     "opts": [
+      "This policy benefits students.",
+      "This rule is super cool lol.",
+      "Whatever, it’s fine."
+     ]
+    }
+   },
+   {
+    "e": "💡",
+    "say": "An informative essay introduces a topic and develops it with facts, definitions and examples.",
+    "show": "Topic → facts • definitions • examples",
+    "try": {
+     "p": "An informative essay mainly…",
+     "opts": [
+      "explains a topic",
+      "argues one side",
+      "tells a story"
+     ]
+    }
+   },
+   {
+    "e": "🗂️",
+    "say": "Organize ideas into an introduction, body paragraphs and a conclusion, using precise words.",
+    "show": "Intro → Body paragraphs → Conclusion"
+   },
+   {
+    "e": "📚",
+    "say": "Cite your sources: quote or paraphrase, name the source, and list it at the end.",
+    "show": "Source: author, title, date",
+    "try": {
+     "p": "Copying a source without credit is…",
+     "opts": [
+      "plagiarism",
+      "paraphrasing",
+      "citing"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Excellent! Claim and evidence to convince, facts and definitions to explain, sources always credited.",
+    "show": "convince • explain • cite ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "The purpose of an argument essay is…",
+    "opts": [
+     "to convince with reasons and evidence",
+     "to entertain with a story",
+     "to describe a picture"
+    ]
+   },
+   {
+    "p": "The purpose of an informative essay is…",
+    "opts": [
+     "to explain a topic",
+     "to persuade",
+     "to tell a fairy tale"
+    ]
+   },
+   {
+    "p": "Which is a strong claim?",
+    "opts": [
+     "Our school should start a recycling program.",
+     "Recycling is a word.",
+     "I like bins."
+    ]
+   },
+   {
+    "p": "Formal style avoids…",
+    "opts": [
+     "slang",
+     "facts",
+     "topic sentences"
+    ]
+   },
+   {
+    "p": "Which transition shows a result?",
+    "opts": [
+     "Therefore",
+     "For instance",
+     "Meanwhile"
+    ]
+   },
+   {
+    "p": "A body paragraph usually starts with…",
+    "opts": [
+     "a topic sentence",
+     "the conclusion",
+     "a list of sources"
+    ]
+   },
+   {
+    "p": "A paraphrase must…",
+    "opts": [
+     "use your own words and still credit the source",
+     "copy the exact words without credit",
+     "change the facts"
+    ]
+   },
+   {
+    "p": "A list of sources goes…",
+    "opts": [
+     "at the end",
+     "in the title",
+     "in the first sentence"
+    ]
+   },
+   {
+    "p": "Definitions in an informative essay help…",
+    "opts": [
+     "explain key terms",
+     "persuade the reader",
+     "entertain"
+    ]
+   },
+   {
+    "p": "A conclusion should…",
+    "opts": [
+     "follow from and support the ideas",
+     "introduce a new topic",
+     "contradict the claim"
+    ]
+   },
+   {
+    "v": "Claim: Students need more sleep.",
+    "p": "Which evidence is relevant?",
+    "opts": [
+     "Doctors say sleep helps children focus and learn.",
+     "My cat sleeps a lot.",
+     "Beds come in many sizes."
+    ]
+   },
+   {
+    "p": "Which word is the most precise?",
+    "opts": [
+     "sprinted",
+     "went",
+     "moved"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Narrative Writing and Editing",
+  "i": "🖋️",
+  "std": "W.6.3, W.6.5, L.6.2b",
+  "steps": [
+   {
+    "e": "🖋️",
+    "say": "Every great story you love was revised many times. Let’s write and polish our own!",
+    "show": "Draft → Revise → Edit → Publish"
+   },
+   {
+    "e": "🎬",
+    "say": "Hook readers right away: introduce the narrator and characters, and set the scene with action.",
+    "show": "The door creaked open…",
+    "try": {
+     "p": "Which is the strongest hook?",
+     "opts": [
+      "The ground shook under my feet.",
+      "This story is about me.",
+      "Hello, my name is Sam."
+     ]
+    }
+   },
+   {
+    "e": "💬",
+    "say": "Use narrative techniques: dialogue, pacing and description bring the story to life.",
+    "show": "Dialogue • Pacing • Description",
+    "try": {
+     "p": "Slowing down an exciting moment is called…",
+     "opts": [
+      "pacing",
+      "rhyme",
+      "citing"
+     ]
+    }
+   },
+   {
+    "e": "👀",
+    "say": "Show, don’t tell. Use sensory details and precise words so readers can picture it.",
+    "show": "She was scared. ❌\nHer hands shook. ✅",
+    "try": {
+     "p": "Which sentence shows instead of tells?",
+     "opts": [
+      "My teeth chattered in the icy wind.",
+      "I was cold.",
+      "It was a cold day."
+     ]
+    }
+   },
+   {
+    "e": "⏩",
+    "say": "Use transitions to show changes in time, and end with a conclusion that reflects on the events.",
+    "show": "Later that night… / Finally…"
+   },
+   {
+    "e": "🔧",
+    "say": "Revise for ideas and order. Edit for spelling, punctuation and pronouns. Peer feedback helps!",
+    "show": "Revise = ideas\nEdit = mistakes",
+    "try": {
+     "p": "Fixing spelling is part of…",
+     "opts": [
+      "editing",
+      "revising ideas",
+      "brainstorming"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Wonderful! Hook, show, pace and reflect, then revise and edit until it shines.",
+    "show": "hook • show • pace • polish ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A narrative tells…",
+    "opts": [
+     "a story with characters and events",
+     "an argument",
+     "a list of facts"
+    ]
+   },
+   {
+    "p": "Sensory details appeal to…",
+    "opts": [
+     "the five senses",
+     "math skills",
+     "the table of contents"
+    ]
+   },
+   {
+    "p": "Dialogue is…",
+    "opts": [
+     "characters’ spoken words",
+     "the setting",
+     "the conclusion"
+    ]
+   },
+   {
+    "p": "Which transition shows a time shift?",
+    "opts": [
+     "The next morning,",
+     "Therefore,",
+     "For example,"
+    ]
+   },
+   {
+    "p": "Show, don’t tell means…",
+    "opts": [
+     "use details that let readers picture it",
+     "state feelings plainly",
+     "skip the details"
+    ]
+   },
+   {
+    "p": "Pacing controls…",
+    "opts": [
+     "how fast or slow the story moves",
+     "the font size",
+     "the spelling"
+    ]
+   },
+   {
+    "p": "Moving a paragraph so events are in order is part of…",
+    "opts": [
+     "revising",
+     "editing",
+     "publishing"
+    ]
+   },
+   {
+    "p": "Fixing a missing comma is part of…",
+    "opts": [
+     "editing",
+     "revising",
+     "brainstorming"
+    ]
+   },
+   {
+    "p": "A good narrative conclusion…",
+    "opts": [
+     "reflects on what happened",
+     "starts a new conflict",
+     "lists sources"
+    ]
+   },
+   {
+    "p": "Which word is spelled correctly?",
+    "opts": [
+     "necessary",
+     "neccessary",
+     "necesary"
+    ]
+   },
+   {
+    "v": "Their going to the market.",
+    "p": "Which word should replace Their?",
+    "opts": [
+     "They’re",
+     "There",
+     "Thier"
+    ]
+   },
+   {
+    "p": "Peer feedback means…",
+    "opts": [
+     "a classmate gives suggestions",
+     "the teacher gives a grade",
+     "you publish the story"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Research, Evidence and Presenting",
+  "i": "🔬",
+  "std": "W.6.4, W.6.6, W.6.7, W.6.9, SL.6.1, SL.6.4",
+  "steps": [
+   {
+    "e": "🧪",
+    "say": "Researchers are question-askers. A short project starts with one strong question.",
+    "show": "question → sources → answer"
+   },
+   {
+    "e": "❓",
+    "say": "Write a focused question, and refocus it as you learn more.",
+    "show": "Too broad: Oceans?\nFocused: How does plastic\nharm sea turtles?",
+    "try": {
+     "p": "Which research question is most focused?",
+     "opts": [
+      "How does plastic harm sea turtles?",
+      "What about oceans?",
+      "Is the sea big?"
+     ]
+    }
+   },
+   {
+    "e": "📚",
+    "say": "Use several credible sources, and draw evidence from both literary and informational texts.",
+    "show": "book • article • expert site",
+    "try": {
+     "p": "Which source is most credible for health facts?",
+     "opts": [
+      "a medical association’s website",
+      "a stranger’s social post",
+      "an ad for vitamins"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Match your writing to the task, purpose and audience: a lab report sounds different from a speech.",
+    "show": "task • purpose • audience",
+    "try": {
+     "p": "A talk for first graders should use…",
+     "opts": [
+      "simple words and examples",
+      "technical terms only",
+      "no examples"
+     ]
+    }
+   },
+   {
+    "e": "💻",
+    "say": "Use technology to write, publish and work with others, and build your typing skills.",
+    "show": "type • share • edit together 💻"
+   },
+   {
+    "e": "🎤",
+    "say": "In discussions, come prepared and build on others’ ideas. In presentations, make eye contact and speak clearly.",
+    "show": "prepare • listen • build\neye contact • clear voice",
+    "try": {
+     "p": "When presenting findings, you should…",
+     "opts": [
+      "make eye contact and speak clearly",
+      "read your notes without looking up",
+      "speak as fast as possible"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Wonderful! Question, research, cite, and present with confidence.",
+    "show": "question • cite • present ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A short research project begins with…",
+    "opts": [
+     "a focused question",
+     "a final draft",
+     "a title page"
+    ]
+   },
+   {
+    "p": "Refocusing a question means…",
+    "opts": [
+     "narrowing or changing it as you learn",
+     "giving up",
+     "copying a friend’s question"
+    ]
+   },
+   {
+    "p": "Why use several sources?",
+    "opts": [
+     "to confirm facts and see different views",
+     "to copy more text",
+     "to avoid taking notes"
+    ]
+   },
+   {
+    "p": "Drawing evidence from a literary text means using…",
+    "opts": [
+     "details and quotes from a story or poem",
+     "only charts",
+     "only your opinion"
+    ]
+   },
+   {
+    "p": "Audience means…",
+    "opts": [
+     "the people you write or speak for",
+     "the author",
+     "the topic"
+    ]
+   },
+   {
+    "p": "Which sentence fits a formal research report?",
+    "opts": [
+     "Studies show that plastic harms sea life.",
+     "Plastic is gross, right?",
+     "OMG, turtles!"
+    ]
+   },
+   {
+    "p": "Technology can help writers…",
+    "opts": [
+     "collaborate and publish",
+     "skip research",
+     "avoid editing"
+    ]
+   },
+   {
+    "p": "In a discussion, coming prepared means…",
+    "opts": [
+     "having read the material and made notes",
+     "arriving late",
+     "talking first and longest"
+    ]
+   },
+   {
+    "p": "A good discussion member…",
+    "opts": [
+     "builds on others’ ideas",
+     "ignores others",
+     "repeats only their own ideas"
+    ]
+   },
+   {
+    "p": "When presenting, eye contact helps you…",
+    "opts": [
+     "connect with the audience",
+     "read faster",
+     "hide from the audience"
+    ]
+   },
+   {
+    "p": "Before trusting a website, check…",
+    "opts": [
+     "who made it and when",
+     "its colors",
+     "how many ads it has"
+    ]
+   },
+   {
+    "p": "A works cited list includes…",
+    "opts": [
+     "the sources you used",
+     "your opinions",
+     "the conclusion"
+    ]
+   }
+  ]
+ }
 ]

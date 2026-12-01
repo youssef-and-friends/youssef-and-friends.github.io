@@ -1,46 +1,2098 @@
 [
-{"t":"Properties of Materials","steps":[
-{"e":"🧱","say":"Why are windows made of glass and not wood? Materials have different properties!","show":"🪟 glass  🪵 wood  🧸 cotton"},
-{"e":"🔍","say":"Properties are what a material is like: hard, soft, bendy, clear, or rough.","show":"🪨 hard  🧽 soft\n🥄 shiny","try":{"p":"Which word is a property?","opts":["bendy","tomorrow","happy"]}},
-{"e":"🗂️","say":"We can sort materials by their properties.","show":"floats: 🪵🦆\nsinks: 🪨🔑","try":{"p":"Which one sinks in water?","opts":["a rock","a leaf","a cork"]}},
-{"e":"🎯","say":"We pick materials that fit the job.","show":"☔ rain coat → waterproof\n🍳 pan → metal","try":{"p":"Best material for a rain boot?","opts":["rubber","paper","cotton"]}},
-{"e":"🏰","say":"Small pieces can build many big things. The same blocks make a house or a car.","show":"🧱🧱🧱 → 🏠 or 🚗","try":{"p":"Can the same blocks make different objects?","opts":["yes","no","only once"]}},
-{"e":"⭐","say":"Great! Properties tell us how to sort and use materials.","show":"hard 🪨 soft 🧸 ✅"}]},
-{"t":"Heating and Cooling","steps":[
-{"e":"🧊","say":"Ice melts in your hand. Heating and cooling can change things!","show":"🧊 + 🔥 → 💧"},
-{"e":"🔥","say":"Heating can melt solids into liquids.","show":"🧈 butter + heat\n→ melts","try":{"p":"Chocolate in the sun will…","opts":["melt","freeze","grow"]}},
-{"e":"❄️","say":"Cooling can freeze liquids into solids.","show":"💧 + cold → 🧊","try":{"p":"Juice in a freezer becomes…","opts":["a solid","a gas","sand"]}},
-{"e":"🔄","say":"Some changes can go back. Ice to water, then water back to ice.","show":"🧊 ⇄ 💧","try":{"p":"Can melted ice be frozen again?","opts":["yes","no","only once a year"]}},
-{"e":"🍳","say":"Some changes cannot go back. A cooked egg can’t become raw again.","show":"🥚 + 🔥 → 🍳 ✗ back","try":{"p":"Which change can’t be undone?","opts":["baking a cake","freezing water","melting ice"]}},
-{"e":"⭐","say":"Super! Heat and cold change materials, sometimes forever.","show":"🧊⇄💧  🥚→🍳 ✅"}]},
-{"t":"What Plants Need","steps":[
-{"e":"🪴","say":"Why does a plant wilt in a dark closet? Plants need special things to grow!","show":"🪴 + ☀️💧 = 🌿"},
-{"e":"☀️","say":"Plants need sunlight to make their food.","show":"☀️ → 🍃 food","try":{"p":"A plant in the dark will…","opts":["grow weak","grow faster","turn blue"]}},
-{"e":"💧","say":"Plants need water. Roots soak it up.","show":"💧 → 🌱 roots → 🌿","try":{"p":"Which part drinks water?","opts":["roots","petals","seeds"]}},
-{"e":"🧪","say":"Scientists test one thing at a time. Same plants, but one gets no water.","show":"🌿 water ✔ grows\n🥀 no water ✗","try":{"p":"In a fair test you change…","opts":["one thing","everything","nothing"]}},
-{"e":"🌬️","say":"Plants also need air and space to grow.","show":"☀️ 💧 🌬️ 🟫 = 🌳","try":{"p":"Which is NOT a plant need?","opts":["candy","water","light"]}},
-{"e":"⭐","say":"Great! Light and water help plants grow strong.","show":"☀️ + 💧 → 🌳 ✅"}]},
-{"t":"Seeds and Pollination","steps":[
-{"e":"🐝","say":"Bees buzz from flower to flower. They help plants make seeds!","show":"🐝 → 🌸 → 🌸"},
-{"e":"🌼","say":"Pollen is yellow dust in flowers. Plants need it moved to make seeds.","show":"🌼 pollen ✨","try":{"p":"What is pollen?","opts":["flower dust","a leaf","a root"]}},
-{"e":"🐝","say":"Bees and butterflies carry pollen from one flower to another. That is pollination.","show":"🌸 → 🐝 → 🌸\npollen moves","try":{"p":"Moving pollen between flowers is…","opts":["pollination","raining","melting"]}},
-{"e":"🌬️","say":"Seeds travel to new places. Wind blows them, animals carry them.","show":"🌬️ dandelion seeds\n🐿️ buries acorns","try":{"p":"How do dandelion seeds travel?","opts":["wind","swimming","walking"]}},
-{"e":"🧷","say":"Some seeds are sticky or hooked and ride on fur.","show":"🌰 hooks → 🐕 fur","try":{"p":"A burr sticks to a dog. This helps the seed…","opts":["travel","melt","sleep"]}},
-{"e":"⭐","say":"Awesome! Animals and wind help plants make and spread seeds.","show":"🐝🌸 → 🌰 → 🌱 ✅"}]},
-{"t":"Habitats","steps":[
-{"e":"🏞️","say":"Every living thing has a home called a habitat. Let’s visit some!","show":"🌊 🌵 🌲 🧊"},
-{"e":"🌊","say":"Ocean habitats have salty water. Fish and whales live there.","show":"🌊 🐟 🐋 🐙","try":{"p":"Where does a whale live?","opts":["ocean","desert","forest"]}},
-{"e":"🌵","say":"Deserts are dry and hot. Camels and cactus can save water.","show":"🌵 🐪 🦎 ☀️","try":{"p":"Which lives in a desert?","opts":["camel","penguin","fish"]}},
-{"e":"🌲","say":"Forests have many trees. Owls, deer and squirrels live there.","show":"🌲 🦉 🦌 🐿️","try":{"p":"Which habitat has many trees?","opts":["forest","ocean","desert"]}},
-{"e":"🧊","say":"Polar habitats are icy. Polar bears have thick fur to stay warm.","show":"🧊 🐻‍❄️ 🐧","try":{"p":"Why do polar bears have thick fur?","opts":["to stay warm","to swim fast","to hide food"]}},
-{"e":"🔢","say":"Each habitat has many kinds of plants and animals. We call this diversity.","show":"🌳 + 🐦🐿️🐛🦌 = many","try":{"p":"A rainforest has … kinds of living things","opts":["many","one","none"]}},
-{"e":"⭐","say":"Great! Different habitats hold different living things.","show":"🌊🌵🌲🧊 ✅"}]},
-{"t":"Earth Changes and Water","steps":[
-{"e":"🌋","say":"Earth changes! Some changes are fast, some take very long.","show":"🌋 fast  ⛰️ slow"},
-{"e":"⚡","say":"Fast changes happen in minutes or days, like volcanoes and earthquakes.","show":"🌋 eruption\n💥 earthquake","try":{"p":"Which is a fast change?","opts":["earthquake","canyon forming","mountain growing"]}},
-{"e":"🐢","say":"Slow changes take thousands of years, like a river carving a canyon.","show":"🏞️ river → 🏜️ canyon","try":{"p":"A canyon forms…","opts":["very slowly","in one day","in one hour"]}},
-{"e":"🧱","say":"People slow erosion with walls, plants and fences.","show":"🌊 → 🧱 wall → 🏠 safe","try":{"p":"Planting grass on a hill helps…","opts":["stop soil washing away","make rain","melt snow"]}},
-{"e":"🗺️","say":"Maps show land and water: oceans, rivers, lakes and mountains.","show":"🗺️ 🟦 water 🟩 land","try":{"p":"On a map, blue usually means…","opts":["water","mountains","roads"]}},
-{"e":"💧","say":"Water can be solid ice or liquid water. Oceans are salty, rivers are fresh.","show":"🧊 solid  💧 liquid\n🌊 salty","try":{"p":"Most of Earth’s water is in…","opts":["oceans","rivers","clouds"]}},
-{"e":"⭐","say":"Super! Earth changes fast and slow, and water is everywhere.","show":"🌋🏞️💧 ✅"}]}
+  {
+    "t": "Properties of Materials",
+    "i": "🧱",
+    "std": "2-PS1-1, 2-PS1-2, 2-PS1-3",
+    "qs": [
+      {
+        "p": "What is a property?",
+        "opts": [
+          "A way to describe a material, like its color or hardness",
+          "A kind of animal",
+          "A type of weather"
+        ]
+      },
+      {
+        "p": "Which material is flexible?",
+        "opts": [
+          "A rubber band",
+          "A brick",
+          "A glass cup"
+        ]
+      },
+      {
+        "p": "Which one is a liquid?",
+        "v": "🥛",
+        "opts": [
+          "Milk",
+          "An ice cube",
+          "A wooden spoon"
+        ]
+      },
+      {
+        "p": "Which material is best for a raincoat?",
+        "v": "🌧️",
+        "opts": [
+          "Plastic, because it keeps water out",
+          "Paper, because it soaks up water",
+          "Cotton balls, because they are soft"
+        ]
+      },
+      {
+        "p": "Which one is the hardest?",
+        "opts": [
+          "A rock",
+          "A sponge",
+          "A pillow"
+        ]
+      },
+      {
+        "p": "Why are windows made of glass?",
+        "v": "🪟",
+        "opts": [
+          "Light can pass through it",
+          "It is soft",
+          "It bends easily"
+        ]
+      },
+      {
+        "p": "Which spoon is best for stirring hot soup without burning your fingers?",
+        "v": "🍲",
+        "opts": [
+          "A wooden spoon, because wood does not get hot fast",
+          "A spoon made of ice",
+          "A paper spoon"
+        ]
+      },
+      {
+        "p": "You take apart a block tower. What can you build with the same blocks?",
+        "v": "🧱",
+        "opts": [
+          "Something new, like a bridge",
+          "Nothing ever again",
+          "Only the same tower"
+        ]
+      },
+      {
+        "p": "Which word describes how something feels when you touch it, like rough or smooth?",
+        "opts": [
+          "Texture",
+          "Color",
+          "Smell"
+        ]
+      },
+      {
+        "p": "Which one is a gas?",
+        "v": "🎈",
+        "opts": [
+          "The air inside a balloon",
+          "Water in a cup",
+          "A crayon"
+        ]
+      },
+      {
+        "p": "What does absorbent mean?",
+        "opts": [
+          "It soaks up liquid",
+          "It is very shiny",
+          "It is very heavy"
+        ]
+      },
+      {
+        "p": "Which would soak up a spill best?",
+        "opts": [
+          "A paper towel",
+          "A metal plate",
+          "A plastic bag"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🧱",
+        "say": "Why are windows made of glass and not wood? Materials have different properties!",
+        "show": "🪟 glass  🪵 wood  🧸 cotton"
+      },
+      {
+        "e": "🔍",
+        "say": "Properties are what a material is like: hard, soft, bendy, clear, or rough.",
+        "show": "🪨 hard  🧽 soft\n🥄 shiny",
+        "try": {
+          "p": "Which word is a property?",
+          "opts": [
+            "bendy",
+            "tomorrow",
+            "happy"
+          ]
+        }
+      },
+      {
+        "e": "🗂️",
+        "say": "We can sort materials by their properties.",
+        "show": "floats: 🪵🦆\nsinks: 🪨🔑",
+        "try": {
+          "p": "Which one sinks in water?",
+          "opts": [
+            "a rock",
+            "a leaf",
+            "a cork"
+          ]
+        }
+      },
+      {
+        "e": "🎯",
+        "say": "We pick materials that fit the job.",
+        "show": "☔ rain coat → waterproof\n🍳 pan → metal",
+        "try": {
+          "p": "Best material for a rain boot?",
+          "opts": [
+            "rubber",
+            "paper",
+            "cotton"
+          ]
+        }
+      },
+      {
+        "e": "🏰",
+        "say": "Small pieces can build many big things. The same blocks make a house or a car.",
+        "show": "🧱🧱🧱 → 🏠 or 🚗",
+        "try": {
+          "p": "Can the same blocks make different objects?",
+          "opts": [
+            "yes",
+            "no",
+            "only once"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Properties tell us how to sort and use materials.",
+        "show": "hard 🪨 soft 🧸 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Solids, Liquids and Gases",
+    "i": "🧊",
+    "std": "2-PS1-1, 2-PS1-4",
+    "steps": [
+      {
+        "e": "🧃",
+        "say": "Your juice box, the juice and the air you breathe are all matter!",
+        "show": "📦 solid  🧃 liquid  🌬️ gas"
+      },
+      {
+        "e": "🧱",
+        "say": "A solid keeps its own shape. A block stays a block.",
+        "show": "🧱 🪨 ✏️ = solid\nkeeps its shape",
+        "try": {
+          "p": "Which one is a solid?",
+          "opts": [
+            "a brick",
+            "milk",
+            "steam"
+          ]
+        }
+      },
+      {
+        "e": "🥛",
+        "say": "A liquid flows and takes the shape of its container.",
+        "show": "🥛 → 🍶 → 🥣\nsame milk, new shape",
+        "try": {
+          "p": "Water poured into a bowl takes the shape of…",
+          "opts": [
+            "the bowl",
+            "a star",
+            "a cube"
+          ]
+        }
+      },
+      {
+        "e": "🎈",
+        "say": "A gas spreads out to fill any space. Air inside a balloon is a gas.",
+        "show": "🌬️ → 🎈 fills it up",
+        "try": {
+          "p": "Air in a balloon is a…",
+          "opts": [
+            "gas",
+            "solid",
+            "liquid"
+          ]
+        }
+      },
+      {
+        "e": "🔥",
+        "say": "Heat can change matter. Ice melts into water, and boiling water turns to steam.",
+        "show": "🧊 → 💧 → ♨️\nsolid → liquid → gas",
+        "try": {
+          "p": "Ice in the sun will…",
+          "opts": [
+            "melt",
+            "grow bigger",
+            "turn to rock"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Matter can be a solid, a liquid or a gas.",
+        "show": "🧊 solid  💧 liquid  ♨️ gas ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What are the three states of matter?",
+        "opts": [
+          "Solid, liquid, gas",
+          "Hot, cold, warm",
+          "Big, small, tall"
+        ]
+      },
+      {
+        "p": "Which one is a liquid?",
+        "v": "🥛",
+        "opts": [
+          "Milk",
+          "Rock",
+          "Spoon"
+        ]
+      },
+      {
+        "p": "Which one is a gas?",
+        "opts": [
+          "The air in a balloon",
+          "Ice",
+          "Wood"
+        ]
+      },
+      {
+        "p": "A solid…",
+        "opts": [
+          "keeps its own shape",
+          "flows like water",
+          "fills a whole room"
+        ]
+      },
+      {
+        "p": "Juice poured into a cup takes the shape of…",
+        "opts": [
+          "the cup",
+          "a ball",
+          "a box"
+        ]
+      },
+      {
+        "p": "What fills up a balloon?",
+        "v": "🎈",
+        "opts": [
+          "A gas",
+          "A solid",
+          "Sand"
+        ]
+      },
+      {
+        "p": "Ice is water in which state?",
+        "v": "🧊",
+        "opts": [
+          "Solid",
+          "Gas",
+          "Liquid"
+        ]
+      },
+      {
+        "p": "What happens to ice when it gets warm?",
+        "opts": [
+          "It melts",
+          "It freezes more",
+          "It turns to steam right away"
+        ]
+      },
+      {
+        "p": "Water put in the freezer becomes…",
+        "opts": [
+          "ice",
+          "steam",
+          "juice"
+        ]
+      },
+      {
+        "p": "Boiling water makes…",
+        "v": "♨️",
+        "opts": [
+          "water vapor (a gas)",
+          "ice",
+          "rocks"
+        ]
+      },
+      {
+        "p": "Which one is a solid?",
+        "opts": [
+          "A pencil",
+          "Orange juice",
+          "Air"
+        ]
+      },
+      {
+        "p": "Heating and cooling can change matter from one…",
+        "opts": [
+          "state to another",
+          "color to a sound",
+          "animal to a plant"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Heating and Cooling",
+    "i": "🔥",
+    "std": "2-PS1-4",
+    "qs": [
+      {
+        "p": "What happens to ice when it gets warm?",
+        "v": "🧊",
+        "opts": [
+          "It melts into water",
+          "It gets bigger and harder",
+          "It turns into wood"
+        ]
+      },
+      {
+        "p": "What happens to water in the freezer?",
+        "opts": [
+          "It freezes into ice",
+          "It turns into milk",
+          "It disappears"
+        ]
+      },
+      {
+        "p": "Can melted chocolate become hard again?",
+        "v": "🍫",
+        "opts": [
+          "Yes, when it cools",
+          "No, never",
+          "Only if you add water"
+        ]
+      },
+      {
+        "p": "Can a cooked egg become a raw egg again?",
+        "v": "🍳",
+        "opts": [
+          "No",
+          "Yes, if you cool it",
+          "Yes, if you shake it"
+        ]
+      },
+      {
+        "p": "What happens when paper burns?",
+        "v": "🔥",
+        "opts": [
+          "It turns into ash and smoke",
+          "It turns into wood",
+          "It melts into water"
+        ]
+      },
+      {
+        "p": "Which change can be reversed?",
+        "opts": [
+          "Water freezing into ice",
+          "Baking a cake",
+          "Burning wood"
+        ]
+      },
+      {
+        "p": "Which change cannot be reversed?",
+        "v": "🍞",
+        "opts": [
+          "Toasting bread",
+          "Freezing juice",
+          "Melting butter"
+        ]
+      },
+      {
+        "p": "What can happen to crayons left in a very hot car?",
+        "v": "🖍️",
+        "opts": [
+          "They melt",
+          "They grow",
+          "They turn into paper"
+        ]
+      },
+      {
+        "p": "What makes a puddle of melted wax get hard again?",
+        "v": "🕯️",
+        "opts": [
+          "Cooling",
+          "Heating it more",
+          "Stirring it with a feather"
+        ]
+      },
+      {
+        "p": "Cake batter is baked in an oven. What happens?",
+        "v": "🎂",
+        "opts": [
+          "It becomes a cake that cannot turn back into batter",
+          "It turns back into eggs and flour",
+          "It turns into ice cream"
+        ]
+      },
+      {
+        "p": "Which change needs heat?",
+        "v": "🍿",
+        "opts": [
+          "Popcorn kernels popping",
+          "Water freezing into ice",
+          "A ball rolling"
+        ]
+      },
+      {
+        "p": "A snowman melts on a sunny day. What caused it?",
+        "v": "⛄☀️",
+        "opts": [
+          "Heat from the sun",
+          "Wind turning into ice",
+          "The moon"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🧊",
+        "say": "Ice melts in your hand. Heating and cooling can change things!",
+        "show": "🧊 + 🔥 → 💧"
+      },
+      {
+        "e": "🔥",
+        "say": "Heating can melt solids into liquids.",
+        "show": "🧈 butter + heat\n→ melts",
+        "try": {
+          "p": "Chocolate in the sun will…",
+          "opts": [
+            "melt",
+            "freeze",
+            "grow"
+          ]
+        }
+      },
+      {
+        "e": "❄️",
+        "say": "Cooling can freeze liquids into solids.",
+        "show": "💧 + cold → 🧊",
+        "try": {
+          "p": "Juice in a freezer becomes…",
+          "opts": [
+            "a solid",
+            "a gas",
+            "sand"
+          ]
+        }
+      },
+      {
+        "e": "🔄",
+        "say": "Some changes can go back. Ice to water, then water back to ice.",
+        "show": "🧊 ⇄ 💧",
+        "try": {
+          "p": "Can melted ice be frozen again?",
+          "opts": [
+            "yes",
+            "no",
+            "only once a year"
+          ]
+        }
+      },
+      {
+        "e": "🍳",
+        "say": "Some changes cannot go back. A cooked egg can’t become raw again.",
+        "show": "🥚 + 🔥 → 🍳 ✗ back",
+        "try": {
+          "p": "Which change can’t be undone?",
+          "opts": [
+            "baking a cake",
+            "freezing water",
+            "melting ice"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Heat and cold change materials, sometimes forever.",
+        "show": "🧊⇄💧  🥚→🍳 ✅"
+      }
+    ]
+  },
+  {
+    "t": "What Plants Need",
+    "i": "🌻",
+    "std": "2-LS2-1",
+    "qs": [
+      {
+        "p": "What do plants need to grow?",
+        "v": "🌱",
+        "opts": [
+          "Water and light",
+          "Candy and toys",
+          "Only darkness"
+        ]
+      },
+      {
+        "p": "What happens to a plant that gets no water?",
+        "v": "🥀",
+        "opts": [
+          "It wilts and can die",
+          "It grows faster",
+          "It turns blue"
+        ]
+      },
+      {
+        "p": "Why do plants need light?",
+        "opts": [
+          "To make their own food",
+          "To stay cold",
+          "To make noise"
+        ]
+      },
+      {
+        "p": "A plant is kept in a dark closet for weeks. What will likely happen?",
+        "opts": [
+          "It turns pale and weak",
+          "It grows big and green",
+          "It makes flowers faster"
+        ]
+      },
+      {
+        "p": "You test two plants. One gets water and one does not. Everything else is the same. What are you testing?",
+        "opts": [
+          "If plants need water",
+          "If plants like music",
+          "If plants can walk"
+        ]
+      },
+      {
+        "p": "In a fair test, what should stay the same?",
+        "opts": [
+          "Everything except the one thing you are testing",
+          "Nothing at all",
+          "Only the color of the pot"
+        ]
+      },
+      {
+        "p": "Where do plants get nutrients?",
+        "opts": [
+          "From the soil",
+          "From the moon",
+          "From the clouds"
+        ]
+      },
+      {
+        "p": "A plant's leaves are drooping and wilted. What does it most likely need?",
+        "v": "🥀",
+        "opts": [
+          "Water",
+          "Darkness",
+          "A toy"
+        ]
+      },
+      {
+        "p": "Which plant will grow best?",
+        "opts": [
+          "One with water, light, and soil",
+          "One in a dark box",
+          "One with no water"
+        ]
+      },
+      {
+        "p": "Which part of a plant takes in water from the soil?",
+        "opts": [
+          "The roots",
+          "The flowers",
+          "The fruit"
+        ]
+      },
+      {
+        "p": "Why do plants on a windowsill lean toward the window?",
+        "v": "🪴",
+        "opts": [
+          "They grow toward the light",
+          "They want to look outside",
+          "The glass pulls them"
+        ]
+      },
+      {
+        "p": "Plants make their own food using light, water, and what else?",
+        "opts": [
+          "Air",
+          "Plastic",
+          "Sand only"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🪴",
+        "say": "Why does a plant wilt in a dark closet? Plants need special things to grow!",
+        "show": "🪴 + ☀️💧 = 🌿"
+      },
+      {
+        "e": "☀️",
+        "say": "Plants need sunlight to make their food.",
+        "show": "☀️ → 🍃 food",
+        "try": {
+          "p": "A plant in the dark will…",
+          "opts": [
+            "grow weak",
+            "grow faster",
+            "turn blue"
+          ]
+        }
+      },
+      {
+        "e": "💧",
+        "say": "Plants need water. Roots soak it up.",
+        "show": "💧 → 🌱 roots → 🌿",
+        "try": {
+          "p": "Which part drinks water?",
+          "opts": [
+            "roots",
+            "petals",
+            "seeds"
+          ]
+        }
+      },
+      {
+        "e": "🧪",
+        "say": "Scientists test one thing at a time. Same plants, but one gets no water.",
+        "show": "🌿 water ✔ grows\n🥀 no water ✗",
+        "try": {
+          "p": "In a fair test you change…",
+          "opts": [
+            "one thing",
+            "everything",
+            "nothing"
+          ]
+        }
+      },
+      {
+        "e": "🌬️",
+        "say": "Plants also need air and space to grow.",
+        "show": "☀️ 💧 🌬️ 🟫 = 🌳",
+        "try": {
+          "p": "Which is NOT a plant need?",
+          "opts": [
+            "candy",
+            "water",
+            "light"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Light and water help plants grow strong.",
+        "show": "☀️ + 💧 → 🌳 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Seeds and Pollination",
+    "i": "🐝",
+    "std": "2-LS2-2",
+    "qs": [
+      {
+        "p": "What do bees carry from flower to flower?",
+        "v": "🐝🌸",
+        "opts": [
+          "Pollen",
+          "Rocks",
+          "Sand"
+        ]
+      },
+      {
+        "p": "What is pollination?",
+        "opts": [
+          "Moving pollen between flowers",
+          "Watering plants",
+          "Cutting leaves"
+        ]
+      },
+      {
+        "p": "What does pollination help flowers make?",
+        "opts": [
+          "Seeds and fruit",
+          "Roots",
+          "Rocks"
+        ]
+      },
+      {
+        "p": "How do birds help spread seeds?",
+        "v": "🐦🍒",
+        "opts": [
+          "They eat fruit and drop the seeds in new places",
+          "They plant seeds with shovels",
+          "They freeze the seeds"
+        ]
+      },
+      {
+        "p": "How do dandelion seeds travel?",
+        "v": "🌬️",
+        "opts": [
+          "On the wind",
+          "Through underground tunnels",
+          "On trains"
+        ]
+      },
+      {
+        "p": "Burrs stick to a dog's fur. How does that help the plant?",
+        "v": "🐕",
+        "opts": [
+          "The dog carries the seeds to new places",
+          "It keeps the dog warm",
+          "It makes the plant taller"
+        ]
+      },
+      {
+        "p": "A coconut can float. How does this help its seed spread?",
+        "v": "🥥🌊",
+        "opts": [
+          "Water carries it to new places",
+          "It sinks to the bottom",
+          "It makes it heavier"
+        ]
+      },
+      {
+        "p": "Which animal helps pollinate flowers?",
+        "v": "🦋",
+        "opts": [
+          "A butterfly",
+          "A goldfish",
+          "A worm"
+        ]
+      },
+      {
+        "p": "Squirrels bury nuts and forget some of them. What can happen?",
+        "v": "🐿️",
+        "opts": [
+          "New trees can grow",
+          "The nuts turn into rocks",
+          "The squirrel turns into a tree"
+        ]
+      },
+      {
+        "p": "Why do many flowers have bright colors and sweet smells?",
+        "v": "🌺",
+        "opts": [
+          "To attract pollinators",
+          "To scare away all animals",
+          "To keep warm"
+        ]
+      },
+      {
+        "p": "You build a model bee out of a fuzzy pipe cleaner. What should it be able to do?",
+        "opts": [
+          "Pick up and move pollen",
+          "Fly to the moon",
+          "Make real honey"
+        ]
+      },
+      {
+        "p": "Why is it good for seeds to move away from the parent plant?",
+        "opts": [
+          "They get more space, light, and water",
+          "They get lonely",
+          "They need to be cold"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🐝",
+        "say": "Bees buzz from flower to flower. They help plants make seeds!",
+        "show": "🐝 → 🌸 → 🌸"
+      },
+      {
+        "e": "🌼",
+        "say": "Pollen is a fine powder made by flowers, often yellow. Plants need it moved to make seeds.",
+        "show": "🌼 pollen ✨",
+        "try": {
+          "p": "What is pollen?",
+          "opts": [
+            "fine flower powder",
+            "a leaf",
+            "a root"
+          ]
+        }
+      },
+      {
+        "e": "🐝",
+        "say": "Bees and butterflies carry pollen from one flower to another. That is pollination.",
+        "show": "🌸 → 🐝 → 🌸\npollen moves",
+        "try": {
+          "p": "Moving pollen between flowers is…",
+          "opts": [
+            "pollination",
+            "raining",
+            "melting"
+          ]
+        }
+      },
+      {
+        "e": "🌬️",
+        "say": "Seeds travel to new places. Wind blows them, animals carry them.",
+        "show": "🌬️ dandelion seeds\n🐿️ buries acorns",
+        "try": {
+          "p": "How do dandelion seeds travel?",
+          "opts": [
+            "wind",
+            "swimming",
+            "walking"
+          ]
+        }
+      },
+      {
+        "e": "🧷",
+        "say": "Some seeds are sticky or hooked and ride on fur.",
+        "show": "🌰 hooks → 🐕 fur",
+        "try": {
+          "p": "A burr sticks to a dog. This helps the seed…",
+          "opts": [
+            "travel",
+            "melt",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Awesome! Animals and wind help plants make and spread seeds.",
+        "show": "🐝🌸 → 🌰 → 🌱 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Habitats",
+    "i": "🏞️",
+    "std": "2-LS4-1",
+    "qs": [
+      {
+        "p": "What is a habitat?",
+        "opts": [
+          "The place where a living thing lives",
+          "A type of food",
+          "A weather tool"
+        ]
+      },
+      {
+        "p": "What does a habitat give animals?",
+        "opts": [
+          "Food, water, and shelter",
+          "Only toys",
+          "Only snow"
+        ]
+      },
+      {
+        "p": "Which animal lives in the desert?",
+        "v": "🏜️",
+        "opts": [
+          "A camel",
+          "A whale",
+          "A penguin"
+        ]
+      },
+      {
+        "p": "Which animal lives in the ocean?",
+        "v": "🌊",
+        "opts": [
+          "A shark",
+          "A camel",
+          "A squirrel"
+        ]
+      },
+      {
+        "p": "Which habitat is very cold and icy?",
+        "v": "❄️",
+        "opts": [
+          "The Arctic",
+          "The desert",
+          "The rainforest"
+        ]
+      },
+      {
+        "p": "Where would you find lots of rain and many tall trees?",
+        "opts": [
+          "A rainforest",
+          "A desert",
+          "A frozen lake"
+        ]
+      },
+      {
+        "p": "What does biodiversity mean?",
+        "opts": [
+          "Many different kinds of living things",
+          "Only one kind of animal",
+          "A kind of rock"
+        ]
+      },
+      {
+        "p": "Which place has the most kinds of living things?",
+        "opts": [
+          "A rainforest",
+          "A parking lot",
+          "A sandy desert"
+        ]
+      },
+      {
+        "p": "Why can't a fish live in the desert?",
+        "v": "🐟🏜️",
+        "opts": [
+          "It needs water to live",
+          "It is too big",
+          "It does not like the color of sand"
+        ]
+      },
+      {
+        "p": "A polar bear has thick fur. Which habitat fits it best?",
+        "v": "🐻❄️",
+        "opts": [
+          "The cold Arctic",
+          "A hot desert",
+          "A warm pond"
+        ]
+      },
+      {
+        "p": "Which animals could live in a pond habitat?",
+        "v": "🐸",
+        "opts": [
+          "Frogs and ducks",
+          "Camels",
+          "Polar bears"
+        ]
+      },
+      {
+        "p": "You compare a forest and a desert. What is true?",
+        "opts": [
+          "They have different kinds of plants and animals",
+          "They have exactly the same animals",
+          "Neither one has any life"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🏞️",
+        "say": "Every living thing has a home called a habitat. Let’s visit some!",
+        "show": "🌊 🌵 🌲 🧊"
+      },
+      {
+        "e": "🌊",
+        "say": "Ocean habitats have salty water. Fish and whales live there.",
+        "show": "🌊 🐟 🐋 🐙",
+        "try": {
+          "p": "Where does a whale live?",
+          "opts": [
+            "ocean",
+            "desert",
+            "forest"
+          ]
+        }
+      },
+      {
+        "e": "🌵",
+        "say": "Deserts are dry and hot. Camels and cactus can save water.",
+        "show": "🌵 🐪 🦎 ☀️",
+        "try": {
+          "p": "Which lives in a desert?",
+          "opts": [
+            "camel",
+            "penguin",
+            "fish"
+          ]
+        }
+      },
+      {
+        "e": "🌲",
+        "say": "Forests have many trees. Owls, deer and squirrels live there.",
+        "show": "🌲 🦉 🦌 🐿️",
+        "try": {
+          "p": "Which habitat has many trees?",
+          "opts": [
+            "forest",
+            "ocean",
+            "desert"
+          ]
+        }
+      },
+      {
+        "e": "🧊",
+        "say": "Polar habitats are icy. Polar bears have thick fur to stay warm.",
+        "show": "🧊 🐻‍❄️ 🦭 Arctic",
+        "try": {
+          "p": "Why do polar bears have thick fur?",
+          "opts": [
+            "to stay warm",
+            "to swim fast",
+            "to hide food"
+          ]
+        }
+      },
+      {
+        "e": "🔢",
+        "say": "Each habitat has many kinds of plants and animals. We call this diversity.",
+        "show": "🌳 + 🐦🐿️🐛🦌 = many",
+        "try": {
+          "p": "A rainforest has … kinds of living things",
+          "opts": [
+            "many",
+            "one",
+            "none"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Different habitats hold different living things.",
+        "show": "🌊🌵🌲🧊 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Earth Changes and Water",
+    "i": "🌊",
+    "std": "2-ESS1-1, 2-ESS2-2, 2-ESS2-3",
+    "qs": [
+      {
+        "p": "Which Earth change happens fast?",
+        "opts": [
+          "An earthquake",
+          "A canyon forming",
+          "A mountain wearing down"
+        ]
+      },
+      {
+        "p": "Which change happens slowly, over many years?",
+        "opts": [
+          "A river carving a canyon",
+          "A volcano erupting",
+          "A landslide"
+        ]
+      },
+      {
+        "p": "What can slowly wear away rock?",
+        "opts": [
+          "Wind and water",
+          "Colors in sunlight",
+          "Birdsong"
+        ]
+      },
+      {
+        "p": "How can plant roots help a hillside?",
+        "v": "🌿",
+        "opts": [
+          "They hold the soil in place",
+          "They make the soil blow away",
+          "They make floods bigger"
+        ]
+      },
+      {
+        "p": "Why do people build flood walls near rivers?",
+        "opts": [
+          "To keep floods away from towns",
+          "To make rivers bigger",
+          "To grow fish"
+        ]
+      },
+      {
+        "p": "What does a map show?",
+        "v": "🗺️",
+        "opts": [
+          "The shapes of land and water",
+          "What people are thinking",
+          "What you ate for lunch"
+        ]
+      },
+      {
+        "p": "Where is most of Earth's water?",
+        "opts": [
+          "In the oceans",
+          "In rivers",
+          "In bathtubs"
+        ]
+      },
+      {
+        "p": "What is ocean water like?",
+        "v": "🌊",
+        "opts": [
+          "Salty",
+          "Sweet like juice",
+          "Always frozen"
+        ]
+      },
+      {
+        "p": "Where can you find water as solid ice?",
+        "v": "🧊",
+        "opts": [
+          "In glaciers near the poles",
+          "In hot deserts",
+          "Inside a volcano"
+        ]
+      },
+      {
+        "p": "On a map, what does a long, wavy blue line usually show?",
+        "opts": [
+          "A river",
+          "A road",
+          "A mountain"
+        ]
+      },
+      {
+        "p": "What happens to a sand castle when waves hit it?",
+        "v": "🏖️",
+        "opts": [
+          "The water washes it away",
+          "It grows taller",
+          "It turns into rock"
+        ]
+      },
+      {
+        "p": "Which landform is very tall land with a peak at the top?",
+        "v": "⛰️",
+        "opts": [
+          "A mountain",
+          "A valley",
+          "A lake"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "e": "🌋",
+        "say": "Earth changes! Some changes are fast, some take very long.",
+        "show": "🌋 fast  ⛰️ slow"
+      },
+      {
+        "e": "⚡",
+        "say": "Fast changes happen in minutes or days, like volcanoes and earthquakes.",
+        "show": "🌋 eruption\n💥 earthquake",
+        "try": {
+          "p": "Which is a fast change?",
+          "opts": [
+            "earthquake",
+            "canyon forming",
+            "mountain growing"
+          ]
+        }
+      },
+      {
+        "e": "🐢",
+        "say": "Slow changes take thousands of years, like a river carving a canyon.",
+        "show": "🏞️ river → 🏜️ canyon",
+        "try": {
+          "p": "A canyon forms…",
+          "opts": [
+            "very slowly",
+            "in one day",
+            "in one hour"
+          ]
+        }
+      },
+      {
+        "e": "🧱",
+        "say": "People slow erosion with walls, plants and fences.",
+        "show": "🌊 → 🧱 wall → 🏠 safe",
+        "try": {
+          "p": "Planting grass on a hill helps…",
+          "opts": [
+            "stop soil washing away",
+            "make rain",
+            "melt snow"
+          ]
+        }
+      },
+      {
+        "e": "🗺️",
+        "say": "Maps show land and water: oceans, rivers, lakes and mountains.",
+        "show": "🗺️ 🟦 water 🟩 land",
+        "try": {
+          "p": "On a map, blue usually means…",
+          "opts": [
+            "water",
+            "mountains",
+            "roads"
+          ]
+        }
+      },
+      {
+        "e": "💧",
+        "say": "Water can be solid ice or liquid water. Oceans are salty, rivers are fresh.",
+        "show": "🧊 solid  💧 liquid\n🌊 salty",
+        "try": {
+          "p": "Most of Earth’s water is in…",
+          "opts": [
+            "oceans",
+            "rivers",
+            "clouds"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Super! Earth changes fast and slow, and water is everywhere.",
+        "show": "🌋🏞️💧 ✅"
+      }
+    ]
+  },
+  {
+    "t": "Rocks and Soil",
+    "i": "🪨",
+    "std": "2-PS1-1, 2-ESS1-1",
+    "steps": [
+      {
+        "e": "🏖️",
+        "say": "Sand at the beach was once big rock! Rocks change slowly over a long time.",
+        "show": "🪨 → 🪨 small → 🏖️ sand"
+      },
+      {
+        "e": "🪨",
+        "say": "Rocks are hard and nonliving. They come in many colors, sizes and textures.",
+        "show": "🪨 rough  ⚪ smooth\nbig 🪨 small ·",
+        "try": {
+          "p": "Rocks are…",
+          "opts": [
+            "nonliving",
+            "living",
+            "animals"
+          ]
+        }
+      },
+      {
+        "e": "💨",
+        "say": "Wind and water rub rocks for many years and break them into smaller pieces.",
+        "show": "🌊 + 🪨 → pebbles → sand",
+        "try": {
+          "p": "What slowly breaks rocks into sand?",
+          "opts": [
+            "wind and water",
+            "sunglasses",
+            "birds singing"
+          ]
+        }
+      },
+      {
+        "e": "🌱",
+        "say": "Soil is tiny rock bits mixed with old leaves, water and air. Plants grow in soil.",
+        "show": "🪨 bits + 🍂 + 💧 = soil 🌱",
+        "try": {
+          "p": "Soil has tiny bits of…",
+          "opts": [
+            "rock",
+            "plastic",
+            "glass"
+          ]
+        }
+      },
+      {
+        "e": "🪱",
+        "say": "Worms dig tunnels that let air and water into soil. They help plants grow.",
+        "show": "🪱 tunnels → 🌬️💧 → 🌱",
+        "try": {
+          "p": "Worms help soil by…",
+          "opts": [
+            "making tunnels",
+            "eating rocks",
+            "making it dry"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great digging! Rocks break into sand, and soil helps plants grow.",
+        "show": "🪨 → sand → soil → 🌱 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Are rocks living or nonliving?",
+        "v": "🪨",
+        "opts": [
+          "Nonliving",
+          "Living",
+          "Both"
+        ]
+      },
+      {
+        "p": "What slowly breaks big rocks into small pieces?",
+        "opts": [
+          "Wind and water",
+          "Toys",
+          "Clouds of birds"
+        ]
+      },
+      {
+        "p": "Sand is made of…",
+        "v": "🏖️",
+        "opts": [
+          "tiny bits of rock",
+          "sugar",
+          "salt only"
+        ]
+      },
+      {
+        "p": "Soil is a mix of rock bits, water, air and…",
+        "opts": [
+          "old plant and animal parts",
+          "glass",
+          "metal"
+        ]
+      },
+      {
+        "p": "What grows in soil?",
+        "opts": [
+          "Plants",
+          "Rocks",
+          "Clouds"
+        ]
+      },
+      {
+        "p": "How do worms help soil?",
+        "v": "🪱",
+        "opts": [
+          "They dig tunnels for air and water",
+          "They make it hard",
+          "They dry it out"
+        ]
+      },
+      {
+        "p": "Does it take a short or long time for rock to turn into sand?",
+        "opts": [
+          "A very long time",
+          "One second",
+          "One hour"
+        ]
+      },
+      {
+        "p": "A smooth river pebble got smooth because…",
+        "opts": [
+          "water rubbed it",
+          "someone painted it",
+          "it grew"
+        ]
+      },
+      {
+        "p": "Which is a property we can use to sort rocks?",
+        "opts": [
+          "Color",
+          "Smell of flowers",
+          "Its name"
+        ]
+      },
+      {
+        "p": "Rock pieces from biggest to smallest:",
+        "opts": [
+          "Boulder, pebble, sand",
+          "Sand, pebble, boulder",
+          "Pebble, sand, boulder"
+        ]
+      },
+      {
+        "p": "Old leaves in the soil give plants…",
+        "v": "🍂",
+        "opts": [
+          "nutrients (minerals)",
+          "rocks",
+          "light"
+        ]
+      },
+      {
+        "p": "Soil is important because…",
+        "opts": [
+          "plants grow in it",
+          "it makes rain",
+          "it is shiny"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Stopping Erosion: Compare Solutions",
+    "i": "🧱",
+    "std": "2-ESS2-1, K-2-ETS1-3",
+    "steps": [
+      {
+        "e": "🏠⛰️",
+        "say": "A house sits on a hill. Every rain washes a bit of soil away. How can we help?",
+        "show": "🌧️ → ⛰️ soil slides → 🏠 😟"
+      },
+      {
+        "e": "🌊💨",
+        "say": "Erosion is when water or wind carries soil and rock away. It can damage land and homes.",
+        "show": "💧💨 + 🟫 soil → moved away",
+        "try": {
+          "p": "Erosion is when soil is…",
+          "opts": [
+            "carried away",
+            "made of candy",
+            "growing taller"
+          ]
+        }
+      },
+      {
+        "e": "🌿🧱",
+        "say": "People use different solutions: plants, walls, fences and rocks along the shore.",
+        "show": "🌿 grass  🧱 wall  🪵 fence  🪨 rocks",
+        "try": {
+          "p": "Which can hold soil in place?",
+          "opts": [
+            "grass roots",
+            "a toy car",
+            "a cloud"
+          ]
+        }
+      },
+      {
+        "e": "🧪⛰️",
+        "say": "Test it! Pour water on a bare sand hill and a hill covered with grass. Compare.",
+        "show": "bare hill: 🟫 washes away\ngrass hill: 🌿 stays",
+        "try": {
+          "p": "Which hill loses less soil?",
+          "opts": [
+            "the grass hill",
+            "the bare hill",
+            "both lose the same"
+          ]
+        }
+      },
+      {
+        "e": "⚖️🤔",
+        "say": "Each solution has good and bad sides. A wall works fast but costs a lot. Plants are cheap but grow slowly.",
+        "show": "🧱 strong, costly\n🌿 cheap, slow to grow",
+        "try": {
+          "p": "A good side of planting grass is…",
+          "opts": [
+            "it costs little",
+            "it grows in one hour",
+            "it never needs water"
+          ]
+        }
+      },
+      {
+        "e": "🌬️🌲",
+        "say": "Wind erosion can be slowed too. Rows of trees or fences block the wind.",
+        "show": "💨 → 🌲🌲🌲 → 🌾 safe"
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Compare solutions, test them, and pick the one that fits the problem best.",
+        "show": "🌿 vs 🧱 → best fit ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is erosion?",
+        "opts": [
+          "Water or wind carrying soil and rock away",
+          "Rocks growing bigger",
+          "Soil turning into water"
+        ]
+      },
+      {
+        "v": "🌿",
+        "p": "How do plant roots stop erosion?",
+        "opts": [
+          "They hold the soil in place",
+          "They make soil blow away",
+          "They make it rain"
+        ]
+      },
+      {
+        "p": "Water was poured on a bare hill and a grassy hill. The bare hill lost more soil. What does this show?",
+        "opts": [
+          "Grass helps stop erosion",
+          "Grass causes erosion",
+          "Water does nothing"
+        ]
+      },
+      {
+        "p": "Which works better on a steep hill that needs help right away?",
+        "opts": [
+          "A strong wall",
+          "A seed planted today",
+          "A paper fence"
+        ]
+      },
+      {
+        "p": "What is a bad side of building a wall?",
+        "opts": [
+          "It can cost a lot",
+          "It holds soil",
+          "It is strong"
+        ]
+      },
+      {
+        "p": "What is a bad side of planting grass?",
+        "opts": [
+          "It takes time to grow",
+          "It costs too much",
+          "It is made of metal"
+        ]
+      },
+      {
+        "v": "💨🌲",
+        "p": "How can rows of trees help a farm?",
+        "opts": [
+          "They block wind that blows soil away",
+          "They bring more wind",
+          "They melt the soil"
+        ]
+      },
+      {
+        "v": "🌊🪨",
+        "p": "Big rocks are put along a beach. Why?",
+        "opts": [
+          "To slow waves from washing sand away",
+          "To make waves bigger",
+          "To warm the water"
+        ]
+      },
+      {
+        "p": "Why do engineers compare more than one solution?",
+        "opts": [
+          "To find the one that works best",
+          "To make the job longer",
+          "Because one is always broken"
+        ]
+      },
+      {
+        "p": "In a fair test of two solutions, what should be the same?",
+        "opts": [
+          "The amount of water poured",
+          "The color of the soil only",
+          "Nothing"
+        ]
+      },
+      {
+        "p": "Which can cause erosion?",
+        "opts": [
+          "Rain and wind",
+          "Sunshine on a rock",
+          "Snow sitting still"
+        ]
+      },
+      {
+        "p": "A town has little money and lots of time. Which solution might they pick?",
+        "opts": [
+          "Planting grass and trees",
+          "Building a huge concrete wall",
+          "Doing nothing ever"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Landforms and Maps",
+    "i": "🗺️",
+    "std": "2-ESS2-2, 2-ESS2-3",
+    "steps": [
+      {
+        "e": "⛰️",
+        "say": "Have you seen mountains or the beach? These are shapes of the land.",
+        "show": "⛰️ 🏖️ 🏜️ = landforms"
+      },
+      {
+        "e": "🏔️",
+        "say": "A mountain is very high land. A hill is lower and rounder. A valley is low land between them.",
+        "show": "🏔️ high  ⛰️ hill  ⛰️⬇️⛰️ valley",
+        "try": {
+          "p": "The highest landform is a…",
+          "opts": [
+            "mountain",
+            "valley",
+            "plain"
+          ]
+        }
+      },
+      {
+        "e": "🏜️",
+        "say": "A plain is wide flat land. A desert is dry land with very little rain.",
+        "show": "🏜️ desert = dry 🌵\n🌾 plain = flat",
+        "try": {
+          "p": "Dry land with little rain is a…",
+          "opts": [
+            "desert",
+            "lake",
+            "ocean"
+          ]
+        }
+      },
+      {
+        "e": "🌊",
+        "say": "Water can be salty oceans, or fresh rivers and lakes. The Nile is a river!",
+        "show": "🌊 ocean = salty\n🏞️ river, lake = fresh",
+        "try": {
+          "p": "Ocean water is…",
+          "opts": [
+            "salty",
+            "sweet",
+            "frozen always"
+          ]
+        }
+      },
+      {
+        "e": "🗺️",
+        "say": "A map shows land and water from above. Blue means water, and a key explains the symbols.",
+        "show": "🗺️ blue = water 💧\nkey 🔑 = symbols",
+        "try": {
+          "p": "On a map, water is usually…",
+          "opts": [
+            "blue",
+            "red",
+            "black"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Well done! You know landforms and how maps show them.",
+        "show": "⛰️ 🏜️ 🌊 → 🗺️ ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What is a very high landform called?",
+        "opts": [
+          "Mountain",
+          "Plain",
+          "Valley"
+        ]
+      },
+      {
+        "p": "Low land between hills or mountains is a…",
+        "opts": [
+          "valley",
+          "peak",
+          "island"
+        ]
+      },
+      {
+        "p": "A dry place with very little rain is a…",
+        "v": "🌵",
+        "opts": [
+          "desert",
+          "river",
+          "ocean"
+        ]
+      },
+      {
+        "p": "Which water is salty?",
+        "opts": [
+          "Ocean",
+          "River",
+          "Rain"
+        ]
+      },
+      {
+        "p": "The Nile is a…",
+        "opts": [
+          "river",
+          "mountain",
+          "desert"
+        ]
+      },
+      {
+        "p": "Wide, flat land is called a…",
+        "v": "🌾",
+        "opts": [
+          "plain",
+          "mountain",
+          "canyon"
+        ]
+      },
+      {
+        "p": "Land with water all around it is an…",
+        "v": "🏝️",
+        "opts": [
+          "island",
+          "valley",
+          "desert"
+        ]
+      },
+      {
+        "p": "What does a map show?",
+        "opts": [
+          "Land and water from above",
+          "Only the sky",
+          "Only animals"
+        ]
+      },
+      {
+        "p": "On a map, what color usually shows water?",
+        "opts": [
+          "Blue",
+          "Brown",
+          "Yellow"
+        ]
+      },
+      {
+        "p": "What explains the symbols on a map?",
+        "opts": [
+          "The key",
+          "The title only",
+          "The paper"
+        ]
+      },
+      {
+        "p": "Which landform is lower and rounder than a mountain?",
+        "opts": [
+          "Hill",
+          "Ocean",
+          "Plain"
+        ]
+      },
+      {
+        "p": "Lakes and rivers usually have…",
+        "opts": [
+          "fresh water",
+          "salt water like the sea",
+          "no water"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Where Water Is Found",
+    "i": "🧊",
+    "std": "2-ESS2-3",
+    "steps": [
+      {
+        "e": "🌍💧",
+        "say": "Look at a globe. So much blue! Water covers most of our Earth.",
+        "show": "🌍 mostly 🟦 water"
+      },
+      {
+        "e": "🌊🧂",
+        "say": "Most of Earth’s water is in the oceans. Ocean water is salty, so we cannot drink it.",
+        "show": "🌊 oceans = salty 🧂",
+        "try": {
+          "p": "Most of Earth’s water is in…",
+          "opts": [
+            "oceans",
+            "puddles",
+            "clouds"
+          ]
+        }
+      },
+      {
+        "e": "🏞️🚰",
+        "say": "Fresh water is in rivers, lakes, ponds and under the ground. This is the water we drink.",
+        "show": "🏞️ lake  〰️ river  ⬇️ underground",
+        "try": {
+          "p": "Which has fresh water?",
+          "opts": [
+            "a lake",
+            "the ocean",
+            "a salty sea"
+          ]
+        }
+      },
+      {
+        "e": "🧊🏔️",
+        "say": "Water can be solid. Ice and snow sit on cold mountains and near the North and South Poles.",
+        "show": "🏔️ snow  🧊 glaciers  ❄️ poles",
+        "try": {
+          "p": "Water as a solid is…",
+          "opts": [
+            "ice",
+            "rain",
+            "a river"
+          ]
+        }
+      },
+      {
+        "e": "🗺️🔵",
+        "say": "On a map, we find water by its blue color. White can show ice and snow.",
+        "show": "🗺️ 🟦 water  ⬜ ice",
+        "try": {
+          "p": "On a map, oceans are usually…",
+          "opts": [
+            "blue",
+            "red",
+            "brown"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "Great! Water is found in oceans, rivers, lakes and ice, as a liquid or a solid.",
+        "show": "💧 liquid + 🧊 solid = Earth’s water ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "Where is most of Earth’s water?",
+        "opts": [
+          "In the oceans",
+          "In rivers",
+          "In lakes"
+        ]
+      },
+      {
+        "v": "🌊",
+        "p": "What is ocean water like?",
+        "opts": [
+          "Salty",
+          "Fresh and sweet",
+          "Always frozen"
+        ]
+      },
+      {
+        "p": "Which is a body of fresh water?",
+        "opts": [
+          "A lake",
+          "An ocean",
+          "A salty sea"
+        ]
+      },
+      {
+        "v": "🧊",
+        "p": "Water in a glacier is…",
+        "opts": [
+          "solid",
+          "a gas",
+          "a liquid"
+        ]
+      },
+      {
+        "p": "Where can you find lots of ice and snow?",
+        "opts": [
+          "Near the North and South Poles",
+          "In a hot desert",
+          "In a warm bathtub"
+        ]
+      },
+      {
+        "p": "Which water is liquid?",
+        "opts": [
+          "A flowing river",
+          "A glacier",
+          "A snowball"
+        ]
+      },
+      {
+        "v": "🗺️",
+        "p": "What color usually shows water on a map?",
+        "opts": [
+          "Blue",
+          "Green",
+          "Yellow"
+        ]
+      },
+      {
+        "p": "Why can’t people drink ocean water?",
+        "opts": [
+          "It is too salty",
+          "It is too cold",
+          "It is too blue"
+        ]
+      },
+      {
+        "p": "A pond freezes in winter. What state is its water now?",
+        "opts": [
+          "Solid",
+          "Gas",
+          "Liquid"
+        ]
+      },
+      {
+        "p": "Where can water be hiding that we cannot see?",
+        "opts": [
+          "Under the ground",
+          "Inside rocks on the moon",
+          "In the sun"
+        ]
+      },
+      {
+        "v": "〰️",
+        "p": "A long, wavy blue line on a map is usually a…",
+        "opts": [
+          "river",
+          "road",
+          "mountain"
+        ]
+      },
+      {
+        "p": "Water on Earth can be found as…",
+        "opts": [
+          "a liquid or a solid",
+          "only a solid",
+          "only a liquid"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "Engineering Design",
+    "i": "🛠️",
+    "std": "K-2-ETS1-1, K-2-ETS1-2, K-2-ETS1-3",
+    "steps": [
+      {
+        "e": "🧸",
+        "say": "Your toy fell behind the bed. How can you get it? Engineers solve problems like this!",
+        "show": "❓ problem → 💡 idea → 🛠️ build"
+      },
+      {
+        "e": "❓",
+        "say": "Step one: ask. What is the problem? What do we need?",
+        "show": "❓ Ask: what is the problem?",
+        "try": {
+          "p": "The first step is to…",
+          "opts": [
+            "ask about the problem",
+            "build right away",
+            "give up"
+          ]
+        }
+      },
+      {
+        "e": "💡",
+        "say": "Step two: imagine many ideas. Then draw a plan.",
+        "show": "💡💡💡 → ✏️ plan",
+        "try": {
+          "p": "Before building, engineers…",
+          "opts": [
+            "draw a plan",
+            "throw things",
+            "sleep"
+          ]
+        }
+      },
+      {
+        "e": "🛠️",
+        "say": "Step three: build it and test it. Does it work?",
+        "show": "🛠️ build → 🧪 test",
+        "try": {
+          "p": "After building, engineers…",
+          "opts": [
+            "test it",
+            "hide it",
+            "break it"
+          ]
+        }
+      },
+      {
+        "e": "🔁",
+        "say": "If it does not work well, make it better and test again. Mistakes help us learn!",
+        "show": "❌ → 🔧 improve → ✅",
+        "try": {
+          "p": "Your bridge falls down. You should…",
+          "opts": [
+            "improve it and try again",
+            "quit",
+            "cry and stop"
+          ]
+        }
+      },
+      {
+        "e": "⭐",
+        "say": "You are an engineer! Ask, imagine, plan, build, test, improve.",
+        "show": "❓→💡→✏️→🛠️→🧪→🔧 ✅"
+      }
+    ],
+    "qs": [
+      {
+        "p": "What do engineers do?",
+        "opts": [
+          "Design things to solve problems",
+          "Only paint pictures",
+          "Only sing songs"
+        ]
+      },
+      {
+        "p": "What is the first step in design?",
+        "opts": [
+          "Ask what the problem is",
+          "Test it",
+          "Throw it away"
+        ]
+      },
+      {
+        "p": "After you imagine ideas, you…",
+        "opts": [
+          "draw a plan",
+          "stop",
+          "forget them"
+        ]
+      },
+      {
+        "p": "Why do engineers test what they build?",
+        "opts": [
+          "To see if it works",
+          "To make it dirty",
+          "To lose it"
+        ]
+      },
+      {
+        "p": "Your paper boat sinks. What should you do?",
+        "v": "⛵",
+        "opts": [
+          "Improve it and test again",
+          "Give up",
+          "Never build again"
+        ]
+      },
+      {
+        "p": "Mistakes help engineers…",
+        "opts": [
+          "learn and improve",
+          "stop working",
+          "go home"
+        ]
+      },
+      {
+        "p": "A drawing that shows how to build something is a…",
+        "v": "✏️",
+        "opts": [
+          "plan",
+          "map of stars",
+          "song"
+        ]
+      },
+      {
+        "p": "Two designs solve the same problem. How can you pick the best one?",
+        "opts": [
+          "Test both and compare",
+          "Pick the prettiest name",
+          "Pick neither"
+        ]
+      },
+      {
+        "p": "Which is a problem an engineer could solve?",
+        "opts": [
+          "Keeping a drink cold",
+          "Making the sun bigger",
+          "Stopping all rain on Earth"
+        ]
+      },
+      {
+        "p": "What comes after build?",
+        "opts": [
+          "Test",
+          "Ask",
+          "Imagine"
+        ]
+      },
+      {
+        "p": "You need to carry water to a plant. Which tool is a good design?",
+        "v": "🌱",
+        "opts": [
+          "A cup with no holes",
+          "A cup full of holes",
+          "A paper towel"
+        ]
+      },
+      {
+        "p": "The design steps are a…",
+        "opts": [
+          "cycle you can repeat",
+          "one-time trick",
+          "race"
+        ]
+      }
+    ]
+  }
 ]

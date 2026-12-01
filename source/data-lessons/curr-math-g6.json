@@ -1,47 +1,3473 @@
 [
-{"t":"Ratios and Rates","steps":[
-{"e":"🥤","say":"A recipe uses 2 cups juice for every 3 cups water. That is a ratio!","show":"🧃🧃 : 💧💧💧\n2 : 3"},
-{"e":"⚖️","say":"A ratio compares two amounts. Write it 2:3, 2 to 3, or 2/3.","show":"4 cats : 6 dogs\n= 4:6 = 2:3","try":{"p":"5 boys, 7 girls. Ratio boys to girls?","opts":["5:7","7:5","5:12"]}},
-{"e":"📋","say":"Equivalent ratios grow together. Use a table.","show":"2:3 → 4:6 → 6:9","try":{"p":"Which equals 3:4?","opts":["9:12","6:7","4:3"]}},
-{"e":"🚗","say":"A rate compares different units, like miles per hour.","show":"120 miles in 2 h\n= 60 mi per h","try":{"p":"$12 for 4 pens. Price per pen?","opts":["$3","$4","$48"]}},
-{"e":"1️⃣","say":"A unit rate is the amount for one. It helps compare deals.","show":"$6 for 3 = $2 each\n$10 for 4 = $2.50 each","try":{"p":"Better deal?","opts":["$6 for 3","$10 for 4","same"]}},
-{"e":"⭐","say":"Great! Ratios compare, rates use per, unit rate means per one.","show":"300 words in 5 min\n= 60 per min ✅"}]},
-{"t":"Percents","steps":[
-{"e":"🏷️","say":"A sign says 25% off! Percent means out of 100.","show":"25% = 25/100"},
-{"e":"💯","say":"Percent is a ratio out of 100.","show":"50% = 50/100 = 1/2\n10% = 0.1","try":{"p":"75% as a fraction","opts":["3/4","7/5","1/75"]}},
-{"e":"🔢","say":"Find 10% by dividing by 10. Build other percents from it.","show":"10% of 80 = 8\n30% of 80 = 24","try":{"p":"10% of 50 = ?","opts":["5","10","50"]}},
-{"e":"✖️","say":"Or change the percent to a decimal and multiply.","show":"25% of 60\n0.25 × 60 = 15","try":{"p":"50% of 46 = ?","opts":["23","50","92"]}},
-{"e":"🔍","say":"Find the whole from a part: if 20% is 8, then 100% is 40.","show":"20% = 8\n×5 → 100% = 40","try":{"p":"10% is 7. What is 100%?","opts":["70","17","700"]}},
-{"e":"⭐","say":"Super! Percent means per 100. Use 10% or decimals.","show":"20% of 150 = 30 ✅"}]},
-{"t":"Negative Numbers","steps":[
-{"e":"🌡️","say":"Cold days can be below zero. Numbers less than zero are negative!","show":"🌡️ −5°C"},
-{"e":"📏","say":"On a number line, negatives are left of zero.","show":"−3 −2 −1 0 1 2 3","try":{"p":"Which is further left: −4 or 2?","opts":["−4","2","same"]}},
-{"e":"🪞","say":"Opposites are the same distance from 0, on different sides.","show":"−6 and 6\nboth 6 from 0","try":{"p":"Opposite of −9?","opts":["9","−9","0"]}},
-{"e":"⚖️","say":"Farther left means smaller. So −8 is less than −2.","show":"−8 < −2","try":{"p":"Which is greater: −1 or −10?","opts":["−1","−10","same"]}},
-{"e":"📐","say":"Absolute value is distance from 0. It is never negative.","show":"|−7| = 7\n|7| = 7","try":{"p":"|−12| = ?","opts":["12","−12","0"]}},
-{"e":"🗺️","say":"Points can be in all four quadrants of the coordinate plane.","show":"(−3, 2) → 3 left, 2 up","try":{"p":"(4, −1) means…","opts":["4 right, 1 down","4 left, 1 up","1 right, 4 down"]}},
-{"e":"⭐","say":"Great! Left is less, opposites match, absolute value is distance.","show":"−5 < 0 < 5 ✅"}]},
-{"t":"Expressions and Equations","steps":[
-{"e":"📦","say":"A mystery box holds a number. Letters like x stand for unknowns!","show":"📦 + 3 = 10"},
-{"e":"🔤","say":"A variable is a letter for a number. 3n means 3 times n.","show":"n = 4\n3n + 2 = 14","try":{"p":"If x = 5, 2x = ?","opts":["10","25","7"]}},
-{"e":"✍️","say":"Turn words into expressions.","show":"5 more than y → y + 5\ntwice k → 2k","try":{"p":"7 less than m","opts":["m − 7","7 − m","7m"]}},
-{"e":"🧩","say":"Combine like terms and use the distributive property.","show":"3(x + 2) = 3x + 6\n2a + 5a = 7a","try":{"p":"4(y + 1) = ?","opts":["4y + 4","4y + 1","5y"]}},
-{"e":"⚖️","say":"An equation is balanced. Do the opposite to both sides to solve.","show":"x + 7 = 12\nx = 12 − 7 = 5","try":{"p":"Solve 4x = 20","opts":["x = 5","x = 16","x = 80"]}},
-{"e":"⭐","say":"Awesome! Variables stand for numbers, and equations stay balanced.","show":"y − 3 = 9 → y = 12 ✅"}]},
-{"t":"Area of Polygons","steps":[
-{"e":"🏠","say":"How much carpet for a room? Today we find areas of many shapes.","show":"▭ ◺ ▱ ⏢"},
-{"e":"▭","say":"Rectangle: base times height.","show":"A = b × h\n8 × 5 = 40 sq m","try":{"p":"Rectangle 9 by 3. Area?","opts":["27","12","24"]}},
-{"e":"◺","say":"A triangle is half a rectangle.","show":"A = ½ × b × h\n½ × 6 × 4 = 12","try":{"p":"Triangle base 10, height 3. Area?","opts":["15","30","13"]}},
-{"e":"▱","say":"A parallelogram rearranges into a rectangle. Use base times height.","show":"A = b × h\n7 × 4 = 28","try":{"p":"Parallelogram b = 5, h = 6. Area?","opts":["30","11","15"]}},
-{"e":"⏢","say":"Trapezoid: average the two bases, times height.","show":"½ × (4 + 8) × 3\n= 18","try":{"p":"½ × (2 + 6) × 5 = ?","opts":["20","40","13"]}},
-{"e":"🧩","say":"Split odd shapes into rectangles and triangles, then add.","show":"▭ 24 + ◺ 6 = 30","try":{"p":"Parts 15 and 9. Total area?","opts":["24","6","135"]}},
-{"e":"⭐","say":"Great! Base and height are the keys to every area.","show":"A = ½bh, A = bh ✅"}]},
-{"t":"Mean, Median, Mode, and Range","steps":[
-{"e":"📊","say":"Your quiz scores tell a story. These four tools describe a data set.","show":"6, 8, 8, 9, 9, 9, 7"},
-{"e":"➗","say":"Mean: add all values, divide by how many.","show":"2, 4, 9\n15 ÷ 3 = 5","try":{"p":"Mean of 4, 6, 8?","opts":["6","18","4"]}},
-{"e":"🎯","say":"Median: put in order, pick the middle.","show":"3, 5, 7, 9, 11\nmedian = 7","try":{"p":"Median of 8, 2, 5?","opts":["5","8","2"]}},
-{"e":"🔁","say":"Mode: the value that appears most often.","show":"4, 6, 6, 6, 9\nmode = 6","try":{"p":"Mode of 1, 3, 3, 7?","opts":["3","1","7"]}},
-{"e":"↔️","say":"Range: biggest minus smallest. It shows the spread.","show":"12 − 3 = 9","try":{"p":"Range of 5, 14, 9?","opts":["9","14","5"]}},
-{"e":"⚠️","say":"An outlier pulls the mean, but the median stays steady.","show":"2, 3, 4, 31\nmean 10, median 3.5","try":{"p":"Which is less affected by an outlier?","opts":["median","mean","range"]}},
-{"e":"⭐","say":"Super! Mean averages, median is middle, mode is most, range is spread.","show":"📊 ✅"}]}
+ {
+  "t": "Ratios and Rates",
+  "i": "🍎",
+  "std": "6.RP.A.1, 6.RP.A.2, 6.RP.A.3b",
+  "qs": [
+   {
+    "p": "A class has 12 girls and 10 boys. What is the ratio of girls to boys?",
+    "opts": [
+     "12:10",
+     "10:12",
+     "12:22"
+    ]
+   },
+   {
+    "p": "Which ratio is equivalent to 2:3?",
+    "opts": [
+     "8:12",
+     "3:2",
+     "4:5"
+    ]
+   },
+   {
+    "p": "Which ratio is equivalent to 15:20?",
+    "opts": [
+     "3:4",
+     "4:3",
+     "5:10"
+    ]
+   },
+   {
+    "p": "A car goes 180 miles in 3 hours. What is its speed in miles per hour?",
+    "opts": [
+     "60 miles per hour",
+     "540 miles per hour",
+     "183 miles per hour"
+    ]
+   },
+   {
+    "p": "5 notebooks cost $10. How much does one notebook cost?",
+    "opts": [
+     "$2",
+     "$50",
+     "$5"
+    ]
+   },
+   {
+    "p": "A recipe uses 2 cups of flour for every 3 cups of milk. How much flour goes with 9 cups of milk?",
+    "opts": [
+     "6 cups",
+     "8 cups",
+     "18 cups"
+    ]
+   },
+   {
+    "p": "Mia types 240 words in 4 minutes. How many words does she type per minute?",
+    "opts": [
+     "60",
+     "960",
+     "236"
+    ]
+   },
+   {
+    "p": "Which is the better buy: 3 for $6, or 5 for $8?",
+    "v": "A: 3 for $6   B: 5 for $8",
+    "opts": [
+     "5 for $8, at $1.60 each",
+     "3 for $6, at $2.00 each",
+     "they cost the same"
+    ]
+   },
+   {
+    "p": "The ratio of cats to dogs is 4:7. There are 28 dogs. How many cats are there?",
+    "opts": [
+     "16",
+     "25",
+     "49"
+    ]
+   },
+   {
+    "p": "The ratio of red marbles to blue marbles is 1:3. What fraction of all the marbles are red?",
+    "opts": [
+     "1/4",
+     "1/3",
+     "3/4"
+    ]
+   },
+   {
+    "p": "A cyclist rides 9 miles in 45 minutes. How many minutes does each mile take?",
+    "opts": [
+     "5",
+     "405",
+     "36"
+    ]
+   },
+   {
+    "p": "Complete the pattern of equivalent ratios: 2:5, 4:10, 6:?",
+    "opts": [
+     "15",
+     "11",
+     "12"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🥤",
+    "say": "A recipe uses 2 cups juice for every 3 cups water. That is a ratio!",
+    "show": "🧃🧃 : 💧💧💧\n2 : 3"
+   },
+   {
+    "e": "⚖️",
+    "say": "A ratio compares two amounts. Write it 2:3 or 2 to 3. Written as 2/3, it compares the two parts, not a part of the total.",
+    "show": "4 cats : 6 dogs\n= 4:6 = 2:3",
+    "try": {
+     "p": "5 boys, 7 girls. Ratio boys to girls?",
+     "opts": [
+      "5:7",
+      "7:5",
+      "5:12"
+     ]
+    }
+   },
+   {
+    "e": "📋",
+    "say": "Equivalent ratios grow together. Use a table.",
+    "show": "2:3 → 4:6 → 6:9",
+    "try": {
+     "p": "Which equals 3:4?",
+     "opts": [
+      "9:12",
+      "6:7",
+      "4:3"
+     ]
+    }
+   },
+   {
+    "e": "🚗",
+    "say": "A rate compares different units, like miles per hour.",
+    "show": "120 miles in 2 h\n= 60 mi per h",
+    "try": {
+     "p": "$12 for 4 pens. Price per pen?",
+     "opts": [
+      "$3",
+      "$4",
+      "$48"
+     ]
+    }
+   },
+   {
+    "e": "1️⃣",
+    "say": "A unit rate is the amount for one. It helps compare deals.",
+    "show": "$6 for 3 = $2 each\n$10 for 4 = $2.50 each",
+    "try": {
+     "p": "Better deal?",
+     "opts": [
+      "$6 for 3",
+      "$10 for 4",
+      "same"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Ratios compare, rates use per, unit rate means per one.",
+    "show": "300 words in 5 min\n= 60 per min ✅"
+   }
+  ]
+ },
+ {
+  "t": "Ratio Tables and Graphs",
+  "i": "🍋",
+  "std": "6.RP.A.3a",
+  "steps": [
+   {
+    "e": "🍋",
+    "say": "Lemonade uses 2 lemons for every 3 cups of water. A ratio table shows bigger batches!",
+    "show": "lemons 2 · 4 · 6\nwater  3 · 6 · 9"
+   },
+   {
+    "e": "📋",
+    "say": "In a ratio table, multiply or divide both numbers by the same amount.",
+    "show": "2:3 → 4:6 → 6:9",
+    "try": {
+     "p": "Lemons 2, 4, 6, 8. Water 3, 6, 9, ?",
+     "opts": [
+      "12",
+      "10",
+      "11"
+     ]
+    }
+   },
+   {
+    "e": "❓",
+    "say": "To find a missing value, find the factor that links the columns.",
+    "show": "3:5 = ?:20\n5 × 4 = 20, so 3 × 4 = 12",
+    "try": {
+     "p": "4:7 = ?:21",
+     "opts": [
+      "12",
+      "18",
+      "8"
+     ]
+    }
+   },
+   {
+    "e": "📍",
+    "say": "Each column is an ordered pair. Plot (lemons, water) on a coordinate plane.",
+    "show": "(2, 3) (4, 6) (6, 9)",
+    "try": {
+     "p": "Which point comes from 8 lemons and 12 cups of water?",
+     "opts": [
+      "(8, 12)",
+      "(12, 8)",
+      "(8, 8)"
+     ]
+    }
+   },
+   {
+    "e": "📈",
+    "say": "The points of a ratio table fall on a straight line that goes through (0, 0).",
+    "show": "(0,0) → (2,3) → (4,6) ✔ straight",
+    "try": {
+     "p": "The line through the points of a ratio table passes through…",
+     "opts": [
+      "(0, 0)",
+      "(1, 1)",
+      "(5, 0)"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "To compare two ratios, make one amount the same, then compare the other.",
+    "show": "A 1 sugar : 4 flour\nB 2 sugar : 4 flour → B is sweeter",
+    "try": {
+     "p": "Juice A is 1 cup mix to 3 cups water. Juice B is 2 cups mix to 3 cups water. Which is stronger?",
+     "opts": [
+      "B",
+      "A",
+      "They are the same"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Do the same to both numbers, find the factor, then plot the pairs!",
+    "show": "ratio table → points on a line ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "2 : 5   4 : 10   6 : ?",
+    "p": "What number completes the ratio table?",
+    "opts": [
+     "15",
+     "11",
+     "12"
+    ]
+   },
+   {
+    "v": "3 : 4   ? : 16",
+    "p": "What number completes the ratio table?",
+    "opts": [
+     "12",
+     "15",
+     "7"
+    ]
+   },
+   {
+    "p": "A recipe uses 5 cups of flour for 2 eggs. How many cups of flour go with 8 eggs?",
+    "opts": [
+     "20",
+     "11",
+     "10"
+    ]
+   },
+   {
+    "p": "A car travels 50 miles each hour. How far does it go in 4 hours?",
+    "opts": [
+     "200 miles",
+     "54 miles",
+     "150 miles"
+    ]
+   },
+   {
+    "p": "A ratio table has the pairs (1, 3), (2, 6), (3, 9). What is the next pair?",
+    "opts": [
+     "(4, 12)",
+     "(4, 10)",
+     "(5, 9)"
+    ]
+   },
+   {
+    "p": "You plot (1, 4), (2, 8), and (3, 12). What do the points form?",
+    "opts": [
+     "a straight line through (0, 0)",
+     "a curve",
+     "a circle"
+    ]
+   },
+   {
+    "p": "Which point fits the ratio 2:5?",
+    "opts": [
+     "(6, 15)",
+     "(6, 9)",
+     "(5, 2)"
+    ]
+   },
+   {
+    "v": "x: 2, 4, ?   y: 7, 14, 21",
+    "p": "What is the missing x-value?",
+    "opts": [
+     "6",
+     "8",
+     "5"
+    ]
+   },
+   {
+    "p": "3 tickets cost $12. How much do 7 tickets cost?",
+    "opts": [
+     "$28",
+     "$21",
+     "$36"
+    ]
+   },
+   {
+    "p": "Paint A is 1 cup blue to 3 cups white. Paint B is 2 cups blue to 4 cups white. Which paint is bluer?",
+    "opts": [
+     "B",
+     "A",
+     "They are the same"
+    ]
+   },
+   {
+    "p": "In a ratio table, you must…",
+    "opts": [
+     "do the same thing to both numbers",
+     "add 1 to each number",
+     "change only one number"
+    ]
+   },
+   {
+    "p": "A plant grows 3 inches every 2 weeks. How much does it grow in 10 weeks?",
+    "opts": [
+     "15 inches",
+     "13 inches",
+     "30 inches"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Percents",
+  "i": "💯",
+  "std": "6.RP.A.3c",
+  "qs": [
+   {
+    "p": "What is 50% of 36?",
+    "opts": [
+     "18",
+     "72",
+     "36"
+    ]
+   },
+   {
+    "p": "What is 10% of 250?",
+    "opts": [
+     "25",
+     "2.5",
+     "2,500"
+    ]
+   },
+   {
+    "p": "What is 25% of 80?",
+    "opts": [
+     "20",
+     "40",
+     "55"
+    ]
+   },
+   {
+    "p": "What is 30% of 50?",
+    "opts": [
+     "15",
+     "20",
+     "150"
+    ]
+   },
+   {
+    "p": "Write 3/4 as a percent.",
+    "opts": [
+     "75%",
+     "34%",
+     "3.4%"
+    ]
+   },
+   {
+    "p": "Write 40% as a fraction in simplest form.",
+    "opts": [
+     "2/5",
+     "4/5",
+     "1/4"
+    ]
+   },
+   {
+    "p": "Write 0.08 as a percent.",
+    "opts": [
+     "8%",
+     "80%",
+     "0.08%"
+    ]
+   },
+   {
+    "p": "A shirt costs $40 and is 25% off. How many dollars do you save?",
+    "opts": [
+     "$10",
+     "$25",
+     "$30"
+    ]
+   },
+   {
+    "p": "Ali got 18 out of 20 questions right. What percent did he get right?",
+    "opts": [
+     "90%",
+     "18%",
+     "80%"
+    ]
+   },
+   {
+    "p": "12 is 20% of what number?",
+    "opts": [
+     "60",
+     "2.4",
+     "240"
+    ]
+   },
+   {
+    "p": "Which is greater, 3/5 or 55%?",
+    "opts": [
+     "3/5",
+     "55%",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "What is 100% of 73?",
+    "opts": [
+     "73",
+     "100",
+     "7.3"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🏷️",
+    "say": "A sign says 25% off! Percent means out of 100.",
+    "show": "25% = 25/100"
+   },
+   {
+    "e": "💯",
+    "say": "Percent is a ratio out of 100.",
+    "show": "50% = 50/100 = 1/2\n10% = 0.1",
+    "try": {
+     "p": "75% as a fraction",
+     "opts": [
+      "3/4",
+      "7/5",
+      "1/75"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Find 10% by dividing by 10. Build other percents from it.",
+    "show": "10% of 80 = 8\n30% of 80 = 24",
+    "try": {
+     "p": "10% of 50 = ?",
+     "opts": [
+      "5",
+      "10",
+      "50"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "Or change the percent to a decimal and multiply.",
+    "show": "25% of 60\n0.25 × 60 = 15",
+    "try": {
+     "p": "50% of 46 = ?",
+     "opts": [
+      "23",
+      "50",
+      "92"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Find the whole from a part: if 20% is 8, then 100% is 40.",
+    "show": "20% = 8\n×5 → 100% = 40",
+    "try": {
+     "p": "10% is 7. What is 100%?",
+     "opts": [
+      "70",
+      "17",
+      "700"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Super! Percent means per 100. Use 10% or decimals.",
+    "show": "20% of 150 = 30 ✅"
+   }
+  ]
+ },
+ {
+  "t": "Converting Units with Ratios",
+  "i": "📏",
+  "std": "6.RP.A.3d",
+  "steps": [
+   {
+    "e": "🥛",
+    "say": "A recipe needs 2 quarts of milk, but your cup only measures cups. Ratios help us convert!",
+    "show": "1 quart = 4 cups"
+   },
+   {
+    "e": "🔗",
+    "say": "A conversion is a ratio. 12 inches to 1 foot is the ratio 12 to 1.",
+    "show": "inches : feet = 12 : 1",
+    "try": {
+     "p": "What is the ratio of feet to yards?",
+     "opts": [
+      "3 : 1",
+      "1 : 3",
+      "12 : 1"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "To change to a smaller unit, multiply. You will need more of the smaller units.",
+    "show": "5 ft = 5 × 12 = 60 in",
+    "try": {
+     "p": "4 yards = ? feet",
+     "opts": [
+      "12",
+      "7",
+      "48"
+     ]
+    }
+   },
+   {
+    "e": "➗",
+    "say": "To change to a bigger unit, divide. You will need fewer of the bigger units.",
+    "show": "48 oz = 48 ÷ 16 = 3 lb",
+    "try": {
+     "p": "90 minutes = ? hours",
+     "opts": [
+      "1.5",
+      "1.3",
+      "5,400"
+     ]
+    }
+   },
+   {
+    "e": "📋",
+    "say": "A ratio table helps with harder conversions, like inches to centimeters.",
+    "show": "in: 1 · 2 · 10\ncm: 2.54 · 5.08 · 25.4",
+    "try": {
+     "p": "1 inch is about 2.54 cm. About how many centimeters are in 10 inches?",
+     "opts": [
+      "25.4",
+      "3.94",
+      "254"
+     ]
+    }
+   },
+   {
+    "e": "🚗",
+    "say": "Rates can be converted too. 60 miles per hour is the same as 1 mile per minute.",
+    "show": "60 mi in 60 min = 1 mi per min",
+    "try": {
+     "p": "A car goes 1 mile per minute. How far does it go in 1 hour?",
+     "opts": [
+      "60 miles",
+      "1 mile",
+      "100 miles"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Smaller unit: multiply. Bigger unit: divide. Think of the ratio!",
+    "show": "1 gal = 4 qt = 8 pt = 16 c ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "How many inches are in 7 feet?",
+    "opts": [
+     "84",
+     "19",
+     "70"
+    ]
+   },
+   {
+    "p": "How many feet are in 15 yards?",
+    "opts": [
+     "45",
+     "5",
+     "18"
+    ]
+   },
+   {
+    "p": "How many pounds are in 64 ounces?",
+    "opts": [
+     "4",
+     "1,024",
+     "48"
+    ]
+   },
+   {
+    "p": "How many cups are in 3 quarts?",
+    "opts": [
+     "12",
+     "7",
+     "1"
+    ]
+   },
+   {
+    "p": "How many minutes are in 2 1/2 hours?",
+    "opts": [
+     "150",
+     "250",
+     "120"
+    ]
+   },
+   {
+    "p": "How many meters are in 3.5 kilometers?",
+    "opts": [
+     "3,500",
+     "350",
+     "35"
+    ]
+   },
+   {
+    "p": "How many grams are in 2.4 kilograms?",
+    "opts": [
+     "2,400",
+     "240",
+     "24"
+    ]
+   },
+   {
+    "p": "A runner goes 6 miles per hour. How many miles does she run in 30 minutes?",
+    "opts": [
+     "3",
+     "12",
+     "180"
+    ]
+   },
+   {
+    "p": "1 inch is about 2.54 cm. About how many centimeters are in 4 inches?",
+    "opts": [
+     "10.16",
+     "1.57",
+     "6.54"
+    ]
+   },
+   {
+    "p": "A tank holds 12 gallons. How many quarts is that?",
+    "opts": [
+     "48",
+     "3",
+     "16"
+    ]
+   },
+   {
+    "p": "Which ratio shows cups to pints?",
+    "opts": [
+     "2 : 1",
+     "1 : 2",
+     "4 : 1"
+    ]
+   },
+   {
+    "p": "A car uses 1 gallon of gas every 30 miles. How many gallons does it use for 150 miles?",
+    "opts": [
+     "5",
+     "4,500",
+     "120"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Dividing Fractions",
+  "i": "➗",
+  "std": "6.NS.A.1",
+  "steps": [
+   {
+    "e": "🍕",
+    "say": "You have 3/4 of a pizza. How many 1/8 slices is that? Let’s divide fractions!",
+    "show": "3/4 ÷ 1/8 = ?"
+   },
+   {
+    "e": "🔄",
+    "say": "Keep, change, flip. Keep the first, change ÷ to ×, flip the second.",
+    "show": "3/4 ÷ 1/8 = 3/4 × 8/1",
+    "try": {
+     "p": "The flip of 2/5 is…",
+     "opts": [
+      "5/2",
+      "2/5",
+      "1/5"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "Multiply tops, multiply bottoms, then simplify.",
+    "show": "3/4 × 8/1 = 24/4 = 6 slices",
+    "try": {
+     "p": "1/2 ÷ 1/4 = ?",
+     "opts": [
+      "2",
+      "1/8",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "A whole number becomes a fraction over 1.",
+    "show": "4 ÷ 2/3 = 4/1 × 3/2 = 12/2 = 6",
+    "try": {
+     "p": "6 ÷ 3/4 = ?",
+     "opts": [
+      "8",
+      "4.5",
+      "2"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "Check by multiplying: answer times divisor gives the dividend.",
+    "show": "6 × 1/8 = 6/8 = 3/4 ✔️",
+    "try": {
+     "p": "2/3 ÷ 1/6 = ?",
+     "opts": [
+      "4",
+      "1/9",
+      "2"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Keep, change, flip, multiply, simplify!",
+    "show": "5/6 ÷ 5/12 = 5/6 × 12/5 = 2"
+   }
+  ],
+  "qs": [
+   {
+    "p": "1/3 ÷ 1/6 = ?",
+    "opts": [
+     "2",
+     "1/18",
+     "3"
+    ]
+   },
+   {
+    "p": "3/5 ÷ 3/10 = ?",
+    "opts": [
+     "2",
+     "9/50",
+     "1/2"
+    ]
+   },
+   {
+    "p": "2 ÷ 1/4 = ?",
+    "opts": [
+     "8",
+     "1/2",
+     "4"
+    ]
+   },
+   {
+    "p": "5/8 ÷ 1/4 = ?",
+    "opts": [
+     "2 1/2",
+     "5/32",
+     "1 1/4"
+    ]
+   },
+   {
+    "p": "3/4 ÷ 3 = ?",
+    "opts": [
+     "1/4",
+     "9/4",
+     "4"
+    ]
+   },
+   {
+    "p": "7/10 ÷ 7/10 = ?",
+    "opts": [
+     "1",
+     "0",
+     "49/100"
+    ]
+   },
+   {
+    "p": "4/9 ÷ 2/3 = ?",
+    "opts": [
+     "2/3",
+     "8/27",
+     "3/2"
+    ]
+   },
+   {
+    "p": "What is the flip (reciprocal) of 7/3?",
+    "opts": [
+     "3/7",
+     "7/3",
+     "1/7"
+    ]
+   },
+   {
+    "p": "How many 1/3-cup servings are in 2 cups?",
+    "opts": [
+     "6",
+     "2/3",
+     "5"
+    ]
+   },
+   {
+    "p": "A 3/4 m ribbon is cut into pieces 1/8 m long. How many pieces?",
+    "opts": [
+     "6",
+     "3/32",
+     "8"
+    ]
+   },
+   {
+    "p": "1 1/2 ÷ 1/2 = ?",
+    "opts": [
+     "3",
+     "3/4",
+     "1"
+    ]
+   },
+   {
+    "p": "Which is the same as 2/5 ÷ 1/3?",
+    "opts": [
+     "2/5 × 3/1",
+     "5/2 × 1/3",
+     "2/5 × 1/3"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Long Division and Decimals",
+  "i": "🧮",
+  "std": "6.NS.B.2, 6.NS.B.3",
+  "steps": [
+   {
+    "e": "🏪",
+    "say": "A shop shares $1,248 equally among 24 workers. Let’s divide fluently!",
+    "show": "$1,248 ÷ 24 = ?"
+   },
+   {
+    "e": "➗",
+    "say": "Use the standard steps: divide, multiply, subtract, bring down.",
+    "show": "124 ÷ 24 = 5, 124 − 120 = 4\n48 ÷ 24 = 2 ➜ 52",
+    "try": {
+     "p": "1,536 ÷ 32 = ?",
+     "opts": [
+      "48",
+      "46",
+      "58"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "Add and subtract decimals by lining up the points.",
+    "show": "23.45 + 6.80 = 30.25",
+    "try": {
+     "p": "15.2 − 7.65 = ?",
+     "opts": [
+      "7.55",
+      "8.65",
+      "7.45"
+     ]
+    }
+   },
+   {
+    "e": "✖️",
+    "say": "Multiply decimals as whole numbers, then count the decimal places.",
+    "show": "2.4 × 1.5\n24 × 15 = 360 ➜ 3.60",
+    "try": {
+     "p": "0.25 × 1.2 = ?",
+     "opts": [
+      "0.3",
+      "3",
+      "0.03"
+     ]
+    }
+   },
+   {
+    "e": "🔀",
+    "say": "To divide by a decimal, move both points until the divisor is whole.",
+    "show": "4.8 ÷ 0.6 = 48 ÷ 6 = 8",
+    "try": {
+     "p": "7.5 ÷ 0.25 = ?",
+     "opts": [
+      "30",
+      "3",
+      "300"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Line up, count places, or shift the point. You are fluent!",
+    "show": "$1,248 ÷ 24 = $52 ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "2,856 ÷ 12 = ?",
+    "opts": [
+     "238",
+     "228",
+     "248"
+    ]
+   },
+   {
+    "p": "3,375 ÷ 25 = ?",
+    "opts": [
+     "135",
+     "125",
+     "145"
+    ]
+   },
+   {
+    "p": "4,914 ÷ 39 = ?",
+    "opts": [
+     "126",
+     "116",
+     "136"
+    ]
+   },
+   {
+    "p": "12.5 + 3.75 = ?",
+    "opts": [
+     "16.25",
+     "15.25",
+     "16.15"
+    ]
+   },
+   {
+    "p": "20 − 4.38 = ?",
+    "opts": [
+     "15.62",
+     "16.62",
+     "15.72"
+    ]
+   },
+   {
+    "p": "3.2 × 0.4 = ?",
+    "opts": [
+     "1.28",
+     "12.8",
+     "0.128"
+    ]
+   },
+   {
+    "p": "6.25 × 8 = ?",
+    "opts": [
+     "50",
+     "5",
+     "48.2"
+    ]
+   },
+   {
+    "p": "9.6 ÷ 0.3 = ?",
+    "opts": [
+     "32",
+     "3.2",
+     "320"
+    ]
+   },
+   {
+    "p": "1.44 ÷ 1.2 = ?",
+    "opts": [
+     "1.2",
+     "12",
+     "0.12"
+    ]
+   },
+   {
+    "p": "0.05 × 0.04 = ?",
+    "opts": [
+     "0.002",
+     "0.02",
+     "0.0002"
+    ]
+   },
+   {
+    "p": "A car goes 32.5 miles on each gallon of gas. How far does it go on 3 gallons?",
+    "opts": [
+     "97.5 miles",
+     "96.5 miles",
+     "35.5 miles"
+    ]
+   },
+   {
+    "p": "A notebook costs $12.75. How many notebooks can you buy with $102?",
+    "opts": [
+     "8",
+     "9",
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "GCF and LCM",
+  "i": "🔗",
+  "std": "6.NS.B.4",
+  "steps": [
+   {
+    "e": "🎁",
+    "say": "You pack 12 pens and 18 pencils into identical gift bags. The GCF helps!",
+    "show": "12 🖊️   18 ✏️ ➜ how many bags?"
+   },
+   {
+    "e": "🧩",
+    "say": "List the factors. The greatest common factor is the biggest one they share.",
+    "show": "12: 1,2,3,4,6,12\n18: 1,2,3,6,9,18 ➜ 6",
+    "try": {
+     "p": "What is the GCF of 8 and 20?",
+     "opts": [
+      "4",
+      "2",
+      "40"
+     ]
+    }
+   },
+   {
+    "e": "⏰",
+    "say": "List the multiples. The least common multiple is the smallest one they share.",
+    "show": "4: 4, 8, 12, 16\n6: 6, 12, 18 ➜ LCM 12",
+    "try": {
+     "p": "What is the LCM of 3 and 5?",
+     "opts": [
+      "15",
+      "8",
+      "1"
+     ]
+    }
+   },
+   {
+    "e": "✂️",
+    "say": "Use the GCF to factor a sum with the distributive property.",
+    "show": "36 + 8 = 4 × (9 + 2)",
+    "try": {
+     "p": "What goes in the box? 24 + 30 = 6 × (? + 5)",
+     "opts": [
+      "4",
+      "6",
+      "24"
+     ]
+    }
+   },
+   {
+    "e": "🚌",
+    "say": "The LCM tells when two things happen together again.",
+    "show": "Bus A: 4 min, Bus B: 6 min\ntogether: 12 min",
+    "try": {
+     "p": "Two lights blink every 3 s and every 4 s. When do they blink together?",
+     "opts": [
+      "Every 12 s",
+      "Every 7 s",
+      "Every 1 s"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "GCF splits into equal groups. LCM finds the next meeting!",
+    "show": "GCF(12, 18) = 6   LCM(4, 6) = 12"
+   }
+  ],
+  "qs": [
+   {
+    "p": "What is the GCF of 16 and 24?",
+    "opts": [
+     "8",
+     "4",
+     "48"
+    ]
+   },
+   {
+    "p": "What is the GCF of 15 and 25?",
+    "opts": [
+     "5",
+     "3",
+     "75"
+    ]
+   },
+   {
+    "p": "What is the GCF of 7 and 9?",
+    "opts": [
+     "1",
+     "63",
+     "3"
+    ]
+   },
+   {
+    "p": "What is the LCM of 6 and 8?",
+    "opts": [
+     "24",
+     "48",
+     "2"
+    ]
+   },
+   {
+    "p": "What is the LCM of 5 and 10?",
+    "opts": [
+     "10",
+     "50",
+     "5"
+    ]
+   },
+   {
+    "p": "What is the LCM of 9 and 12?",
+    "opts": [
+     "36",
+     "108",
+     "3"
+    ]
+   },
+   {
+    "p": "18 roses and 27 tulips go into identical bouquets, using all flowers. What is the greatest number of bouquets?",
+    "opts": [
+     "9",
+     "3",
+     "54"
+    ]
+   },
+   {
+    "p": "Hot dogs come in packs of 10 and buns in packs of 8. What is the fewest hot dogs that match the buns exactly?",
+    "opts": [
+     "40",
+     "80",
+     "18"
+    ]
+   },
+   {
+    "p": "What goes in the box?",
+    "v": "42 + 56 = 14 × (3 + ?)",
+    "opts": [
+     "4",
+     "14",
+     "56"
+    ]
+   },
+   {
+    "p": "Which is a common factor of 20 and 30?",
+    "opts": [
+     "10",
+     "4",
+     "3"
+    ]
+   },
+   {
+    "p": "Which is a common multiple of 4 and 10?",
+    "opts": [
+     "20",
+     "14",
+     "30"
+    ]
+   },
+   {
+    "p": "What does GCF stand for?",
+    "opts": [
+     "Greatest common factor",
+     "Great common fraction",
+     "Greatest counted figure"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Negative Numbers",
+  "i": "🌡️",
+  "std": "6.NS.C.5, 6.NS.C.6a, 6.NS.C.6c, 6.NS.C.7",
+  "qs": [
+   {
+    "p": "Which number is less, −4 or −9?",
+    "opts": [
+     "−9",
+     "−4",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "Which number is greater, −2 or 1?",
+    "opts": [
+     "1",
+     "−2",
+     "they are equal"
+    ]
+   },
+   {
+    "p": "What is the opposite of 12?",
+    "opts": [
+     "−12",
+     "12",
+     "0"
+    ]
+   },
+   {
+    "p": "What is the opposite of −5?",
+    "opts": [
+     "5",
+     "−5",
+     "0"
+    ]
+   },
+   {
+    "p": "What is the absolute value of −15?",
+    "opts": [
+     "15",
+     "−15",
+     "0"
+    ]
+   },
+   {
+    "p": "Which list is in order from least to greatest?",
+    "opts": [
+     "−6, −1, 0, 4",
+     "−1, −6, 0, 4",
+     "0, −1, 4, −6"
+    ]
+   },
+   {
+    "p": "It is −3°F in the morning and −8°F at night. Which is colder?",
+    "opts": [
+     "−8°F",
+     "−3°F",
+     "they are the same"
+    ]
+   },
+   {
+    "p": "A diver is 20 feet below sea level. Which number shows the diver's position?",
+    "opts": [
+     "−20",
+     "20",
+     "0"
+    ]
+   },
+   {
+    "p": "How far apart are −3 and −8 on a number line?",
+    "opts": [
+     "5 units",
+     "11 units",
+     "3 units"
+    ]
+   },
+   {
+    "p": "What is the opposite of the opposite of 6?",
+    "opts": [
+     "6",
+     "−6",
+     "0"
+    ]
+   },
+   {
+    "p": "Which number has the greatest absolute value: −9, 4, or 7?",
+    "opts": [
+     "−9",
+     "7",
+     "4"
+    ]
+   },
+   {
+    "p": "Which statement is true?",
+    "opts": [
+     "−7 < −2",
+     "−7 > −2",
+     "−7 = −2"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🌡️",
+    "say": "Cold days can be below zero. Numbers less than zero are negative!",
+    "show": "🌡️ −5°F"
+   },
+   {
+    "e": "📏",
+    "say": "On a number line, negatives are left of zero.",
+    "show": "−3 −2 −1 0 1 2 3",
+    "try": {
+     "p": "Which is further left: −4 or 2?",
+     "opts": [
+      "−4",
+      "2",
+      "same"
+     ]
+    }
+   },
+   {
+    "e": "🪞",
+    "say": "Opposites are the same distance from 0, on different sides.",
+    "show": "−6 and 6\nboth 6 from 0",
+    "try": {
+     "p": "Opposite of −9?",
+     "opts": [
+      "9",
+      "−9",
+      "0"
+     ]
+    }
+   },
+   {
+    "e": "⚖️",
+    "say": "Farther left means smaller. So −8 is less than −2.",
+    "show": "−8 < −2",
+    "try": {
+     "p": "Which is greater: −1 or −10?",
+     "opts": [
+      "−1",
+      "−10",
+      "same"
+     ]
+    }
+   },
+   {
+    "e": "📐",
+    "say": "Absolute value is distance from 0. It is never negative.",
+    "show": "|−7| = 7\n|7| = 7",
+    "try": {
+     "p": "|−12| = ?",
+     "opts": [
+      "12",
+      "−12",
+      "0"
+     ]
+    }
+   },
+   {
+    "e": "💵",
+    "say": "Absolute value tells size in real life. A balance of −$30 means a debt of $30.",
+    "show": "balance −$30 → debt |−30| = $30",
+    "try": {
+     "p": "A balance of −$40 means a debt of…",
+     "opts": [
+      "$40",
+      "−$40",
+      "$0"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Left is less, opposites match, absolute value is distance.",
+    "show": "−5 < 0 < 5 ✅"
+   }
+  ]
+ },
+ {
+  "t": "The Coordinate Plane: Four Quadrants",
+  "i": "🗺️",
+  "std": "6.NS.C.6b, 6.NS.C.6c, 6.NS.C.8, 6.G.A.3",
+  "steps": [
+   {
+    "e": "🗺️",
+    "say": "A town map can go east or west, north or south of the center. Negative coordinates let us reach every spot!",
+    "show": "4 quadrants: I, II, III, IV"
+   },
+   {
+    "e": "➕",
+    "say": "Quadrant I is (+, +). Going counterclockwise, II is (−, +), III is (−, −), and IV is (+, −).",
+    "show": "II (−, +) | I (+, +)\nIII (−, −) | IV (+, −)",
+    "try": {
+     "p": "In which quadrant is (−3, 5)?",
+     "opts": [
+      "Quadrant II",
+      "Quadrant I",
+      "Quadrant IV"
+     ]
+    }
+   },
+   {
+    "e": "🪞",
+    "say": "A reflection across the x-axis flips the sign of y. Across the y-axis, the sign of x flips.",
+    "show": "(4, 2) x-axis → (4, −2)\n(4, 2) y-axis → (−4, 2)",
+    "try": {
+     "p": "Reflect (3, 5) across the y-axis.",
+     "opts": [
+      "(−3, 5)",
+      "(3, −5)",
+      "(−3, −5)"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "When two points share an x or a y, use absolute values to find the distance between them.",
+    "show": "(2, 5) to (2, −3)\n|5| + |−3| = 8 units",
+    "try": {
+     "p": "How far apart are (−4, 1) and (6, 1)?",
+     "opts": [
+      "10 units",
+      "2 units",
+      "5 units"
+     ]
+    }
+   },
+   {
+    "e": "🔷",
+    "say": "Plot the corners of a polygon. Use the coordinates to find the side lengths.",
+    "show": "A(1,1) B(5,1) C(5,4) D(1,4)\nAB = 4, BC = 3",
+    "try": {
+     "p": "What is the perimeter of rectangle ABCD?",
+     "opts": [
+      "14 units",
+      "12 units",
+      "7 units"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Signs tell the quadrant, flips make reflections, and absolute values give distances!",
+    "show": "(x, y) ↔ (−x, y) ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "In which quadrant is the point (−3, 5)?",
+    "opts": [
+     "Quadrant II",
+     "Quadrant I",
+     "Quadrant IV"
+    ]
+   },
+   {
+    "p": "In which quadrant is the point (4, −6)?",
+    "opts": [
+     "Quadrant IV",
+     "Quadrant II",
+     "Quadrant III"
+    ]
+   },
+   {
+    "p": "Which point is 4 units left and 2 units down from the origin?",
+    "opts": [
+     "(−4, −2)",
+     "(4, 2)",
+     "(−2, −4)"
+    ]
+   },
+   {
+    "p": "Reflect (2, 7) across the x-axis. Where does it land?",
+    "opts": [
+     "(2, −7)",
+     "(−2, 7)",
+     "(7, 2)"
+    ]
+   },
+   {
+    "p": "Reflect (−5, 1) across the y-axis. Where does it land?",
+    "opts": [
+     "(5, 1)",
+     "(−5, −1)",
+     "(1, −5)"
+    ]
+   },
+   {
+    "p": "The points (6, 2) and (−6, 2) are reflections across the…",
+    "opts": [
+     "y-axis",
+     "x-axis",
+     "line y = 6"
+    ]
+   },
+   {
+    "p": "How far apart are (3, 4) and (3, −2)?",
+    "opts": [
+     "6 units",
+     "2 units",
+     "7 units"
+    ]
+   },
+   {
+    "p": "How far apart are (−5, −1) and (−1, −1)?",
+    "opts": [
+     "4 units",
+     "6 units",
+     "5 units"
+    ]
+   },
+   {
+    "v": "Corners: (−2, 1), (3, 1), (3, 4), (−2, 4)",
+    "p": "How long is the side from (−2, 1) to (3, 1)?",
+    "opts": [
+     "5 units",
+     "1 unit",
+     "3 units"
+    ]
+   },
+   {
+    "v": "Corners: (−2, 1), (3, 1), (3, 4), (−2, 4)",
+    "p": "What is the area of this rectangle?",
+    "opts": [
+     "15 square units",
+     "16 square units",
+     "8 square units"
+    ]
+   },
+   {
+    "p": "A point is in Quadrant III. What are the signs of its coordinates?",
+    "opts": [
+     "(−, −)",
+     "(+, −)",
+     "(−, +)"
+    ]
+   },
+   {
+    "p": "A square has corners (0, 0), (4, 0), (4, 4), and (0, 4). What is its perimeter?",
+    "opts": [
+     "16 units",
+     "8 units",
+     "4 units"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Exponents",
+  "i": "🚀",
+  "std": "6.EE.A.1",
+  "steps": [
+   {
+    "e": "🦠",
+    "say": "A cell splits into 2, then 4, then 8. Exponents show fast growth!",
+    "show": "2 × 2 × 2 = 2³ = 8"
+   },
+   {
+    "e": "🔢",
+    "say": "The base is the number being multiplied. The exponent says how many times.",
+    "show": "5³ = 5 × 5 × 5 = 125",
+    "try": {
+     "p": "4² = ?",
+     "opts": [
+      "16",
+      "8",
+      "42"
+     ]
+    }
+   },
+   {
+    "e": "🟥",
+    "say": "Squared means to the power of 2. Cubed means to the power of 3.",
+    "show": "6² = 36   2³ = 8",
+    "try": {
+     "p": "3³ = ?",
+     "opts": [
+      "27",
+      "9",
+      "6"
+     ]
+    }
+   },
+   {
+    "e": "🔟",
+    "say": "Powers of 10 are easy: the exponent tells how many zeros.",
+    "show": "10⁴ = 10,000",
+    "try": {
+     "p": "10³ = ?",
+     "opts": [
+      "1,000",
+      "30",
+      "100"
+     ]
+    }
+   },
+   {
+    "e": "🧮",
+    "say": "In the order of operations, exponents come before multiplying and dividing.",
+    "show": "3 + 2² × 5\n3 + 4 × 5 = 23",
+    "try": {
+     "p": "10 − 3² = ?",
+     "opts": [
+      "1",
+      "49",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Multiply the base by itself, exponent times. Powers come first!",
+    "show": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32"
+   }
+  ],
+  "qs": [
+   {
+    "p": "2⁴ = ?",
+    "opts": [
+     "16",
+     "8",
+     "6"
+    ]
+   },
+   {
+    "p": "7² = ?",
+    "opts": [
+     "49",
+     "14",
+     "72"
+    ]
+   },
+   {
+    "p": "1⁵ = ?",
+    "opts": [
+     "1",
+     "5",
+     "15"
+    ]
+   },
+   {
+    "p": "10² = ?",
+    "opts": [
+     "100",
+     "20",
+     "1,000"
+    ]
+   },
+   {
+    "p": "5² + 1 = ?",
+    "opts": [
+     "26",
+     "11",
+     "36"
+    ]
+   },
+   {
+    "p": "(2 + 3)² = ?",
+    "opts": [
+     "25",
+     "13",
+     "11"
+    ]
+   },
+   {
+    "p": "4 × 2³ = ?",
+    "opts": [
+     "32",
+     "512",
+     "24"
+    ]
+   },
+   {
+    "p": "What is the base in 6⁴?",
+    "opts": [
+     "6",
+     "4",
+     "24"
+    ]
+   },
+   {
+    "p": "Write 3 × 3 × 3 × 3 with an exponent.",
+    "opts": [
+     "3⁴",
+     "4³",
+     "12"
+    ]
+   },
+   {
+    "p": "Which is greater: 2⁵ or 5²?",
+    "opts": [
+     "2⁵",
+     "5²",
+     "They are equal"
+    ]
+   },
+   {
+    "p": "0³ = ?",
+    "opts": [
+     "0",
+     "3",
+     "1"
+    ]
+   },
+   {
+    "p": "(1/2)² = ?",
+    "opts": [
+     "1/4",
+     "1",
+     "1/2"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Writing and Reading Expressions",
+  "i": "🔤",
+  "std": "6.EE.A.2, 6.EE.A.3, 6.EE.A.4",
+  "steps": [
+   {
+    "e": "📦",
+    "say": "A mystery box holds a number. Letters like x stand for numbers we do not know yet!",
+    "show": "📦 + 3 → x + 3"
+   },
+   {
+    "e": "🔤",
+    "say": "A variable is a letter for a number. 3n means 3 times n.",
+    "show": "5 more than y → y + 5\ntwice k → 2k",
+    "try": {
+     "p": "7 less than m",
+     "opts": [
+      "m − 7",
+      "7 − m",
+      "7m"
+     ]
+    }
+   },
+   {
+    "e": "🏷️",
+    "say": "Name the parts. In 2x + 7, the terms are 2x and 7. The coefficient of x is 2.",
+    "show": "2x + 7\nterms: 2x, 7   coefficient: 2",
+    "try": {
+     "p": "In 5y + 3, what is the coefficient?",
+     "opts": [
+      "5",
+      "3",
+      "y"
+     ]
+    }
+   },
+   {
+    "e": "🗣️",
+    "say": "Sum, difference, product, and quotient name the answers to +, −, ×, and ÷. 2(8 + 7) is a product of two factors.",
+    "show": "2(8 + 7)\nproduct of 2 and the sum 8 + 7",
+    "try": {
+     "p": "A quotient is the answer to a…",
+     "opts": [
+      "division",
+      "addition",
+      "subtraction"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "To evaluate, put in the value for the letter, then follow the order of operations.",
+    "show": "n = 4: 3n + 2 = 12 + 2 = 14",
+    "try": {
+     "p": "If x = 5, what is 2x − 1?",
+     "opts": [
+      "9",
+      "24",
+      "51"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Equivalent expressions are always equal. Use the distributive property and combine like terms.",
+    "show": "3(x + 2) = 3x + 6\ny + y + y = 3y",
+    "try": {
+     "p": "4(y + 1) = ?",
+     "opts": [
+      "4y + 4",
+      "4y + 1",
+      "5y"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Write it, name its parts, evaluate it, and rewrite it!",
+    "show": "6x + 4x = 10x ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which expression means 8 more than a number n?",
+    "opts": [
+     "n + 8",
+     "8n",
+     "n − 8"
+    ]
+   },
+   {
+    "p": "Which expression means 5 times a number x?",
+    "opts": [
+     "5x",
+     "x + 5",
+     "x − 5"
+    ]
+   },
+   {
+    "p": "Which expression means the quotient of p and 4?",
+    "opts": [
+     "p ÷ 4",
+     "4p",
+     "p − 4"
+    ]
+   },
+   {
+    "p": "In 7a + 2, which number is the coefficient?",
+    "opts": [
+     "7",
+     "2",
+     "a"
+    ]
+   },
+   {
+    "p": "How many terms are in 3x + 5y + 2?",
+    "opts": [
+     "3",
+     "2",
+     "5"
+    ]
+   },
+   {
+    "p": "If a = 5, what is 2a + 3?",
+    "opts": [
+     "13",
+     "28",
+     "10"
+    ]
+   },
+   {
+    "p": "If k = 6, what is k² − 4?",
+    "opts": [
+     "32",
+     "8",
+     "12"
+    ]
+   },
+   {
+    "p": "Which expression is equivalent to 3(x + 2)?",
+    "opts": [
+     "3x + 6",
+     "3x + 2",
+     "x + 6"
+    ]
+   },
+   {
+    "p": "Which expression is equivalent to 4b + 2b?",
+    "opts": [
+     "6b",
+     "8b",
+     "4b + 2"
+    ]
+   },
+   {
+    "p": "Which expression is equivalent to 6(2 + m)?",
+    "opts": [
+     "12 + 6m",
+     "12 + m",
+     "8m"
+    ]
+   },
+   {
+    "p": "Use the GCF to rewrite 24x + 18.",
+    "opts": [
+     "6(4x + 3)",
+     "3(8x + 3)",
+     "6(4x + 18)"
+    ]
+   },
+   {
+    "p": "The area of a square is A = s². What is A when s = 1/2?",
+    "opts": [
+     "1/4",
+     "1",
+     "1/2"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Solving One-Step Equations",
+  "i": "⚖️",
+  "std": "6.EE.B.5, 6.EE.B.6, 6.EE.B.7",
+  "steps": [
+   {
+    "e": "⚖️",
+    "say": "A balance scale stays level when both sides weigh the same. An equation works the same way!",
+    "show": "x + 7 = 12"
+   },
+   {
+    "e": "✅",
+    "say": "A solution makes the equation true. Test a value by putting it in for the letter.",
+    "show": "x + 7 = 12\nx = 5: 5 + 7 = 12 ✔",
+    "try": {
+     "p": "Is 4 a solution of 3x = 15?",
+     "opts": [
+      "No",
+      "Yes",
+      "Only sometimes"
+     ]
+    }
+   },
+   {
+    "e": "➖",
+    "say": "Undo adding by subtracting. Do the same thing to both sides.",
+    "show": "x + 7 = 12\nx = 12 − 7 = 5",
+    "try": {
+     "p": "Solve n + 9 = 20.",
+     "opts": [
+      "n = 11",
+      "n = 29",
+      "n = 9"
+     ]
+    }
+   },
+   {
+    "e": "➗",
+    "say": "Undo multiplying by dividing. Undo dividing by multiplying.",
+    "show": "4x = 20 → x = 5\nm ÷ 3 = 9 → m = 27",
+    "try": {
+     "p": "Solve 6y = 42.",
+     "opts": [
+      "y = 7",
+      "y = 36",
+      "y = 48"
+     ]
+    }
+   },
+   {
+    "e": "📖",
+    "say": "Write an equation for a story. Let a letter stand for the unknown, then solve.",
+    "show": "$9 tickets, spent $54\n9t = 54 → t = 6",
+    "try": {
+     "p": "Leah is 4 years older than Max. Leah is 15. Which equation fits?",
+     "opts": [
+      "m + 4 = 15",
+      "m − 4 = 15",
+      "4m = 15"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Keep it balanced: do the opposite operation to both sides!",
+    "show": "y − 3 = 9 → y = 12 ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Solve: x + 7 = 19",
+    "opts": [
+     "x = 12",
+     "x = 26",
+     "x = 7"
+    ]
+   },
+   {
+    "p": "Solve: n − 5 = 11",
+    "opts": [
+     "n = 16",
+     "n = 6",
+     "n = 55"
+    ]
+   },
+   {
+    "p": "Solve: 6y = 42",
+    "opts": [
+     "y = 7",
+     "y = 36",
+     "y = 48"
+    ]
+   },
+   {
+    "p": "Solve: m ÷ 3 = 9",
+    "opts": [
+     "m = 27",
+     "m = 3",
+     "m = 12"
+    ]
+   },
+   {
+    "p": "Solve: 1/2 + x = 3/4",
+    "opts": [
+     "x = 1/4",
+     "x = 5/4",
+     "x = 1/2"
+    ]
+   },
+   {
+    "p": "Solve: 2.5y = 10",
+    "opts": [
+     "y = 4",
+     "y = 25",
+     "y = 7.5"
+    ]
+   },
+   {
+    "p": "Which value is a solution of x − 8 = 15?",
+    "opts": [
+     "23",
+     "7",
+     "15"
+    ]
+   },
+   {
+    "p": "Tickets cost $9 each. Sam spent $54. Which equation finds the number of tickets, t?",
+    "opts": [
+     "9t = 54",
+     "t + 9 = 54",
+     "54t = 9"
+    ]
+   },
+   {
+    "p": "Leah is 4 years older than Max. Leah is 15. How old is Max?",
+    "opts": [
+     "11",
+     "19",
+     "4"
+    ]
+   },
+   {
+    "p": "A number divided by 5 is 7. What is the number?",
+    "opts": [
+     "35",
+     "2",
+     "12"
+    ]
+   },
+   {
+    "p": "Which equation has the solution x = 6?",
+    "opts": [
+     "x + 4 = 10",
+     "x + 6 = 0",
+     "2x = 3"
+    ]
+   },
+   {
+    "p": "Is 3 a solution of 5 + x = 9?",
+    "opts": [
+     "No",
+     "Yes",
+     "Only sometimes"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Inequalities",
+  "i": "🚦",
+  "std": "6.EE.B.5, 6.EE.B.8",
+  "steps": [
+   {
+    "e": "🎢",
+    "say": "A ride sign says you must be at least 48 inches tall. That is an inequality!",
+    "show": "h ≥ 48 in"
+   },
+   {
+    "e": "🔣",
+    "say": "The symbols: < less than, > greater than, ≤ at most, ≥ at least.",
+    "show": "x < 5   x ≥ 3",
+    "try": {
+     "p": "At least 18 means…",
+     "opts": [
+      "x ≥ 18",
+      "x ≤ 18",
+      "x < 18"
+     ]
+    }
+   },
+   {
+    "e": "✅",
+    "say": "An inequality has many solutions. Test numbers to check them.",
+    "show": "x > 4: 5 ✔️  10 ✔️  4 ❌",
+    "try": {
+     "p": "Which is a solution of x < 7?",
+     "opts": [
+      "6",
+      "7",
+      "9"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "On a number line, use an open circle for < or >, and a closed circle for ≤ or ≥.",
+    "show": "x > 2: open circle at 2,\narrow to the right",
+    "try": {
+     "p": "Which circle does x ≤ 5 use?",
+     "opts": [
+      "Closed",
+      "Open",
+      "No circle"
+     ]
+    }
+   },
+   {
+    "e": "📝",
+    "say": "Write inequalities from words.",
+    "show": "no more than 30 kids\nk ≤ 30",
+    "try": {
+     "p": "You spend less than $50. Which fits?",
+     "opts": [
+      "s < 50",
+      "s > 50",
+      "s ≥ 50"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Inequalities show a range of answers, not just one!",
+    "show": "x ≥ 3 ➜ 3, 4, 5, 6, …"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which is a solution of x > 9?",
+    "opts": [
+     "10",
+     "9",
+     "8"
+    ]
+   },
+   {
+    "p": "Which is a solution of y ≤ 4?",
+    "opts": [
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   {
+    "p": "Which is NOT a solution of n ≥ 2?",
+    "opts": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "p": "Which means at most 25?",
+    "opts": [
+     "p ≤ 25",
+     "p ≥ 25",
+     "p < 25"
+    ]
+   },
+   {
+    "p": "Which means more than 100?",
+    "opts": [
+     "c > 100",
+     "c < 100",
+     "c ≤ 100"
+    ]
+   },
+   {
+    "p": "An open circle at 3 with an arrow to the left shows…",
+    "opts": [
+     "x < 3",
+     "x > 3",
+     "x ≤ 3"
+    ]
+   },
+   {
+    "p": "A closed circle at −1 with an arrow to the right shows…",
+    "opts": [
+     "x ≥ −1",
+     "x > −1",
+     "x ≤ −1"
+    ]
+   },
+   {
+    "p": "You must be at least 12 years old. Which fits?",
+    "opts": [
+     "a ≥ 12",
+     "a ≤ 12",
+     "a > 12"
+    ]
+   },
+   {
+    "p": "How many solutions does x > 0 have?",
+    "opts": [
+     "Infinitely many",
+     "Only one",
+     "None"
+    ]
+   },
+   {
+    "p": "Is 0 a solution of x < 0?",
+    "opts": [
+     "No",
+     "Yes",
+     "Only sometimes"
+    ]
+   },
+   {
+    "p": "Is 2.5 a solution of x ≤ 3?",
+    "opts": [
+     "Yes",
+     "No",
+     "Only whole numbers count"
+    ]
+   },
+   {
+    "p": "An elevator holds less than 1,200 pounds. Which fits?",
+    "opts": [
+     "w < 1,200",
+     "w > 1,200",
+     "w ≥ 1,200"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Dependent and Independent Variables",
+  "i": "🚗",
+  "std": "6.EE.C.9",
+  "steps": [
+   {
+    "e": "🚗",
+    "say": "A car drives 65 miles every hour. The longer it drives, the farther it goes!",
+    "show": "d = 65t"
+   },
+   {
+    "e": "🎛️",
+    "say": "The independent variable is the one you choose or change. The dependent variable depends on it.",
+    "show": "t, time → independent\nd, distance → dependent",
+    "try": {
+     "p": "In d = 65t, which variable is independent?",
+     "opts": [
+      "t",
+      "d",
+      "65"
+     ]
+    }
+   },
+   {
+    "e": "📋",
+    "say": "Make a table. Choose values for t, then use the equation to find d.",
+    "show": "t: 1, 2, 3\nd: 65, 130, 195",
+    "try": {
+     "p": "In d = 65t, what is d when t = 4?",
+     "opts": [
+      "260",
+      "69",
+      "240"
+     ]
+    }
+   },
+   {
+    "e": "📈",
+    "say": "Graph the pairs. The independent variable goes on the x-axis, the dependent one on the y-axis.",
+    "show": "(1, 65) (2, 130) (3, 195)",
+    "try": {
+     "p": "On the graph of d = 65t, the x-axis shows…",
+     "opts": [
+      "time",
+      "distance",
+      "speed"
+     ]
+    }
+   },
+   {
+    "e": "✍️",
+    "say": "Write the equation from a table. Find the rule that turns x into y.",
+    "show": "x: 1, 2, 3\ny: 4, 8, 12 → y = 4x",
+    "try": {
+     "p": "x: 1, 2, 3 and y: 6, 7, 8. What is the rule?",
+     "opts": [
+      "y = x + 5",
+      "y = 6x",
+      "y = x + 6"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "You choose the independent variable. The dependent variable follows the rule!",
+    "show": "input → rule → output ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "You earn $8 per hour, so e = 8h. Which is the dependent variable?",
+    "opts": [
+     "e, the money earned",
+     "h, the hours",
+     "8, the pay rate"
+    ]
+   },
+   {
+    "p": "In e = 8h, what is e when h = 5?",
+    "opts": [
+     "40",
+     "13",
+     "85"
+    ]
+   },
+   {
+    "p": "A plant grows 2 cm each week. Which equation fits, with g for growth and w for weeks?",
+    "opts": [
+     "g = 2w",
+     "w = 2g",
+     "g = w + 2"
+    ]
+   },
+   {
+    "v": "x: 1, 2, 3   y: 3, 6, 9",
+    "p": "Which equation matches the table?",
+    "opts": [
+     "y = 3x",
+     "y = x + 3",
+     "y = x + 2"
+    ]
+   },
+   {
+    "v": "x: 2, 4, 6   y: 7, 9, 11",
+    "p": "Which equation matches the table?",
+    "opts": [
+     "y = x + 5",
+     "y = 2x + 1",
+     "y = 3x"
+    ]
+   },
+   {
+    "p": "The number of tickets sold decides how much money is raised. Which is the independent variable?",
+    "opts": [
+     "tickets sold",
+     "money raised",
+     "neither"
+    ]
+   },
+   {
+    "p": "On a graph, the dependent variable usually goes on the…",
+    "opts": [
+     "y-axis",
+     "x-axis",
+     "origin"
+    ]
+   },
+   {
+    "p": "A pool fills at 10 gallons per minute. How many gallons are in it after 12 minutes?",
+    "opts": [
+     "120",
+     "22",
+     "1.2"
+    ]
+   },
+   {
+    "p": "A pool fills at 10 gallons per minute. Which point (minutes, gallons) is on its graph?",
+    "opts": [
+     "(3, 30)",
+     "(30, 3)",
+     "(3, 13)"
+    ]
+   },
+   {
+    "p": "A taxi costs $3 plus $2 per mile. Which equation fits, with c for cost and m for miles?",
+    "opts": [
+     "c = 2m + 3",
+     "c = 3m + 2",
+     "c = 5m"
+    ]
+   },
+   {
+    "p": "In y = 7x, when x goes up by 1, y goes up by…",
+    "opts": [
+     "7",
+     "1",
+     "8"
+    ]
+   },
+   {
+    "p": "Hours of practice and points scored: which most likely depends on the other?",
+    "opts": [
+     "points scored depend on practice",
+     "practice depends on points scored",
+     "neither one can change"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Area of Polygons",
+  "i": "🔷",
+  "std": "6.G.A.1",
+  "qs": [
+   {
+    "p": "What is the area of a rectangle 9 centimeters by 6 centimeters?",
+    "opts": [
+     "54 square centimeters",
+     "30 square centimeters",
+     "15 square centimeters"
+    ]
+   },
+   {
+    "p": "What is the area of a triangle with a base of 10 meters and a height of 4 meters?",
+    "opts": [
+     "20 square meters",
+     "40 square meters",
+     "14 square meters"
+    ]
+   },
+   {
+    "p": "What is the area of a triangle with a base of 7 feet and a height of 6 feet?",
+    "opts": [
+     "21 square feet",
+     "42 square feet",
+     "13 square feet"
+    ]
+   },
+   {
+    "p": "What is the area of a parallelogram with a base of 9 inches and a height of 5 inches?",
+    "opts": [
+     "45 square inches",
+     "22.5 square inches",
+     "28 square inches"
+    ]
+   },
+   {
+    "p": "What is the area of a square with sides of 11 centimeters?",
+    "opts": [
+     "121 square centimeters",
+     "44 square centimeters",
+     "22 square centimeters"
+    ]
+   },
+   {
+    "p": "A trapezoid has bases of 5 and 9 and a height of 4. What is its area?",
+    "opts": [
+     "28 square units",
+     "56 square units",
+     "18 square units"
+    ]
+   },
+   {
+    "p": "A right triangle has legs of 8 centimeters and 3 centimeters. What is its area?",
+    "opts": [
+     "12 square centimeters",
+     "24 square centimeters",
+     "11 square centimeters"
+    ]
+   },
+   {
+    "p": "A rectangle has an area of 72 square feet and a length of 9 feet. What is its width?",
+    "opts": [
+     "8 feet",
+     "63 feet",
+     "81 feet"
+    ]
+   },
+   {
+    "p": "A triangle has an area of 30 square meters and a base of 10 meters. What is its height?",
+    "opts": [
+     "6 meters",
+     "3 meters",
+     "20 meters"
+    ]
+   },
+   {
+    "p": "An L shape is made of a 6 by 4 rectangle and a 2 by 3 rectangle. What is its total area?",
+    "opts": [
+     "30 square units",
+     "15 square units",
+     "48 square units"
+    ]
+   },
+   {
+    "p": "Why is the area of a triangle half of base × height?",
+    "opts": [
+     "two equal triangles make a parallelogram",
+     "a triangle has 3 sides",
+     "the height is always half the base"
+    ]
+   },
+   {
+    "p": "A parallelogram has an area of 48 square units and a height of 6 units. What is its base?",
+    "opts": [
+     "8 units",
+     "42 units",
+     "288 units"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "e": "🏠",
+    "say": "How much carpet for a room? Today we find areas of many shapes.",
+    "show": "▭ ◺ ▱ ⏢"
+   },
+   {
+    "e": "▭",
+    "say": "Rectangle: base times height.",
+    "show": "A = b × h\n8 × 5 = 40 sq m",
+    "try": {
+     "p": "Rectangle 9 by 3. Area?",
+     "opts": [
+      "27",
+      "12",
+      "24"
+     ]
+    }
+   },
+   {
+    "e": "◺",
+    "say": "A triangle is half a rectangle.",
+    "show": "A = ½ × b × h\n½ × 6 × 4 = 12",
+    "try": {
+     "p": "Triangle base 10, height 3. Area?",
+     "opts": [
+      "15",
+      "30",
+      "13"
+     ]
+    }
+   },
+   {
+    "e": "▱",
+    "say": "A parallelogram rearranges into a rectangle. Use base times height.",
+    "show": "A = b × h\n7 × 4 = 28",
+    "try": {
+     "p": "Parallelogram b = 5, h = 6. Area?",
+     "opts": [
+      "30",
+      "11",
+      "15"
+     ]
+    }
+   },
+   {
+    "e": "⏢",
+    "say": "Trapezoid: average the two bases, times height.",
+    "show": "½ × (4 + 8) × 3\n= 18",
+    "try": {
+     "p": "½ × (2 + 6) × 5 = ?",
+     "opts": [
+      "20",
+      "40",
+      "13"
+     ]
+    }
+   },
+   {
+    "e": "🧩",
+    "say": "Split odd shapes into rectangles and triangles, then add.",
+    "show": "▭ 24 + ◺ 6 = 30",
+    "try": {
+     "p": "Parts 15 and 9. Total area?",
+     "opts": [
+      "24",
+      "6",
+      "135"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Great! Base and height are the keys to every area.",
+    "show": "A = ½bh, A = bh ✅"
+   }
+  ]
+ },
+ {
+  "t": "Volume and Surface Area",
+  "i": "📦",
+  "std": "6.G.A.2, 6.G.A.4",
+  "steps": [
+   {
+    "e": "📦",
+    "say": "Wrapping a gift box uses surface area. Filling it uses volume!",
+    "show": "wrap = surface area\nfill = volume"
+   },
+   {
+    "e": "🧊",
+    "say": "Volume of a box: length times width times height.",
+    "show": "V = 5 × 3 × 2 = 30 cm³",
+    "try": {
+     "p": "A cube is 4 cm on each edge. What is its volume?",
+     "opts": [
+      "64 cm³",
+      "12 cm³",
+      "48 cm³"
+     ]
+    }
+   },
+   {
+    "e": "🍰",
+    "say": "Fraction edges work too. Just multiply the fractions.",
+    "show": "V = 2 × 1/2 × 3 = 3 m³",
+    "try": {
+     "p": "V = 1/2 × 4 × 5 = ?",
+     "opts": [
+      "10 m³",
+      "20 m³",
+      "9 1/2 m³"
+     ]
+    }
+   },
+   {
+    "e": "🗺️",
+    "say": "A net unfolds a box into flat faces. A box has 6 faces.",
+    "show": "top + bottom, front + back,\nleft + right",
+    "try": {
+     "p": "How many faces does a cube have?",
+     "opts": [
+      "6",
+      "4",
+      "8"
+     ]
+    }
+   },
+   {
+    "e": "🧮",
+    "say": "Surface area: add the areas of all 6 faces.",
+    "show": "5×3=15, 5×2=10, 3×2=6\n2 × (15+10+6) = 62 cm²",
+    "try": {
+     "p": "A cube has 2 cm edges. What is its surface area?",
+     "opts": [
+      "24 cm²",
+      "8 cm²",
+      "12 cm²"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Volume fills in cubic units. Surface area covers in square units!",
+    "show": "V ➜ cm³   SA ➜ cm²"
+   }
+  ],
+  "qs": [
+   {
+    "p": "A box is 6 cm by 2 cm by 3 cm. What is its volume?",
+    "opts": [
+     "36 cm³",
+     "11 cm³",
+     "72 cm³"
+    ]
+   },
+   {
+    "p": "A cube has 3 m edges. What is its volume?",
+    "opts": [
+     "27 m³",
+     "9 m³",
+     "54 m³"
+    ]
+   },
+   {
+    "p": "A cube has 3 m edges. What is its surface area?",
+    "opts": [
+     "54 m²",
+     "27 m²",
+     "9 m²"
+    ]
+   },
+   {
+    "p": "A box is 4 cm by 3 cm by 2 cm. What is its surface area?",
+    "opts": [
+     "52 cm²",
+     "24 cm²",
+     "26 cm²"
+    ]
+   },
+   {
+    "p": "A box is 10 m by 1/2 m by 4 m. What is its volume?",
+    "opts": [
+     "20 m³",
+     "40 m³",
+     "14 1/2 m³"
+    ]
+   },
+   {
+    "p": "Volume is measured in…",
+    "opts": [
+     "cubic units",
+     "square units",
+     "plain units"
+    ]
+   },
+   {
+    "p": "Surface area is measured in…",
+    "opts": [
+     "square units",
+     "cubic units",
+     "liters"
+    ]
+   },
+   {
+    "p": "A tank is 50 cm by 20 cm by 30 cm. What is its volume?",
+    "opts": [
+     "30,000 cm³",
+     "100 cm³",
+     "3,000 cm³"
+    ]
+   },
+   {
+    "p": "How many faces does a rectangular prism have?",
+    "opts": [
+     "6",
+     "8",
+     "12"
+    ]
+   },
+   {
+    "p": "A box has volume 60 cm³, length 5 cm, and width 4 cm. What is its height?",
+    "opts": [
+     "3 cm",
+     "51 cm",
+     "12 cm"
+    ]
+   },
+   {
+    "p": "The net of a cube has how many squares?",
+    "opts": [
+     "6",
+     "4",
+     "8"
+    ]
+   },
+   {
+    "p": "How many 1/2 cm cubes fit along a 3 cm edge?",
+    "opts": [
+     "6",
+     "1 1/2",
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Statistical Questions and Distributions",
+  "i": "🎒",
+  "std": "6.SP.A.1, 6.SP.A.2, 6.SP.A.3",
+  "steps": [
+   {
+    "e": "🎒",
+    "say": "How heavy are the backpacks in your class? Data helps us answer questions like that!",
+    "show": "question → data → answer"
+   },
+   {
+    "e": "❓",
+    "say": "A statistical question expects answers that vary, so we collect many pieces of data.",
+    "show": "How tall is Sam? ✗\nHow tall are 6th graders? ✔",
+    "try": {
+     "p": "Which question is statistical?",
+     "opts": [
+      "How many books do students in my class read?",
+      "How many books did I read?",
+      "How many pages are in this book?"
+     ]
+    }
+   },
+   {
+    "e": "📍",
+    "say": "A distribution shows all the data. Describe its center, its spread, and its shape.",
+    "show": "center · spread · shape",
+    "try": {
+     "p": "Which word tells how far the data stretches out?",
+     "opts": [
+      "spread",
+      "center",
+      "title"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "The center is a typical value. The median and the mean measure the center.",
+    "show": "2, 3, 3, 4, 8\nmedian 3, mean 4",
+    "try": {
+     "p": "Which is a measure of center?",
+     "opts": [
+      "median",
+      "range",
+      "outlier"
+     ]
+    }
+   },
+   {
+    "e": "↔️",
+    "say": "Spread, or variability, tells how much the data differs. The range, IQR, and MAD measure spread.",
+    "show": "range = max − min\n9 − 1 = 8",
+    "try": {
+     "p": "What is the range of 4, 9, 12, 5?",
+     "opts": [
+      "8",
+      "12",
+      "30"
+     ]
+    }
+   },
+   {
+    "e": "🔔",
+    "say": "Look at the shape. Is it symmetric or skewed? Look for peaks, clusters, gaps, and outliers.",
+    "show": "peak · cluster · gap · outlier",
+    "try": {
+     "p": "A value far away from the rest is called…",
+     "opts": [
+      "an outlier",
+      "a peak",
+      "a cluster"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Ask a question with varied answers, then describe the center, spread, and shape!",
+    "show": "question → data → describe ✅"
+   }
+  ],
+  "qs": [
+   {
+    "p": "Which is a statistical question?",
+    "opts": [
+     "How many hours do 6th graders sleep?",
+     "How many hours did Mia sleep last night?",
+     "How many hours are in a day?"
+    ]
+   },
+   {
+    "p": "Which is NOT a statistical question?",
+    "opts": [
+     "How many days are in March?",
+     "How tall are the players on the team?",
+     "How many pets do my classmates have?"
+    ]
+   },
+   {
+    "p": "A measure of center tells…",
+    "opts": [
+     "a typical value",
+     "how spread out the data is",
+     "the title of the graph"
+    ]
+   },
+   {
+    "p": "A measure of variability tells…",
+    "opts": [
+     "how spread out the data is",
+     "the most common value",
+     "the middle value"
+    ]
+   },
+   {
+    "v": "1, 2, 2, 3, 3, 3, 4, 15",
+    "p": "Which value is an outlier?",
+    "opts": [
+     "15",
+     "3",
+     "1"
+    ]
+   },
+   {
+    "p": "Which is a measure of variability?",
+    "opts": [
+     "interquartile range",
+     "median",
+     "mean"
+    ]
+   },
+   {
+    "v": "5, 6, 6, 7, 7, 7, 8, 8, 9",
+    "p": "What is the median?",
+    "opts": [
+     "7",
+     "6",
+     "8"
+    ]
+   },
+   {
+    "v": "5, 6, 6, 7, 7, 7, 8, 8, 9",
+    "p": "What is the range?",
+    "opts": [
+     "4",
+     "9",
+     "5"
+    ]
+   },
+   {
+    "p": "Most of the data is on the left, with a long tail to the right. The shape is…",
+    "opts": [
+     "skewed",
+     "symmetric",
+     "flat"
+    ]
+   },
+   {
+    "p": "Data with the same shape on both sides of the center is…",
+    "opts": [
+     "symmetric",
+     "skewed",
+     "an outlier"
+    ]
+   },
+   {
+    "p": "A group of data values that are close together is called a…",
+    "opts": [
+     "cluster",
+     "gap",
+     "range"
+    ]
+   },
+   {
+    "p": "The question How old am I? is not a statistical question. Why?",
+    "opts": [
+     "It has only one answer",
+     "It uses numbers",
+     "It is about a person"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Dot Plots and Histograms",
+  "i": "🏀",
+  "std": "6.SP.B.4, 6.SP.B.5a, 6.SP.B.5b",
+  "steps": [
+   {
+    "e": "🏀",
+    "say": "A coach records how many baskets each player made. A picture of the data shows the pattern fast!",
+    "show": "baskets: 2, 3, 3, 4, 4, 4, 5, 7"
+   },
+   {
+    "e": "⚫",
+    "say": "A dot plot puts one dot above a number line for each data value.",
+    "show": "2: •  3: ••  4: •••  5: •  7: •",
+    "try": {
+     "p": "How many dots go above 4?",
+     "opts": [
+      "3",
+      "4",
+      "1"
+     ]
+    }
+   },
+   {
+    "e": "🔢",
+    "say": "Count all the dots to find how many data values there are.",
+    "show": "1 + 2 + 3 + 1 + 1 = 8 players",
+    "try": {
+     "p": "A dot plot has 2 dots above 1, 4 above 2, and 1 above 3. How many values?",
+     "opts": [
+      "7",
+      "3",
+      "6"
+     ]
+    }
+   },
+   {
+    "e": "📊",
+    "say": "A histogram groups data into equal intervals. Each bar shows how many values are in an interval.",
+    "show": "0–9: 2   10–19: 5   20–29: 3",
+    "try": {
+     "p": "In this histogram, which interval has the most values?",
+     "opts": [
+      "10–19",
+      "0–9",
+      "20–29"
+     ]
+    }
+   },
+   {
+    "e": "🔍",
+    "say": "A dot plot shows every exact value. A histogram shows only how many are in each group.",
+    "show": "dot plot: exact values\nhistogram: groups",
+    "try": {
+     "p": "Can you read the exact largest value from a histogram?",
+     "opts": [
+      "No",
+      "Yes",
+      "Only if the bars are tall"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Use a dot plot for exact values and a histogram for lots of data in groups!",
+    "show": "• dot plot   ▮ histogram ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "On a dot plot of this data, how many dots go above 3?",
+    "opts": [
+     "2",
+     "3",
+     "1"
+    ]
+   },
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "How many players are in the data?",
+    "opts": [
+     "8",
+     "7",
+     "5"
+    ]
+   },
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "Which value has the tallest stack of dots?",
+    "opts": [
+     "4",
+     "3",
+     "7"
+    ]
+   },
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "What is the median?",
+    "opts": [
+     "4",
+     "3.5",
+     "5"
+    ]
+   },
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "Which value is farthest from the others?",
+    "opts": [
+     "7",
+     "2",
+     "5"
+    ]
+   },
+   {
+    "v": "Baskets: 2, 3, 3, 4, 4, 4, 5, 7",
+    "p": "How many players made more than 3 baskets?",
+    "opts": [
+     "5",
+     "4",
+     "3"
+    ]
+   },
+   {
+    "v": "Minutes read: 0–9: 2   10–19: 5   20–29: 3",
+    "p": "How many students are shown in the histogram?",
+    "opts": [
+     "10",
+     "5",
+     "3"
+    ]
+   },
+   {
+    "v": "Minutes read: 0–9: 2   10–19: 5   20–29: 3",
+    "p": "How many students read 10 to 19 minutes?",
+    "opts": [
+     "5",
+     "2",
+     "10"
+    ]
+   },
+   {
+    "v": "Minutes read: 0–9: 2   10–19: 5   20–29: 3",
+    "p": "How many students read at least 10 minutes?",
+    "opts": [
+     "8",
+     "5",
+     "3"
+    ]
+   },
+   {
+    "v": "Minutes read: 0–9: 2   10–19: 5   20–29: 3",
+    "p": "Which interval has the fewest students?",
+    "opts": [
+     "0–9",
+     "10–19",
+     "20–29"
+    ]
+   },
+   {
+    "p": "In a histogram, the intervals must be…",
+    "opts": [
+     "equal in width",
+     "different sizes",
+     "in random order"
+    ]
+   },
+   {
+    "p": "Which display shows every exact data value?",
+    "opts": [
+     "a dot plot",
+     "a histogram",
+     "neither"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Mean, Median, and Mean Absolute Deviation",
+  "i": "📊",
+  "std": "6.SP.A.3, 6.SP.B.5c, 6.SP.B.5d",
+  "steps": [
+   {
+    "e": "📊",
+    "say": "Your quiz scores tell a story. Let’s find a typical score and how much the scores vary.",
+    "show": "6, 7, 8, 9, 10"
+   },
+   {
+    "e": "➗",
+    "say": "Mean: add all the values, then divide by how many there are.",
+    "show": "2, 4, 9\n15 ÷ 3 = 5",
+    "try": {
+     "p": "What is the mean of 4, 6, 8?",
+     "opts": [
+      "6",
+      "18",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "🎯",
+    "say": "Median: put the data in order and find the middle. With two middle values, use the number halfway between them.",
+    "show": "3, 5, 7, 9\n(5 + 7) ÷ 2 = 6",
+    "try": {
+     "p": "What is the median of 8, 2, 5?",
+     "opts": [
+      "5",
+      "8",
+      "2"
+     ]
+    }
+   },
+   {
+    "e": "📏",
+    "say": "The mean absolute deviation, or MAD, starts with each value’s distance from the mean.",
+    "show": "data 2, 4, 6, 8   mean 5\ndistances 3, 1, 1, 3",
+    "try": {
+     "p": "The mean is 10. How far is 7 from the mean?",
+     "opts": [
+      "3",
+      "17",
+      "−3"
+     ]
+    }
+   },
+   {
+    "e": "➕",
+    "say": "Then find the mean of those distances. That number is the MAD.",
+    "show": "(3 + 1 + 1 + 3) ÷ 4 = 2\nMAD = 2",
+    "try": {
+     "p": "The distances are 2, 2, 4, and 4. What is the MAD?",
+     "opts": [
+      "3",
+      "12",
+      "4"
+     ]
+    }
+   },
+   {
+    "e": "⚠️",
+    "say": "An outlier pulls the mean, but the median stays steady.",
+    "show": "2, 3, 4, 31\nmean 10, median 3.5",
+    "try": {
+     "p": "Which is less affected by an outlier?",
+     "opts": [
+      "the median",
+      "the mean",
+      "the largest value"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Mean and median give the center. A small MAD means the data is close to the mean!",
+    "show": "small MAD = close together ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "3, 5, 5, 6, 11",
+    "p": "What is the mean?",
+    "opts": [
+     "6",
+     "5",
+     "8"
+    ]
+   },
+   {
+    "v": "3, 5, 5, 6, 11",
+    "p": "What is the median?",
+    "opts": [
+     "5",
+     "6",
+     "8"
+    ]
+   },
+   {
+    "v": "8, 2, 10, 4, 6",
+    "p": "What is the median?",
+    "opts": [
+     "6",
+     "10",
+     "4"
+    ]
+   },
+   {
+    "v": "1, 3, 7, 9",
+    "p": "What is the median?",
+    "opts": [
+     "5",
+     "3",
+     "7"
+    ]
+   },
+   {
+    "v": "10, 20, 30, 40",
+    "p": "What is the mean?",
+    "opts": [
+     "25",
+     "100",
+     "30"
+    ]
+   },
+   {
+    "p": "Ann scored 80, 90, and 100 on three tests. What is her mean score?",
+    "opts": [
+     "90",
+     "270",
+     "100"
+    ]
+   },
+   {
+    "p": "The mean of 4 numbers is 5. What is the sum of the 4 numbers?",
+    "opts": [
+     "20",
+     "9",
+     "1.25"
+    ]
+   },
+   {
+    "v": "4, 6, 8, 10, 12   (mean 8)",
+    "p": "What is the MAD?",
+    "opts": [
+     "2.4",
+     "8",
+     "12"
+    ]
+   },
+   {
+    "v": "5, 5, 5, 5",
+    "p": "What is the MAD?",
+    "opts": [
+     "0",
+     "5",
+     "20"
+    ]
+   },
+   {
+    "p": "Class A’s scores have a MAD of 2. Class B’s have a MAD of 6. Whose scores are closer to their mean?",
+    "opts": [
+     "Class A",
+     "Class B",
+     "They are the same"
+    ]
+   },
+   {
+    "v": "2, 3, 4, 31",
+    "p": "Which measure better shows a typical value?",
+    "opts": [
+     "the median",
+     "the mean",
+     "the largest value"
+    ]
+   },
+   {
+    "v": "6, 10   (mean 8)",
+    "p": "What is the MAD?",
+    "opts": [
+     "2",
+     "4",
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "t": "Box Plots and Interquartile Range",
+  "i": "📦",
+  "std": "6.SP.B.4, 6.SP.B.5c",
+  "steps": [
+   {
+    "e": "📦",
+    "say": "A box plot shows a whole data set with just five numbers!",
+    "show": "min · Q1 · median · Q3 · max"
+   },
+   {
+    "e": "🎯",
+    "say": "Put the data in order and find the median. It splits the data into a lower half and an upper half.",
+    "show": "1, 3, 4, 6, 7, 8, 9, 11\nmedian = (6 + 7) ÷ 2 = 6.5",
+    "try": {
+     "p": "What is the median of 2, 4, 6, 8, 10?",
+     "opts": [
+      "6",
+      "4",
+      "30"
+     ]
+    }
+   },
+   {
+    "e": "✂️",
+    "say": "Q1 is the median of the lower half. Q3 is the median of the upper half.",
+    "show": "1, 3, 4, 6 → Q1 = 3.5\n7, 8, 9, 11 → Q3 = 8.5",
+    "try": {
+     "p": "The lower half is 2, 4, 6. What is Q1?",
+     "opts": [
+      "4",
+      "2",
+      "6"
+     ]
+    }
+   },
+   {
+    "e": "📐",
+    "say": "Draw a box from Q1 to Q3 with a line at the median. Whiskers reach out to the minimum and maximum.",
+    "show": "1 ├──[3.5 | 6.5 | 8.5]──┤ 11",
+    "try": {
+     "p": "What do the whiskers reach?",
+     "opts": [
+      "the minimum and the maximum",
+      "Q1 and Q3",
+      "the mean"
+     ]
+    }
+   },
+   {
+    "e": "↔️",
+    "say": "The interquartile range, or IQR, is Q3 minus Q1. It is the spread of the middle half of the data.",
+    "show": "IQR = 8.5 − 3.5 = 5",
+    "try": {
+     "p": "Q1 = 10 and Q3 = 18. What is the IQR?",
+     "opts": [
+      "8",
+      "28",
+      "14"
+     ]
+    }
+   },
+   {
+    "e": "⭐",
+    "say": "Five numbers make one box, and the IQR shows how spread out the middle half is!",
+    "show": "IQR = Q3 − Q1 ✅"
+   }
+  ],
+  "qs": [
+   {
+    "v": "min 2 · Q1 5 · median 8 · Q3 12 · max 20",
+    "p": "What is the median?",
+    "opts": [
+     "8",
+     "5",
+     "12"
+    ]
+   },
+   {
+    "v": "min 2 · Q1 5 · median 8 · Q3 12 · max 20",
+    "p": "What is the IQR?",
+    "opts": [
+     "7",
+     "18",
+     "10"
+    ]
+   },
+   {
+    "v": "min 2 · Q1 5 · median 8 · Q3 12 · max 20",
+    "p": "What is the range?",
+    "opts": [
+     "18",
+     "7",
+     "20"
+    ]
+   },
+   {
+    "v": "min 2 · Q1 5 · median 8 · Q3 12 · max 20",
+    "p": "About what part of the data lies between Q1 and Q3?",
+    "opts": [
+     "one half",
+     "one quarter",
+     "all of it"
+    ]
+   },
+   {
+    "v": "min 2 · Q1 5 · median 8 · Q3 12 · max 20",
+    "p": "About what part of the data is above the median?",
+    "opts": [
+     "one half",
+     "one quarter",
+     "three quarters"
+    ]
+   },
+   {
+    "v": "4, 6, 7, 9, 10, 12, 15",
+    "p": "What is the median?",
+    "opts": [
+     "9",
+     "7",
+     "10"
+    ]
+   },
+   {
+    "v": "4, 6, 7, 9, 10, 12, 15",
+    "p": "What is Q1?",
+    "opts": [
+     "6",
+     "4",
+     "7"
+    ]
+   },
+   {
+    "v": "4, 6, 7, 9, 10, 12, 15",
+    "p": "What is Q3?",
+    "opts": [
+     "12",
+     "10",
+     "15"
+    ]
+   },
+   {
+    "v": "4, 6, 7, 9, 10, 12, 15",
+    "p": "What is the IQR?",
+    "opts": [
+     "6",
+     "11",
+     "3"
+    ]
+   },
+   {
+    "p": "Which five numbers make a box plot?",
+    "opts": [
+     "min, Q1, median, Q3, max",
+     "mean, mode, range, MAD, max",
+     "the first five values"
+    ]
+   },
+   {
+    "p": "Box plot A has an IQR of 4. Box plot B has an IQR of 15. Whose middle half is more spread out?",
+    "opts": [
+     "B",
+     "A",
+     "They are the same"
+    ]
+   },
+   {
+    "p": "Q1 is 20 and the IQR is 12. What is Q3?",
+    "opts": [
+     "32",
+     "8",
+     "240"
+    ]
+   }
+  ]
+ }
 ]
