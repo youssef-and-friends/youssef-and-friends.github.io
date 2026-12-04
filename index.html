@@ -905,6 +905,193 @@ function bar(s, title, backFn) {
 }
 function room(s, inner) { view.innerHTML = `<section class="room" dir="${s.dir}" style="--c:var(--${s.key})">${inner}</section>`; }
 
+/* ----- Speedy Run: a side-scrolling platformer (original blue hedgehog hero) ----- */
+const RUN_CSS = `
+.run-wrap{max-width:820px;margin:0 auto}
+.run-cv{display:block;width:100%;aspect-ratio:5/3;border-radius:22px;background:#6ec6ff;box-shadow:0 6px 0 var(--drop,#0003);touch-action:none;image-rendering:auto}
+.run-ctl{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;direction:ltr;user-select:none;-webkit-user-select:none}
+.run-ctl .grp{display:flex;gap:10px}
+.run-b{width:84px;height:84px;border-radius:50%;border:0;font-size:34px;font-weight:900;color:#fff;background:#3D6BFF;box-shadow:0 6px 0 #1f3fa8;touch-action:none;-webkit-tap-highlight-color:transparent}
+.run-b.j{background:#ff8a1f;box-shadow:0 6px 0 #b85a00;width:104px;height:104px;font-size:30px}
+.run-b.on,.run-b:active{transform:translateY(5px);box-shadow:0 1px 0 #0006}
+.run-lv{display:grid;gap:12px;margin-top:14px}
+.run-lv button{display:flex;align-items:center;gap:14px;border:0;border-radius:24px;padding:16px 18px;color:#fff;font-size:20px;font-weight:800;background:linear-gradient(135deg,#2f7bff,#18c0ff);box-shadow:0 6px 0 #1b4fb5;text-align:right;direction:rtl}
+.run-lv button small{display:block;font-weight:600;font-size:14px;opacity:.9}
+.run-lv .ic{font-size:36px}
+.run-hint{text-align:center;margin:10px 0;color:#456;font-weight:700}
+`;
+const RUN_LEVELS = [
+  { n: 'مَلْعَبُ الْأَخْضَرِ', sub: 'Green Hills', len: 110, gap: 2, foes: .06, seed: 7, sky: ['#5cc3ff', '#d6f3ff'], hill: '#5fd068', top: '#3fbf4a', dirt: '#9a6a3c', i: '🌿' },
+  { n: 'غَابَةُ الشُّرُوقِ', sub: 'Sunny Jungle', len: 150, gap: 3, foes: .1, seed: 21, sky: ['#ffb36b', '#ffe9b8'], hill: '#58c27a', top: '#2fae58', dirt: '#7b4a2a', i: '🌴' },
+  { n: 'مَدِينَةُ اللَّيْلِ', sub: 'Night City', len: 190, gap: 4, foes: .14, seed: 42, sky: ['#14183a', '#4a3a8a'], hill: '#3a3f7a', top: '#6a5ad8', dirt: '#2b2860', i: '🌃' }
+];
+function runBuild(L) {
+  let s = L.seed; const R = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const H = 12, W = L.len, g = Array.from({ length: H }, () => Array(W).fill('.'));
+  const things = []; // rings, foes, springs
+  let x = 0, gy = 9;
+  const put = (c, r, ch) => { if (r >= 0 && r < H && c >= 0 && c < W) g[r][c] = ch; };
+  const ground = (c, r) => { for (let y = r; y < H; y++) put(c, y, y === r ? 'T' : 'D'); };
+  for (; x < 8; x++) ground(x, gy);
+  while (x < W - 10) {
+    const roll = R();
+    if (roll < .22 && x > 12) { // pit
+      const gw = 2 + Math.floor(R() * (L.gap - 1));
+      const arc = x; x += gw;
+      for (let k = 0; k < gw; k++) if (k % 2 === 0) things.push(['ring', arc + k, gy - 3 - (k === 1 ? 1 : 0)]);
+      continue;
+    }
+    const seg = 5 + Math.floor(R() * 7);
+    if (R() < .3 && x > 10) gy = Math.max(7, Math.min(10, gy + (R() < .5 ? -1 : 1)));
+    for (let k = 0; k < seg && x < W - 10; k++, x++) {
+      ground(x, gy);
+      if (k > 1 && k < seg - 1) {
+        const q = R();
+        if (q < L.foes) things.push(['foe', x, gy - 1]);
+        else if (q < L.foes + .05 && x > 12) put(x, gy - 1, '^');
+        else if (q < L.foes + .1) things.push(['spring', x, gy - 1]);
+        else if (q < .2 && k > 2) { put(x, gy - 1, 'U'); put(x, gy - 2, 'U'); }
+        else if (q < .3) put(x, gy - 4, 'Q');
+        else if (q < .5) things.push(['ring', x, gy - 2]);
+      }
+    }
+    if (R() < .35) { // floating platform with rings
+      const pc = x - seg + 1, pr = gy - 4;
+      for (let k = 0; k < 4; k++) { put(pc + k, pr, 'P'); things.push(['ring', pc + k, pr - 1]); }
+    }
+  }
+  for (; x < W; x++) ground(x, gy);
+  things.push(['goal', W - 5, gy - 1]);
+  return { g, things, H, W, gy };
+}
+const RUN_SOLID = ch => ch === 'T' || ch === 'D' || ch === 'P' || ch === 'Q' || ch === 'E' || ch === 'U';
+function renderRun() {
+  const st = document.createElement('style'); st.textContent = RUN_CSS;
+  view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--math)">
+    <div class="bar"><button class="back" id="back">→ رجوع</button><h2>🦔 سُرْعَةٌ وَمَرَحٌ — Speedy Run</h2></div>
+    <p class="run-hint">اخْتَرْ مَرْحَلَةً وَاجْمَعِ الْحَلَقَاتِ 🟡 — اقْفِزْ عَلَى الْأَعْدَاءِ!</p>
+    <div class="run-lv">${RUN_LEVELS.map((l, k) => `<button data-k="${k}"><span class="ic">${l.i}</span><span>${l.n}<small>${l.sub}</small></span></button>`).join('')}</div></section>`;
+  view.appendChild(st);
+  $('#back').onclick = () => { pop(); go(renderHome); };
+  view.querySelectorAll('.run-lv button').forEach(b => b.onclick = () => { pop(); go(() => playRun(+b.dataset.k)); });
+}
+function playRun(lv) {
+  const L = RUN_LEVELS[lv], M = runBuild(L), T = 32, VW = 640, VH = 384, nav = navId;
+  const st = document.createElement('style'); st.textContent = RUN_CSS;
+  view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--math)">
+    <div class="bar"><button class="back" id="back">→ رجوع</button><h2>${L.i} ${L.n}</h2></div>
+    <div class="run-wrap"><canvas class="run-cv" id="cv" width="${VW}" height="${VH}"></canvas>
+    <div class="run-ctl"><div class="grp"><button class="run-b" id="bl">◀</button><button class="run-b" id="br">▶</button></div>
+    <button class="run-b j" id="bj">قَفْز</button></div>
+    <p class="run-hint">الأسهم أو A/D للجري · المسافة أو ↑ للقفز 🌀</p></div></section>`;
+  view.appendChild(st);
+  $('#back').onclick = () => { alive = false; pop(); go(renderRun); };
+  const cv = $('#cv'), c = cv.getContext('2d');
+  const key = { l: 0, r: 0, j: 0 };
+  const hold = (id, k) => { const e = $(id); const on = v => ev => { ev.preventDefault(); key[k] = v; e.classList.toggle('on', !!v); }; e.addEventListener('pointerdown', on(1)); ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => e.addEventListener(t, on(0))); e.addEventListener('contextmenu', ev => ev.preventDefault()); };
+  hold('#bl', 'l'); hold('#br', 'r'); hold('#bj', 'j');
+  const kmap = { ArrowLeft: 'l', a: 'l', A: 'l', ArrowRight: 'r', d: 'r', D: 'r', ' ': 'j', ArrowUp: 'j', w: 'j', W: 'j' };
+  const kd = e => { if (kmap[e.key]) { key[kmap[e.key]] = 1; e.preventDefault(); } }, ku = e => { if (kmap[e.key]) key[kmap[e.key]] = 0; };
+  addEventListener('keydown', kd); addEventListener('keyup', ku);
+  let alive = true;
+  // audio
+  let ac = null; const beep = (f, d, t = 'square', v = .06) => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); const o = ac.createOscillator(), g = ac.createGain(); o.type = t; o.frequency.value = f; g.gain.value = v; o.connect(g); g.connect(ac.destination); o.start(); g.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + d); o.stop(ac.currentTime + d); } catch (e) {} };
+  const rings = [], foes = [], springs = [];
+  M.things.forEach(([t, cx, cy]) => { if (t === 'ring') rings.push({ x: cx * T + 16, y: cy * T + 16, got: 0 }); else if (t === 'foe') foes.push({ x: cx * T + 4, y: cy * T + 6, w: 26, h: 26, vx: -1, dead: 0, x0: cx * T }); else if (t === 'spring') springs.push({ x: cx * T, y: cy * T + 16 }); else if (t === 'goal') M.goal = { x: cx * T, y: cy * T }; });
+  const tile = (cx, cy) => (cy < 0 ? '.' : cy >= M.H ? '.' : cx < 0 ? 'D' : cx >= M.W ? 'D' : M.g[cy][cx]);
+  const P = { x: 40, y: 8 * T, vx: 0, vy: 0, w: 22, h: 30, face: 1, ground: false, spin: false, inv: 0, ring: 0, t: 0, run: 0 };
+  const bumps = [];
+  let cam = 0, state = 'play', done = 0, score = 0, msg = '', lastGround = 40;
+  const die = () => { P.x = Math.max(40, lastGround - 60); P.y = (M.gy - 2) * T; P.vx = P.vy = 0; P.inv = 90; P.ring = 0; beep(120, .3, 'sawtooth'); };
+  const hurt = dir => { if (P.inv > 0) return; if (P.ring === 0) return die(); P.ring = 0; P.inv = 100; P.vx = -dir * 5; P.vy = -6; beep(200, .25, 'sawtooth'); };
+  function move(dx, dy) {
+    P.x += dx; const x0 = Math.floor(P.x / T), x1 = Math.floor((P.x + P.w - 1) / T), y0 = Math.floor(P.y / T), y1 = Math.floor((P.y + P.h - 1) / T);
+    for (let cy = y0; cy <= y1; cy++) for (let cx = x0; cx <= x1; cx++) if (RUN_SOLID(tile(cx, cy))) { if (dx > 0) P.x = cx * T - P.w; else if (dx < 0) P.x = (cx + 1) * T; P.vx = 0; }
+    P.y += dy; P.ground = false;
+    const a0 = Math.floor(P.x / T), a1 = Math.floor((P.x + P.w - 1) / T), b0 = Math.floor(P.y / T), b1 = Math.floor((P.y + P.h - 1) / T);
+    for (let cy = b0; cy <= b1; cy++) for (let cx = a0; cx <= a1; cx++) if (RUN_SOLID(tile(cx, cy)) && !(tile(cx, cy) === 'P' && (dy < 0 || P.y + P.h - dy > cy * T + 8))) { if (dy > 0) { P.y = cy * T - P.h; P.ground = true; } else if (dy < 0) { P.y = (cy + 1) * T; if (tile(cx, cy) === 'Q') { M.g[cy][cx] = 'E'; P.ring += 3; score += 3; bumps.push({ x: cx * T, y: cy * T, t: 12 }); beep(1300, .12, 'triangle', .08); } } P.vy = 0; }
+  }
+  let jh = 0;
+  function step() {
+    P.t++; if (P.inv > 0) P.inv--;
+    const want = key.r - key.l, acc = P.ground ? .28 : .18;
+    if (want) { P.vx += want * acc; P.face = want; } else P.vx *= P.ground ? .86 : .96;
+    P.vx = Math.max(-8.5, Math.min(8.5, P.vx));
+    if (key.j && P.ground && !jh) { P.vy = -11.2; P.ground = false; P.spin = true; jh = 1; beep(520, .12); }
+    if (!key.j) { jh = 0; if (P.vy < -4) P.vy = -4; }
+    P.vy = Math.min(P.vy + .5, 13);
+    if (P.ground && P.spin && P.vy >= 0) P.spin = false;
+    move(P.vx, 0); move(0, P.vy);
+    if (P.ground) { P.spin = false; lastGround = P.x; }
+    P.run += Math.abs(P.vx) * .06;
+    if (P.y > M.H * T + 60) { P.ring = Math.floor(P.ring / 2); die(); }
+    for (const r of rings) if (!r.got && Math.abs(P.x + 11 - r.x) < 20 && Math.abs(P.y + 15 - r.y) < 24) { r.got = 1; P.ring++; score++; beep(1100 + Math.min(P.ring, 10) * 40, .08, 'triangle', .07); }
+    for (const f of foes) if (!f.dead) {
+      f.x += f.vx; const ahead = tile(Math.floor((f.x + (f.vx > 0 ? f.w : 0)) / T), Math.floor((f.y + f.h) / T)), wall = RUN_SOLID(tile(Math.floor((f.x + (f.vx > 0 ? f.w : 0)) / T), Math.floor((f.y + 8) / T)));
+      if (wall || !RUN_SOLID(ahead) || Math.abs(f.x - f.x0) > 90) f.vx *= -1;
+      if (P.x + P.w > f.x && P.x < f.x + f.w && P.y + P.h > f.y && P.y < f.y + f.h) {
+        if (P.vy > 0 && P.y + P.h - f.y < 22 || P.spin && !P.ground) { f.dead = 1; P.vy = -8; score += 3; beep(300, .15, 'triangle', .08); } else hurt(Math.sign(f.x - P.x) || 1);
+      }
+    }
+    for (const sp of springs) if (P.x + P.w > sp.x && P.x < sp.x + T && P.y + P.h > sp.y - 10 && P.y + P.h < sp.y + 16 && P.vy >= 0) { P.vy = -16; P.spin = true; beep(700, .2, 'sine', .09); }
+    const hx0 = Math.floor(P.x / T), hx1 = Math.floor((P.x + P.w - 1) / T), hy = Math.floor((P.y + P.h - 3) / T);
+    for (let cx = hx0; cx <= hx1; cx++) if (tile(cx, hy) === '^') hurt(P.face);
+    if (M.goal && P.x > M.goal.x - 10) { state = 'win'; const bonus = Math.max(3, Math.round(score / 4)); for (let i = 0; i < bonus; i++) setTimeout(addStar, i * 120); msg = bonus; beep(880, .5, 'triangle'); }
+    cam += (P.x - VW / 3 - cam) * .12; cam = Math.max(0, Math.min(M.W * T - VW, cam));
+  }
+  const hero = (x, y) => { // blue hedgehog: round body, back spikes, peach face, red shoes
+    c.save(); c.translate(x, y); c.scale(P.face, 1);
+    if (P.inv > 0 && P.t % 8 < 4) c.globalAlpha = .4;
+    const B = '#1d63f0', B2 = '#134bc0';
+    if (P.spin) { c.rotate(P.t * .5 * 1); c.fillStyle = B; for (let k = 0; k < 6; k++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(-6, -14); c.lineTo(0, -23); c.lineTo(6, -14); c.fill(); } c.beginPath(); c.arc(0, 0, 14, 0, 7); c.fill(); c.fillStyle = '#7fb0ff'; c.beginPath(); c.arc(-4, -4, 5, 0, 7); c.fill(); c.restore(); return; }
+    const sw = Math.sin(P.run * 3) * Math.min(1, Math.abs(P.vx) / 4);
+    c.fillStyle = B; [[-8, -8, -22, -14, -10, 0], [-8, 0, -24, 0, -9, 9], [-6, 8, -20, 16, -4, 14]].forEach(s => { c.beginPath(); c.moveTo(s[0], s[1]); c.lineTo(s[2], s[3]); c.lineTo(s[4], s[5]); c.fill(); });
+    c.beginPath(); c.ellipse(-2, 2, 12, 14, 0, 0, 7); c.fill();
+    c.fillStyle = '#ffd7a8'; c.beginPath(); c.ellipse(1, 8, 7, 7, 0, 0, 7); c.fill(); // belly
+    c.fillStyle = B; c.beginPath(); c.arc(4, -8, 11, 0, 7); c.fill();
+    c.beginPath(); c.moveTo(0, -17); c.lineTo(-10, -26); c.lineTo(-3, -12); c.fill(); c.beginPath(); c.moveTo(6, -17); c.lineTo(2, -28); c.lineTo(11, -14); c.fill();
+    c.fillStyle = '#ffd7a8'; c.beginPath(); c.ellipse(9, -5, 6, 5, 0, 0, 7); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.ellipse(5, -10, 4.5, 6, 0, 0, 7); c.ellipse(11, -10, 4, 6, 0, 0, 7); c.fill();
+    c.fillStyle = '#111'; c.beginPath(); c.arc(7, -9, 2, 0, 7); c.arc(12, -9, 2, 0, 7); c.fill(); c.beginPath(); c.arc(14, -5, 2.2, 0, 7); c.fill();
+    c.strokeStyle = '#111'; c.lineWidth = 1.6; c.beginPath(); c.arc(10, -3, 3, .2, 2.4); c.stroke();
+    c.fillStyle = '#e6262f'; c.beginPath(); c.ellipse(-3 + sw * 6, 15, 8, 4.5, 0, 0, 7); c.ellipse(4 - sw * 6, 15, 8, 4.5, 0, 0, 7); c.fill();
+    c.fillStyle = '#fff'; c.fillRect(-1 + sw * 6, 13, 3, 2); c.fillRect(6 - sw * 6, 13, 3, 2);
+    c.restore();
+  };
+  function draw() {
+    const g = c.createLinearGradient(0, 0, 0, VH); g.addColorStop(0, L.sky[0]); g.addColorStop(1, L.sky[1]); c.fillStyle = g; c.fillRect(0, 0, VW, VH);
+    if (lv === 2) { c.fillStyle = '#fff'; for (let k = 0; k < 40; k++) c.fillRect((k * 97 - cam * .1 + 640 * 9) % VW, (k * 53) % 200, 2, 2); }
+    c.fillStyle = L.hill; for (let k = -1; k < 8; k++) { const hx = k * 190 - (cam * .3 % 190); c.beginPath(); c.arc(hx + 95, VH - 70, 120, Math.PI, 0); c.fill(); }
+    c.fillStyle = 'rgba(255,255,255,.85)'; for (let k = 0; k < 6; k++) { const cx = ((k * 260 - cam * .15) % 1500 + 1500) % 1500 - 200; if (lv !== 2) { c.beginPath(); c.arc(cx, 60 + k % 3 * 30, 22, 0, 7); c.arc(cx + 24, 66 + k % 3 * 30, 28, 0, 7); c.arc(cx + 52, 60 + k % 3 * 30, 20, 0, 7); c.fill(); } }
+    c.save(); c.translate(-Math.floor(cam), 0);
+    const x0 = Math.floor(cam / T), x1 = x0 + Math.ceil(VW / T) + 1;
+    for (let cy = 0; cy < M.H; cy++) for (let cx = x0; cx <= x1 && cx < M.W; cx++) { const ch = M.g[cy][cx], px = cx * T, py = cy * T;
+      if (ch === 'T') { c.fillStyle = L.dirt; c.fillRect(px, py, T, T); c.fillStyle = L.top; c.fillRect(px, py, T, 9); c.fillStyle = 'rgba(0,0,0,.14)'; if ((cx) % 2) c.fillRect(px, py + 9, T, 3); }
+      else if (ch === 'D') { c.fillStyle = L.dirt; c.fillRect(px, py, T, T); c.fillStyle = 'rgba(0,0,0,.12)'; if ((cx + cy) % 2) c.fillRect(px, py, T, T); }
+      else if (ch === 'Q' || ch === 'E') { const bp = bumps.find(b => b.x === px && b.y === py), o = bp ? -Math.sin(bp.t / 12 * 3.14) * 8 : 0; c.fillStyle = ch === 'Q' ? '#ffb300' : '#8a6a3a'; c.fillRect(px + 1, py + 1 + o, T - 2, T - 2); c.strokeStyle = ch === 'Q' ? '#8a5a00' : '#5a4222'; c.lineWidth = 2; c.strokeRect(px + 2, py + 2 + o, T - 4, T - 4); if (ch === 'Q') { c.fillStyle = '#fff'; c.font = 'bold 22px sans-serif'; c.textAlign = 'center'; c.fillText('?', px + 16, py + 24 + o); } }
+      else if (ch === 'U') { const top = M.g[cy - 1] && M.g[cy - 1][cx] !== 'U'; c.fillStyle = '#1fa84a'; c.fillRect(px - (top ? 3 : 0), py, T + (top ? 6 : 0), T); c.fillStyle = '#6be08a'; c.fillRect(px + 4, py, 5, T); c.fillStyle = '#0d6b2c'; c.fillRect(px + T - 6, py, 4, T); }
+      else if (ch === 'P') { c.fillStyle = '#ffd24a'; c.fillRect(px, py, T, 14); c.fillStyle = '#c98a00'; c.fillRect(px, py + 10, T, 4); }
+      else if (ch === '^') { c.fillStyle = '#cfd6e6'; for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(px + k * 11, py + T); c.lineTo(px + k * 11 + 5, py + 12); c.lineTo(px + k * 11 + 10, py + T); c.fill(); } } }
+    for (const s of springs) { c.fillStyle = '#e6262f'; c.fillRect(s.x + 4, s.y - 8, 24, 8); c.fillStyle = '#ddd'; c.fillRect(s.x + 8, s.y, 16, 8); }
+    for (const r of rings) if (!r.got && r.x > cam - 20 && r.x < cam + VW + 20) { const w = Math.abs(Math.cos((P.t + r.x) * .07)) * 8 + 3; c.strokeStyle = '#ffc400'; c.lineWidth = 4; c.beginPath(); c.ellipse(r.x, r.y, w, 9, 0, 0, 7); c.stroke(); }
+    for (const f of foes) if (!f.dead) { c.fillStyle = '#e6262f'; c.beginPath(); c.arc(f.x + 13, f.y + 14, 13, Math.PI, 0); c.fillRect(f.x, f.y + 14, 26, 10); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(f.x + 8, f.y + 12, 4, 0, 7); c.arc(f.x + 18, f.y + 12, 4, 0, 7); c.fill(); c.fillStyle = '#000'; c.fillRect(f.x + 7 + f.vx, f.y + 11, 2, 3); c.fillRect(f.x + 17 + f.vx, f.y + 11, 2, 3); }
+    if (M.goal) { const gx = M.goal.x, gy = M.goal.y; c.fillStyle = '#777'; c.fillRect(gx + 14, gy - 40, 4, 72); c.fillStyle = '#ffc400'; c.beginPath(); c.arc(gx + 16, gy - 44, 14, 0, 7); c.fill(); c.fillStyle = '#e6262f'; c.font = 'bold 18px sans-serif'; c.textAlign = 'center'; c.fillText('★', gx + 16, gy - 38); }
+    bumps.forEach(b => b.t--); while (bumps.length && bumps[0].t <= 0) bumps.shift();
+    hero(P.x + P.w / 2, P.y + P.h / 2 + (P.spin ? 0 : -1));
+    c.restore();
+    c.fillStyle = 'rgba(0,0,0,.35)'; c.fillRect(8, 8, 150, 30); c.fillStyle = '#ffc400'; c.font = 'bold 20px sans-serif'; c.direction = 'ltr'; c.textAlign = 'left'; c.fillText('● ' + P.ring + '   ⭐ ' + score, 16, 30);
+    if (state === 'win') { c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(0, 0, VW, VH); c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = 'bold 44px sans-serif'; c.fillText('Great run, Youssef! 🎉', VW / 2, 150); c.font = 'bold 28px sans-serif'; c.fillStyle = '#ffd24a'; c.fillText('+' + msg + ' ⭐', VW / 2, 200); c.fillStyle = '#fff'; c.font = '20px sans-serif'; c.fillText('اضغط قَفْز للعب مرة أخرى', VW / 2, 250); }
+  }
+  let last = 0, accT = 0;
+  function loop(ts) {
+    if (!alive || nav !== navId) { removeEventListener('keydown', kd); removeEventListener('keyup', ku); return; }
+    accT += Math.min(50, ts - last); last = ts;
+    while (accT >= 16.67) { accT -= 16.67; if (state === 'play') step(); else if (key.j && ++done > 30) { alive = false; removeEventListener('keydown', kd); removeEventListener('keyup', ku); go(() => playRun(lv)); return; } }
+    draw(); requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(t => { last = t; loop(t); });
+}
+
 function renderHome() {
   view.innerHTML = `
   <section class="hero">
@@ -920,12 +1107,14 @@ function renderHome() {
     <span class="st-txt"><b>ركن القصص</b><span>Story Corner</span><small>+١٨٠٠ قصة عربي وEnglish من الصف الأول للسادس 🔊</small></span>
     <span class="st-go">▶</span>
   </button>
+  <button class="story-tile" id="runTile" style="background:linear-gradient(135deg,#1d63f0,#18c0ff)"><span class="st-books">🦔</span><span class="st-txt"><b>سُرْعَةٌ وَمَرَحٌ</b><span>Speedy Run</span><small>لعبة جري وقفز واجمع الحلقات 🟡</small></span><span class="st-go">▶</span></button>
   <div class="tiles">${SUBJECTS.map((s, i) => `
     <button class="tile" data-i="${i}" style="--c:var(--${s.key})">
       <span class="tile-ico">${s.icon}</span><span class="tile-name">${s.name}</span><span class="tile-sub">${s.sub}</span>
     </button>`).join('')}</div>
   <div class="tip">💡 للأم: الصوت بيشتغل من الجهاز نفسه. لو الصوت العربي مش شغال، نزّلي اللغة العربية من إعدادات «تحويل النص إلى كلام» في الموبايل أو التابلت.</div>`;
   view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); go(() => renderSubject(s)); speak(s.say, s.lang); });
+  $('#runTile').onclick = () => { pop(); go(renderRun); };
   $('#storyTile').onclick = () => { pop(); go(renderLibrary); speak('يلا نقرأ قصة', 'ar'); };
   $('#hello').onclick = async () => { await speak('أهلًا يا يوسف! يلا نتعلم ونلعب', 'ar'); speak("Hello Youssef! Let's learn and play!", 'en'); };
 }
@@ -1408,7 +1597,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-02 03:34';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-04 15:26';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
