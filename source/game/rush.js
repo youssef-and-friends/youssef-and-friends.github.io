@@ -57,14 +57,14 @@
   function faceCanvas(photo) {
     return new Promise(res => {
       const S = 256, cv = document.createElement('canvas'); cv.width = cv.height = S; const g = cv.getContext('2d');
-      if (!photo) { cartoonFace(g, S); return res({ cv, skin: '#e9b08a', photo: false }); }
+      if (!photo) photo = 'game/youssef-face.jpg';
       const im = new Image();
       im.onload = () => {
         const t = document.createElement('canvas'); t.width = t.height = 16; const tg = t.getContext('2d'); tg.drawImage(im, 0, 0, 16, 16);
-        const d = tg.getImageData(4, 9, 8, 3).data; let r = 0, gg = 0, b = 0; for (let i = 0; i < d.length; i += 4) { r += d[i]; gg += d[i + 1]; b += d[i + 2]; } const n = d.length / 4;
-        const skin = 'rgb(' + Math.round(r / n) + ',' + Math.round(gg / n) + ',' + Math.round(b / n) + ')';
+        let r = 0, gg = 0, b = 0, n = 0; [[3, 9], [12, 9], [3, 10], [12, 10], [7, 8], [8, 8]].forEach(q => { const d = tg.getImageData(q[0], q[1], 1, 1).data; r += d[0]; gg += d[1]; b += d[2]; n++; }); r *= 1.06; gg *= 1.06; b *= 1.06;
+        const skin = 'rgb(' + Math.min(255, Math.round(r / n)) + ',' + Math.min(255, Math.round(gg / n)) + ',' + Math.min(255, Math.round(b / n)) + ')';
         const m = document.createElement('canvas'); m.width = m.height = S; const mg = m.getContext('2d'); mg.drawImage(im, 0, 0, S, S);
-        const gr = mg.createRadialGradient(S / 2, S / 2, S * .36, S / 2, S / 2, S * .5); gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); mg.globalCompositeOperation = 'destination-in'; mg.fillStyle = gr; mg.fillRect(0, 0, S, S);
+        const gr = mg.createRadialGradient(S / 2, S / 2, S * .4, S / 2, S / 2, S * .5); gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); mg.globalCompositeOperation = 'destination-in'; mg.fillStyle = gr; mg.fillRect(0, 0, S, S);
         g.fillStyle = skin; g.fillRect(0, 0, S, S); g.drawImage(m, 0, 0); res({ cv, skin, photo: true });
       };
       im.onerror = () => { cartoonFace(g, S); res({ cv, skin: '#e9b08a', photo: false }); };
@@ -183,7 +183,7 @@
       const head = new T.Group(); head.position.set(0, 2.18, 0); inner.add(head);
       head.add(mesh(new T.SphereGeometry(.56, 28, 20), skinM, 0, 0, 0, 1));
       const ft = new T.CanvasTexture(face.cv); ft.colorSpace = T.SRGBColorSpace; ft.wrapS = T.RepeatWrapping; ft.repeat.x = -1; ft.offset.x = 1;
-      head.add(mesh(new T.SphereGeometry(.566, 28, 20, PI / 2 - .98, 1.96, PI / 2 - .9, 1.8), bend(new T.MeshLambertMaterial({ map: ft }))));
+      head.add(mesh(new T.SphereGeometry(.566, 28, 20, PI / 2 - 1.08, 2.16, PI / 2 - .98, 1.96), bend(new T.MeshLambertMaterial({ map: ft }))));
       head.add(mesh(new T.SphereGeometry(.6, 24, 12, 0, PI * 2, 0, .98), hair, 0, .02, -.02, 1));
       head.add(mesh(new T.SphereGeometry(.6, 20, 12, PI + .25, PI - .5, .5, 1.5), hair, 0, 0, -.02));
       if (!face.photo) { [[-.26, .38, .4, .2], [0, .43, .43, .22], [.24, .39, .4, .2]].forEach(a => { const f = mesh(new T.SphereGeometry(a[3], 10, 8), hair, a[0], a[1], a[2]); f.scale.set(1.3, .6, .8); head.add(f); });
@@ -341,7 +341,7 @@
       st.t += dt; const b = BIOMES[st.biome];
       // colour blend toward biome
       const k = Math.min(1, dt * 1.2); const c = tc; cur.top.lerp(c.set(b.top), k); cur.bot.lerp(c.set(b.bot), k); cur.ground.lerp(c.set(b.ground), k); cur.road.lerp(c.set(b.road), k); cur.curb.lerp(c.set(b.curb), k); cur.sun.lerp(c.set(b.sun), k); cur.light = lerp(cur.light, b.light, k); cur.amb = lerp(cur.amb, b.amb, k); cur.night = lerp(cur.night, b.night, k);
-      paintSky(); fogC.copy(cur.bot); groundM.color.copy(cur.ground); hillM.color.copy(cur.ground).lerp(cur.bot, .55); roadM.color.copy(cur.road); curbM.color.copy(cur.curb); sun.material.color.copy(cur.sun); sunL.intensity = cur.light; hemi.intensity = cur.amb; hemi.groundColor.copy(cur.ground); stars.material.opacity = cur.night; clouds.forEach(cl => { cl.material.opacity = .9 * (1 - cur.night * .8); cl.position.x += dt * 1.5; if (cl.position.x > 320) cl.position.x = -320; });
+      paintSky(); fogC.copy(cur.bot); groundM.color.copy(cur.ground); hillM.color.copy(cur.ground).lerp(cur.bot, .55); roadM.color.copy(cur.road); curbM.color.copy(cur.curb); sun.material.color.copy(cur.sun); sunL.intensity = cur.light; hemi.intensity = cur.amb; hemi.groundColor.copy(cur.ground).lerp(c.set('#ffffff'), .65); stars.material.opacity = cur.night; clouds.forEach(cl => { cl.material.opacity = .9 * (1 - cur.night * .8); cl.position.x += dt * 1.5; if (cl.position.x > 320) cl.position.x = -320; });
       bendU.value = Math.sin(st.t * .13) * .00055 + Math.sin(st.t * .31) * .0002;
       if (st.mode === 'intro') { st.intro += dt; const a = clamp((st.intro - 1.5) / 1.5, 0, 1), e = a * a * (3 - 2 * a), ang = e * PI, rad = lerp(4.2, 9.2, e); camPos.set(Math.sin(ang) * rad * .8 + (1 - e) * .5, lerp(2.5, 5.1, e), -Math.cos(ang) * rad); cam.position.copy(camPos); look.set(0, lerp(2.0, 1.9, e), lerp(0, -12, e * e)); cam.lookAt(look); const n = 3 - Math.floor(st.intro); cnt.textContent = st.intro < 3 ? n : 'GO!'; if (Math.floor(st.intro) !== Math.floor(st.intro - dt)) { audio(); tone(st.intro >= 3 ? 880 : 440, .2, 'square', .06); } pose(pal, st.t, { dt, speedK: 0 }); pose(bud, st.t, { dt, speedK: 0 }); pal.legL.rotation.x = pal.legR.rotation.x = 0; pal.inner.position.y = Math.abs(Math.sin(st.t * 6)) * .12; pal.inner.rotation.x = 0; pal.armL.rotation.x = 0; pal.armR.rotation.x = -2.7 + Math.sin(st.t * 10) * .35; bud.legL.rotation.x = bud.legR.rotation.x = 0; bud.inner.rotation.x = 0; if (st.intro >= 3) { st.mode = 'run'; st.speed = 15; st.goT = .7; banner(BIOMES[0].n); } return; }
       if (st.goT > 0) { st.goT -= dt; if (st.goT <= 0) cnt.textContent = ''; }
