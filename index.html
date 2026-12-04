@@ -1181,6 +1181,19 @@ function playDash(who) {
   requestAnimationFrame(t => { last = t; loop(t); });
 }
 
+/* ----- Youssef Rush (3D, loaded on demand from game/) ----- */
+function rushLoad() {
+  const one = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+  if (!window.__rushP) window.__rushP = (window.THREE ? Promise.resolve() : one('game/three.min.js')).then(() => window.RUSH ? null : one('game/rush.js')).catch(e => { window.__rushP = null; throw e; });
+  return window.__rushP;
+}
+function renderRush() {
+  const id = navId;
+  view.innerHTML = '<section class="room" dir="rtl" style="--c:var(--math)"><div class="bar"><button class="back" id="back">→ رجوع</button><h2>🏝️ جَزِيرَةُ يُوسُف</h2></div><p style="text-align:center;font-size:22px;font-weight:800;padding:40px 0">⏳ جَارِي تَحْمِيلُ اللُّعْبَة…</p></section>';
+  $('#back').onclick = () => { pop(); go(renderHome); };
+  rushLoad().then(() => { if (id !== navId) return; window.RUSH.menu({ root: view, back: () => { pop(); go(renderHome); }, addStar, old: () => { pop(); go(renderRun); } }); })
+    .catch(() => { if (id !== navId) return; view.querySelector('p').textContent = 'اللُّعْبَة مِحْتَاجَة إِنْتَرْنِت أَوَّل مَرَّة بَسّ — جَرَّبِي تَانِي'; });
+}
 function renderRun() {
   const S = runLoad();
   const lv = k => { const l = RUN_LEVELS[k], b = S.best[k] || 0; return `<button data-k="${k}" class="${l.boss ? 'boss' : ''}"><span class="ic">${l.boss ? '👹' : l.i}</span>${l.n}<small>${l.sub}</small><span class="st">${'★'.repeat(b)}${'☆'.repeat(3 - b)}</span></button>`; };
@@ -1465,14 +1478,14 @@ function renderHome() {
     <span class="st-txt"><b>ركن القصص</b><span>Story Corner</span><small>+١٨٠٠ قصة عربي وEnglish من الصف الأول للسادس 🔊</small></span>
     <span class="st-go">▶</span>
   </button>
-  <button class="story-tile" id="runTile" style="background:linear-gradient(135deg,#1d63f0,#18c0ff)"><span class="st-books">🦔</span><span class="st-txt"><b>سُرْعَةٌ وَمَرَحٌ</b><span>Speedy Run</span><small>لعبة جري وقفز واجمع الحلقات 🟡</small></span><span class="st-go">▶</span></button>
+  <button class="story-tile" id="runTile" style="background:linear-gradient(135deg,#1d63f0,#18c0ff)"><span class="st-books">🏝️</span><span class="st-txt"><b>جَزِيرَةُ يُوسُف</b><span>Youssef Rush 3D</span><small>لعبة جري ثلاثية الأبعاد ⭐</small></span><span class="st-go">▶</span></button>
   <div class="tiles">${SUBJECTS.map((s, i) => `
     <button class="tile" data-i="${i}" style="--c:var(--${s.key})">
       <span class="tile-ico">${s.icon}</span><span class="tile-name">${s.name}</span><span class="tile-sub">${s.sub}</span>
     </button>`).join('')}</div>
   <div class="tip">💡 للأم: الصوت بيشتغل من الجهاز نفسه. لو الصوت العربي مش شغال، نزّلي اللغة العربية من إعدادات «تحويل النص إلى كلام» في الموبايل أو التابلت.</div>`;
   view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); go(() => renderSubject(s)); speak(s.say, s.lang); });
-  $('#runTile').onclick = () => { pop(); go(renderRun); };
+  $('#runTile').onclick = () => { pop(); go(renderRush); };
   $('#storyTile').onclick = () => { pop(); go(renderLibrary); speak('يلا نقرأ قصة', 'ar'); };
   $('#hello').onclick = async () => { await speak('أهلًا يا يوسف! يلا نتعلم ونلعب', 'ar'); speak("Hello Youssef! Let's learn and play!", 'en'); };
 }
@@ -1955,7 +1968,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-04 16:20';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-04 16:35';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
