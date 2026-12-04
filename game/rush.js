@@ -63,9 +63,9 @@
         const t = document.createElement('canvas'); t.width = t.height = 16; const tg = t.getContext('2d'); tg.drawImage(im, 0, 0, 16, 16);
         let r = 0, gg = 0, b = 0, n = 0; [[3, 9], [12, 9], [3, 10], [12, 10], [7, 8], [8, 8]].forEach(q => { const d = tg.getImageData(q[0], q[1], 1, 1).data; r += d[0]; gg += d[1]; b += d[2]; n++; }); r *= 1.06; gg *= 1.06; b *= 1.06;
         const skin = 'rgb(' + Math.min(255, Math.round(r / n)) + ',' + Math.min(255, Math.round(gg / n)) + ',' + Math.min(255, Math.round(b / n)) + ')';
-        const m = document.createElement('canvas'); m.width = m.height = S; const mg = m.getContext('2d'); mg.drawImage(im, 0, 0, S, S);
+        const hp = tg.getImageData(6, 0, 4, 1).data, hair = 'rgb(' + [0, 1, 2].map(i => Math.round((hp[i] + hp[i + 4] + hp[i + 8] + hp[i + 12]) / 4 * .8)).join(',') + ')'; const m = document.createElement('canvas'); m.width = m.height = S; const mg = m.getContext('2d'); mg.drawImage(im, 0, 0, S, S);
         const gr = mg.createRadialGradient(S / 2, S / 2, S * .4, S / 2, S / 2, S * .5); gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); mg.globalCompositeOperation = 'destination-in'; mg.fillStyle = gr; mg.fillRect(0, 0, S, S);
-        g.fillStyle = skin; g.fillRect(0, 0, S, S); g.drawImage(m, 0, 0); res({ cv, skin, photo: true });
+        g.fillStyle = skin; g.fillRect(0, 0, S, S); g.drawImage(m, 0, 0); res({ cv, skin, hair, photo: true });
       };
       im.onerror = () => { cartoonFace(g, S); res({ cv, skin: '#e9b08a', photo: false }); };
       im.src = photo;
@@ -104,7 +104,7 @@
         <div><button class="mb ${who === 'kid' ? 'sel' : ''}" data-w="kid">🧒 الْعَبْ بِيُوسُف</button><button class="mb ${who === 'hog' ? 'sel' : ''}" data-w="hog">⚡ الْعَبْ بِبَرْق الْقُنْفُذ</button></div>
         <p>🏆 أَفْضَلُ مَسَافَة: ${S.best || 0} م</p>
         <button class="mb go" id="rgo">▶ يَلَّا نِجْرِي!</button>
-        <p>اِسْحَبْ يَمِين وَشِمَال لِتَغْيِيرِ الْمَسَار · لِفُوق قَفْز · لِتَحْت انْزِلَاق</p></div></section>`;
+        <p>🏁 سَابِقْ ٣ مُتَسَابِقِينَ وَاوْصَلِ الْأَوَّل! · اِسْحَبْ يَمِين وَشِمَال · لِفُوق قَفْز · لِتَحْت انْزِلَاق</p></div></section>`;
       faceCanvas(face).then(f => { const c = api.root.querySelector('#rf'); if (c) c.getContext('2d').drawImage(f.cv, 0, 0); });
       api.root.querySelector('#rb').onclick = api.back;
       api.root.querySelector('#rp').onclick = () => pickFace(d => { face = d; draw(); });
@@ -128,7 +128,7 @@
     const old = document.getElementById('rush'); if (old) old.remove();
     const root = document.createElement('div'); root.id = 'rush';
     root.innerHTML = `<canvas class="gl"></canvas><div class="fx"></div><div class="hit"></div>
-      <div class="hud"><div class="pip"></div><div class="stat"><div class="pill">⭐ <b id="hc">0</b></div><div class="pill"><span id="hd">0</span> م <span id="hm"></span></div><div class="pw" id="hp"></div></div></div>
+      <div class="hud"><div class="pip"></div><div class="stat"><div class="pill">⭐ <b id="hc">0</b></div><div class="pill"><span id="hd">0</span> م <span id="hm"></span></div><div class="pill">🏁 <b id="hr">4</b>/4</div><div class="pw" id="hp"></div></div></div>
       <div class="top"><button class="tb" id="tm">🔊</button><button class="tb" id="tp">⏸</button><button class="tb" id="tx">✖</button></div>
       <div class="ban" id="ban"></div><div class="cnt" id="cnt"></div>
       <button class="cb l" id="cl">◀</button><button class="cb r" id="cr">▶</button><button class="cb u" id="cu">▲</button><button class="cb d" id="cd">▼</button>
@@ -143,7 +143,7 @@
     const scene = new T.Scene(), cam = new T.PerspectiveCamera(64, 1, .1, 700), cam2 = new T.PerspectiveCamera(42, 1, .1, 200);
     const fogC = new T.Color(BIOMES[0].bot); scene.fog = new T.Fog(fogC, 70, 215);
     const bendU = { value: 0 }, dropU = { value: .0013 };
-    const bend = m => { m.onBeforeCompile = sh => { sh.uniforms.uBend = bendU; sh.uniforms.uDrop = dropU; sh.vertexShader = 'uniform float uBend;uniform float uDrop;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n float bz = min(0.0, mvPosition.z + 8.0); mvPosition.y -= bz*bz*uDrop; mvPosition.x += bz*bz*uBend; gl_Position = projectionMatrix * mvPosition;'); }; return m; };
+    const bend = m => { m.onBeforeCompile = sh => { sh.uniforms.uBend = bendU; sh.uniforms.uDrop = dropU; sh.vertexShader = 'uniform float uBend;uniform float uDrop;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n float bz = min(0.0, mvPosition.z + 8.0); mvPosition.y -= bz*bz*uDrop; mvPosition.x += bz*bz*uBend; gl_Position = projectionMatrix * mvPosition;'); if (m.isMeshLambertMaterial && !m.userData.noRim) sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', 'outgoingLight += pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.5) * 0.3 * (diffuseColor.rgb * 0.6 + 0.4);' + String.fromCharCode(10) + '#include <opaque_fragment>'); }; return m; };
     const mat = (color, o) => bend(new T.MeshLambertMaterial(Object.assign({ color }, o || {})));
     const tex = (w, h, fn, rep) => { const c = document.createElement('canvas'); c.width = w; c.height = h; fn(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; if (rep) { t.wrapS = t.wrapT = T.RepeatWrapping; } t.anisotropy = 4; return t; };
     const mesh = (g, m, x, y, z, sh) => { const o = new T.Mesh(g, m); o.position.set(x || 0, y || 0, z || 0); if (sh) o.castShadow = true; return o; };
@@ -165,21 +165,21 @@
     /* ground + road */
     const groundT = tex(256, 256, (g, w) => { g.fillStyle = '#fff'; g.fillRect(0, 0, w, w); g.fillStyle = '#e4e4e4'; g.fillRect(0, 0, w / 2, w / 2); g.fillRect(w / 2, w / 2, w / 2, w / 2); for (let i = 0; i < 90; i++) { g.fillStyle = R() < .5 ? 'rgba(0,0,0,.07)' : 'rgba(255,255,255,.5)'; g.beginPath(); g.arc(R() * w, R() * w, 2 + R() * 5, 0, 7); g.fill(); } }, true);
     groundT.repeat.set(40, 40);
-    const groundM = mat(0xffffff, { map: groundT }); const ground = mesh(new T.PlaneGeometry(420, 340, 30, 70), groundM, 0, -.06, -150); ground.rotation.x = -PI / 2; ground.receiveShadow = true; ground.frustumCulled = false; scene.add(ground);
+    const groundM = mat(0xffffff, { map: groundT, userData: { noRim: true } }); const ground = mesh(new T.PlaneGeometry(420, 340, 30, 70), groundM, 0, -.06, -150); ground.rotation.x = -PI / 2; ground.receiveShadow = true; ground.frustumCulled = false; scene.add(ground);
     const roadT = tex(256, 256, (g, w) => { g.fillStyle = '#f2f2f2'; g.fillRect(0, 0, w, w); g.fillStyle = 'rgba(0,0,0,.06)'; g.fillRect(0, 0, w, w / 2); g.strokeStyle = 'rgba(0,0,0,.12)'; g.lineWidth = 3; g.strokeRect(0, 0, w, w / 2); g.fillStyle = '#ffffff'; [w / 3, 2 * w / 3].forEach(x => { g.fillRect(x - 5, 20, 10, w / 2 - 40); }); g.fillStyle = 'rgba(0,0,0,.18)'; g.fillRect(0, 0, 8, w); g.fillRect(w - 8, 0, 8, w); }, true);
     roadT.repeat.set(1, 42);
-    const roadM = mat(0xffffff, { map: roadT }); const road = mesh(new T.PlaneGeometry(LANE * 3 + .6, 340, 6, 110), roadM, 0, 0, -150); road.rotation.x = -PI / 2; road.receiveShadow = true; road.frustumCulled = false; scene.add(road);
+    const roadM = mat(0xffffff, { map: roadT, userData: { noRim: true } }); const road = mesh(new T.PlaneGeometry(LANE * 3 + .6, 340, 6, 110), roadM, 0, 0, -150); road.rotation.x = -PI / 2; road.receiveShadow = true; road.frustumCulled = false; scene.add(road);
     const curbT = tex(32, 64, (g) => { g.fillStyle = '#fff'; g.fillRect(0, 0, 32, 64); g.fillStyle = '#d02a3a'; g.fillRect(0, 0, 32, 32); }, true); curbT.repeat.set(1, 85);
-    const curbM = mat(0xffffff, { map: curbT }); [-1, 1].forEach(s => { const c = mesh(new T.BoxGeometry(.5, .3, 340, 1, 1, 110), curbM, s * (LANE * 1.5 + .55), .12, -150); c.frustumCulled = false; scene.add(c); });
+    const curbM = mat(0xffffff, { map: curbT, userData: { noRim: true } }); [-1, 1].forEach(s => { const c = mesh(new T.BoxGeometry(.5, .3, 340, 1, 1, 110), curbM, s * (LANE * 1.5 + .55), .12, -150); c.frustumCulled = false; scene.add(c); });
     /* ---------- characters ---------- */
     const skinM = mat('#e9b08a');
     function makeKid(face) {
       const root = new T.Group(), inner = new T.Group(); root.add(inner); skinM.color.set(face.skin);
-      const red = M_('red', '#e8212b'), yel = M_('yel', '#ffd84a'), wht = M_('wht', '#ffffff'), blu = M_('blu', '#2f6df6'), hair = M_('hair', '#3a2418'), blk = M_('blk', '#15151a');
+      const red = M_('red', '#e8212b'), yel = M_('yel', '#ffd84a'), wht = M_('wht', '#ffffff'), blu = M_('blu', '#2f6df6'), hair = mat(face.hair || '#3a2418'), blk = M_('blk', '#15151a');
       inner.add(mesh(new T.CapsuleGeometry(.4, .45, 6, 14), red, 0, 1.3, 0, 1));
       inner.add(mesh(new T.CylinderGeometry(.42, .4, .36, 14), yel, 0, .86, 0, 1));
       const limb = (x, y, m1, len, r, foot) => { const g = new T.Group(); g.position.set(x, y, 0); g.add(mesh(new T.CapsuleGeometry(r, len, 4, 8), m1, 0, -len / 2 - r * .3, 0, 1)); if (foot) { const s = mesh(new T.BoxGeometry(.24, .17, .42), wht, 0, -len - r - .05, .08, 1); g.add(s); g.add(mesh(new T.BoxGeometry(.25, .06, .43), blu, 0, -len - r - .1, .08)); } else g.add(mesh(new T.SphereGeometry(r * 1.25, 8, 8), skinM, 0, -len - r * 1.2, 0, 1)); inner.add(g); return g; };
-      const legL = limb(-.2, .72, skinM, .34, .11, 1), legR = limb(.2, .72, skinM, .34, .11, 1), armL = limb(-.52, 1.6, red, .3, .11), armR = limb(.52, 1.6, red, .3, .11);
+      const legL = limb(-.2, .72, skinM, .34, .11, 1), legR = limb(.2, .72, skinM, .34, .11, 1), armL = limb(-.52, 1.6, skinM, .3, .1), armR = limb(.52, 1.6, skinM, .3, .1); [armL, armR].forEach(a => a.add(mesh(new T.SphereGeometry(.17, 10, 8), red, 0, -.07, 0)));
       const head = new T.Group(); head.position.set(0, 2.18, 0); inner.add(head);
       head.add(mesh(new T.SphereGeometry(.56, 28, 20), skinM, 0, 0, 0, 1));
       const ft = new T.CanvasTexture(face.cv); ft.colorSpace = T.SRGBColorSpace; ft.wrapS = T.RepeatWrapping; ft.repeat.x = -1; ft.offset.x = 1;
@@ -191,9 +191,9 @@
       [-1, 1].forEach(s => { head.add(mesh(new T.SphereGeometry(.11, 8, 8), skinM, s * .56, -.02, 0)); const a = mesh(new T.BoxGeometry(.035, .04, .5), yel, s * .5, .06, .28); a.rotation.y = s * -.18; head.add(a); });
       root.rotation.y = PI; return { root, inner, head, legL, legR, armL, armR, kind: 'kid' };
     }
-    function makeHog() {
+    function makeHog(c1, c2) {
       const root = new T.Group(), inner = new T.Group(); root.add(inner);
-      const b1 = M_('hb', '#1e63ff'), b2 = M_('hb2', '#0b3bb8'), sk = M_('hsk', '#ffe0b8'), wht = M_('wht', '#ffffff'), blk = M_('blk', '#15151a'), yel = M_('yel', '#ffd84a'), org = M_('org', '#ff7a1a');
+      const b1 = M_('hb' + (c1 || ''), c1 || '#1e63ff'), b2 = M_('hb2' + (c2 || ''), c2 || '#0b3bb8'), sk = M_('hsk', '#ffe0b8'), wht = M_('wht', '#ffffff'), blk = M_('blk', '#15151a'), yel = M_('yel', '#ffd84a'), org = M_('org', '#ff7a1a');
       inner.add(mesh(new T.SphereGeometry(.5, 18, 14), b1, 0, .95, 0, 1)); const belly = mesh(new T.SphereGeometry(.36, 14, 10), sk, 0, .9, .2); inner.add(belly);
       const limb = (x, y, len, foot) => { const g = new T.Group(); g.position.set(x, y, 0); g.add(mesh(new T.CylinderGeometry(.07, .07, len, 8), foot ? b1 : sk, 0, -len / 2, 0, 1)); if (foot) { const s = mesh(new T.SphereGeometry(.2, 10, 8), yel, 0, -len - .08, .1, 1); s.scale.set(1, .7, 1.6); g.add(s); g.add(mesh(new T.BoxGeometry(.3, .07, .12), org, 0, -len - .02, .1)); } else g.add(mesh(new T.SphereGeometry(.15, 10, 8), wht, 0, -len - .08, 0, 1)); inner.add(g); return g; };
       const legL = limb(-.2, .58, .34, 1), legR = limb(.2, .58, .34, 1), armL = limb(-.52, 1.1, .36), armR = limb(.52, 1.1, .36);
@@ -267,10 +267,10 @@
 
     /* ---------- state ---------- */
     const S = store.get('yf_rush') || {}; let mute = !!S.mute;
-    const st = { t: 0, dist: 0, speed: 0, coins: 0, lane: 1, x: 0, y: 0, vy: 0, slide: 0, hurt: 0, boost: 0, magnet: 0, shield: 0, x2: 0, mode: 'intro', intro: 0, biome: 0, spawnZ: 60, propZ: 0, gateZ: 40, shake: 0, flip: 0, bossAt: 800, boss: 0, bossFire: 0, over: 0, paused: false, fov: 64, lastSafe: 1 };
+    const st = { t: 0, dist: 0, speed: 0, coins: 0, lane: 1, x: 0, y: 0, vy: 0, slide: 0, hurt: 0, boost: 0, magnet: 0, shield: 0, x2: 0, mode: 'intro', intro: 0, biome: 0, spawnZ: 60, propZ: 0, gateZ: 40, shake: 0, flip: 0, bossAt: 800, boss: 0, bossFire: 0, over: 0, lapAt: 1000, rank: 4, paused: false, fov: 64, lastSafe: 1 };
     let player, pal, face;
     const ents = []; // {k, o, lane, z, h, dead, ...}
-    const props = [];
+    const props = [], rivals = [];
     const spawn = (k, lane, z, extra) => { const o = take(k, F[k]); const e = Object.assign({ k, o, lane, z, y: 0, dead: false }, extra || {}); o.position.set((lane - 1) * LANE, e.y, -z); o.rotation.set(0, 0, 0); ents.push(e); return e; };
     const coinsLine = (lane, z, n, gap, fy) => { for (let i = 0; i < n; i++) spawn('coin', lane, z + i * gap, { y: fy ? fy(i) : 1.1 }); };
     function pattern(z) {
@@ -292,7 +292,7 @@
     const music = () => { if (!ac || mute || st.mode !== 'run' || st.paused) return; const step = .125 / (1 + (st.speed - 16) / 60); while (musT < ac.currentTime + .12) { if (musT < ac.currentTime - .5) musT = ac.currentTime; const i = musI++; if (i % 2 === 0) tone(SCALE[LEAD[(i / 2) % 16] + (Math.floor(i / 32) % 2)], step * 1.6, 'triangle', .035, 0, musT); if (i % 4 === 0) tone(BASS[Math.floor(i / 16) % 4], step * 3, 'sawtooth', .03, 0, musT); if (i % 4 === 2) tone(1800, .03, 'square', .012, 600, musT); musT += step; } };
     /* ---------- ui helpers ---------- */
     const banEl = $('#ban'); let banT = 0; const banner = (t) => { banEl.textContent = t; banEl.classList.add('on'); banT = 1.8; };
-    const hc = $('#hc'), hd = $('#hd'), hm = $('#hm'), hp = $('#hp'), fx = $('.fx'), hitEl = $('.hit'), cnt = $('#cnt');
+    const hr = $('#hr'), hc = $('#hc'), hd = $('#hd'), hm = $('#hm'), hp = $('#hp'), fx = $('.fx'), hitEl = $('.hit'), cnt = $('#cnt');
     function resize() { const w = innerWidth, h = innerHeight; renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75)); renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
     addEventListener('resize', resize);
     /* ---------- input ---------- */
@@ -322,7 +322,7 @@
     function gameOver() {
       st.mode = 'over'; st.over = 0; const m = Math.floor(st.dist), stars = Math.min(40, Math.floor(st.coins / 8) + Math.floor(m / 150)); if (m > (S.best || 0)) { S.best = m; store.set('yf_rush', S); }
       for (let i = 0; i < stars; i++) setTimeout(() => opt.addStar && opt.addStar(), i * 110);
-      setTimeout(() => { if (!alive) return; pn.classList.add('on'); card.innerHTML = `<h2>🎉 جَرْيَة جَامْدَة يَا يُوسُف!</h2><div class="big">${m} م</div><div class="row"><span>⭐ ${st.coins}</span><span>🏆 ${S.best || m} م</span><span>🎁 +${stars} نَجْمَة</span></div><canvas id="wh" width="260" height="260" style="display:none;margin:6px auto"></canvas><div id="wr" style="font-size:22px;font-weight:900;color:#ffd84a"></div><button class="btn g" id="ag">▶ الْعَبْ تَانِي</button><button class="btn" id="wb">🎡 عَجَلَةُ الْحَظّ</button><button class="btn x" id="ex">خُرُوج</button>`;
+      setTimeout(() => { if (!alive) return; pn.classList.add('on'); card.innerHTML = `<h2>🎉 جَرْيَة جَامْدَة يَا يُوسُف!</h2><div class="big">${m} م</div><div class="row"><span>🏁 الْمَرْكَز ${st.rank}</span><span>⭐ ${st.coins}</span><span>🏆 ${S.best || m} م</span><span>🎁 +${stars} نَجْمَة</span></div><canvas id="wh" width="260" height="260" style="display:none;margin:6px auto"></canvas><div id="wr" style="font-size:22px;font-weight:900;color:#ffd84a"></div><button class="btn g" id="ag">▶ الْعَبْ تَانِي</button><button class="btn" id="wb">🎡 عَجَلَةُ الْحَظّ</button><button class="btn x" id="ex">خُرُوج</button>`;
         card.querySelector('#ag').onclick = () => { quit(); start(opt); }; card.querySelector('#ex').onclick = () => { quit(); opt.exit(); };
         const wb = card.querySelector('#wb'), wh = card.querySelector('#wh'), PR = [1, 2, 1, 3, 1, 5, 2, 10], COL = ['#ff4d6d', '#ffd24a', '#4dd0ff', '#7dff6a', '#d94dff', '#ff8a1f', '#4d8cff', '#ffffff']; let a = 0, v = 0, spun = false;
         const dw = () => { const g = wh.getContext('2d'), r = 120, sg = PI / 4; g.clearRect(0, 0, 260, 260); for (let i = 0; i < 8; i++) { g.fillStyle = COL[i]; g.beginPath(); g.moveTo(130, 130); g.arc(130, 130, r, a + i * sg, a + (i + 1) * sg); g.fill(); g.save(); g.translate(130, 130); g.rotate(a + (i + .5) * sg); g.fillStyle = '#222'; g.font = 'bold 20px sans-serif'; g.textAlign = 'center'; g.fillText(PR[i] + '⭐', r * .66, 7); g.restore(); } g.strokeStyle = '#fff'; g.lineWidth = 5; g.beginPath(); g.arc(130, 130, r, 0, 7); g.stroke(); g.fillStyle = '#e8212b'; g.beginPath(); g.moveTo(118, 2); g.lineTo(142, 2); g.lineTo(130, 26); g.fill(); };
@@ -360,6 +360,9 @@
       // buddy
       const side = st.lane === 2 ? -1 : st.lane === 0 ? 1 : (bud.side || 1); bud.side = side; const bx = st.x + side * 1.55; bud.root.position.x = lerp(bud.root.position.x, bx, dt * 5); bud.by = lerp(bud.by || 0, st.y, dt * 7); bud.root.position.set(bud.root.position.x, bud.by, 1.5); bud.root.rotation.y = PI;
       pose(bud, st.t + .3, { dt, air: bud.by > .2, spin: bud.kind === 'hog' && bud.by > .2, speedK: st.speed / 20 });
+      // race
+      { const base = Math.min(36, 16 + st.dist * .0075); let rank = 1; rivals.forEach(r => { const gap = r.d - st.dist; let v = base * (.955 + .05 * Math.sin(st.t * .5 + r.ph)); if (gap > 38) v *= .8; else if (gap < -22) v *= 1.15; r.d += v * dt; r.t -= dt; if (r.t <= 0) { r.t = 1.5 + R() * 3; r.lane = clamp(r.lane + (R() < .5 ? -1 : 1), 0, 2); if (R() < .4 && r.y <= 0) r.vy = 11; } r.x = lerp(r.x, (r.lane - 1) * LANE, Math.min(1, dt * 8)); if (r.y > 0 || r.vy > 0) { r.vy -= 32 * dt; r.y = Math.max(0, r.y + r.vy * dt); if (r.y <= 0) r.vy = 0; } const g2 = r.d - st.dist; if (g2 > 0) rank++; r.m.root.visible = g2 > -14 && g2 < 150; r.m.root.position.set(r.x, r.y, -g2); pose(r.m, st.t + r.ph, { dt, air: r.y > .05, spin: r.y > .05, speedK: v / 20 }); }); st.rank = rank;
+        if (st.dist >= st.lapAt) { st.lapAt += 1000; const bonus = [30, 15, 8, 3][rank - 1]; st.coins += bonus; banner('🏁 الْمَرْكَز ' + rank + ' — +' + bonus + ' ⭐'); tone(523, .15, 'triangle', .07); tone(784, .4, 'triangle', .07, 0, ac ? ac.currentTime + .15 : 0); burst(st.x, 2, -2, 70, rank === 1 ? '#ffd84a' : '#ffffff', 12, 5); rivals.forEach((r, i) => { r.d = st.dist + 9 + i * 8; }); } }
       // scroll world
       roadT.offset.y += dz / 8.1; groundT.offset.y += dz / 8.5; curbT.offset.y += dz / 4;
       // spawn
@@ -407,7 +410,7 @@
       camPos.set(st.x * .62 + shx, 5.1 + st.y * .45 + shy, 9.2); cam.position.lerp(camPos, Math.min(1, dt * 9)); cam.lookAt(st.x * .75, 1.9 + st.y * .5, -12); cam.rotation.z += -pxv * .012;
       sunL.position.set(st.x + 14, 26, 10); sunL.target.position.set(st.x, 0, -8);
       // hud
-      hc.textContent = st.coins; hd.textContent = Math.floor(st.dist); hm.textContent = st.x2 > 0 ? '✖️2' : '';
+      hc.textContent = st.coins; hd.textContent = Math.floor(st.dist); hr.textContent = st.rank; hm.textContent = st.x2 > 0 ? '✖️2' : '';
       let s = ''; [['boost', '⚡'], ['magnet', '🧲'], ['shield', '🛡️'], ['x2', '✖️2']].forEach(a => { if (st[a[0]] > 0) s += '<span>' + a[1] + ' ' + Math.ceil(st[a[0]]) + '</span>'; }); if (st.boss > 0) s += '<span>🤖 ' + Math.ceil(st.boss) + '</span>'; if (hp._s !== s) { hp.innerHTML = s; hp._s = s; }
       music();
     }
@@ -422,7 +425,7 @@
     faceCanvas(opt.face).then(f => {
       if (!alive) return; face = f; const kid = makeKid(f), hog = makeHog();
       if (opt.who === 'hog') { pal = hog; bud = kid; } else { pal = kid; bud = hog; }
-      scene.add(pal.root); scene.add(bud.root); bud.root.scale.setScalar(.9); bud.root.position.set(1.6, 0, 1.5);
+      scene.add(pal.root); scene.add(bud.root); [['#ff4f9a', '#c81e6e'], ['#ff9a1f', '#c85a00'], ['#e8262b', '#96101a']].forEach((c, i) => { const m = makeHog(c[0], c[1]); m.root.scale.setScalar(.95); m.root.position.set((i - 1) * LANE, 0, -(8 + i * 7)); scene.add(m.root); rivals.push({ m, d: 8 + i * 7, lane: i, x: (i - 1) * LANE, y: 0, vy: 0, ph: R() * 6, t: 1 + R() * 3 }); }); bud.root.scale.setScalar(.9); bud.root.position.set(1.6, 0, 1.5);
       resize(); cam.position.set(0, 2.4, -5.5); cam.lookAt(0, 1.9, 0);
       window.__rush = { st, act, ents, step: (n, dt) => { for (let i = 0; i < n; i++) update(dt || 1 / 60); render(); }, renderer, scene };
       raf = requestAnimationFrame(t => { last = t; loop(t); });
