@@ -982,16 +982,199 @@ function runBuild(L) {
   return { g, things, H, W, gy };
 }
 const RUN_SOLID = ch => ch === 'T' || ch === 'D' || ch === 'P' || ch === 'Q' || ch === 'E' || ch === 'U';
+/* ----- Speedy Dash: endless 3-lane 3D runner (hedgehog + Youssef cartoon) ----- */
+const DASH_ZONES = [
+  { n: 'الْمَرْجُ الْأَخْضَرُ', sky: ['#3aa8ff', '#cdefff'], g: ['#46d153', '#3cbf49'], r: ['#c8b79c', '#b4a284'], e: '#fff', far: '#4bc86a', th: 0 },
+  { n: 'الشَّاطِئُ', sky: ['#ff9a5a', '#ffe9b8'], g: ['#f3d78e', '#e9c97a'], r: ['#a89d94', '#978c83'], e: '#fff6dd', far: '#2a9ad8', th: 1 },
+  { n: 'مَدِينَةُ السَّحَابِ', sky: ['#5f9cff', '#fff1c9'], g: ['#ffffff', '#e6f0ff'], r: ['#ffd66b', '#f0c04a'], e: '#fff', far: '#cfe2ff', th: 2 },
+  { n: 'مَدِينَةُ اللَّيْلِ', sky: ['#0b1030', '#523a9a'], g: ['#2e2c70', '#25235a'], r: ['#5a5690', '#4a4780'], e: '#9ad0ff', far: '#1b1b4a', th: 3 }
+];
+/* characters, drawn from behind (run) or from the front (select screen). x,y = feet. */
+function dashChar(c, who, x, y, s, t, o = {}) {
+  c.save(); c.translate(x, y); c.scale(s, o.slide ? s * .62 : s);
+  const sw = Math.sin(t * .45) * 5, B = '#1457e6', B2 = '#0c3ba8', BH = '#4d8cff', SK = '#f2b98a', HR = '#3a2418';
+  if (who === 'hog') {
+    if (o.jump) { c.translate(0, -22); c.rotate(t * .5); c.fillStyle = B2; for (let k = 0; k < 8; k++) { c.rotate(Math.PI / 4); c.beginPath(); c.moveTo(-7, -14); c.lineTo(0, -28); c.lineTo(7, -14); c.fill(); } const g = c.createRadialGradient(-5, -5, 2, 0, 0, 20); g.addColorStop(0, BH); g.addColorStop(1, B); c.fillStyle = g; c.beginPath(); c.arc(0, 0, 18, 0, 7); c.fill(); c.restore(); return; }
+    [[-8, sw], [8, -sw]].forEach(([lx, d]) => { c.fillStyle = '#e8212b'; c.beginPath(); c.ellipse(lx, -4 - Math.max(0, d) * .8, 9, 6, 0, 0, 7); c.fill(); c.fillStyle = '#fff'; c.fillRect(lx - 6, -10 - Math.max(0, d) * .8, 12, 3); c.fillStyle = B; c.fillRect(lx - 3, -22, 6, 14 - Math.max(0, d) * .8); });
+    c.fillStyle = B2; [[-18, -52, 0], [-22, -34, 0], [18, -52, 0], [22, -34, 0], [0, -68, 0]].forEach(([qx, qy]) => { c.beginPath(); c.moveTo(qx * .4, qy + 10); c.lineTo(qx * 1.3, qy - 6); c.lineTo(qx * .4 + 10 * Math.sign(qx || 1), qy + 22); c.fill(); });
+    const bg = c.createLinearGradient(-14, -50, 14, -12); bg.addColorStop(0, BH); bg.addColorStop(1, B2); c.fillStyle = bg; c.beginPath(); c.ellipse(0, -30, 15, 19, 0, 0, 7); c.fill();
+    c.fillStyle = B; c.beginPath(); c.moveTo(-9, -46); c.lineTo(-22, -70); c.lineTo(-2, -54); c.fill(); c.beginPath(); c.moveTo(9, -46); c.lineTo(22, -70); c.lineTo(2, -54); c.fill(); c.beginPath(); c.moveTo(-4, -50); c.lineTo(0, -76); c.lineTo(5, -50); c.fill();
+    const hg = c.createRadialGradient(-4, -58, 2, 0, -50, 16); hg.addColorStop(0, BH); hg.addColorStop(1, B); c.fillStyle = hg; c.beginPath(); c.arc(0, -50, 14, 0, 7); c.fill();
+    c.fillStyle = B2; c.beginPath(); c.moveTo(-12, -58); c.lineTo(-18, -74); c.lineTo(-4, -62); c.fill(); c.beginPath(); c.moveTo(12, -58); c.lineTo(18, -74); c.lineTo(4, -62); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.arc(-17 - sw * .6, -30, 5, 0, 7); c.arc(17 + sw * .6, -30, 5, 0, 7); c.fill();
+    if (o.front) { c.fillStyle = SK; c.beginPath(); c.ellipse(0, -44, 9, 7, 0, 0, 7); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.ellipse(-5, -53, 5.5, 7, 0, 0, 7); c.ellipse(5, -53, 5.5, 7, 0, 0, 7); c.fill(); c.fillStyle = '#1fb53d'; c.beginPath(); c.ellipse(-4.6, -52.5, 3.2, 4.8, 0, 0, 7); c.ellipse(4.6, -52.5, 3.2, 4.8, 0, 0, 7); c.fill(); c.fillStyle = '#000'; c.beginPath(); c.arc(-4.4, -52, 1.8, 0, 7); c.arc(4.4, -52, 1.8, 0, 7); c.arc(0, -47, 2.2, 0, 7); c.fill(); c.strokeStyle = '#7a3b1d'; c.lineWidth = 1.5; c.beginPath(); c.arc(0, -44, 4, .2, 2.9); c.stroke(); }
+  } else {
+    [[-7, sw], [7, -sw]].forEach(([lx, d]) => { const lift = Math.max(0, d) * .8; c.fillStyle = SK; c.fillRect(lx - 3.5, -22 - lift, 7, 14); c.fillStyle = '#fff'; c.beginPath(); c.ellipse(lx, -4 - lift, 8.5, 5.5, 0, 0, 7); c.fill(); c.fillStyle = '#2f6df6'; c.fillRect(lx - 8, -6 - lift, 16, 2.5); });
+    c.fillStyle = '#ffe27a'; c.beginPath(); c.roundRect ? c.roundRect(-14, -36, 28, 17, 4) : c.rect(-14, -36, 28, 17); c.fill();
+    c.fillStyle = '#e8212b'; c.beginPath(); c.roundRect ? c.roundRect(-15, -62, 30, 30, 7) : c.rect(-15, -62, 30, 30); c.fill(); c.fillStyle = 'rgba(0,0,0,.12)'; c.fillRect(-1, -60, 2, 26);
+    [[-19 - sw * .5, -1], [19 + sw * .5, 1]].forEach(([ax, sd]) => { c.fillStyle = '#e8212b'; c.beginPath(); c.ellipse(ax, -52, 6, 10, sd * .15, 0, 7); c.fill(); c.fillStyle = SK; c.beginPath(); c.arc(ax + sd * sw * .4, -40, 5, 0, 7); c.fill(); });
+    c.fillStyle = SK; c.beginPath(); c.arc(-14, -75, 4.5, 0, 7); c.arc(14, -75, 4.5, 0, 7); c.fill();
+    c.fillStyle = SK; c.beginPath(); c.arc(0, -76, 14, 0, 7); c.fill();
+    c.strokeStyle = '#ffe14a'; c.lineWidth = 2; c.beginPath(); c.moveTo(-15, -77); c.lineTo(-19, -80); c.moveTo(15, -77); c.lineTo(19, -80); c.stroke();
+    if (!o.front) { c.fillStyle = HR; c.beginPath(); c.arc(0, -80, 15.5, Math.PI * .95, Math.PI * 2.05); c.fill(); c.beginPath(); c.ellipse(0, -76, 14.5, 12, 0, 0, 7); c.fill(); c.fillStyle = '#4a2f20'; c.beginPath(); c.ellipse(-4, -84, 7, 4, -.4, 0, 7); c.fill(); }
+    else { c.fillStyle = HR; c.beginPath(); c.arc(0, -82, 15.5, Math.PI, Math.PI * 2); c.fill(); c.beginPath(); c.moveTo(-14, -82); c.quadraticCurveTo(-4, -70, 14, -82); c.lineTo(14, -90); c.lineTo(-14, -90); c.fill();
+      c.fillStyle = '#fff'; c.beginPath(); c.ellipse(-6, -76, 5, 5.4, 0, 0, 7); c.ellipse(6, -76, 5, 5.4, 0, 0, 7); c.fill(); c.fillStyle = '#2a1608'; c.beginPath(); c.arc(-5.6, -76, 2.6, 0, 7); c.arc(5.6, -76, 2.6, 0, 7); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(-4.8, -77, .9, 0, 7); c.arc(6.4, -77, .9, 0, 7); c.fill();
+      c.strokeStyle = '#111'; c.lineWidth = 1.8; c.beginPath(); c.arc(-6, -76, 6.6, 0, 7); c.arc(6, -76, 6.6, 0, 7); c.moveTo(-0, -76.5); c.lineTo(0, -76.5); c.stroke(); c.fillStyle = '#c8855a'; c.beginPath(); c.arc(0, -71, 1.2, 0, 7); c.fill();
+      c.fillStyle = '#fff'; c.beginPath(); c.moveTo(-6, -68); c.quadraticCurveTo(0, -61, 6, -68); c.fill(); c.strokeStyle = '#7a3b1d'; c.lineWidth = 1.4; c.beginPath(); c.moveTo(-6, -68); c.quadraticCurveTo(0, -61, 6, -68); c.stroke(); c.fillStyle = SK; c.fillRect(-1, -68, 2, 3); }
+  }
+  c.restore();
+}
+function renderDash() {
+  const S = (() => { try { return JSON.parse(localStorage.getItem('yf_dash') || '{}'); } catch (e) { return {}; } })();
+  view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--math)">
+    <div class="bar"><button class="back" id="back">→ رجوع</button><h2>🌀 سِبَاقُ السُّرْعَةِ — Speedy Dash</h2></div>
+    <p class="run-hint">اِجْرِ بِلَا نِهَايَةٍ! اِسْحَبْ يَمِينًا وَيَسَارًا لِتَغْيِيرِ الْمَسَارِ، لِأَعْلَى لِلْقَفْزِ، لِأَسْفَلَ لِلِانْزِلَاقِ — وَاضْرِبِ السَّرَطَانَاتِ 🦀</p>
+    <p class="run-hint" style="color:#ffd24a">أَفْضَلُ مَسَافَةٍ: ${S.best || 0} م</p>
+    <div class="run-g" style="max-width:520px;margin:12px auto;grid-template-columns:1fr 1fr">
+      <button id="pickH" style="padding:10px"><canvas id="cH" width="150" height="190" style="width:100%"></canvas>القُنْفُذُ السَّرِيعُ<small>مَعَهُ يُوسُف</small></button>
+      <button id="pickK" style="padding:10px;background:linear-gradient(135deg,#e8212b,#ff8a1f);box-shadow:0 5px 0 #9a1018"><canvas id="cK" width="150" height="190" style="width:100%"></canvas>يُوسُف<small>مَعَهُ الْقُنْفُذُ</small></button></div></section>`;
+  const st = document.createElement('style'); st.textContent = RUN_CSS; view.appendChild(st);
+  [['cH', 'hog'], ['cK', 'kid']].forEach(([id, w]) => { const cc = $('#' + id).getContext('2d'); dashChar(cc, w, 75, 176, 1.9, 0, { front: true }); });
+  $('#back').onclick = () => { pop(); go(renderRun); };
+  $('#pickH').onclick = () => { pop(); playDash('hog'); };
+  $('#pickK').onclick = () => { pop(); playDash('kid'); };
+}
+function playDash(who) {
+  const buddy = who === 'hog' ? 'kid' : 'hog', nav = navId, f = 420;
+  const old = document.getElementById('runfs'); if (old) old.remove();
+  const fs = document.createElement('div'); fs.id = 'runfs';
+  fs.innerHTML = `<style>${RUN_CSS}#runfs .rb.u,#runfs .rb.d{right:max(18px,env(safe-area-inset-right));width:min(24vmin,100px);height:min(24vmin,100px);font-size:34px}#runfs .rb.u{bottom:calc(max(14px,env(safe-area-inset-bottom)) + min(24vmin,100px) + 12px);background:rgba(255,138,31,.7);box-shadow:0 5px 0 rgba(130,60,0,.75)}#runfs .rb.d{bottom:max(14px,env(safe-area-inset-bottom));background:rgba(24,160,88,.7);box-shadow:0 5px 0 rgba(8,80,40,.75)}</style><canvas id="cv"></canvas>
+    <button class="rq rf" id="rfs">⛶ ملء الشاشة</button><button class="rq" id="rq">✖ خروج</button>
+    <button class="rb l" id="bl">◀</button><button class="rb r" id="br">▶</button><button class="rb u" id="bu">▲</button><button class="rb d" id="bd">▼</button>`;
+  document.body.appendChild(fs);
+  try { (fs.requestFullscreen || fs.webkitRequestFullscreen || (() => {})).call(fs); screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape').catch(() => {}); } catch (e) {}
+  const cv = fs.querySelector('#cv'), c = cv.getContext('2d');
+  let VW = 640, VH = 360, sc = 1, alive = true;
+  const fit = () => { const w = innerWidth, h = innerHeight, dpr = Math.min(2, devicePixelRatio || 1); VH = 360; VW = w / h * VH; if (VW < 480) { VW = 480; VH = VW * h / w; } cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); sc = cv.width / VW; };
+  fit(); addEventListener('resize', fit);
+  let ac = null; const beep = (fr, d, t = 'square', v = .05, f2) => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); const o = ac.createOscillator(), g = ac.createGain(); o.type = t; o.frequency.value = fr; if (f2) o.frequency.exponentialRampToValueAtTime(f2, ac.currentTime + d); g.gain.value = v; o.connect(g); g.connect(ac.destination); o.start(); g.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + d); o.stop(ac.currentTime + d); } catch (e) {} };
+  const P = { lane: 1, lx: 1, h: 0, vh: 0, slide: 0, hurt: 0, dash: 0, t: 0 };
+  let dist = 0, speed = 9, rings = 0, state = 'play', spawnAt = 700, banner = '', bannerT = 0, lastZone = 0, over = 0, best = 0, reward = 0, shake = 0, slow = 0;
+  try { best = JSON.parse(localStorage.getItem('yf_dash') || '{}').best || 0; } catch (e) {}
+  const objs = [], props = [], parts = [], hist = []; let propAt = 100;
+  const act = { l: () => { if (P.lane > 0) { P.lane--; beep(500, .06, 'triangle', .04, 700); } }, r: () => { if (P.lane < 2) { P.lane++; beep(500, .06, 'triangle', .04, 700); } }, u: () => { if (P.h === 0 && state === 'play') { P.vh = 12.5; P.slide = 0; beep(420, .16, 'square', .04, 840); } else if (state === 'over') again(); }, d: () => { if (P.h > 0) P.vh = -16; else if (P.slide <= 0) { P.slide = 42; beep(260, .14, 'sawtooth', .04, 120); } } };
+  const bind = (id, k) => { const e = fs.querySelector(id); e.addEventListener('pointerdown', ev => { ev.preventDefault(); ev.stopPropagation(); act[k](); }); };
+  bind('#bl', 'l'); bind('#br', 'r'); bind('#bu', 'u'); bind('#bd', 'd');
+  let sx0 = 0, sy0 = 0, tdn = 0;
+  cv.addEventListener('pointerdown', ev => { sx0 = ev.clientX; sy0 = ev.clientY; tdn = 1; ev.preventDefault(); });
+  cv.addEventListener('pointerup', ev => { if (!tdn) return; tdn = 0; const dx = ev.clientX - sx0, dy = ev.clientY - sy0; if (Math.abs(dx) > 28 && Math.abs(dx) > Math.abs(dy)) act[dx > 0 ? 'r' : 'l'](); else if (dy < -28) act.u(); else if (dy > 28) act.d(); else act.u(); });
+  const kmap = { ArrowLeft: 'l', a: 'l', A: 'l', ArrowRight: 'r', d: 'r', D: 'r', ArrowUp: 'u', w: 'u', W: 'u', ' ': 'u', ArrowDown: 'd', s: 'd', S: 'd' };
+  const kd = e => { if (kmap[e.key]) { e.preventDefault(); if (!e.repeat) act[kmap[e.key]](); } };
+  addEventListener('keydown', kd);
+  const cleanup = () => { alive = false; removeEventListener('keydown', kd); removeEventListener('resize', fit); fs.remove(); try { document.fullscreenElement && document.exitFullscreen(); } catch (e) {} };
+  fs.querySelector('#rq').onclick = () => { cleanup(); go(renderRun); };
+  fs.querySelector('#rfs').onclick = () => { try { (fs.requestFullscreen || fs.webkitRequestFullscreen).call(fs); } catch (e) {} };
+  const again = () => { if (over > 40) { cleanup(); playDash(who); } };
+  const R = Math.random, add = (t, lane, az, extra) => objs.push(Object.assign({ t, lane, az, h: 0, dead: 0 }, extra || {}));
+  function gen(az) {
+    const r = R();
+    if (r < .32) { const free = Math.floor(R() * 3), types = ['rock', 'crab', 'bar']; for (let l = 0; l < 3; l++) if (l !== free && (R() < .8 || (l === 0 && free !== 0 && 0))) add(types[Math.floor(R() * 3)], l, az); for (let k = 0; k < 6; k++) add('ring', free, az - 120 + k * 52, { h: 22 }); return 320; }
+    if (r < .5) { const l = Math.floor(R() * 3); add('rock', l, az); for (let k = -3; k <= 3; k++) add('ring', l, az + k * 38, { h: 24 + (1 - k * k / 9) * 70 }); return 330; }
+    if (r < .7) { const ph = R() * 6; for (let k = 0; k < 11; k++) add('ring', Math.round(1 + Math.sin(ph + k * .6)), az + k * 46, { h: 22 }); return 540; }
+    if (r < .88) { const l = Math.floor(R() * 3); for (let k = 0; k < 3; k++) add('crab', l, az + k * 90); for (let k = 0; k < 4; k++) add('ring', (l + 1) % 3, az + k * 60, { h: 22 }); return 330; }
+    const l = Math.floor(R() * 3); if (R() < .45) add('boost', l, az, { h: 30 }); for (let k = 1; k < 6; k++) add('ring', l, az + k * 50, { h: 22 }); return 320;
+  }
+  const spark = (x, y, n, col) => { for (let i = 0; i < n; i++) { const a = R() * 6.283, v = R() * 3; parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 1, l: 22 + R() * 14, m: 36, c: col, s: 2 + R() * 3 }); } };
+  function hit(o) {
+    if (P.dash > 0) { o.dead = 1; shake = 6; beep(200, .15, 'sawtooth', .06, 600); return; }
+    if (P.hurt > 0) { state = 'over'; over = 0; shake = 14; const m = Math.floor(dist / 40); reward = Math.floor(rings / 5) + Math.floor(m / 120); for (let i = 0; i < reward; i++) setTimeout(addStar, i * 130); if (m > best) { best = m; try { localStorage.setItem('yf_dash', JSON.stringify({ best })); } catch (e) {} } beep(300, .6, 'sawtooth', .07, 60); return; }
+    P.hurt = 160; slow = 70; o.dead = 1; shake = 10; rings = Math.max(0, rings - 5); for (let i = 0; i < 6; i++) parts.push({ x: VW / 2, y: VH * .8, vx: (R() - .5) * 8, vy: -3 - R() * 4, l: 40, m: 40, c: '#ffc400', s: 5, g: 1 }); beep(220, .3, 'sawtooth', .07, 80);
+  }
+  function step() {
+    P.t++; const m = dist / 40, zone = Math.floor(m / 900) % 4;
+    if (zone !== lastZone) { lastZone = zone; banner = DASH_ZONES[zone].n; bannerT = 130; beep(600, .3, 'triangle', .06, 1200); }
+    const base = Math.min(22, 9 + m * .004); speed += ((P.dash > 0 ? base * 1.55 : slow > 0 ? base * .6 : base) - speed) * .06; if (slow > 0) slow--;
+    dist += speed; if (P.hurt > 0) P.hurt--; if (P.dash > 0) P.dash--; if (shake > 0) shake--;
+    P.lx += (P.lane - P.lx) * .2;
+    if (P.h > 0 || P.vh > 0) { P.vh -= .75; P.h += P.vh; if (P.h <= 0) { P.h = 0; P.vh = 0; spark(VW / 2, VH * .88, 6, '#fff'); } }
+    if (P.slide > 0) P.slide--;
+    hist.push(P.h); if (hist.length > 10) hist.shift();
+    while (spawnAt < dist + 2800) spawnAt += gen(spawnAt);
+    while (propAt < dist + 2800) { props.push({ az: propAt, side: R() < .5 ? -1 : 1, off: 1.9 + R() * 1.2, k: Math.floor(R() * 3) }); propAt += 90 + R() * 70; }
+    for (const o of objs) {
+      if (o.dead) continue; const z = o.az - dist; if (z > 32 || z < -32) continue;
+      if (Math.abs(o.lane - P.lx) > .55) continue;
+      if (o.t === 'ring') { if (Math.abs(o.h - P.h - 22) < 38) { o.dead = 1; rings++; spark(VW / 2 + (o.lane - P.lx) * 100, VH * .7, 4, '#ffe36b'); beep(1000 + Math.min(rings, 12) * 35, .07, 'triangle', .05); } }
+      else if (o.t === 'boost') { o.dead = 1; P.dash = 380; banner = '⚡ سُرْعَةٌ خَارِقَةٌ!'; bannerT = 100; beep(300, .5, 'sawtooth', .06, 1400); }
+      else if (o.t === 'crab') { if (P.h > 6 || P.slide > 0 || P.dash > 0) { o.dead = 1; rings += 2; shake = 5; spark(VW / 2 + (o.lane - P.lx) * 100, VH * .74, 14, '#ff5a5a'); beep(260, .18, 'triangle', .07, 700); } else hit(o); }
+      else if (o.t === 'rock') { if (P.h < 48) hit(o); }
+      else if (o.t === 'bar') { if (!(P.slide > 0) && P.h < 96 && !(P.h > 92)) hit(o); }
+    }
+    for (let i = objs.length - 1; i >= 0; i--) if (objs[i].az - dist < -80) objs.splice(i, 1);
+    for (let i = props.length - 1; i >= 0; i--) if (props[i].az - dist < -80) props.splice(i, 1);
+    for (const p of parts) { p.x += p.vx; p.y += p.vy; p.vy += p.g === undefined ? .1 : p.g * .3; p.l--; } for (let i = parts.length - 1; i >= 0; i--) if (parts[i].l <= 0) parts.splice(i, 1);
+    if (bannerT > 0) bannerT--;
+  }
+  const zc = DASH_ZONES;
+  function draw() {
+    const Z = zc[Math.floor(dist / 40 / 900) % 4], u = VH / 360, cx = VW / 2, hy = VH * .36, gyp = VH * .86, R1 = Math.min(VW * .34, VH * .56), LW = R1 * 2 / 3;
+    c.setTransform(sc, 0, 0, sc, 0, 0); c.clearRect(0, 0, VW, VH);
+    const shx = shake > 0 ? (R() - .5) * shake : 0, shy = shake > 0 ? (R() - .5) * shake : 0; c.save(); c.translate(shx, shy);
+    const g = c.createLinearGradient(0, 0, 0, hy); g.addColorStop(0, Z.sky[0]); g.addColorStop(1, Z.sky[1]); c.fillStyle = g; c.fillRect(-10, -10, VW + 20, hy + 10);
+    c.fillStyle = Z.th === 3 ? '#fff6c8' : '#fffbe0'; c.beginPath(); c.arc(VW * .72, hy - 55 * u, 26 * u, 0, 7); c.fill();
+    if (Z.th === 3) { c.fillStyle = '#fff'; for (let k = 0; k < 40; k++) c.fillRect((k * 97) % VW, (k * 53) % (hy - 10), 2, 2); }
+    c.fillStyle = Z.far; if (Z.th === 1) c.fillRect(-10, hy - 18 * u, VW + 20, 20 * u); else for (let k = -1; k < 6; k++) { c.beginPath(); c.moveTo(k * VW / 4 - 30, hy); c.quadraticCurveTo(k * VW / 4 + VW / 8, hy - 70 * u, k * VW / 4 + VW / 4 + 30, hy); c.fill(); }
+    // ground rows
+    const sc0 = dist; c.fillStyle = Z.g[0]; c.fillRect(-10, hy - 1, VW + 20, 10);
+    for (let y = Math.floor(hy); y < VH + 4; y += 2) { const s = (y - hy) / (gyp - hy); if (s <= 0.005) continue; const z = f / s - f, band = Math.floor((z + sc0) / 100) & 1, hw = R1 * s;
+      c.fillStyle = Z.g[band]; c.fillRect(-10, y, VW + 20, 2.2); c.fillStyle = Z.r[band]; c.fillRect(cx - hw - 1, y, hw * 2 + 2, 2.2);
+      c.fillStyle = Z.e; c.fillRect(cx - hw - 4 * s, y, 4 * s + 1, 2.2); c.fillRect(cx + hw - 1, y, 4 * s + 1, 2.2);
+      if (band) { c.fillStyle = 'rgba(255,255,255,.35)'; c.fillRect(cx - LW * s - s, y, 2 * s + 1, 2.2); c.fillRect(cx + LW * s - s, y, 2 * s + 1, 2.2); } }
+    const items = [];
+    for (const p of props) items.push({ z: p.az - dist, p });
+    for (const o of objs) if (!o.dead) items.push({ z: o.az - dist, o });
+    items.sort((a, b) => b.z - a.z);
+    const proj = z => { const s = f / (f + z); return { s, y: hy + (gyp - hy) * s }; };
+    for (const it of items) { if (it.z > 2800 || it.z < -40) continue; const { s, y } = proj(it.z); const fade = Math.min(1, (2800 - it.z) / 500); c.globalAlpha = fade;
+      if (it.p) { const px = cx + it.p.side * (R1 / LW * LW + it.p.off * LW) * s * .95 + it.p.side * LW * .5 * s, k = it.p.k, S = s * u * 1.3; c.save(); c.translate(px, y); c.scale(S, S);
+        if (Z.th === 0) { c.fillStyle = '#7a4a2a'; c.fillRect(-5, -60, 10, 60); c.fillStyle = k ? '#2fae58' : '#3fc864'; c.beginPath(); c.arc(0, -75, 30, 0, 7); c.arc(-18, -62, 20, 0, 7); c.arc(18, -62, 20, 0, 7); c.fill(); }
+        else if (Z.th === 1) { c.strokeStyle = '#8a5a2a'; c.lineWidth = 8; c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(10 * (k - 1), -50, 4, -95); c.stroke(); c.fillStyle = '#2fae58'; for (let a = 0; a < 6; a++) { c.beginPath(); c.moveTo(4, -95); c.quadraticCurveTo(4 + Math.cos(a * 1.05) * 28, -125 + Math.sin(a * 1.05) * 10, 4 + Math.cos(a * 1.05) * 46, -92 + Math.sin(a * 1.05 + 1) * 18); c.lineTo(4, -92); c.fill(); } }
+        else if (Z.th === 2) { c.fillStyle = '#fff'; c.beginPath(); c.arc(0, -30, 26, 0, 7); c.arc(24, -24, 20, 0, 7); c.arc(-24, -22, 18, 0, 7); c.fill(); c.fillStyle = '#ffd24a'; c.fillRect(-4, -100, 8, 70); c.beginPath(); c.arc(0, -104, 9, 0, 7); c.fill(); }
+        else { c.fillStyle = '#394'; c.fillStyle = '#556'; c.fillRect(-3, -100, 6, 100); c.fillStyle = '#ffe9a0'; c.shadowColor = '#ffd86b'; c.shadowBlur = 14; c.beginPath(); c.arc(0, -104, 10, 0, 7); c.fill(); }
+        c.restore(); }
+      else { const o = it.o, ox = cx + (o.lane - 1) * LW * s, S = s * u * 1.3; c.save(); c.translate(ox, y); c.scale(S, S);
+        if (o.t === 'ring') { const wd = Math.abs(Math.cos(P.t * .09 + o.az)) * 9 + 3; c.translate(0, -o.h); c.shadowColor = '#ffd24a'; c.shadowBlur = 8; c.strokeStyle = '#ffc400'; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, wd, 12, 0, 0, 7); c.stroke(); c.strokeStyle = '#fff3a0'; c.lineWidth = 1.6; c.beginPath(); c.ellipse(-1, -1, wd, 12, 0, 3.6, 5.2); c.stroke(); }
+        else if (o.t === 'boost') { c.translate(0, -34 - Math.sin(P.t * .1) * 4); c.shadowColor = '#ffd24a'; c.shadowBlur = 16; const bg = c.createRadialGradient(-4, -4, 2, 0, 0, 20); bg.addColorStop(0, '#fff6a0'); bg.addColorStop(1, '#f08a00'); c.fillStyle = bg; c.beginPath(); c.arc(0, 0, 20, 0, 7); c.fill(); c.fillStyle = '#fff'; c.font = 'bold 26px sans-serif'; c.textAlign = 'center'; c.fillText('⚡', 0, 9); }
+        else if (o.t === 'rock') { c.fillStyle = 'rgba(0,0,0,.25)'; c.beginPath(); c.ellipse(0, 0, 34, 7, 0, 0, 7); c.fill(); const rg = c.createLinearGradient(0, -50, 0, 0); rg.addColorStop(0, '#b9a58a'); rg.addColorStop(1, '#7a6650'); c.fillStyle = rg; c.beginPath(); c.moveTo(-32, 0); c.lineTo(-26, -34); c.lineTo(-8, -50); c.lineTo(18, -46); c.lineTo(32, -24); c.lineTo(34, 0); c.fill(); c.fillStyle = 'rgba(255,255,255,.25)'; c.beginPath(); c.moveTo(-20, -30); c.lineTo(-6, -44); c.lineTo(8, -40); c.lineTo(-8, -28); c.fill(); }
+        else if (o.t === 'bar') { c.fillStyle = '#5a3a1c'; c.fillRect(-36, -96, 8, 96); c.fillRect(28, -96, 8, 96); const lg = c.createLinearGradient(0, -96, 0, -58); lg.addColorStop(0, '#c98a4a'); lg.addColorStop(1, '#8a5a2a'); c.fillStyle = lg; c.fillRect(-42, -96, 84, 36); c.fillStyle = '#e8212b'; for (let k = 0; k < 4; k++) c.fillRect(-36 + k * 22, -96, 10, 36); }
+        else if (o.t === 'crab') { const bob = Math.sin(P.t * .25 + o.az) * 2; c.translate(0, bob); c.fillStyle = 'rgba(0,0,0,.25)'; c.beginPath(); c.ellipse(0, 2 - bob, 30, 6, 0, 0, 7); c.fill(); c.fillStyle = '#c4141c'; [[-30, -26], [30, -26]].forEach(([cxx, cy]) => { c.beginPath(); c.arc(cxx, cy, 11, .4, 5.6); c.lineTo(cxx, cy); c.fill(); }); c.strokeStyle = '#c4141c'; c.lineWidth = 5; c.beginPath(); c.moveTo(-14, -16); c.lineTo(-30, -26); c.moveTo(14, -16); c.lineTo(30, -26); c.stroke(); const cg = c.createRadialGradient(-6, -26, 3, 0, -16, 28); cg.addColorStop(0, '#ff7a7a'); cg.addColorStop(1, '#c4141c'); c.fillStyle = cg; c.beginPath(); c.ellipse(0, -14, 26, 17, 0, 0, 7); c.fill(); c.strokeStyle = '#8a0f14'; c.lineWidth = 3; for (let k = -1; k <= 1; k += 2) for (let j = 0; j < 3; j++) { c.beginPath(); c.moveTo(k * 20, -8 + j * 3); c.lineTo(k * (32 + j * 2), 2 + j * 1); c.stroke(); } c.fillStyle = '#fff'; c.beginPath(); c.arc(-9, -32, 7, 0, 7); c.arc(9, -32, 7, 0, 7); c.fill(); c.fillStyle = '#000'; c.beginPath(); c.arc(-9, -31, 3, 0, 7); c.arc(9, -31, 3, 0, 7); c.fill(); }
+        c.restore(); } c.globalAlpha = 1; }
+    // buddy + player
+    const bs = f / (f + 60), by = hy + (gyp - hy) * bs, bl = P.lx < 1.5 ? P.lx + .8 : P.lx - .8, bpx = cx + (bl - 1) * LW * bs, bh = hist.length > 8 ? hist[0] : 0;
+    const drawP = (w, px, py, S, h, isPlayer) => { const spin = h > 8 && w === 'hog'; c.fillStyle = 'rgba(0,0,0,.28)'; c.beginPath(); c.ellipse(px, py, 20 * S, 5 * S, 0, 0, 7); c.fill(); if (isPlayer && P.dash > 0) { c.save(); c.shadowColor = '#ffd24a'; c.shadowBlur = 24; } if (isPlayer && P.hurt > 0 && P.t % 8 < 4) c.globalAlpha = .4; dashChar(c, w, px, py - h * S * u * 1.3, S * u * 1.3, P.t, { jump: spin, slide: isPlayer ? P.slide > 0 : P.slide > 0 && false }); c.globalAlpha = 1; if (isPlayer && P.dash > 0) c.restore(); };
+    drawP(buddy, bpx, by, bs, bh * (P.h > 0 ? 1 : 0), false);
+    drawP(who, cx + (P.lx - 1) * LW, gyp, 1, P.h, true);
+    for (const p of parts) { c.globalAlpha = Math.max(0, Math.min(1, p.l / 14)); c.fillStyle = p.c; c.fillRect(p.x - p.s / 2, p.y - p.s / 2, p.s, p.s); } c.globalAlpha = 1;
+    if (speed > 14) { c.strokeStyle = 'rgba(255,255,255,.3)'; c.lineWidth = 2; for (let k = 0; k < 8; k++) { const a = (P.t * 13 + k * 97) % 100 / 100, sx = cx + (k % 2 ? 1 : -1) * (VW * .2 + a * VW * .3), sy = hy + (VH - hy) * a; c.beginPath(); c.moveTo(sx, sy); c.lineTo(cx + (sx - cx) * 1.12, sy + 12); c.stroke(); } }
+    c.restore();
+    c.fillStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.roundRect ? c.roundRect(10, 8, 300, 34, 17) : c.rect(10, 8, 300, 34); c.fill(); c.direction = 'ltr'; c.textAlign = 'left'; c.font = 'bold 18px sans-serif'; c.fillStyle = '#ffc400'; c.fillText('● ' + rings, 24, 31); c.fillStyle = '#fff'; c.fillText(Math.floor(dist / 40) + ' m', 100, 31); c.fillStyle = '#9ad0ff'; c.fillText('🏆 ' + Math.max(best, Math.floor(dist / 40)), 190, 31);
+    if (P.dash > 0) { c.fillStyle = '#ffd24a'; c.fillRect(14, 48, 120 * P.dash / 380, 5); } if (P.hurt > 0) { c.fillStyle = '#ff5a5a'; c.fillRect(14, 56, 120 * P.hurt / 160, 5); }
+    if (bannerT > 0) { const a = Math.min(1, bannerT / 25), s = 1 + (bannerT > 105 ? (bannerT - 105) / 25 : 0); c.save(); c.globalAlpha = a; c.translate(VW / 2, VH * .3); c.scale(s, s); c.textAlign = 'center'; c.font = '900 36px sans-serif'; c.lineWidth = 6; c.strokeStyle = '#5a1a9a'; c.strokeText(banner, 0, 0); c.fillStyle = '#ffd24a'; c.fillText(banner, 0, 0); c.restore(); }
+    if (state === 'over') { c.fillStyle = 'rgba(0,0,0,.6)'; c.fillRect(0, 0, VW, VH); c.textAlign = 'center'; c.fillStyle = '#fff'; c.font = 'bold 34px sans-serif'; c.fillText('Good run, Youssef! 🎉', VW / 2, VH / 2 - 50); c.font = 'bold 26px sans-serif'; c.fillStyle = '#ffd24a'; c.fillText(Math.floor(dist / 40) + ' m   ●' + rings + '   +' + reward + ' ⭐', VW / 2, VH / 2 - 6); c.fillStyle = '#9ad0ff'; c.font = '20px sans-serif'; c.fillText('🏆 ' + best + ' m', VW / 2, VH / 2 + 28); c.fillStyle = '#fff'; c.fillText('اضغط ▲ أو المس الشاشة للعب مرة أخرى · ✖ للخروج', VW / 2, VH / 2 + 66); }
+  }
+  let last = 0, accT = 0;
+  function loop(ts) {
+    if (!alive) return; if (nav !== navId) { cleanup(); return; }
+    accT += Math.min(50, ts - last); last = ts;
+    while (accT >= 16.67) { accT -= 16.67; if (state === 'play') step(); else { over++; for (const p of parts) { p.x += p.vx; p.y += p.vy; p.l--; } } }
+    draw(); requestAnimationFrame(loop);
+  }
+  window.__dash = { P, step: n => { for (let i = 0; i < n; i++) step(); draw(); }, act, objs, get dist() { return dist; }, get state() { return state; }, get rings() { return rings; } };
+  requestAnimationFrame(t => { last = t; loop(t); });
+}
+
 function renderRun() {
   const S = runLoad();
   const lv = k => { const l = RUN_LEVELS[k], b = S.best[k] || 0; return `<button data-k="${k}" class="${l.boss ? 'boss' : ''}"><span class="ic">${l.boss ? '👹' : l.i}</span>${l.n}<small>${l.sub}</small><span class="st">${'★'.repeat(b)}${'☆'.repeat(3 - b)}</span></button>`; };
   view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--math)">
     <div class="bar"><button class="back" id="back">→ رجوع</button><h2>🦔 سُرْعَةٌ وَمَرَحٌ — Speedy Run</h2></div>
     <p class="run-hint">٩ مَرَاحِلَ فِي ٣ عَوَالِمَ، وَفِي آخِرِ كُلِّ عَالَمٍ زَعِيمٌ 👹 — اللَّعِبَةُ بِمِلْءِ الشَّاشَةِ (لُفَّ الْمُوبَايْلَ بِالْعَرْضِ)</p>
+    <button class="run-auto" id="dashBtn" style="background:linear-gradient(135deg,#e8212b,#ff8a1f);box-shadow:0 5px 0 #9a1018">🌀 سِبَاقُ السُّرْعَةِ — Speedy Dash (جَدِيد!)</button>
     <button class="run-auto ${S.auto ? '' : 'off'}" id="auto">🏃 جَرْيٌ أُوتُومَاتِيك: ${S.auto ? 'شَغَّال' : 'مَقْفُول'}</button>
     <div class="run-lv">${RUN_WORLDS.map((w, i) => `<div class="run-w">${RUN_THEMES[i].i} ${w}</div><div class="run-g">${[0, 1, 2].map(k => lv(i * 3 + k)).join('')}</div>`).join('')}</div></section>`;
   const st = document.createElement('style'); st.textContent = RUN_CSS; view.appendChild(st);
   $('#back').onclick = () => { pop(); go(renderHome); };
+  $('#dashBtn').onclick = () => { pop(); go(renderDash); };
   $('#auto').onclick = () => { S.auto = !S.auto; runSave(S); renderRun(); };
   view.querySelectorAll('.run-g button').forEach(b => b.onclick = () => { pop(); playRun(+b.dataset.k); });
 }
@@ -1754,7 +1937,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-04 15:44';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-04 16:13';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
