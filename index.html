@@ -1184,7 +1184,7 @@ function playDash(who) {
 /* ----- Youssef Rush (3D, loaded on demand from game/) ----- */
 function rushLoad() {
   const one = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
-  if (!window.__rushP) window.__rushP = (window.THREE ? Promise.resolve() : one('game/three.min.js')).then(() => window.RUSH ? null : one('game/rush.js')).catch(e => { window.__rushP = null; throw e; });
+  if (!window.__rushP) window.__rushP = (window.THREE ? Promise.resolve() : import('./game/three-entry.js')).then(() => window.RUSH ? null : one('game/rush.js')).catch(e => { window.__rushP = null; throw e; });
   return window.__rushP;
 }
 function renderRush() {
@@ -1968,7 +1968,7 @@ $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
 </script>
 
-<script>document.getElementById('ver').textContent = 'Version 2026-12-04 17:14';</script>
+<script>document.getElementById('ver').textContent = 'Version 2026-12-05 11:00';</script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
