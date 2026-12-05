@@ -181,6 +181,10 @@ main{max-width:980px;margin:0 auto;padding-block:18px 60px;padding-left:max(16px
 .note a{color:var(--c);font-weight:800}
 
 /* story corner */
+.lang-tabs{display:flex;gap:12px;margin:10px 0 16px;direction:rtl}
+.lang-tab{flex:1;font:inherit;font-weight:900;font-size:21px;line-height:1.3;padding:16px 10px;border-radius:24px;border:4px solid var(--st);background:var(--card);color:inherit;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.12)}
+.lang-tab small{display:block;font-size:14px;font-weight:700;opacity:.8}
+.lang-tab.on{background:var(--st);color:#fff;transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
 .story-tile{width:100%;display:flex;align-items:center;gap:16px;direction:rtl;text-align:right;color:#fff;border-radius:30px;padding:18px 20px;margin-bottom:16px;
   background:linear-gradient(115deg,var(--st) 0%,var(--sc) 100%);box-shadow:0 9px 0 var(--drop);position:relative;overflow:hidden;transition:transform .15s}
 .story-tile::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12);left:-60px;top:-90px}
@@ -1801,7 +1805,8 @@ const STORY_T = {
   en: { readPage: '🔊 Read this page', readAll: '▶️ Read me the whole story', stop: '⏹ Stop', pages: 'pages', end: 'The End!', q: 'Question',
         again: '🔁 Read again', lib: '📚 Stories', nextStory: 'Next story →', page: 'Page', all: 'All' }
 };
-let libLists = { ar: [], en: [] };
+let libLists = { ar: [], en: [] }, libLang = 'ar';
+try { if (localStorage.getItem('yousef_liblang') === 'en') libLang = 'en'; } catch (e) {}
 function bookHTML(st, L, i) {
   const n = L === 'ar' ? arNum(st.pages.length) : st.pages.length;
   return `<button class="book" data-l="${L}" data-i="${i}" data-topic="${st.topic || ''}" style="--bk:${BOOK_COL[i % BOOK_COL.length]}">
@@ -1819,11 +1824,15 @@ function renderLibrary() {
   view.innerHTML = `<section class="room" dir="rtl" style="--c:var(--st)">
     ${bar(ST.ar, '📚 ركن القصص · Story Corner', renderHome)}
     <p class="lib-total">📚 +١٨٠٠ قصة في ٦ صفوف · اختار الصف ⬇️</p>
+    <div class="lang-tabs"><button class="lang-tab" data-ll="ar">📖 قِصَص عَرَبِي<small id="cntAr"></small></button><button class="lang-tab" data-ll="en" dir="ltr">📘 English Stories<small id="cntEn"></small></button></div>
     ${gradeTabs('both')}
-    <div class="shelf"><h3 class="shelf-h">📖 قصص عربي <span id="cntAr"></span></h3><div id="shelfAr"><div class="loading">⏳ ...</div></div></div>
-    <div class="shelf" dir="ltr"><h3 class="shelf-h">📘 English Stories <span id="cntEn"></span></h3><div id="shelfEn"><div class="loading">⏳ ...</div></div></div>
+    <div class="shelf" id="secAr"><h3 class="shelf-h">📖 قصص عربي</h3><div id="shelfAr"><div class="loading">⏳ ...</div></div></div>
+    <div class="shelf" dir="ltr" id="secEn"><h3 class="shelf-h">📘 English Stories</h3><div id="shelfEn"><div class="loading">⏳ ...</div></div></div>
   </section>`;
   bindGradeTabs(renderLibrary);
+  const showLang = () => { $('#secAr').hidden = libLang !== 'ar'; $('#secEn').hidden = libLang !== 'en'; view.querySelectorAll('.lang-tab').forEach(b => b.classList.toggle('on', b.dataset.ll === libLang)); };
+  view.querySelectorAll('.lang-tab').forEach(b => b.onclick = () => { pop(); libLang = b.dataset.ll; try { localStorage.setItem('yousef_liblang', libLang); } catch (e) {} showLang(); });
+  showLang();
   const nav = navId;
   const fill = (L, list) => {
     if (nav !== navId) return;
