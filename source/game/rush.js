@@ -94,6 +94,7 @@
   }
 
   /* ---------- menu (drawn inside the app page) ---------- */
+  const SKINS = [['rogue', '🟢 الْمُغَامِر', 1], ['knight', '🛡️ الْفَارِس', 2], ['mage', '🧙 السَّاحِر', 3], ['barb', '🪓 الْمُحَارِب', 4]];
   function menu(api) {
     css(); const S = store.get('yf_rush') || {}; let who = S.who || 'kid', face = store.get('yf_face');
     const draw = () => {
@@ -102,6 +103,7 @@
         <button class="mb" id="rp">📷 ${face ? 'غَيِّرِي صُورَةَ يُوسُف' : 'حُطِّي صُورَةَ يُوسُف'}</button>${face ? '<button class="mb gh" id="rx">امْسَحِي الصُّورَة</button>' : ''}
         <p>الصُّورَةُ بِتِتْحِفِظ عَلَى الْجِهَازِ دَه بَسّ، وَمَبْتِتْرِفِعْش عَلَى الْإِنْتَرْنِت 🔒</p>
         
+        <div>${SKINS.map(k => { const ok = (S.stage || 1) >= k[2]; return `<button class="mb ${(S.skin || 'rogue') === k[0] ? 'sel' : ''}" data-sk="${k[0]}" ${ok ? '' : 'disabled style="opacity:.55"'}>${ok ? k[1] : '🔒 ' + k[1] + ' · مَرْحَلَة ' + k[2]}</button>`; }).join('')}</div>
         <p>🚩 أَعْلَى مَرْحَلَة: ${S.stage || 1} · 🏆 ${S.best || 0} م</p>
         <button class="mb go" id="rgo">▶ يَلَّا نِجْرِي!</button>
         <p>🏁 اوْصَلْ خَطَّ النِّهَايَة وَادْخُلْ مَرْحَلَة جَدِيدَة! · 🍎 كُلِ الْفَاكْهَة تِبْقَى أَسْرَع · 🧦 الْحَاجَة الْغَلَط تِبَطَّأَك · اِسْحَبْ يَمِين وَشِمَال · لِفُوق قَفْز · لِتَحْت انْزِلَاق</p></div></section>`;
@@ -110,7 +112,8 @@
       api.root.querySelector('#rp').onclick = () => pickFace(d => { face = d; draw(); });
       const rx = api.root.querySelector('#rx'); if (rx) rx.onclick = () => { try { localStorage.removeItem('yf_face'); } catch (e) {} face = null; draw(); };
       api.root.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { who = b.dataset.w; S.who = who; store.set('yf_rush', S); draw(); });
-      api.root.querySelector('#rgo').onclick = () => start({ who, face, addStar: api.addStar, exit: () => menu(api) });
+      api.root.querySelectorAll('[data-sk]').forEach(b => b.onclick = () => { S.skin = b.dataset.sk; store.set('yf_rush', S); draw(); });
+      api.root.querySelector('#rgo').onclick = () => start({ who, face, skin: S.skin || 'rogue', addStar: api.addStar, exit: () => menu(api) });
     };
     draw();
   }
@@ -212,9 +215,9 @@
     }
     function makeModel(key, o) {
       const g = A[key], sc = T.SkeletonUtils.clone(g.scene), root = new T.Group(), inner = new T.Group(); inner.add(sc); root.add(inner); sc.scale.setScalar(1.5); let head = null;
-      sc.traverse(n => { n.frustumCulled = false; if (n.isBone && n.name === 'head') head = n; if (n.isMesh && !n.isSkinnedMesh) { const pn = (n.parent && n.parent.name) || ''; if (/handslot/.test(pn) || (o && o.noCape && /Cape/.test(n.name))) n.visible = false; } });
-      const mixer = new T.AnimationMixer(sc), acts = {}; ['Running_A', 'Jump_Idle', 'Idle', 'Cheer', 'Death_A', 'Sit_Floor_Idle'].forEach(n => { const c = T.AnimationClip.findByName(g.animations, n); if (c) acts[n] = mixer.clipAction(c); });
-      if (acts.Death_A) { acts.Death_A.setLoop(T.LoopOnce); acts.Death_A.clampWhenFinished = true; }
+      sc.traverse(n => { n.frustumCulled = false; if (n.isBone && n.name === 'head') head = n; if (n.isMesh && !n.isSkinnedMesh) { const pn = (n.parent && n.parent.name) || ''; if (/handslot/.test(pn) || (o && o.noCape && /Cape|Helmet/.test(n.name))) n.visible = false; } });
+      const mixer = new T.AnimationMixer(sc), acts = {}; ['Running_A', 'Running_B', 'Jump_Idle', 'Idle', 'Cheer', 'Death_A', 'Dodge_Forward', 'Hit_A'].forEach(n => { const c = T.AnimationClip.findByName(g.animations, n); if (c) acts[n] = mixer.clipAction(c); });
+      ['Death_A', 'Dodge_Forward', 'Hit_A'].forEach(n => { if (acts[n]) { acts[n].setLoop(T.LoopOnce); acts[n].clampWhenFinished = true; } }); sc.position.y = -1; inner.position.y = 1;
       root.rotation.y = PI; return { root, inner, sc, head, mixer, acts, cur: null, kind: 'model' };
     }
     const setAct = (m, n, ts) => { const a = m.acts[n]; if (!a) return; if (m.cur !== a) { a.reset().fadeIn(.12).play(); if (m.cur) m.cur.fadeOut(.12); m.cur = a; } a.timeScale = ts || 1; };
@@ -222,7 +225,12 @@
     const FACE = { r: .44, y: .3, z: .07 };
     function pose(m, t, st) { // st: {air, slide, spin, dx}
       if (m.kind === 'none') return;
-      if (m.mixer) { if (st.dead) setAct(m, 'Death_A'); else if (st.idle) setAct(m, st.cheer ? 'Cheer' : 'Idle'); else if (st.slide) setAct(m, 'Sit_Floor_Idle'); else if (st.air) setAct(m, 'Jump_Idle'); else setAct(m, 'Running_A', (st.speedK || 1) * 1.05); m.inner.rotation.x = lerp(m.inner.rotation.x, st.slide ? -.45 : 0, .3); m.mixer.update(st.dt); return; }
+      if (m.mixer) { let n = 'Running_A', ts = (st.speedK || 1) * 1.05;
+        if (st.dead) { n = 'Death_A'; ts = 1; } else if (st.idle) { n = st.cheer ? 'Cheer' : 'Idle'; ts = 1; } else if (st.hit) { n = 'Hit_A'; ts = 1.3; } else if (st.slide) { n = 'Dodge_Forward'; ts = .75; } else if (st.air) { n = 'Jump_Idle'; ts = 1; } else if (st.cheer) { n = 'Cheer'; ts = 1.7; } else if (st.fast) { n = 'Running_B'; ts *= 1.15; }
+        setAct(m, n, ts);
+        if (st.air && st.flip) m.inner.rotation.x -= st.dt * 10; else m.inner.rotation.x = lerp(((m.inner.rotation.x + PI) % (PI * 2) + PI * 2) % (PI * 2) - PI, 0, .3);
+        m.inner.scale.y = lerp(m.inner.scale.y, st.air ? clamp(1 + (st.vy || 0) * .012, .88, 1.16) : 1, .3);
+        m.mixer.update(st.dt); return; }
       const k = st.speedK || 1, ph = t * 11 * k, s = Math.sin(ph), c = Math.cos(ph);
       if (st.spin) { m.inner.rotation.x -= st.dt * 16; m.inner.position.y = .9; m.inner.scale.setScalar(.82); m.legL.rotation.x = m.legR.rotation.x = 1.4; m.armL.rotation.x = m.armR.rotation.x = -1.3; m.inner.position.z = 0; return; }
       m.inner.scale.setScalar(1); m.inner.position.z = 0;
@@ -271,7 +279,7 @@
     const finishF = () => { const g = new T.Group(); [-1, 1].forEach(s => g.add(mesh(new T.CylinderGeometry(.28, .28, 7.4, 10), M_('post', '#d8d8e0'), s * (LANE * 1.5 + .7), 3.7, 0, 1))); g.add(mesh(new T.BoxGeometry(LANE * 3 + 2, 1.7, .25), mat(0xffffff, { map: chkT }), 0, 6.5, 0)); const fl = mesh(new T.PlaneGeometry(LANE * 3, 2.6), mat(0xffffff, { map: chkT })); fl.rotation.x = -PI / 2; fl.position.y = .04; g.add(fl); return g; };
     const gateF = () => { const g = new T.Group(); const t = mesh(new T.TorusGeometry(6.4, .5, 8, 28, PI), mat(0xffffff, { emissive: 0xffffff, emissiveIntensity: .35 }), 0, 0, 0); g.add(t); g.userData.m = t.material; return g; };
     /* particles */
-    const PN = 420, pPos = new Float32Array(PN * 3), pCol = new Float32Array(PN * 3), pVel = new Float32Array(PN * 3), pLife = new Float32Array(PN); let pI = 0;
+    const PN = 1000, pPos = new Float32Array(PN * 3), pCol = new Float32Array(PN * 3), pVel = new Float32Array(PN * 3), pLife = new Float32Array(PN); let pI = 0;
     const pG = new T.BufferGeometry(); pG.setAttribute('position', new T.BufferAttribute(pPos, 3)); pG.setAttribute('color', new T.BufferAttribute(pCol, 3));
     const pts = new T.Points(pG, bend(new T.PointsMaterial({ size: .55, map: glowT, vertexColors: true, transparent: true, depthWrite: false, blending: T.AdditiveBlending }))); pts.frustumCulled = false; scene.add(pts);
     for (let i = 0; i < PN; i++) pPos[i * 3 + 1] = -99;
@@ -289,7 +297,7 @@
     let player, pal, face;
     const ents = []; // {k, o, lane, z, h, dead, ...}
     const props = [], rivals = [];
-    const spawn = (k, lane, z, extra) => { const pk = k === 'block' ? 'block_' + BIOMES[st.biome].set : k; const o = take(pk, F[pk]); const e = Object.assign({ k, pk, o, lane, z, y: 0, dead: false }, extra || {}); o.position.set((lane - 1) * LANE, e.y, -z); o.rotation.set(0, 0, 0); ents.push(e); return e; };
+    const spawn = (k, lane, z, extra) => { const pk = k === 'block' || k === 'low' ? k + '_' + BIOMES[st.biome].set : k; const o = take(pk, F[pk]); const e = Object.assign({ k, pk, o, lane, z, y: 0, dead: false }, extra || {}); o.position.set((lane - 1) * LANE, e.y, -z); o.rotation.set(0, 0, 0); ents.push(e); return e; };
     const coinsLine = (lane, z, n, gap, fy) => { for (let i = 0; i < n; i++) spawn('coin', lane, z + i * gap, { y: fy ? fy(i) : 1.1 }); };
     function pattern(z) {
       const m = st.dist, hard = clamp(m / 2500, 0, 1), r = R();
@@ -303,12 +311,24 @@
       const l = Math.floor(R() * 3), ks = Object.keys(PW); spawn('pw_' + ks[Math.floor(R() * ks.length)], l, z); coinsLine(l, z + 5, 5, 3); return 30;
     }
     /* ---------- audio ---------- */
-    let ac = null, mg = null, musT = 0, musI = 0;
-    const audio = () => { if (ac || mute) return; try { ac = new (window.AudioContext || window.webkitAudioContext)(); mg = ac.createGain(); mg.gain.value = .5; mg.connect(ac.destination); } catch (e) {} };
+    let ac = null, mg = null, nb = null, musT = 0, musI = 0;
+    const audio = () => { if (ac || mute) return; try { ac = new (window.AudioContext || window.webkitAudioContext)(); mg = ac.createGain(); mg.gain.value = .5; const cp = ac.createDynamicsCompressor(); mg.connect(cp); cp.connect(ac.destination); nb = ac.createBuffer(1, ac.sampleRate, ac.sampleRate); { const ch = nb.getChannelData(0); for (let i = 0; i < ch.length; i++) ch[i] = R() * 2 - 1; } } catch (e) {} };
     const tone = (f, d, type, v, f2, when) => { if (!ac || mute) return; const t0 = when || ac.currentTime, o = ac.createOscillator(), g = ac.createGain(); o.type = type || 'square'; o.frequency.setValueAtTime(f, t0); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + d); g.gain.setValueAtTime(v || .05, t0); g.gain.exponentialRampToValueAtTime(.0001, t0 + d); o.connect(g); g.connect(mg); o.start(t0); o.stop(t0 + d + .02); };
     const noise = (d, v) => { if (!ac || mute) return; const b = ac.createBuffer(1, ac.sampleRate * d, ac.sampleRate), ch = b.getChannelData(0); for (let i = 0; i < ch.length; i++) ch[i] = (R() * 2 - 1) * (1 - i / ch.length); const s = ac.createBufferSource(), g = ac.createGain(); g.gain.value = v || .2; s.buffer = b; s.connect(g); g.connect(mg); s.start(); };
-    const SCALE = [262, 294, 330, 392, 440, 523, 587, 659, 784], BASS = [131, 131, 175, 196], LEAD = [0, 2, 4, 5, 4, 2, 3, 5, 7, 5, 4, 2, 3, 1, 2, 4];
-    const music = () => { if (!ac || mute || st.mode !== 'run' || st.paused) return; const step = .125 / (1 + (st.speed - 16) / 60); while (musT < ac.currentTime + .12) { if (musT < ac.currentTime - .5) musT = ac.currentTime; const i = musI++; if (i % 2 === 0) tone([1, 1.19, .89, 1.335][st.stage % 4] * SCALE[LEAD[(i / 2) % 16] + (Math.floor(i / 32) % 2)], step * 1.6, 'triangle', .035, 0, musT); if (i % 4 === 0) tone(BASS[Math.floor(i / 16) % 4], step * 3, 'sawtooth', .03, 0, musT); if (i % 4 === 2) tone(1800, .03, 'square', .012, 600, musT); musT += step; } };
+    const SONGS = [
+      { root: 261.63, sc: [0, 2, 4, 5, 7, 9, 11], ch: [0, 5, 3, 4], bpm: 132, lead: 'square', m: [0, 2, 4, 7, 4, 2, 4, -1, 5, 4, 2, 4, 2, 0, 2, -1, 0, 2, 4, 7, 9, 7, 4, -1, 5, 7, 5, 4, 2, 1, 0, -1] },
+      { root: 220, sc: [0, 2, 3, 5, 7, 8, 10], ch: [0, 5, 2, 4], bpm: 120, lead: 'triangle', m: [0, -1, 0, 3, -1, 4, -1, 3, 0, -1, 0, 6, -1, 4, -1, 3, 0, -1, 0, 3, -1, 4, 6, 7, 6, 4, 3, 0, -1, -1, 0, -1] },
+      { root: 293.66, sc: [0, 2, 3, 5, 7, 9, 10], ch: [0, 3, 6, 4], bpm: 140, lead: 'sawtooth', m: [4, -1, 4, 2, 0, -1, 2, 4, 5, -1, 5, 4, 2, -1, 0, -1, 4, -1, 7, 5, 4, -1, 2, 4, 2, 0, 1, 2, 0, -1, -1, -1] },
+      { root: 349.23, sc: [0, 2, 4, 5, 7, 9, 10], ch: [0, 3, 4, 0], bpm: 126, lead: 'square', m: [7, 5, 4, 2, 4, 5, 7, -1, 9, 7, 5, 4, 5, 7, 9, -1, 7, 5, 4, 2, 4, 2, 0, -1, 2, 4, 5, 7, 4, 2, 0, -1] }];
+    const deg = (G, d) => G.root * Math.pow(2, (G.sc[((d % 7) + 7) % 7] + 12 * Math.floor(d / 7)) / 12);
+    const nz = (d, v, when, hp) => { if (!ac || mute || !nb) return; const s = ac.createBufferSource(), g = ac.createGain(), f = ac.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = hp; s.buffer = nb; g.gain.setValueAtTime(v, when); g.gain.exponentialRampToValueAtTime(.0001, when + d); s.connect(f); f.connect(g); g.connect(mg); s.start(when, R() * .5, d + .02); };
+    const music = () => { if (!ac || mute || st.mode !== 'run' || st.paused) return; const G = SONGS[st.stage % 4], step = 30 / G.bpm / (1 + (st.speed - 16) / 90);
+      while (musT < ac.currentTime + .12) { if (musT < ac.currentTime - .5) musT = ac.currentTime; const i = musI++, cd = G.ch[Math.floor(i / 8) % 4], n = G.m[i % 32];
+        if (n >= 0) tone(deg(G, n + 7), step * 1.5, G.lead, G.lead === 'triangle' ? .05 : .02, 0, musT);
+        if (i % 2 === 0) tone(deg(G, cd - 14 + (i % 8 === 4 ? 4 : 0)), step * 1.7, 'triangle', .075, 0, musT);
+        tone(deg(G, cd + [0, 2, 4, 2][i % 4]), step * .9, 'sine', .024, 0, musT);
+        if (i % 4 === 0) tone(150, .13, 'sine', .15, 42, musT); if (i % 4 === 2) nz(.11, .05, musT, 1500); nz(.03, .016, musT, 6000);
+        musT += step; } };
     /* ---------- ui helpers ---------- */
     const banEl = $('#ban'); let banT = 0; const banner = (t) => { banEl.textContent = t; banEl.classList.add('on'); banT = 1.8; };
     const hr = $('#hr'), hc = $('#hc'), hd = $('#hd'), hm = $('#hm'), hp = $('#hp'), fx = $('.fx'), hitEl = $('.hit'), cnt = $('#cnt'), flEl = $('.fl'), hs = $('#hs'), hg = $('#hg'), hv = $('#hv');
@@ -365,9 +385,10 @@
       st.stageLen = Math.min(700, 400 + st.stage * 50); st.stageEnd = st.dist + st.stageLen; st.fin = 0; st.propZ = -14; st.spawnZ = 70; st.hurt = 0; st.boss = 0; drone.visible = false; st.bossAt = st.stage % 3 === 2 ? st.dist + 120 : 1e9;
       rivals.forEach((r, i) => { r.d = st.dist + 9 + i * 8; });
       flEl.style.transition = 'none'; flEl.style.opacity = 1; setTimeout(() => { flEl.style.transition = 'opacity .8s'; flEl.style.opacity = 0; }, 90);
-      banner('🎉 نَجَحْت! الْمَرْحَلَة ' + (st.stage + 1) + ' — ' + b.n); banT = 3;
+      banner('🎉 نَجَحْت! الْمَرْحَلَة ' + (st.stage + 1) + ' — ' + b.n); banT = 3; st.cheerT = 1.1; st.fw = 3;
       [523, 659, 784, 1047].forEach((q, i) => tone(q, .22, 'triangle', .07, 0, ac ? ac.currentTime + i * .13 : 0)); burst(st.x, 2, -2, 90, '#ffd84a', 12, 5);
     }
+    const AMB = { hw: [['#ff8a2a', '#ffd24a', '#c8501a'], .6], hwN: [['#ff8a2a', '#ffd24a', '#fff0a0'], .6], spN: [['#9ae8ff', '#ffffff', '#d86aff'], .45], sp: [['#ffd0a0', '#ffffff'], .3], cityN: [['#ffe27a', '#6ae8ff'], .35], dg: [['#ffffff', '#ffb0d0', '#fff0a0'], .3] };
     /* ---------- update ---------- */
     const camPos = new T.Vector3(0, 5, 9), look = new T.Vector3();
     function update(dt) {
@@ -381,7 +402,7 @@
       if (st.mode === 'over') { st.over += dt; const a = clamp(st.over / 1.4, 0, 1), ang = a * PI * .9; cam.position.lerp(look.set(st.x + Math.sin(ang) * 6, 3, Math.cos(ang) * 8 - (a * 3)), .08); cam.lookAt(st.x, 1.6, 0); pose(pal, st.t, { dt, dead: 1 }); updParts(dt); return; }
       // speed
       const base0 = Math.min(26, 15 + st.stage * 1.3), target = clamp(base0 + st.pace, 10, 38) * (st.boost > 0 ? 1.6 : 1); st.speed += (target - st.speed) * dt * (st.boost > 0 ? 3 : .9); const dz = st.speed * dt; st.dist += dz;
-      ['hurt', 'boost', 'magnet', 'shield', 'x2', 'slide', 'shake'].forEach(kk => { if (st[kk] > 0) st[kk] = Math.max(0, st[kk] - dt); });
+      ['hurt', 'boost', 'magnet', 'shield', 'x2', 'slide', 'shake', 'cheerT', 'fw'].forEach(kk => { if (st[kk] > 0) st[kk] = Math.max(0, st[kk] - dt); });
       // biome
       if (!st.fin && st.stageEnd - st.dist < 200) { st.fin = 1; const o = take('finish', finishF); o.position.set(0, 0, -(st.stageEnd - st.dist)); props.push({ k: 'finish', o }); }
       if (st.dist >= st.stageEnd) nextStage();
@@ -389,7 +410,7 @@
       const tx = (st.lane - 1) * LANE, pxv = (tx - st.x); st.x += pxv * Math.min(1, dt * 14);
       if (st.y > 0 || st.vy > 0) { st.vy -= 32 * dt; st.y += st.vy * dt; if (st.y <= 0) { st.y = 0; st.vy = 0; st.flip = 0; burst(st.x, .2, 0, 10, '#ffffff', 3, 1); tone(140, .08, 'sine', .06, 70); } }
       pal.root.position.set(st.x, st.y, 0); pal.root.rotation.z = lerp(pal.root.rotation.z, -pxv * .16, .3); pal.root.rotation.y = PI - clamp(pxv * .28, -.6, .6);
-      pose(pal, st.t, { dt, air: st.y > .05, slide: st.slide > 0, spin: (pal.kind === 'hog' && (st.y > .05 || st.slide > 0)) || st.boost > 0 && pal.kind === 'hog', flip: st.flip, speedK: st.speed / 20 });
+      pose(pal, st.t, { dt, air: st.y > .05, slide: st.slide > 0, hit: st.hurt > 2.15, cheer: st.cheerT > 0, fast: st.boost > 0, vy: st.vy, spin: (pal.kind === 'hog' && (st.y > .05 || st.slide > 0)) || st.boost > 0 && pal.kind === 'hog', flip: st.flip, speedK: st.speed / 20 });
       pal.root.visible = !(st.hurt > 0 && Math.floor(st.t * 14) % 2 === 0);
       // buddy
       const side = st.lane === 2 ? -1 : st.lane === 0 ? 1 : (bud.side || 1); bud.side = side; const bx = st.x + side * 1.55; bud.root.position.x = lerp(bud.root.position.x, bx, dt * 5); bud.by = lerp(bud.by || 0, st.y, dt * 7); bud.root.position.set(bud.root.position.x, bud.by, 1.5); bud.root.rotation.y = PI;
@@ -434,6 +455,8 @@
       }
       if (st.mode !== 'run') return;
       // fx
+      if (st.fw > 0 && Math.floor(st.t * 5) !== Math.floor((st.t - dt) * 5)) { burst((R() - .5) * 18, 7 + R() * 7, -18 - R() * 22, 45, ['#ff4d6d', '#ffd84a', '#4dd0ff', '#7dff6a', '#d94dff', '#ffffff'][Math.floor(R() * 6)], 9, 3); tone(900 + R() * 600, .12, 'triangle', .03, 300); }
+      { const bb = BIOMES[st.biome], amb = AMB[bb.set + (bb.night ? 'N' : '')]; if (amb && R() < amb[1]) burst((R() - .5) * 26, 5 + R() * 6, -4 - R() * 45, 1, amb[0][Math.floor(R() * amb[0].length)], .6, 0); }
       bubble.visible = st.shield > 0; bubble.position.set(st.x, st.y + 1.3, 0); bubble.material.opacity = .22 + Math.sin(st.t * 6) * .08;
       if (st.boost > 0) for (let i = 0; i < 3; i++) burst(st.x + (R() - .5) * .6, st.y + .5 + R() * 1.4, .6, 1, R() < .5 ? '#ffd84a' : '#6ad8ff', 1.5, 0);
       else if (st.y <= 0 && Math.floor(st.t * 30) % 3 === 0) burst(st.x, .1, .5, 1, '#ffffff', 1.2, .5);
@@ -477,11 +500,12 @@
     P.dgB = () => cl(pick(['wall', 'wall_arched', 'wall_window_open']), 2.6); P.dgF = () => cl('pillar_decorated', 4.5); P.dgL = () => { const g = cl('column', 2.6), t = cl('torch_lit', 1.9, 0, 4.4); g.add(t); return g; };
     P.dgS = () => pk2([['barrel_large', 1.2], ['barrel_small_stack', 1.3], ['keg_decorated', 1.1], ['chest_gold', 1.4, .28], ['coin_stack_large', 1.3], ['box_stacked', .8]]);
     F.block_dg = () => cl('crates_stacked', 1.15);
+    F.low_city = F.low; F.low_hw = () => cl('fence', .56); F.low_sp = () => cl('rocks_A', 1.7); F.low_dg = () => cl('chest_gold', 1.15, PI, .25);
     let last = 0, bud;
     function loop(ts) { if (!alive) return; raf = requestAnimationFrame(loop); if (!root.isConnected) { quit(); return; } const dt = Math.min(.05, (ts - last) / 1000 || .016); last = ts; if (!st.paused) update(dt); render(); }
     Promise.all([faceCanvas(opt.face), ready]).then(([f]) => {
-      if (!alive) return; face = f; pal = makeModel('rogue', { noCape: 1 }); addFace(pal, f); bud = { root: new T.Group(), inner: new T.Group(), kind: 'none' };
-      scene.add(pal.root); scene.add(bud.root); [['#ff4f9a', '#c81e6e'], ['#ff9a1f', '#c85a00'], ['#e8262b', '#96101a']].forEach((c, i) => { const m = makeModel(['knight', 'mage', 'barb'][i]); m.root.position.set((i - 1) * LANE, 0, -(8 + i * 7)); scene.add(m.root); rivals.push({ m, d: 8 + i * 7, lane: i, x: (i - 1) * LANE, y: 0, vy: 0, ph: R() * 6, t: 1 + R() * 3 }); }); bud.root.scale.setScalar(.9); bud.root.position.set(1.6, 0, 1.5);
+      if (!alive) return; face = f; const SK = A[opt.skin] ? opt.skin : 'rogue'; pal = makeModel(SK, { noCape: 1 }); addFace(pal, f); bud = { root: new T.Group(), inner: new T.Group(), kind: 'none' };
+      scene.add(pal.root); scene.add(bud.root); [['#ff4f9a', '#c81e6e'], ['#ff9a1f', '#c85a00'], ['#e8262b', '#96101a']].forEach((c, i) => { const m = makeModel(['knight', 'mage', 'barb', 'rogue'].filter(k => k !== SK)[i]); m.root.position.set((i - 1) * LANE, 0, -(8 + i * 7)); scene.add(m.root); rivals.push({ m, d: 8 + i * 7, lane: i, x: (i - 1) * LANE, y: 0, vy: 0, ph: R() * 6, t: 1 + R() * 3 }); }); bud.root.scale.setScalar(.9); bud.root.position.set(1.6, 0, 1.5);
       resize(); cam.position.set(0, 2.4, -5.5); cam.lookAt(0, 1.9, 0);
       window.__rush = { st, act, ents, step: (n, dt) => { for (let i = 0; i < n; i++) update(dt || 1 / 60); render(); }, renderer, scene };
       raf = requestAnimationFrame(t => { last = t; loop(t); });
