@@ -94,6 +94,9 @@
   }
 
   /* ---------- menu (drawn inside the app page) ---------- */
+  const dayKey = () => { const d = new Date(); return d.getFullYear() * 1000 + Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5); };
+  const missions = S => { const k = dayKey(); if (!S.ms || S.ms.day !== k) { const d = k % 1000; S.ms = { day: k, m: [{ t: 'coins', n: 100 + (d % 3) * 50, p: 0 }, { t: 'fruit', n: 5 + d % 4, p: 0 }, { t: 'stage', n: 2 + d % 3, p: 0 }] }; } return S.ms.m; };
+  const MS_TXT = { coins: ['⭐ اجْمَعْ ', ' نَجْمَة'], fruit: ['🍎 كُلْ ', ' فَاكْهَة'], stage: ['🚩 اِنْجَحْ فِي ', ' مَرَاحِل'] };
   const SKINS = [['rogue', '🟢 الْمُغَامِر', 1], ['knight', '🛡️ الْفَارِس', 2], ['mage', '🧙 السَّاحِر', 3], ['barb', '🪓 الْمُحَارِب', 4]];
   function menu(api) {
     css(); const S = store.get('yf_rush') || {}; let who = S.who || 'kid', face = store.get('yf_face');
@@ -103,6 +106,7 @@
         <button class="mb" id="rp">📷 ${face ? 'غَيِّرِي صُورَةَ يُوسُف' : 'حُطِّي صُورَةَ يُوسُف'}</button>${face ? '<button class="mb gh" id="rx">امْسَحِي الصُّورَة</button>' : ''}
         <p>الصُّورَةُ بِتِتْحِفِظ عَلَى الْجِهَازِ دَه بَسّ، وَمَبْتِتْرِفِعْش عَلَى الْإِنْتَرْنِت 🔒</p>
         
+        <div style="background:rgba(255,255,255,.08);border-radius:18px;padding:10px 14px;margin:8px auto;max-width:420px"><b>🎯 مَهَامُّ الْيَوْم · كُلُّ مُهِمَّة +٥ ⭐</b>${missions(S).map(m => `<div style="display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-weight:800"><span>${m.p >= m.n ? '✅' : '⬜'} ${MS_TXT[m.t][0]}${m.n}${MS_TXT[m.t][1]}</span><span dir="ltr">${Math.min(m.p, m.n)}/${m.n}</span></div>`).join('')}</div>
         <div>${SKINS.map(k => { const ok = (S.stage || 1) >= k[2]; return `<button class="mb ${(S.skin || 'rogue') === k[0] ? 'sel' : ''}" data-sk="${k[0]}" ${ok ? '' : 'disabled style="opacity:.55"'}>${ok ? k[1] : '🔒 ' + k[1] + ' · مَرْحَلَة ' + k[2]}</button>`; }).join('')}</div>
         <p>🚩 أَعْلَى مَرْحَلَة: ${S.stage || 1} · 🏆 ${S.best || 0} م</p>
         <button class="mb go" id="rgo">▶ يَلَّا نِجْرِي!</button>
@@ -297,7 +301,7 @@
     let player, pal, face;
     const ents = []; // {k, o, lane, z, h, dead, ...}
     const props = [], rivals = [];
-    const spawn = (k, lane, z, extra) => { const pk = k === 'block' || k === 'low' ? k + '_' + BIOMES[st.biome].set : k; const o = take(pk, F[pk]); const e = Object.assign({ k, pk, o, lane, z, y: 0, dead: false }, extra || {}); o.position.set((lane - 1) * LANE, e.y, -z); o.rotation.set(0, 0, 0); ents.push(e); return e; };
+    const spawn = (k, lane, z, extra) => { const pk = k === 'block' || k === 'low' || k === 'bomb' ? k + '_' + BIOMES[st.biome].set : k; const o = take(pk, F[pk]); const e = Object.assign({ k, pk, o, lane, z, y: 0, dead: false }, extra || {}); o.position.set((lane - 1) * LANE, e.y, -z); o.rotation.set(0, 0, 0); ents.push(e); return e; };
     const coinsLine = (lane, z, n, gap, fy) => { for (let i = 0; i < n; i++) spawn('coin', lane, z + i * gap, { y: fy ? fy(i) : 1.1 }); };
     function pattern(z) {
       const m = st.dist, hard = clamp(m / 2500, 0, 1), r = R();
@@ -359,7 +363,7 @@
     const pn = $('#pn'), card = $('#card');
     $('#tp').onclick = () => { if (st.mode !== 'run') return; st.paused = true; pn.classList.add('on'); card.innerHTML = '<h2>⏸ اسْتِرَاحَة</h2><button class="btn g" id="go">▶ كَمِّل</button><button class="btn x" id="ex">خُرُوج</button>'; card.querySelector('#go').onclick = () => { st.paused = false; pn.classList.remove('on'); }; card.querySelector('#ex').onclick = () => { quit(); opt.exit(); }; };
     function gameOver() {
-      st.mode = 'over'; st.over = 0; const m = Math.floor(st.dist), stars = Math.min(40, Math.floor(st.coins / 8) + Math.floor(m / 150)); if (m > (S.best || 0)) { S.best = m; store.set('yf_rush', S); }
+      st.mode = 'over'; st.over = 0; store.set('yf_rush', S); const m = Math.floor(st.dist), stars = Math.min(40, Math.floor(st.coins / 8) + Math.floor(m / 150)); if (m > (S.best || 0)) { S.best = m; store.set('yf_rush', S); }
       for (let i = 0; i < stars; i++) setTimeout(() => opt.addStar && opt.addStar(), i * 110);
       setTimeout(() => { if (!alive) return; pn.classList.add('on'); card.innerHTML = `<h2>🎉 جَرْيَة جَامْدَة يَا يُوسُف!</h2><div class="big">${m} م</div><div class="row"><span>🚩 الْمَرْحَلَة ${st.stage + 1}</span><span>🏁 الْمَرْكَز ${st.rank}</span><span>⭐ ${st.coins}</span><span>🏆 ${S.best || m} م</span><span>🎁 +${stars} نَجْمَة</span></div><canvas id="wh" width="260" height="260" style="display:none;margin:6px auto"></canvas><div id="wr" style="font-size:22px;font-weight:900;color:#ffd84a"></div><button class="btn g" id="ag">▶ الْعَبْ تَانِي</button><button class="btn" id="wb">🎡 عَجَلَةُ الْحَظّ</button><button class="btn x" id="ex">خُرُوج</button>`;
         card.querySelector('#ag').onclick = () => { quit(); start(Object.assign({}, opt, { stage: st.stage })); }; card.querySelector('#ex').onclick = () => { quit(); opt.exit(); };
@@ -374,6 +378,7 @@
       if (st.hurt > 0) { st.speed = 0; st.shake = .6; noise(.5, .35); tone(260, .7, 'sawtooth', .08, 50); burst(st.x, 1.2, 0, 60, '#ff5a3a', 10, 4); hitEl.style.opacity = 1; gameOver(); return; }
       st.hurt = 2.6; e.dead = true; st.shake = .45; st.speed *= .55; noise(.25, .3); tone(220, .3, 'sawtooth', .07, 80); burst(st.x, 1.2, 0, 30, '#ffd84a', 8, 4); const lost = Math.min(st.coins, 10); st.coins -= lost; hitEl.style.opacity = .9; setTimeout(() => hitEl.style.opacity = 0, 250); banner('😵 خُد بَالَك!');
     }
+    const msAdd = (t, k) => { missions(S).forEach(m => { if (m.t === t && m.p < m.n) { m.p = Math.min(m.n, m.p + k); if (m.p >= m.n) { banner('🎯 مُهِمَّة تَمَّت! +٥ ⭐'); for (let i = 0; i < 5; i++) setTimeout(() => opt.addStar && opt.addStar(), i * 140); store.set('yf_rush', S); } } }); };
     function nextStage() {
       const rank = st.rank, bonus = [30, 15, 8, 3][rank - 1]; st.coins += bonus; st.stage++;
       if (st.stage + 1 > (S.stage || 1)) { S.stage = st.stage + 1; store.set('yf_rush', S); }
@@ -382,7 +387,7 @@
       for (let i = props.length - 1; i >= 0; i--) give(props[i].k, props[i].o); props.length = 0;
       st.biome = st.stage % BIOMES.length; const b = BIOMES[st.biome];
       cur.top.set(b.top); cur.bot.set(b.bot); cur.ground.set(b.ground); cur.road.set(b.road); cur.curb.set(b.curb); cur.sun.set(b.sun); cur.light = b.light; cur.amb = b.amb; cur.night = b.night;
-      st.stageLen = Math.min(700, 400 + st.stage * 50); st.stageEnd = st.dist + st.stageLen; st.fin = 0; st.propZ = -14; st.spawnZ = 70; st.hurt = 0; st.boss = 0; drone.visible = false; st.bossAt = st.stage % 3 === 2 ? st.dist + 120 : 1e9;
+      msAdd('stage', 1); store.set('yf_rush', S); st.stageLen = Math.min(700, 400 + st.stage * 50); st.stageEnd = st.dist + st.stageLen; st.fin = 0; st.propZ = -14; st.spawnZ = 70; st.hurt = 0; st.boss = 0; drone.visible = false; st.bossAt = st.dist + st.stageLen * .4;
       rivals.forEach((r, i) => { r.d = st.dist + 9 + i * 8; });
       flEl.style.transition = 'none'; flEl.style.opacity = 1; setTimeout(() => { flEl.style.transition = 'opacity .8s'; flEl.style.opacity = 0; }, 90);
       banner('🎉 نَجَحْت! الْمَرْحَلَة ' + (st.stage + 1) + ' — ' + b.n); banT = 3; st.cheerT = 1.1; st.fw = 3;
@@ -396,7 +401,7 @@
       // colour blend toward biome
       const k = Math.min(1, dt * 1.2); const c = tc; cur.top.lerp(c.set(b.top), k); cur.bot.lerp(c.set(b.bot), k); cur.ground.lerp(c.set(b.ground), k); cur.road.lerp(c.set(b.road), k); cur.curb.lerp(c.set(b.curb), k); cur.sun.lerp(c.set(b.sun), k); cur.light = lerp(cur.light, b.light, k); cur.amb = lerp(cur.amb, b.amb, k); cur.night = lerp(cur.night, b.night, k);
       paintSky(); fogC.copy(cur.bot); groundM.color.copy(cur.ground); hillM.color.copy(cur.ground).lerp(cur.bot, .55); roadM.color.copy(cur.road); curbM.color.copy(cur.curb); sun.material.color.copy(cur.sun); sunL.intensity = cur.light; hemi.intensity = cur.amb; hemi.groundColor.copy(cur.ground).lerp(c.set('#ffffff'), .65); stars.material.opacity = cur.night; clouds.forEach(cl => { cl.material.opacity = .9 * (1 - cur.night * .8); cl.position.x += dt * 1.5; if (cl.position.x > 320) cl.position.x = -320; });
-      bendU.value = Math.sin(st.t * .13) * .00055 + Math.sin(st.t * .31) * .0002;
+      bendU.value = Math.sin(st.dist * .0052) * .0013 + Math.sin(st.dist * .0131) * .0005; dropU.value = .0012 + Math.sin(st.dist * .0041 + 1) * .0016;
       if (st.mode === 'intro') { st.intro += dt; const a = clamp((st.intro - 1.5) / 1.5, 0, 1), e = a * a * (3 - 2 * a), ang = e * PI, rad = lerp(4.2, 9.2, e); camPos.set(Math.sin(ang) * rad * .8 + (1 - e) * .5, lerp(2.5, 5.1, e), -Math.cos(ang) * rad); cam.position.copy(camPos); look.set(0, lerp(2.0, 1.9, e), lerp(0, -12, e * e)); cam.lookAt(look); const n = 3 - Math.floor(st.intro); cnt.textContent = st.intro < 3 ? n : 'GO!'; if (Math.floor(st.intro) !== Math.floor(st.intro - dt)) { audio(); tone(st.intro >= 3 ? 880 : 440, .2, 'square', .06); } if (!st.pre) { st.pre = 1; st.propZ = -14; spawnProps(BIOMES[st0]); } pose(pal, st.t, { dt, idle: 1, cheer: 1 }); rivals.forEach(r => pose(r.m, st.t, { dt, idle: 1 })); if (st.intro >= 3) { st.mode = 'run'; st.speed = 15; st.goT = .7; banner('الْمَرْحَلَة ' + (st.stage + 1) + ' — ' + BIOMES[st0].n); } return; }
       if (st.goT > 0) { st.goT -= dt; if (st.goT <= 0) cnt.textContent = ''; }
       if (st.mode === 'over') { st.over += dt; const a = clamp(st.over / 1.4, 0, 1), ang = a * PI * .9; cam.position.lerp(look.set(st.x + Math.sin(ang) * 6, 3, Math.cos(ang) * 8 - (a * 3)), .08); cam.lookAt(st.x, 1.6, 0); pose(pal, st.t, { dt, dead: 1 }); updParts(dt); return; }
@@ -423,8 +428,9 @@
       // spawn
       st.spawnZ -= dz; st.propZ -= dz; st.gateZ -= dz;
       if (st.boss > 0) { st.boss -= dt; drone.visible = true; drone.position.set(Math.sin(st.t * 1.3) * LANE, 8 + Math.sin(st.t * 2) * .8, -42); drone.rotation.z = Math.sin(st.t * 1.3) * -.2; drone.children.forEach(ch => { if (ch.userData.rot) ch.rotation.y += dt * 30; }); st.bossFire -= dt; if (st.bossFire <= 0) { st.bossFire = Math.max(.75, 1.25 - st.dist / 6000); const free = Math.floor(R() * 3); for (let l = 0; l < 3; l++) if (l !== free) spawn('bomb', l, 120); coinsLine(free, 118, 4, 3); tone(240, .22, 'sawtooth', .05, 90); } st.spawnZ = Math.max(st.spawnZ, 40);
-        if (st.boss <= 0) { drone.visible = false; burst(drone.position.x, 8, -42, 80, '#ffb020', 16, 4); burst(drone.position.x, 8, -42, 50, '#ffffff', 12, 4); noise(.6, .4); st.shake = .5; st.coins += 25; banner('🏆 هَزَمْتَ الرُّوبُوت! +٢٥ ⭐'); for (let i = 0; i < 3; i++) setTimeout(() => opt.addStar && opt.addStar(), i * 150); } }
-      else { drone.visible = false; if (st.dist > st.bossAt) { st.bossAt = 1e9; st.boss = 16; st.bossFire = 1.5; banner('🤖 الرُّوبُوتُ الطَّائِر!'); tone(160, .9, 'sawtooth', .08, 60); } while (st.spawnZ < 190) { if (st.dist + st.spawnZ > st.stageEnd - 16) { st.spawnZ += 30; continue; } st.spawnZ += pattern(st.spawnZ + 0); } }
+        if (st.boss <= 0) { drone.visible = false; burst(drone.position.x, 8, -42, 80, '#ffb020', 16, 4); burst(drone.position.x, 8, -42, 50, '#ffffff', 12, 4); noise(.6, .4); st.shake = .5; st.coins += 25; banner('🏆 هَزَمْتَ الْوَحْش! +٢٥ ⭐'); for (let i = 0; i < 3; i++) setTimeout(() => opt.addStar && opt.addStar(), i * 150); } }
+      else { drone.visible = false; if (st.dist > st.bossAt) { st.bossAt = 1e9; st.boss = 9; st.bossFire = 1.5; banner(BOSSN[BIOMES[st.biome].set]); tone(160, .9, 'sawtooth', .08, 60); } while (st.spawnZ < 190) { if (st.dist + st.spawnZ > st.stageEnd - 16) { st.spawnZ += 30; continue; } st.spawnZ += pattern(st.spawnZ + 0); } }
+      { const bm = BOSS[BIOMES[st.biome].set]; for (const k in BOSS) BOSS[k].visible = false; if (bm && drone.visible) { bm.visible = true; bm.position.copy(drone.position); bm.position.y -= 2; bm.rotation.y = Math.sin(st.t * 1.3) * .4; bm.rotation.z = drone.rotation.z; drone.visible = false; } }
       spawnProps(BIOMES[st.biome]);
       function spawnProps(b) { const C = SETCFG[b.set], s = b.set, put = (k, x, z, r) => { const o = take('p_' + k, P[k]); o.position.set(x, 0, z); o.rotation.y = r; props.push({ k: 'p_' + k, o }); };
         while (st.propZ < 215) { [-1, 1].forEach(sd => { const ry = sd < 0 ? PI / 2 : -PI / 2; put(s + 'B', sd * C.bx, -st.propZ, C.rnd ? R() * 6 : ry); put(s + 'F', sd * C.fx, -st.propZ - C.step / 2, C.rnd ? R() * 6 : ry); put(s + 'L', sd * (LANE * 1.5 + 1.5), -st.propZ - C.step / 2, ry); if (R() < .75) put(s + 'S', sd * (LANE * 1.5 + 3.6 + R() * 1.5), -st.propZ - 2 - R() * (C.step - 4), R() < .5 ? ry : R() * 6); }); st.propZ += C.step; } }
@@ -440,8 +446,8 @@
         if (!e.dead && e.z < 1.3 && e.z > -1.3) {
           const near = e.mag || Math.abs(o.position.x - st.x) < 1.25;
           if (near) {
-            if (e.k === 'coin') { if (e.mag || Math.abs(e.y - (ph + 1.1)) < 1.5) { e.dead = true; st.pace = Math.min(12, st.pace + .06); st.coins += st.x2 > 0 ? 2 : 1; burst(o.position.x, e.y, 0, 6, '#ffe36b', 4, 2); tone(988 + (st.coins % 6) * 60, .07, 'triangle', .05); tone(1480, .09, 'triangle', .03, 0, ac ? ac.currentTime + .05 : 0); } }
-            else if (e.k === 'fd_good') { e.dead = true; st.pace = Math.min(12, st.pace + 1.5); st.speed += 3; st.coins += 2; banner('😋 أَسْرَع!'); burst(st.x, 1.4, 0, 36, '#7dff6a', 9, 3); tone(660, .25, 'triangle', .06, 1320); }
+            if (e.k === 'coin') { if (e.mag || Math.abs(e.y - (ph + 1.1)) < 1.5) { e.dead = true; st.pace = Math.min(12, st.pace + .06); st.coins += st.x2 > 0 ? 2 : 1; msAdd('coins', st.x2 > 0 ? 2 : 1); burst(o.position.x, e.y, 0, 6, '#ffe36b', 4, 2); tone(988 + (st.coins % 6) * 60, .07, 'triangle', .05); tone(1480, .09, 'triangle', .03, 0, ac ? ac.currentTime + .05 : 0); } }
+            else if (e.k === 'fd_good') { e.dead = true; msAdd('fruit', 1); st.pace = Math.min(12, st.pace + 1.5); st.speed += 3; st.coins += 2; banner('😋 أَسْرَع!'); burst(st.x, 1.4, 0, 36, '#7dff6a', 9, 3); tone(660, .25, 'triangle', .06, 1320); }
             else if (e.k === 'fd_bad') { if (ph < 1.6) { e.dead = true; st.pace = Math.max(-5, st.pace - 2.5); st.speed *= .6; st.shake = .2; banner('🤢 أَبْطَأ!'); burst(st.x, 1.4, 0, 30, '#8a3cf0', 7, 2); tone(220, .4, 'sawtooth', .06, 90); } }
             else if (e.k.startsWith('pw_')) { e.dead = true; const kk = e.k.slice(3); st[kk] = kk === 'boost' ? 5 : kk === 'magnet' ? 9 : kk === 'x2' ? 12 : 14; banner({ magnet: '🧲 مَغْنَاطِيس!', shield: '🛡️ دِرْع!', boost: '⚡ سُرْعَةٌ خَارِقَة!', x2: '✖️2 نُجُوم دُوبْل!' }[kk]); burst(st.x, 1.4, 0, 40, PW[kk][1], 9, 3); tone(330, .5, 'sawtooth', .06, 1320); }
             else if (e.k === 'ramp') { if (ph < .6) { st.vy = 19; st.y = .1; st.flip = 1; st.slide = 0; e.dead = 2; tone(300, .4, 'sine', .08, 1200); banner('🚀 طَيَرَان!'); burst(st.x, .5, 0, 24, '#ff8a1f', 8, 4); } }
@@ -501,10 +507,14 @@
     P.dgS = () => pk2([['barrel_large', 1.2], ['barrel_small_stack', 1.3], ['keg_decorated', 1.1], ['chest_gold', 1.4, .28], ['coin_stack_large', 1.3], ['box_stacked', .8]]);
     F.block_dg = () => cl('crates_stacked', 1.15);
     F.low_city = F.low; F.low_hw = () => cl('fence', .56); F.low_sp = () => cl('rocks_A', 1.7); F.low_dg = () => cl('chest_gold', 1.15, PI, .25);
+    const BOSS = {}, BOSSN = { city: '🤖 الرُّوبُوتُ الطَّائِر!', hw: '🎃 الْقَرْعَةُ الْعِمْلَاقَة!', sp: '🛸 سَفِينَةُ الْفَضَاء!', dg: '🛢️ الْبِرْمِيلُ الطَّائِر!' };
+    const bmb = (k, sc) => () => { const g = new T.Group(); g.add(cl(k, sc)); const ring = mesh(new T.RingGeometry(1, 1.25, 24), bend(new T.MeshBasicMaterial({ color: '#ff2a2a', transparent: true, opacity: .8, side: T.DoubleSide })), 0, .04, 0); ring.rotation.x = -PI / 2; g.add(ring); return g; };
+    F.bomb_city = F.bomb; F.bomb_hw = bmb('pumpkin_orange', 1.7); F.bomb_sp = bmb('cargo_A_stacked', 1.3); F.bomb_dg = bmb('barrel_large', .7);
     let last = 0, bud;
     function loop(ts) { if (!alive) return; raf = requestAnimationFrame(loop); if (!root.isConnected) { quit(); return; } const dt = Math.min(.05, (ts - last) / 1000 || .016); last = ts; if (!st.paused) update(dt); render(); }
     Promise.all([faceCanvas(opt.face), ready]).then(([f]) => {
       if (!alive) return; face = f; const SK = A[opt.skin] ? opt.skin : 'rogue'; pal = makeModel(SK, { noCape: 1 }); addFace(pal, f); bud = { root: new T.Group(), inner: new T.Group(), kind: 'none' };
+[['hw', 'pumpkin_orange_jackolantern', 4.2], ['sp', 'lander_A', 4.6], ['dg', 'keg_decorated', 2.4]].forEach(q => { const o = cl(q[1], q[2]); o.visible = false; scene.add(o); BOSS[q[0]] = o; });
       scene.add(pal.root); scene.add(bud.root); [['#ff4f9a', '#c81e6e'], ['#ff9a1f', '#c85a00'], ['#e8262b', '#96101a']].forEach((c, i) => { const m = makeModel(['knight', 'mage', 'barb', 'rogue'].filter(k => k !== SK)[i]); m.root.position.set((i - 1) * LANE, 0, -(8 + i * 7)); scene.add(m.root); rivals.push({ m, d: 8 + i * 7, lane: i, x: (i - 1) * LANE, y: 0, vy: 0, ph: R() * 6, t: 1 + R() * 3 }); }); bud.root.scale.setScalar(.9); bud.root.position.set(1.6, 0, 1.5);
       resize(); cam.position.set(0, 2.4, -5.5); cam.lookAt(0, 1.9, 0);
       window.__rush = { st, act, ents, step: (n, dt) => { for (let i = 0; i < n; i++) update(dt || 1 / 60); render(); }, renderer, scene };
