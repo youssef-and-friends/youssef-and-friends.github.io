@@ -1544,14 +1544,17 @@ function renderHome() {
 
 function renderSubject(s) {
   const curr = CURR_KEY[s.key];
+  const actBtn = (a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`;
+  const isEx = a => a.k === 'امتحان', hasEx = s.acts.some(isEx);
   room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
+    ${hasEx ? `<h3 class="sec-h">📝 امْتِحَانَاتُ نِصْفِ الْعَامِ <span>الصف الأول</span></h3><div class="acts">${s.acts.map((a, i) => isEx(a) ? actBtn(a, i) : '').join('')}</div>` : ''}
     ${curr ? (s.lang === 'ar' ? `<h3 class="sec-h">📘 دُرُوسُ الْمَنْهَجِ <span>الصف ${AR_ORD[grade]}</span></h3>
       ${gradeTabs('ar')}<div class="acts" id="currActs"><div class="loading">⏳ بيحمّل...</div></div>
       <h3 class="sec-h">🎮 أَلْعَابٌ وَمُرَاجَعَةٌ</h3>` : `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies', english: 'Common Core ELA' }[curr]}</span></h3>
       ${gradeTabs('en')}<div class="acts" id="currActs"><div class="loading">⏳ Loading...</div></div>
       <h3 class="sec-h">🎮 Fun Games</h3>`) : ''}
-    <div class="acts">${s.acts.map((a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`).join('')}</div>`);
-  view.querySelectorAll('.act').forEach(b => b.onclick = () => {
+    <div class="acts">${s.acts.map((a, i) => isEx(a) ? '' : actBtn(a, i)).join('')}</div>`);
+  view.querySelectorAll('.act[data-i]').forEach(b => b.onclick = () => {
     const a = s.acts[b.dataset.i]; pop();
     go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs })[a.type](s, a));
     if (a.type !== 'quiz') speak(a.t, s.lang); // a quiz reads its own first question
