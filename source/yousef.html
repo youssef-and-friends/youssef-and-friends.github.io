@@ -680,6 +680,64 @@ const SUBJECTS = [
 
 { key: 'so', name: 'Social Studies', sub: 'دراسات', icon: '🌍', lang: 'en', dir: 'ltr', say: "Let's learn Social Studies!",
   acts: [
+  { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { p: 'What is a right?', opts: [{ t: 'Something you are free to do' }, { t: 'A drawing of a place' }, { t: 'A small picture on a map' }] },
+      { p: 'What is a responsibility?', opts: [{ t: 'Something you should do' }, { t: 'A model of Earth' }, { t: 'A place on a map' }] },
+      { p: 'Going to school to learn is a...', v: '🏫', opts: [{ t: 'Right' }, { t: 'Symbol' }, { t: 'Globe' }] },
+      { p: 'Doing your homework is a...', v: '📚', opts: [{ t: 'Responsibility' }, { t: 'Map key' }, { t: 'Continent' }] },
+      { p: 'Long ago, could all children go to school?', opts: [{ t: 'No' }, { t: 'Yes' }] },
+      { p: 'Today, who has the right to go to school?', opts: [{ t: 'All children' }, { t: 'Only boys' }, { t: 'Only girls' }] },
+      { p: 'Following the rules at school is a...', opts: [{ t: 'Responsibility' }, { t: 'Map' }, { t: 'Direction' }] },
+      { p: 'Which one is a responsibility at home?', opts: [{ t: 'Clean up your toys', e: '🧸' }, { t: 'Watch TV all day', e: '📺' }, { t: 'Eat candy all day', e: '🍬' }] },
+      { p: 'Which one is a responsibility at school?', opts: [{ t: 'Listen to the teacher', e: '👂' }, { t: 'Run in the classroom', e: '🏃' }, { t: 'Shout in class', e: '📢' }] },
+      { p: 'A good citizen...', opts: [{ t: 'Follows the rules' }, { t: 'Breaks the rules' }, { t: 'Is mean to others' }] },
+      { p: 'What does "long ago" mean?', opts: [{ t: 'A long time in the past' }, { t: 'Today' }, { t: 'Tomorrow' }] },
+      { p: 'Why do we have rules?', opts: [{ t: 'To keep us safe' }, { t: 'To make us sad' }, { t: 'To make us late' }] },
+      { p: 'What is a map?', v: '🗺️', opts: [{ t: 'A drawing of a place' }, { t: 'A round model of Earth' }, { t: 'A story book' }] },
+      { p: 'What does a map help us do?', opts: [{ t: 'Find places' }, { t: 'Cook food' }, { t: 'Sing songs' }] },
+      { p: 'Small pictures on a map are called...', opts: [{ t: 'Symbols' }, { t: 'Rules' }, { t: 'Rights' }] },
+      { p: 'What does a map key tell us?', opts: [{ t: 'What the symbols mean' }, { t: 'What time it is' }, { t: 'What the weather is' }] },
+      { p: 'The four directions are north, south, east and...', v: '🧭', opts: [{ t: 'West' }, { t: 'Up' }, { t: 'Left' }] },
+      { p: 'You want to find the park in your town. What do you use?', opts: [{ t: 'A map', e: '🗺️' }, { t: 'A spoon', e: '🥄' }, { t: 'A ball', e: '⚽' }] }
+    ] },
+  { t: 'Mid-Year Exam 2', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { p: 'What is a globe?', v: '🌍', opts: [{ t: 'A model of Earth' }, { t: 'A flat drawing' }, { t: 'A rule at school' }] },
+      { p: 'What shape is a globe?', opts: [{ t: 'Round like a ball' }, { t: 'Flat like paper' }, { t: 'Square like a box' }] },
+      { p: 'A map is...', opts: [{ t: 'Flat' }, { t: 'Round' }, { t: 'A ball' }] },
+      { p: 'On a globe, what does blue show?', opts: [{ t: 'Water', e: '🌊' }, { t: 'Land', e: '⛰️' }, { t: 'Roads', e: '🛣️' }] },
+      { p: 'On a globe, what do green and brown show?', opts: [{ t: 'Land', e: '⛰️' }, { t: 'Water', e: '🌊' }, { t: 'Sky', e: '☁️' }] },
+      { p: 'Which one shows the whole Earth as a round ball?', opts: [{ t: 'A globe' }, { t: 'A map key' }, { t: 'A ruler' }] },
+      { p: 'Which one can you fold and carry in your bag?', opts: [{ t: 'A map' }, { t: 'A globe' }, { t: 'A house' }] },
+      { p: 'Very large areas of land are called...', opts: [{ t: 'Continents' }, { t: 'Oceans' }, { t: 'Streets' }] },
+      { p: 'Very large bodies of salt water are called...', opts: [{ t: 'Oceans' }, { t: 'Continents' }, { t: 'Cities' }] },
+      { p: 'How many continents are there?', opts: [{ t: '7' }, { t: '5' }, { t: '10' }] },
+      { p: 'Egypt is in which continent?', v: '🇪🇬', opts: [{ t: 'Africa' }, { t: 'Europe' }, { t: 'Asia' }] },
+      { p: 'What is the name of our planet?', opts: [{ t: 'Earth' }, { t: 'Mars' }, { t: 'The Moon' }] },
+      { p: 'A map and a globe both show...', opts: [{ t: 'Places on Earth' }, { t: 'Songs' }, { t: 'Toys' }] },
+      { p: 'A map of your classroom shows...', opts: [{ t: 'Where things are in the classroom' }, { t: 'The weather today' }, { t: 'What you eat for lunch' }] },
+      { p: 'The title of a map tells us...', opts: [{ t: 'What the map shows' }, { t: 'What time it is' }, { t: 'How old you are' }] },
+      { p: 'North is the opposite of...', v: '🧭', opts: [{ t: 'South' }, { t: 'East' }, { t: 'West' }] },
+      { p: 'East is the opposite of...', v: '🧭', opts: [{ t: 'West' }, { t: 'North' }, { t: 'South' }] },
+      { p: 'On a map key, this symbol 🌳 can stand for...', opts: [{ t: 'A park' }, { t: 'A school' }, { t: 'A river' }] }
+    ] },
+  { t: 'Mid-Year Exam 3', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { p: 'Which one is a right?', opts: [{ t: 'To learn at school' }, { t: 'To hit a friend' }, { t: 'To break things' }] },
+      { p: 'Which one is a responsibility?', opts: [{ t: 'To take care of your books' }, { t: 'To get a gift' }, { t: 'To play all day' }] },
+      { p: 'Keeping your classroom clean is a...', opts: [{ t: 'Responsibility' }, { t: 'Symbol' }, { t: 'Continent' }] },
+      { p: 'Do all children today have the right to go to school?', opts: [{ t: 'Yes' }, { t: 'No' }] },
+      { p: 'Rights and responsibilities long ago and today are...', opts: [{ t: 'Different. They changed over time.' }, { t: 'The same. Nothing changed.' }] },
+      { p: 'What does "today" mean?', opts: [{ t: 'Now' }, { t: 'Long ago' }, { t: 'Last year' }] },
+      { p: 'Raising your hand before you talk is...', v: '✋', opts: [{ t: 'Following a rule' }, { t: 'Breaking a rule' }] },
+      { p: 'A drawing that shows where places are is a...', opts: [{ t: 'Map' }, { t: 'Globe' }, { t: 'Rule' }] },
+      { p: 'A round model of Earth is a...', opts: [{ t: 'Globe' }, { t: 'Map' }, { t: 'Map key' }] },
+      { p: 'The part of a map that explains the symbols is the...', opts: [{ t: 'Map key' }, { t: 'Title' }, { t: 'Globe' }] },
+      { p: 'North, south, east and west are...', opts: [{ t: 'Directions' }, { t: 'Continents' }, { t: 'Oceans' }] },
+      { p: 'Africa, Asia and Europe are...', opts: [{ t: 'Continents' }, { t: 'Oceans' }, { t: 'Symbols' }] },
+      { p: 'Blue on a map usually means...', opts: [{ t: 'Water' }, { t: 'Land' }, { t: 'A school' }] },
+      { p: 'Which one shows your town on a flat paper?', opts: [{ t: 'A map' }, { t: 'A globe' }, { t: 'A clock' }] },
+      { p: 'We live in Egypt. Which continent do we live in?', opts: [{ t: 'Africa' }, { t: 'Australia' }, { t: 'North America' }] },
+      { p: 'Is there more land or more water on Earth?', v: '🌍', opts: [{ t: 'More water' }, { t: 'More land' }] }
+    ] },
   { t: 'Community Helpers', i: '🧑‍🚒', k: 'Listen', type: 'cards', cards: () => HELPERS.map(h => ({ e: h[1], s: h[0], say: h[2] })) },
   { t: 'Who Helps?', i: '🙋', k: 'Play', type: 'quiz', gen: () => { const h = pick(HELPERS);
       return { p: h[3], opts: [h, ...others(HELPERS, h, 2)].map(x => ({ e: x[1], t: x[0] })) }; } },
@@ -1545,9 +1603,9 @@ function renderHome() {
 function renderSubject(s) {
   const curr = CURR_KEY[s.key];
   const actBtn = (a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`;
-  const isEx = a => a.k === 'امتحان', hasEx = s.acts.some(isEx);
+  const isEx = a => a.k === 'امتحان' || a.k === 'Exam', hasEx = s.acts.some(isEx);
   room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
-    ${hasEx ? `<h3 class="sec-h">📝 امْتِحَانَاتُ نِصْفِ الْعَامِ <span>الصف الأول</span></h3><div class="acts">${s.acts.map((a, i) => isEx(a) ? actBtn(a, i) : '').join('')}</div>` : ''}
+    ${hasEx ? `<h3 class="sec-h">${s.lang === 'ar' ? '📝 امْتِحَانَاتُ نِصْفِ الْعَامِ <span>الصف الأول</span>' : '📝 Mid-Year Exams <span>Grade 1</span>'}</h3><div class="acts">${s.acts.map((a, i) => isEx(a) ? actBtn(a, i) : '').join('')}</div>` : ''}
     ${curr ? (s.lang === 'ar' ? `<h3 class="sec-h">📘 دُرُوسُ الْمَنْهَجِ <span>الصف ${AR_ORD[grade]}</span></h3>
       ${gradeTabs('ar')}<div class="acts" id="currActs"><div class="loading">⏳ بيحمّل...</div></div>
       <h3 class="sec-h">🎮 أَلْعَابٌ وَمُرَاجَعَةٌ</h3>` : `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies', english: 'Common Core ELA' }[curr]}</span></h3>
