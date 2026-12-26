@@ -181,7 +181,15 @@
    {
     "e": "🎞️",
     "say": "Sixth graders dig deeper. How does a theme grow, detail by detail, through a whole story?",
-    "show": "Details → theme"
+    "show": "Details → theme",
+    "try": {
+     "p": "What is a theme?",
+     "opts": [
+      "a big message of the story",
+      "the name of the author",
+      "the first word"
+     ]
+    }
    },
    {
     "e": "💡",
@@ -1093,7 +1101,15 @@
    {
     "e": "⭐",
     "say": "Well done! Always ask who is telling the story and how that shapes what you see.",
-    "show": "Who tells? What do they think? ✅"
+    "show": "Who tells? What do they think? ✅",
+    "try": {
+     "p": "Why ask who is telling the story?",
+     "opts": [
+      "it shapes what we see",
+      "it changes the page size",
+      "it tells the price"
+     ]
+    }
    }
   ],
   "qs": [
@@ -1603,7 +1619,15 @@
    {
     "e": "💭",
     "say": "Ask: What picture or feeling does this create, and how does it build the theme?",
-    "show": "Image → feeling → theme"
+    "show": "Image → feeling → theme",
+    "try": {
+     "p": "What can strong imagery help build?",
+     "opts": [
+      "the theme",
+      "the page number",
+      "the index"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -2246,7 +2270,15 @@
    {
     "e": "🕵️",
     "say": "Not every argument is strong. Smart readers test claims like detectives.",
-    "show": "Claim? Proof? Trust?"
+    "show": "Claim? Proof? Trust?",
+    "try": {
+     "p": "What makes an argument strong?",
+     "opts": [
+      "good evidence",
+      "loud words",
+      "a long title"
+     ]
+    }
    },
    {
     "e": "📢",

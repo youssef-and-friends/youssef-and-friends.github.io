@@ -704,7 +704,15 @@
    {
     "e": "📰",
     "say": "When a friend tells you about a trip, you ask: what was it mostly about? That is the main idea!",
-    "show": "Mostly about… ❓"
+    "show": "Mostly about… ❓",
+    "try": {
+     "p": "What is the main idea?",
+     "opts": [
+      "what the text is mostly about",
+      "one small detail",
+      "the page number"
+     ]
+    }
    },
    {
     "e": "🎯",
@@ -1750,7 +1758,15 @@
    {
     "e": "🏃",
     "say": "Who is the fastest runner in your class? Comparing words help us tell!",
-    "show": "fast • faster • fastest"
+    "show": "fast • faster • fastest",
+    "try": {
+     "p": "Ali is faster than Sam. Omar is faster than Ali. Who is the fastest?",
+     "opts": [
+      "Omar",
+      "Ali",
+      "Sam"
+     ]
+    }
    },
    {
     "e": "➕",
@@ -2471,7 +2487,15 @@
    {
     "e": "⭐",
     "say": "Ask why it happened for the cause, and what happened for the effect.",
-    "show": "Why? = cause  What? = effect ✅"
+    "show": "Why? = cause  What? = effect ✅",
+    "try": {
+     "p": "Which question helps you find the cause?",
+     "opts": [
+      "Why did it happen?",
+      "What color is it?",
+      "How many pages?"
+     ]
+    }
    }
   ],
   "qs": [
@@ -3145,7 +3169,15 @@
    {
     "e": "🧷",
     "say": "Put a comma before the quote, and keep the end mark inside the quotation marks.",
-    "show": "He asked, “Can I go?”"
+    "show": "He asked, “Can I go?”",
+    "try": {
+     "p": "Which one is correct?",
+     "opts": [
+      "He asked, “Can I go?”",
+      "He asked “Can I go”?",
+      "He asked, can I go?"
+     ]
+    }
    },
    {
     "e": "🐶",

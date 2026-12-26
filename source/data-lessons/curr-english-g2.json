@@ -187,7 +187,15 @@
    {
     "e": "🦊",
     "say": "Good readers think while they read. Let’s become story detectives!",
-    "show": "who? where? what? why? 🕵️"
+    "show": "who? where? what? why? 🕵️",
+    "try": {
+     "p": "What should good readers do while they read?",
+     "opts": [
+      "think and ask questions",
+      "close the book",
+      "skip all the words"
+     ]
+    }
    },
    {
     "e": "🗣️",
@@ -534,7 +542,15 @@
    {
     "e": "🐑",
     "say": "Have you seen many sheep together? We call that a flock of sheep!",
-    "show": "a flock of sheep"
+    "show": "a flock of sheep",
+    "try": {
+     "p": "What do we call many sheep together?",
+     "opts": [
+      "a flock",
+      "a sheep",
+      "a flocks"
+     ]
+    }
    },
    {
     "e": "👨‍👩‍👧",
@@ -1901,7 +1917,15 @@
    {
     "e": "🧪",
     "say": "Fact texts answer big questions. Let’s read them like scientists!",
-    "show": "who? what? how? why?"
+    "show": "who? what? how? why?",
+    "try": {
+     "p": "What do fact texts give us?",
+     "opts": [
+      "true information",
+      "made-up magic",
+      "only jokes"
+     ]
+    }
    },
    {
     "e": "❓",

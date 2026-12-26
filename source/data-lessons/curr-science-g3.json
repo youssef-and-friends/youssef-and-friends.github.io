@@ -177,7 +177,15 @@
       {
         "e": "🛝🔁",
         "say": "A swing goes back, forth, back, forth. Can you guess where it will be next? Yes, it follows a pattern!",
-        "show": "↔️ ↔️ ↔️ swing"
+        "show": "↔️ ↔️ ↔️ swing",
+        "try": {
+          "p": "A swing goes back, forth, back. Where will it go next?",
+          "opts": [
+            "forth",
+            "up to the sky",
+            "nowhere ever"
+          ]
+        }
       },
       {
         "e": "📏⏱️",
@@ -531,7 +539,15 @@
       {
         "e": "🚪💨",
         "say": "Your cabinet door keeps swinging open. Could a magnet solve this problem?",
-        "show": "🚪 opens… 😩"
+        "show": "🚪 opens… 😩",
+        "try": {
+          "p": "What can a magnet pull?",
+          "opts": [
+            "a piece of iron",
+            "a piece of wood",
+            "a paper cup"
+          ]
+        }
       },
       {
         "e": "📋❓",
@@ -575,7 +591,15 @@
       {
         "e": "🧪📏",
         "say": "Test it. Is it strong enough to stay shut, but easy to pull open? Change the gap or magnet if not.",
-        "show": "too weak → closer magnet\ntoo strong → smaller magnet"
+        "show": "too weak → closer magnet\ntoo strong → smaller magnet",
+        "try": {
+          "p": "The magnet is too weak. What should you try?",
+          "opts": [
+            "move the magnet closer",
+            "move it farther away",
+            "take it off"
+          ]
+        }
       },
       {
         "e": "🛠️🌍",
@@ -980,7 +1004,15 @@
       {
         "e": "🐱",
         "say": "Why does a kitten have its mom’s stripes? Traits come from parents!",
-        "show": "🐈 stripes → 🐱 stripes"
+        "show": "🐈 stripes → 🐱 stripes",
+        "try": {
+          "p": "Where does a kitten get its stripes?",
+          "opts": [
+            "from its parents",
+            "from its food bowl",
+            "from its toys"
+          ]
+        }
       },
       {
         "e": "🧬",
@@ -1062,7 +1094,15 @@
       {
         "e": "🦌🦌",
         "say": "Look at a herd of deer. They are the same kind, but not exactly alike. Do the differences matter?",
-        "show": "🦌 fast  🦌 slow  🦌 big"
+        "show": "🦌 fast  🦌 slow  🦌 big",
+        "try": {
+          "p": "Can being different help some deer survive?",
+          "opts": [
+            "yes, a faster deer may escape",
+            "no, never",
+            "only if it is sleeping"
+          ]
+        }
       },
       {
         "e": "🔍🐟",
@@ -1403,7 +1443,15 @@
       {
         "e": "🐟🏜️",
         "say": "Could a fish live in the desert? No way! Every habitat fits some living things better than others.",
-        "show": "🐟 + 🏜️ = ❌"
+        "show": "🐟 + 🏜️ = ❌",
+        "try": {
+          "p": "Why can’t a fish live in the desert?",
+          "opts": [
+            "it needs water",
+            "it needs sand",
+            "it is too quiet there"
+          ]
+        }
       },
       {
         "e": "🏡🌍",
@@ -1675,7 +1723,15 @@
       {
         "e": "🦖",
         "say": "Dinosaurs lived long ago. How do we know? Fossils!",
-        "show": "🦴 → 🦖"
+        "show": "🦴 → 🦖",
+        "try": {
+          "p": "How do we know dinosaurs lived long ago?",
+          "opts": [
+            "from fossils",
+            "from photos",
+            "from phone calls"
+          ]
+        }
       },
       {
         "e": "🪨",
@@ -1931,7 +1987,15 @@
       {
         "e": "⛈️🏠",
         "say": "A big storm is coming. How do people keep homes and families safe? Engineers design solutions!",
-        "show": "⛈️ → 🏠 ❓"
+        "show": "⛈️ → 🏠 ❓",
+        "try": {
+          "p": "What helps keep a house safe in a storm?",
+          "opts": [
+            "a strong roof",
+            "an open window",
+            "a paper wall"
+          ]
+        }
       },
       {
         "e": "⚠️🌊",

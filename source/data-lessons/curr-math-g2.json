@@ -106,7 +106,15 @@
    {
     "e": "🛒",
     "say": "At the store you add prices and find change. Let’s add and subtract bigger numbers!",
-    "show": "35 + 24 = ?"
+    "show": "35 + 24 = ?",
+    "try": {
+     "p": "35 + 24 = ?",
+     "opts": [
+      "59",
+      "69",
+      "11"
+     ]
+    }
    },
    {
     "e": "🧱",
@@ -1145,7 +1153,15 @@
    {
     "e": "🏟️",
     "say": "Big numbers like 245 + 132 are easy when we go place by place.",
-    "show": "245 + 132 = ?"
+    "show": "245 + 132 = ?",
+    "try": {
+     "p": "245 + 132 = ?",
+     "opts": [
+      "377",
+      "367",
+      "477"
+     ]
+    }
    },
    {
     "e": "🧱",
@@ -1312,7 +1328,15 @@
    {
     "e": "📐",
     "say": "How long is your bed? How tall is the door? Let’s pick a tool and a unit to measure!",
-    "show": "inch · foot · yard\ncentimeter · meter"
+    "show": "inch · foot · yard\ncentimeter · meter",
+    "try": {
+     "p": "What is the best unit to measure how tall a door is?",
+     "opts": [
+      "feet",
+      "inches",
+      "pounds"
+     ]
+    }
    },
    {
     "e": "🧰",
@@ -1650,7 +1674,15 @@
    {
     "e": "⏰",
     "say": "When does school start? How long is your desk? Let’s tell time and measure!",
-    "show": "🕗 8:05   📏 60 cm"
+    "show": "🕗 8:05   📏 60 cm",
+    "try": {
+     "p": "Which one tells the time?",
+     "opts": [
+      "a clock",
+      "a ruler",
+      "a cup"
+     ]
+    }
    },
    {
     "e": "🕐",

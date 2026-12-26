@@ -192,7 +192,15 @@
       {
         "e": "🕵️",
         "say": "Two white powders: salt or sugar? Scientists use properties to tell them apart.",
-        "show": "⚪ ❓ ⚪ → 🔍 test"
+        "show": "⚪ ❓ ⚪ → 🔍 test",
+        "try": {
+          "p": "How can scientists tell two powders apart?",
+          "opts": [
+            "test their properties",
+            "guess by the box",
+            "count the spoons"
+          ]
+        }
       },
       {
         "e": "🎨",
@@ -532,7 +540,15 @@
       {
         "e": "🍞",
         "say": "Toast turns brown and smells different. You cannot turn it back into bread! What changed?",
-        "show": "🍞 → 🔥 → 🟫 toast"
+        "show": "🍞 → 🔥 → 🟫 toast",
+        "try": {
+          "p": "What happens when bread becomes toast?",
+          "opts": [
+            "a new substance forms",
+            "nothing changes",
+            "it just melts"
+          ]
+        }
       },
       {
         "e": "✂️",
@@ -807,7 +823,15 @@
       {
         "e": "🍎",
         "say": "Drop an apple and it falls down. Why? Gravity!",
-        "show": "🍎 ↓ 🌍"
+        "show": "🍎 ↓ 🌍",
+        "try": {
+          "p": "What pulls the apple down?",
+          "opts": [
+            "gravity",
+            "wind",
+            "a magnet"
+          ]
+        }
       },
       {
         "e": "⬇️",
@@ -979,7 +1003,15 @@
       {
         "e": "🌳",
         "say": "A tiny seed becomes a giant tree. Where does all that matter come from?",
-        "show": "🌰 → 🌳"
+        "show": "🌰 → 🌳",
+        "try": {
+          "p": "Where does most of a tree’s matter come from?",
+          "opts": [
+            "air and water",
+            "only rocks",
+            "sunlight turning into wood"
+          ]
+        }
       },
       {
         "e": "🌬️",
@@ -1048,7 +1080,15 @@
       {
         "e": "🏃",
         "say": "After lunch you have energy to run and play. Where does that energy come from?",
-        "show": "🍎 → 💪 energy → 🏃"
+        "show": "🍎 → 💪 energy → 🏃",
+        "try": {
+          "p": "Where does the energy in food first come from?",
+          "opts": [
+            "the Sun",
+            "the plate",
+            "the fridge"
+          ]
+        }
       },
       {
         "e": "☀️",

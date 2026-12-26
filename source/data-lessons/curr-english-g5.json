@@ -64,7 +64,15 @@
    {
     "e": "🔁",
     "say": "If a sentence doesn’t make sense, stop, reread, and use context to fix the word.",
-    "show": "Doesn’t make sense? Reread! 🔁"
+    "show": "Doesn’t make sense? Reread! 🔁",
+    "try": {
+     "p": "A sentence does not make sense. What should you do?",
+     "opts": [
+      "reread and use context",
+      "skip the whole book",
+      "guess and move on"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -705,7 +713,15 @@
    {
     "e": "🍎",
     "say": "You compare things all the time, like two snacks or two games. Readers compare characters too!",
-    "show": "Alike? Different?"
+    "show": "Alike? Different?",
+    "try": {
+     "p": "What do we do when we compare two characters?",
+     "opts": [
+      "find how they are alike and different",
+      "count their letters",
+      "copy their names"
+     ]
+    }
    },
    {
     "e": "👥",
@@ -1113,7 +1129,15 @@
    {
     "e": "📕",
     "say": "Still unsure? Check a dictionary or glossary for the meaning and how to say it.",
-    "show": "dictionary 📕 glossary 📑"
+    "show": "dictionary 📕 glossary 📑",
+    "try": {
+     "p": "Where can you check the meaning of a word?",
+     "opts": [
+      "in a dictionary",
+      "on a calendar",
+      "on a map"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -1230,7 +1254,15 @@
    {
     "e": "🎤",
     "say": "Who is telling this story? The storyteller, called the narrator, shapes everything you read.",
-    "show": "Narrator = the storyteller"
+    "show": "Narrator = the storyteller",
+    "try": {
+     "p": "Who is the narrator?",
+     "opts": [
+      "the one telling the story",
+      "the one printing the book",
+      "the reader"
+     ]
+    }
    },
    {
     "e": "🙋",
@@ -1279,7 +1311,15 @@
    {
     "e": "🔍",
     "say": "Ask: What can this narrator know? What might they miss or keep hidden?",
-    "show": "What does the narrator know?"
+    "show": "What does the narrator know?",
+    "try": {
+     "p": "Can a narrator miss something?",
+     "opts": [
+      "yes, they may not know everything",
+      "no, never",
+      "only in math books"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -1981,7 +2021,15 @@
    {
     "e": "📝",
     "say": "Stage directions and dialogue work together to show what characters feel and do.",
-    "show": "OMAR: [shaking] Who’s there?"
+    "show": "OMAR: [shaking] Who’s there?",
+    "try": {
+     "p": "What does [shaking] tell us?",
+     "opts": [
+      "how the character acts",
+      "the name of the play",
+      "the page number"
+     ]
+    }
    },
    {
     "e": "🔗",
@@ -2142,7 +2190,15 @@
    {
     "e": "🙋",
     "say": "Use a comma after yes or no, and before a tag question at the end.",
-    "show": "Yes, I’m ready.\nIt’s hot, isn’t it?"
+    "show": "Yes, I’m ready.\nIt’s hot, isn’t it?",
+    "try": {
+     "p": "Which sentence uses the comma correctly?",
+     "opts": [
+      "Yes, I’m ready.",
+      "Yes I’m, ready.",
+      "Yes I’m ready,."
+     ]
+    }
    },
    {
     "e": "👋",
@@ -2450,7 +2506,15 @@
    {
     "e": "🦸",
     "say": "Have you read two adventure stories that felt alike? Stories in the same genre often share themes.",
-    "show": "adventure • mystery • fantasy"
+    "show": "adventure • mystery • fantasy",
+    "try": {
+     "p": "What can stories in the same genre share?",
+     "opts": [
+      "themes",
+      "page numbers",
+      "prices"
+     ]
+    }
    },
    {
     "e": "📚",
@@ -3140,7 +3204,15 @@
    {
     "e": "💬",
     "say": "Have you ever tried to convince your family to get a pet? That’s opinion writing!",
-    "show": "I think… because…"
+    "show": "I think… because…",
+    "try": {
+     "p": "What is opinion writing?",
+     "opts": [
+      "saying what you think and why",
+      "copying a list of numbers",
+      "drawing a map"
+     ]
+    }
    },
    {
     "e": "📌",
@@ -3305,7 +3377,15 @@
    {
     "e": "🐪",
     "say": "Can you explain how camels survive in the desert? Writing that teaches facts is informative writing.",
-    "show": "Informative = teach and explain"
+    "show": "Informative = teach and explain",
+    "try": {
+     "p": "What is the job of informative writing?",
+     "opts": [
+      "to teach and explain",
+      "to sell a toy",
+      "to tell a made-up dream"
+     ]
+    }
    },
    {
     "e": "🎯",

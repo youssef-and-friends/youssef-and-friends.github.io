@@ -110,7 +110,15 @@
    {
     "e": "🪶",
     "say": "Thousands of years ago, the first people arrived in the Americas. How did they get here?",
-    "show": "🌏 Asia → 🌎 Americas"
+    "show": "🌏 Asia → 🌎 Americas",
+    "try": {
+     "p": "How do many scientists think people first reached the Americas?",
+     "opts": [
+      "from Asia, over land or along the coast",
+      "by airplane",
+      "by train from Europe"
+     ]
+    }
    },
    {
     "e": "🧊",
@@ -835,7 +843,15 @@
    {
     "e": "🗳️",
     "say": "The king lived far away. So how did colonists make their own rules? Let’s see how self-government began!",
-    "show": "👑 far away → 🏘️ local rules"
+    "show": "👑 far away → 🏘️ local rules",
+    "try": {
+     "p": "Why did colonists make many local rules?",
+     "opts": [
+      "the king was far away",
+      "they had no people",
+      "the king lived next door"
+     ]
+    }
    },
    {
     "e": "🏛️",
@@ -1353,7 +1369,15 @@
    {
     "e": "🛤️",
     "say": "In 1763 colonists were proud British subjects. By 1775 they were at war with Britain. What happened?",
-    "show": "1763 🇬🇧 ❤️ → 1775 ⚔️"
+    "show": "1763 🇬🇧 ❤️ → 1775 ⚔️",
+    "try": {
+     "p": "What helped turn colonists against Britain?",
+     "opts": [
+      "taxes without a voice in Parliament",
+      "too much snow",
+      "a lost football game"
+     ]
+    }
    },
    {
     "e": "⚔️",
@@ -1723,7 +1747,15 @@
    {
     "e": "🔔",
     "say": "Why did the colonies fight Britain? Let’s find out how America was born!",
-    "show": "🇬🇧 vs 13 colonies"
+    "show": "🇬🇧 vs 13 colonies",
+    "try": {
+     "p": "What did the colonies win?",
+     "opts": [
+      "independence",
+      "the Moon",
+      "a new king from France"
+     ]
+    }
    },
    {
     "e": "🔀",
@@ -1892,7 +1924,15 @@
    {
     "e": "🔍",
     "say": "Our question: Was the Revolution about freedom for everyone? Historians look at evidence from many groups.",
-    "show": "❓ freedom for everyone?"
+    "show": "❓ freedom for everyone?",
+    "try": {
+     "p": "Did everyone get equal freedom after the Revolution?",
+     "opts": [
+      "no, many groups did not",
+      "yes, everyone did",
+      "there was no war"
+     ]
+    }
    },
    {
     "e": "✊",
@@ -2512,7 +2552,15 @@
    {
     "e": "🗺️",
     "say": "In 1803 the United States suddenly became about twice as big. How?",
-    "show": "🇺🇸 → 🇺🇸🇺🇸  (1803)"
+    "show": "🇺🇸 → 🇺🇸🇺🇸  (1803)",
+    "try": {
+     "p": "What doubled the size of the U.S. in 1803?",
+     "opts": [
+      "the Louisiana Purchase",
+      "the Gold Rush",
+      "the Boston Tea Party"
+     ]
+    }
    },
    {
     "e": "🤝",

@@ -181,7 +181,15 @@
    {
     "e": "🧸",
     "say": "Have you ever wanted the same toy as a friend? Let’s learn how to get along.",
-    "show": "🧒 🧸 🧒  → ?"
+    "show": "🧒 🧸 🧒  → ?",
+    "try": {
+     "p": "You and a friend want the same toy. What is a good choice?",
+     "opts": [
+      "take turns",
+      "grab it",
+      "break it"
+     ]
+    }
    },
    {
     "e": "🤝",
@@ -626,7 +634,15 @@
    {
     "e": "🤔",
     "say": "Big question: why do we need rules? Your class can talk about it and decide together!",
-    "show": "❓ Why do we need rules?"
+    "show": "❓ Why do we need rules?",
+    "try": {
+     "p": "Why do we need rules?",
+     "opts": [
+      "to keep everyone safe and fair",
+      "to make people sad",
+      "so no one can play"
+     ]
+    }
    },
    {
     "e": "👂",
@@ -683,7 +699,15 @@
    {
     "e": "🤝",
     "say": "If your choice loses, be a good sport. The class follows the new rule together.",
-    "show": "lost the vote? 😊 good sport"
+    "show": "lost the vote? 😊 good sport",
+    "try": {
+     "p": "Your choice lost the vote. What should you do?",
+     "opts": [
+      "follow the new rule kindly",
+      "shout and leave",
+      "break the rule"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -986,7 +1010,15 @@
    {
     "e": "🚒",
     "say": "Who helps when there’s a fire? Many helpers keep our town safe!",
-    "show": "🚒 👩‍🚒 👮 👩‍⚕️"
+    "show": "🚒 👩‍🚒 👮 👩‍⚕️",
+    "try": {
+     "p": "Who helps put out a fire?",
+     "opts": [
+      "a firefighter",
+      "a baker",
+      "a painter"
+     ]
+    }
    },
    {
     "e": "👩‍🚒",
@@ -1161,7 +1193,15 @@
    {
     "e": "🗺️",
     "say": "How do we find our way? Maps and globes show places!",
-    "show": "🗺️ flat  🌐 round"
+    "show": "🗺️ flat  🌐 round",
+    "try": {
+     "p": "What is a globe?",
+     "opts": [
+      "a round model of Earth",
+      "a flat picture book",
+      "a kind of clock"
+     ]
+    }
    },
    {
     "e": "🌐",
@@ -1520,7 +1560,15 @@
    {
     "e": "☀️",
     "say": "Is it sunny, rainy or windy today? Weather changes what we wear and do!",
-    "show": "☀️ 🌧️ 💨 ❄️"
+    "show": "☀️ 🌧️ 💨 ❄️",
+    "try": {
+     "p": "It is rainy today. What should you take?",
+     "opts": [
+      "an umbrella",
+      "sunglasses only",
+      "a kite"
+     ]
+    }
    },
    {
     "e": "🌡️",
@@ -2063,7 +2111,15 @@
    {
     "e": "🛒",
     "say": "Do you need a toy or want one? Let’s learn the difference!",
-    "show": "🍞 need  🎮 want"
+    "show": "🍞 need  🎮 want",
+    "try": {
+     "p": "Which one is a need?",
+     "opts": [
+      "food",
+      "a video game",
+      "a toy car"
+     ]
+    }
    },
    {
     "e": "🏠",
@@ -2132,7 +2188,15 @@
    {
     "e": "👨‍👩‍👧",
     "say": "Grown-ups go to work every day. Do you know what job your parents do?",
-    "show": "🏠 → 💼 → 🏠"
+    "show": "🏠 → 💼 → 🏠",
+    "try": {
+     "p": "Why do grown-ups work?",
+     "opts": [
+      "to earn money and help others",
+      "to sleep all day",
+      "to lose things"
+     ]
+    }
    },
    {
     "e": "💼",

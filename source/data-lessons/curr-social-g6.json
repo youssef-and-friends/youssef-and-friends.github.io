@@ -283,7 +283,15 @@
    {
     "e": "🔍",
     "say": "How do we know what happened thousands of years ago, with no videos? Our question: how do historians learn about the past?",
-    "show": "❓ How do we know the past?"
+    "show": "❓ How do we know the past?",
+    "try": {
+     "p": "What do historians study to learn about the past?",
+     "opts": [
+      "objects and written records",
+      "tomorrow’s weather",
+      "only cartoons"
+     ]
+    }
    },
    {
     "e": "🏺",
@@ -2828,7 +2836,15 @@
    {
     "e": "☯️",
     "say": "During a time of war in China, thinkers asked: how can we bring back peace and order? Three answers became famous.",
-    "show": "❓ How to bring order?\nConfucius · Laozi · Legalists"
+    "show": "❓ How to bring order?\nConfucius · Laozi · Legalists",
+    "try": {
+     "p": "Who taught respect for family and good behavior?",
+     "opts": [
+      "Confucius",
+      "Julius Caesar",
+      "Columbus"
+     ]
+    }
    },
    {
     "e": "📖",
@@ -3719,7 +3735,15 @@
    {
     "e": "🏚️",
     "say": "The mighty Roman Empire did not last forever. Why did it fall? Historians point to many causes.",
-    "show": "❓ Why did Rome fall?"
+    "show": "❓ Why did Rome fall?",
+    "try": {
+     "p": "Why did Rome fall?",
+     "opts": [
+      "many causes together",
+      "one rainy day",
+      "it ran out of maps"
+     ]
+    }
    },
    {
     "e": "😟",

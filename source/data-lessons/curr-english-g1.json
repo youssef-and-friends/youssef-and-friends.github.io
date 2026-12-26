@@ -1024,7 +1024,15 @@
    {
     "e": "🐢",
     "say": "Do you know the story of the tortoise and the hare? Let’s learn what makes a story!",
-    "show": "🐢 vs 🐇"
+    "show": "🐢 vs 🐇",
+    "try": {
+     "p": "What does a story have?",
+     "opts": [
+      "characters and events",
+      "only numbers",
+      "only a map"
+     ]
+    }
    },
    {
     "e": "👥",
@@ -1269,7 +1277,15 @@
    {
     "e": "⭐",
     "say": "Great writing! Capitals at the start, commas in dates and lists, and an end mark every time.",
-    "show": "Capital … , … end mark . ? !"
+    "show": "Capital … , … end mark . ? !",
+    "try": {
+     "p": "Which sentence is written correctly?",
+     "opts": [
+      "I like cats.",
+      "i like cats.",
+      "I like cats"
+     ]
+    }
    }
   ],
   "qs": [
@@ -1713,7 +1729,15 @@
    {
     "e": "🔎",
     "say": "Story detectives ask questions and look for clues in the words and the pictures.",
-    "show": "Who? What? Where? Why?"
+    "show": "Who? What? Where? Why?",
+    "try": {
+     "p": "Which word asks about a place?",
+     "opts": [
+      "Where",
+      "Who",
+      "Why"
+     ]
+    }
    },
    {
     "e": "❓",
@@ -2227,7 +2251,15 @@
    {
     "e": "🍦",
     "say": "Is your ice cream cold, sweet or yummy? Those words describe it!",
-    "show": "cold  sweet  yummy"
+    "show": "cold  sweet  yummy",
+    "try": {
+     "p": "Which word tells about the taste of ice cream?",
+     "opts": [
+      "sweet",
+      "run",
+      "table"
+     ]
+    }
    },
    {
     "e": "🌈",

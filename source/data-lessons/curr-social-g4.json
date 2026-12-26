@@ -378,7 +378,15 @@
    {
     "e": "📍",
     "say": "How can a pilot find any spot on Earth? Mapmakers drew an imaginary grid around the globe.",
-    "show": "🌐 grid = find any place"
+    "show": "🌐 grid = find any place",
+    "try": {
+     "p": "Which lines make the grid on a globe?",
+     "opts": [
+      "latitude and longitude",
+      "roads and bridges",
+      "hills and valleys"
+     ]
+    }
    },
    {
     "e": "➖",
@@ -1130,7 +1138,15 @@
    {
     "e": "🤔",
     "say": "Good historians ask: Who made this? When? Why? Is it fact or opinion?",
-    "show": "Who? When? Why? Fact or opinion?"
+    "show": "Who? When? Why? Fact or opinion?",
+    "try": {
+     "p": "Which question helps judge a source?",
+     "opts": [
+      "Who made this and why?",
+      "Is the paper pretty?",
+      "How heavy is it?"
+     ]
+    }
    },
    {
     "e": "⭐",
@@ -1360,7 +1376,15 @@
    {
     "e": "⛵",
     "say": "After Columbus, Spain and France sent explorers deep into North America. What were they looking for?",
-    "show": "🇪🇸 Spain + 🇫🇷 France → 🌎"
+    "show": "🇪🇸 Spain + 🇫🇷 France → 🌎",
+    "try": {
+     "p": "What were many explorers looking for?",
+     "opts": [
+      "land, riches and trade",
+      "snowmen",
+      "computers"
+     ]
+    }
    },
    {
     "e": "🏜️",
@@ -1537,7 +1561,15 @@
    {
     "e": "⛪",
     "say": "Old Spanish missions still stand in Texas and California. Why were they built?",
-    "show": "⛪ missions · Texas + California"
+    "show": "⛪ missions · Texas + California",
+    "try": {
+     "p": "Why did Spain build missions?",
+     "opts": [
+      "to spread religion and settle the land",
+      "to make movies",
+      "to build airports"
+     ]
+    }
    },
    {
     "e": "🇪🇸",
@@ -1712,7 +1744,15 @@
    {
     "e": "🌟",
     "say": "Texas was once its own country, and California grew fast because of gold! How did they become states?",
-    "show": "🌟 Texas   ⛏️ California"
+    "show": "🌟 Texas   ⛏️ California",
+    "try": {
+     "p": "What happened to Texas and California?",
+     "opts": [
+      "they became U.S. states",
+      "they became oceans",
+      "they joined Canada"
+     ]
+    }
    },
    {
     "e": "🤠",
@@ -1887,7 +1927,15 @@
    {
     "e": "🔍",
     "say": "In 1848 gold was found at Sutter’s Mill in California. Our question: how did the Gold Rush change California?",
-    "show": "❓ ⛏️ 1848 → how did California change?"
+    "show": "❓ ⛏️ 1848 → how did California change?",
+    "try": {
+     "p": "What did the Gold Rush bring to California?",
+     "opts": [
+      "many new people",
+      "fewer people",
+      "no new towns"
+     ]
+    }
    },
    {
     "e": "📈",
@@ -2245,7 +2293,15 @@
    {
     "e": "📜",
     "say": "The U.S. has a constitution, and so does every state! Why would a state need its own?",
-    "show": "🇺🇸 📜 + 50 state 📜"
+    "show": "🇺🇸 📜 + 50 state 📜",
+    "try": {
+     "p": "Why does a state have its own constitution?",
+     "opts": [
+      "to set up its own government and laws",
+      "to leave the map",
+      "to replace all schools"
+     ]
+    }
    },
    {
     "e": "📘",
@@ -2319,7 +2375,15 @@
    {
     "e": "🍊",
     "say": "Why does Florida grow oranges but Maine catches lobsters? Each region’s resources shape its jobs.",
-    "show": "🍊 Florida  🦞 Maine"
+    "show": "🍊 Florida  🦞 Maine",
+    "try": {
+     "p": "Why is lobster fishing common in Maine?",
+     "opts": [
+      "Maine has a cold ocean coast",
+      "Maine is a desert",
+      "lobsters grow on trees"
+     ]
+    }
    },
    {
     "e": "🦞",
@@ -2493,7 +2557,15 @@
    {
     "e": "🍉",
     "say": "Why are watermelons cheap in summer but hard to find in winter? Supply and demand!",
-    "show": "🍉 summer = cheap\n❄️ winter = rare"
+    "show": "🍉 summer = cheap\n❄️ winter = rare",
+    "try": {
+     "p": "Why are watermelons cheaper in summer?",
+     "opts": [
+      "there is a large supply",
+      "there are very few",
+      "no one can grow them"
+     ]
+    }
    },
    {
     "e": "📦",
@@ -2769,7 +2841,15 @@
    {
     "e": "💡",
     "say": "Who made the light bulb and the telephone? Inventors change how we live!",
-    "show": "💡 ☎️ ✈️"
+    "show": "💡 ☎️ ✈️",
+    "try": {
+     "p": "Who is famous for the telephone?",
+     "opts": [
+      "Alexander Graham Bell",
+      "George Washington",
+      "Neil Armstrong"
+     ]
+    }
    },
    {
     "e": "💡",

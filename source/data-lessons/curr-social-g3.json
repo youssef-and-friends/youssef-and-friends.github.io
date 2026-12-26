@@ -113,7 +113,15 @@
    {
     "e": "🏙️",
     "say": "Who fixes the roads and runs the parks in your town? The local government!",
-    "show": "🏛️ town hall → 🛣️🌳"
+    "show": "🏛️ town hall → 🛣️🌳",
+    "try": {
+     "p": "Who takes care of town parks and roads?",
+     "opts": [
+      "the local government",
+      "a shoe shop",
+      "one child"
+     ]
+    }
    },
    {
     "e": "🎩",
@@ -285,7 +293,15 @@
    {
     "e": "🏛️",
     "say": "Who fixes your street, and who runs the whole country? Different levels of government do different jobs.",
-    "show": "🏙️ local → 🏞️ state → 🇺🇸 national"
+    "show": "🏙️ local → 🏞️ state → 🇺🇸 national",
+    "try": {
+     "p": "Which government leads the whole country?",
+     "opts": [
+      "national",
+      "local",
+      "school"
+     ]
+    }
    },
    {
     "e": "🏙️",
@@ -532,7 +548,15 @@
    {
     "e": "📚",
     "say": "Who pays for public libraries, parks and roads? Everyone in the community does, together!",
-    "show": "📚 🌳 🛣️ = for everyone"
+    "show": "📚 🌳 🛣️ = for everyone",
+    "try": {
+     "p": "How are public libraries paid for?",
+     "opts": [
+      "mostly by taxes",
+      "by one child",
+      "they cost nothing to run"
+     ]
+    }
    },
    {
     "e": "🚒",
@@ -1335,7 +1359,15 @@
    {
     "e": "🔍",
     "say": "Look at a map: many big cities sit beside rivers, lakes or the sea. Our question: why do cities grow near water?",
-    "show": "❓ Why do cities grow near water?"
+    "show": "❓ Why do cities grow near water?",
+    "try": {
+     "p": "Why do cities often grow near water?",
+     "opts": [
+      "water helps people drink, farm and trade",
+      "water stops all travel",
+      "no one likes dry shoes"
+     ]
+    }
    },
    {
     "e": "🗺️",
@@ -1695,7 +1727,15 @@
    {
     "e": "📅",
     "say": "How can we see the order of events in history? We use a timeline!",
-    "show": "⏪ ──•──•──•── ⏩"
+    "show": "⏪ ──•──•──•── ⏩",
+    "try": {
+     "p": "What does a timeline show?",
+     "opts": [
+      "events in order",
+      "food prices only",
+      "the weather tomorrow"
+     ]
+    }
    },
    {
     "e": "↔️",
@@ -1871,7 +1911,15 @@
    {
     "e": "🔍",
     "say": "Every American town has a story. Who lived there first, and why did it grow? Let’s investigate Chicago!",
-    "show": "🔍 How did Chicago begin?"
+    "show": "🔍 How did Chicago begin?",
+    "try": {
+     "p": "Which helps us learn how a town began?",
+     "opts": [
+      "old maps and records",
+      "a new video game",
+      "a cooking pot"
+     ]
+    }
    },
    {
     "e": "🪶",

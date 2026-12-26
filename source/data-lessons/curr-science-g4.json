@@ -351,7 +351,15 @@
       {
         "e": "🌬️🌀",
         "say": "Wind can spin a pinwheel. Can you design a device that turns wind energy into useful motion?",
-        "show": "💨 → 🌀 spins!"
+        "show": "💨 → 🌀 spins!",
+        "try": {
+          "p": "What energy turns the pinwheel?",
+          "opts": [
+            "moving air",
+            "sound of music",
+            "darkness"
+          ]
+        }
       },
       {
         "e": "🔄⚡",
@@ -622,7 +630,15 @@
       {
         "e": "🔋",
         "say": "Lights, cars and phones need energy. Where does it come from?",
-        "show": "⚡ ← ☀️💨⛽"
+        "show": "⚡ ← ☀️💨⛽",
+        "try": {
+          "p": "Which is a source of energy?",
+          "opts": [
+            "sunlight",
+            "a shadow",
+            "a chair"
+          ]
+        }
       },
       {
         "e": "♻️",
@@ -965,7 +981,15 @@
       {
         "e": "👁️",
         "say": "How do your eyes see a red apple? Light makes it happen!",
-        "show": "☀️ → 🍎 → 👁️"
+        "show": "☀️ → 🍎 → 👁️",
+        "try": {
+          "p": "How do we see a red apple?",
+          "opts": [
+            "light bounces off it into our eyes",
+            "our eyes send light to it",
+            "the apple makes a sound"
+          ]
+        }
       },
       {
         "e": "💡",
@@ -1034,7 +1058,15 @@
       {
         "e": "📱",
         "say": "You send a voice note and it reaches Grandma in seconds. How? Codes and patterns!",
-        "show": "🗣️ → 📱 → 📡 → 📱 → 👵"
+        "show": "🗣️ → 📱 → 📡 → 📱 → 👵",
+        "try": {
+          "p": "How does a voice note travel to another phone?",
+          "opts": [
+            "as coded signals",
+            "in a paper envelope",
+            "by growing longer"
+          ]
+        }
       },
       {
         "e": "🔢",
@@ -1655,7 +1687,15 @@
       {
         "e": "🏜️",
         "say": "How did the Grand Canyon form? Water and wind slowly shape Earth!",
-        "show": "🏞️ → 🏜️ canyon"
+        "show": "🏞️ → 🏜️ canyon",
+        "try": {
+          "p": "What slowly carved the Grand Canyon?",
+          "opts": [
+            "water",
+            "a giant spoon",
+            "moonlight"
+          ]
+        }
       },
       {
         "e": "🪨",
@@ -1737,7 +1777,15 @@
       {
         "e": "🗺️🔎",
         "say": "Look at a world map with dots for volcanoes and earthquakes. Do you see a pattern?",
-        "show": "🗺️ 🔴🔴🔴 along lines"
+        "show": "🗺️ 🔴🔴🔴 along lines",
+        "try": {
+          "p": "Where are many volcanoes and earthquakes found?",
+          "opts": [
+            "along plate edges, in lines",
+            "only in one city",
+            "evenly everywhere"
+          ]
+        }
       },
       {
         "e": "⛰️🌊",
@@ -2074,7 +2122,15 @@
       {
         "e": "🌉",
         "say": "Your town needs a bridge over a river. How do engineers choose the best design?",
-        "show": "🏞️ ❓ → 🌉 ✅"
+        "show": "🏞️ ❓ → 🌉 ✅",
+        "try": {
+          "p": "How do engineers choose the best bridge design?",
+          "opts": [
+            "test and compare designs",
+            "pick the first idea",
+            "choose by color only"
+          ]
+        }
       },
       {
         "e": "📋",

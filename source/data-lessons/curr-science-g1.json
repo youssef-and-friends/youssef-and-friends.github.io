@@ -353,7 +353,15 @@
       {
         "e": "🏠📢",
         "say": "Your friend is across the yard. How can you send a message without shouting? Let’s build something!",
-        "show": "🧒 ——— far ——— 👧"
+        "show": "🧒 ——— far ——— 👧",
+        "try": {
+          "p": "Which can send a message far away without shouting?",
+          "opts": [
+            "flashing a flashlight",
+            "whispering",
+            "thinking quietly"
+          ]
+        }
       },
       {
         "e": "💡🔊",
@@ -702,7 +710,15 @@
       {
         "e": "🪴🪟",
         "say": "Put a plant by a window. After a few days, it leans toward the glass. Why?",
-        "show": "🪟 ← 🌱 leans"
+        "show": "🪟 ← 🌱 leans",
+        "try": {
+          "p": "Why does the plant lean toward the window?",
+          "opts": [
+            "to get more light",
+            "to see outside",
+            "because it is sleepy"
+          ]
+        }
       },
       {
         "e": "☀️🌱",
@@ -1049,7 +1065,15 @@
       {
         "e": "🦔🤔",
         "say": "A porcupine has sharp quills. What if we made something that protects us the same way?",
-        "show": "🦔 quills → 🛡️ idea!"
+        "show": "🦔 quills → 🛡️ idea!",
+        "try": {
+          "p": "What do porcupine quills do?",
+          "opts": [
+            "protect the porcupine",
+            "help it fly",
+            "make it swim"
+          ]
+        }
       },
       {
         "e": "🌿🔍",
@@ -1401,7 +1425,15 @@
       {
         "e": "🍎🌳",
         "say": "Plant an apple seed. What will grow? An apple tree, just like its parent!",
-        "show": "🍎 seed → 🌱 → 🌳 apple tree"
+        "show": "🍎 seed → 🌱 → 🌳 apple tree",
+        "try": {
+          "p": "What will grow from an apple seed?",
+          "opts": [
+            "an apple tree",
+            "a banana tree",
+            "a rose bush"
+          ]
+        }
       },
       {
         "e": "🌻🌻",
@@ -1919,7 +1951,15 @@
       {
         "e": "🧸💧",
         "say": "Your teddy bear keeps getting wet in the rain. Can you build something to keep it dry?",
-        "show": "🌧️ → 🧸 wet 😢"
+        "show": "🌧️ → 🧸 wet 😢",
+        "try": {
+          "p": "What would best keep the teddy bear dry?",
+          "opts": [
+            "an umbrella",
+            "a sponge",
+            "a paper napkin"
+          ]
+        }
       },
       {
         "e": "❓📝",

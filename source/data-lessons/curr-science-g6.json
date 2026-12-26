@@ -378,7 +378,15 @@
       {
         "e": "🦚🌺",
         "say": "Why does a peacock show off its tail, and why do flowers smell sweet? It is all about reproduction!",
-        "show": "🦚 tail  🌺 scent → young"
+        "show": "🦚 tail  🌺 scent → young",
+        "try": {
+          "p": "Why do flowers smell sweet?",
+          "opts": [
+            "to attract pollinators",
+            "to scare the rain",
+            "to make soil"
+          ]
+        }
       },
       {
         "e": "💃🐦",
@@ -719,7 +727,15 @@
       {
         "e": "🌳🐿️",
         "say": "In a forest, squirrels, owls and oaks all depend on each other. How do living things interact?",
-        "show": "🌳 + 🐿️ + 🦉 = ecosystem"
+        "show": "🌳 + 🐿️ + 🦉 = ecosystem",
+        "try": {
+          "p": "What is an ecosystem?",
+          "opts": [
+            "living and nonliving things interacting",
+            "one rock alone",
+            "a type of machine"
+          ]
+        }
       },
       {
         "e": "🍽️📉",
@@ -892,7 +908,15 @@
       {
         "e": "🍂🍄",
         "say": "Where does a fallen leaf go? Nature recycles it! Let’s follow energy and matter.",
-        "show": "🍂 → 🍄 → 🟫 soil → 🌱"
+        "show": "🍂 → 🍄 → 🟫 soil → 🌱",
+        "try": {
+          "p": "What breaks down fallen leaves?",
+          "opts": [
+            "decomposers like fungi",
+            "clouds",
+            "magnets"
+          ]
+        }
       },
       {
         "e": "☀️🌿",
@@ -1237,7 +1261,15 @@
       {
         "e": "👪",
         "say": "You may have your mother’s eyes or your father’s smile. Why? Heredity!",
-        "show": "👩 + 👨 → 🧒 traits"
+        "show": "👩 + 👨 → 🧒 traits",
+        "try": {
+          "p": "Why might you have your mother’s eyes?",
+          "opts": [
+            "genes passed from parents",
+            "eating the same food",
+            "wearing her glasses"
+          ]
+        }
       },
       {
         "e": "🧬",
@@ -1577,7 +1609,15 @@
       {
         "e": "🦴⛏️",
         "say": "Scientists dig up bones of whales with legs! What can fossils tell us about the past?",
-        "show": "🐋🦵 ancient whale fossil"
+        "show": "🐋🦵 ancient whale fossil",
+        "try": {
+          "p": "What can a whale fossil with legs tell us?",
+          "opts": [
+            "whales had ancestors with legs",
+            "whales can fly",
+            "fossils are made today"
+          ]
+        }
       },
       {
         "e": "🪨📚",
@@ -1745,7 +1785,15 @@
       {
         "e": "🐦🌰",
         "say": "On the Galápagos Islands, finches have different beaks. Why? Natural selection!",
-        "show": "🐦 thick beak  🐦 thin beak"
+        "show": "🐦 thick beak  🐦 thin beak",
+        "try": {
+          "p": "Why can finch beaks differ between islands?",
+          "opts": [
+            "different foods favor different beaks",
+            "they paint their beaks",
+            "the sea bends them"
+          ]
+        }
       },
       {
         "e": "🔀🧬",
@@ -2272,7 +2320,15 @@
       {
         "e": "🏜️🪨",
         "say": "The Grand Canyon’s walls show nearly two billion years of history. How do we read Earth’s calendar?",
-        "show": "🟫🟧🟫🟨 layers = time"
+        "show": "🟫🟧🟫🟨 layers = time",
+        "try": {
+          "p": "In undisturbed rock layers, where is the oldest layer?",
+          "opts": [
+            "at the bottom",
+            "at the top",
+            "in the air"
+          ]
+        }
       },
       {
         "e": "🌍⏳",
@@ -2548,7 +2604,15 @@
       {
         "e": "🌦️",
         "say": "Why does it rain? The sun and Earth’s water team up to make weather!",
-        "show": "☀️ + 🌊 → ☁️ → 🌧️"
+        "show": "☀️ + 🌊 → ☁️ → 🌧️",
+        "try": {
+          "p": "What makes water rise to form clouds?",
+          "opts": [
+            "the Sun’s heat",
+            "the Moon’s color",
+            "loud sounds"
+          ]
+        }
       },
       {
         "e": "💧",
@@ -2630,7 +2694,15 @@
       {
         "e": "⛽📱",
         "say": "Your phone has metals from mines, and cars run on oil. Where do Earth’s resources come from?",
-        "show": "📱 metals  ⛽ oil  💧 water"
+        "show": "📱 metals  ⛽ oil  💧 water",
+        "try": {
+          "p": "Which resource takes millions of years to form?",
+          "opts": [
+            "oil",
+            "sunlight",
+            "wind"
+          ]
+        }
       },
       {
         "e": "🗺️⛏️",
@@ -2907,7 +2979,15 @@
       {
         "e": "🌡️",
         "say": "A thermos keeps soup hot. How? By controlling heat energy!",
-        "show": "🍲 + 🧴 thermos = hot"
+        "show": "🍲 + 🧴 thermos = hot",
+        "try": {
+          "p": "How does a thermos keep soup hot?",
+          "opts": [
+            "it slows heat moving out",
+            "it makes new heat",
+            "it freezes the soup"
+          ]
+        }
       },
       {
         "e": "🔥",
@@ -3343,7 +3423,15 @@
       {
         "e": "🧊☕",
         "say": "Ice melts in your drink. What is happening to the tiny particles inside?",
-        "show": "🧊 → 💧 → ♨️"
+        "show": "🧊 → 💧 → ♨️",
+        "try": {
+          "p": "What happens to particles when ice melts?",
+          "opts": [
+            "they move more freely",
+            "they disappear",
+            "they stop moving"
+          ]
+        }
       },
       {
         "e": "⚛️〰️",
@@ -3855,7 +3943,15 @@
       {
         "e": "🎢😲",
         "say": "A roller coaster climbs slowly, then races down. Where does all that speed come from?",
-        "show": "⬆️ slow climb → ⬇️ fast drop"
+        "show": "⬆️ slow climb → ⬇️ fast drop",
+        "try": {
+          "p": "When does the coaster move fastest?",
+          "opts": [
+            "near the bottom of the drop",
+            "at the top of the hill",
+            "while standing still"
+          ]
+        }
       },
       {
         "e": "🏃⚡",
@@ -4367,7 +4463,15 @@
       {
         "e": "🌈📱",
         "say": "Light lets you see, and waves carry your video calls. How do waves behave and carry information?",
-        "show": "💡 〰️ 📱"
+        "show": "💡 〰️ 📱",
+        "try": {
+          "p": "What can waves carry?",
+          "opts": [
+            "energy and information",
+            "only rocks",
+            "nothing at all"
+          ]
+        }
       },
       {
         "e": "🪞🔁",
@@ -4541,7 +4645,15 @@
       {
         "e": "🧊🏜️",
         "say": "A clinic needs to keep medicine cold for six hours with no fridge. Can you design a cooler?",
-        "show": "💊 + 🌡️ hot → keep cold 6 h"
+        "show": "💊 + 🌡️ hot → keep cold 6 h",
+        "try": {
+          "p": "What helps keep the medicine cold?",
+          "opts": [
+            "insulation and ice",
+            "a black metal box in the sun",
+            "a small heater"
+          ]
+        }
       },
       {
         "e": "📋⛔",

@@ -272,7 +272,15 @@
    {
     "e": "✈️",
     "say": "An airport had 24,560 travelers on Monday and 31,875 on Tuesday. Let’s add big numbers!",
-    "show": "24,560 + 31,875 = ?"
+    "show": "24,560 + 31,875 = ?",
+    "try": {
+     "p": "24,560 + 31,875 = ?",
+     "opts": [
+      "56,435",
+      "55,335",
+      "56,335"
+     ]
+    }
    },
    {
     "e": "📐",
@@ -611,7 +619,15 @@
    {
     "e": "🚌",
     "say": "23 buses each carry 14 kids. How many kids? Let’s multiply bigger numbers!",
-    "show": "23 × 14 = ?"
+    "show": "23 × 14 = ?",
+    "try": {
+     "p": "23 × 14 = ?",
+     "opts": [
+      "322",
+      "232",
+      "115"
+     ]
+    }
    },
    {
     "e": "🧱",
@@ -778,7 +794,15 @@
    {
     "e": "🎈",
     "say": "96 balloons shared by 4 classes. Long division helps share big numbers.",
-    "show": "96 ÷ 4 = ?"
+    "show": "96 ÷ 4 = ?",
+    "try": {
+     "p": "96 ÷ 4 = ?",
+     "opts": [
+      "24",
+      "22",
+      "26"
+     ]
+    }
    },
    {
     "e": "🪜",
@@ -958,7 +982,15 @@
    {
     "e": "🧱",
     "say": "Can you build 12 blocks into neat rectangles? The side lengths are factors!",
-    "show": "12 = 1×12, 2×6, 3×4"
+    "show": "12 = 1×12, 2×6, 3×4",
+    "try": {
+     "p": "Which number is a factor of 12?",
+     "opts": [
+      "4",
+      "5",
+      "7"
+     ]
+    }
    },
    {
     "e": "🔢",
@@ -1383,7 +1415,15 @@
    {
     "e": "🍰",
     "say": "Is 2/3 of a cake more than 3/4 of the same cake? Let’s find out!",
-    "show": "2/3 ? 3/4"
+    "show": "2/3 ? 3/4",
+    "try": {
+     "p": "Which is bigger, 2/3 or 3/4?",
+     "opts": [
+      "3/4",
+      "2/3",
+      "They are equal"
+     ]
+    }
    },
    {
     "e": "🔁",
@@ -1649,7 +1689,15 @@
    {
     "e": "🍫",
     "say": "A chocolate bar has 8 equal pieces. You can split 3 of them up in different ways!",
-    "show": "3/8 = ?"
+    "show": "3/8 = ?",
+    "try": {
+     "p": "Which is the same as 3/8?",
+     "opts": [
+      "1/8 + 2/8",
+      "3/8 + 3/8",
+      "1/8 + 1/8"
+     ]
+    }
    },
    {
     "e": "✂️",
@@ -1731,7 +1779,15 @@
    {
     "e": "🥤",
     "say": "You drink 1/4 liter of juice 3 times. How much is that in all?",
-    "show": "3 × 1/4 = ?"
+    "show": "3 × 1/4 = ?",
+    "try": {
+     "p": "3 × 1/4 = ?",
+     "opts": [
+      "3/4",
+      "1/12",
+      "3/12"
+     ]
+    }
    },
    {
     "e": "➕",

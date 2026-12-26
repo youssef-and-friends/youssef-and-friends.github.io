@@ -705,7 +705,15 @@
    {
     "e": "🍕",
     "say": "You have 3/4 of a pizza. How many 1/8 slices is that? Let’s divide fractions!",
-    "show": "3/4 ÷ 1/8 = ?"
+    "show": "3/4 ÷ 1/8 = ?",
+    "try": {
+     "p": "3/4 ÷ 1/8 = ?",
+     "opts": [
+      "6",
+      "3/32",
+      "8"
+     ]
+    }
    },
    {
     "e": "🔄",
@@ -872,7 +880,15 @@
    {
     "e": "🏪",
     "say": "A shop shares $1,248 equally among 24 workers. Let’s divide fluently!",
-    "show": "$1,248 ÷ 24 = ?"
+    "show": "$1,248 ÷ 24 = ?",
+    "try": {
+     "p": "$1,248 ÷ 24 = ?",
+     "opts": [
+      "$52",
+      "$42",
+      "$62"
+     ]
+    }
    },
    {
     "e": "➗",
@@ -1039,7 +1055,15 @@
    {
     "e": "🎁",
     "say": "You pack 12 pens and 18 pencils into identical gift bags. The GCF helps!",
-    "show": "12 🖊️   18 ✏️ ➜ how many bags?"
+    "show": "12 🖊️   18 ✏️ ➜ how many bags?",
+    "try": {
+     "p": "What is the greatest common factor of 12 and 18?",
+     "opts": [
+      "6",
+      "3",
+      "36"
+     ]
+    }
    },
    {
     "e": "🧩",
@@ -2504,7 +2528,15 @@
    {
     "e": "🏠",
     "say": "How much carpet for a room? Today we find areas of many shapes.",
-    "show": "▭ ◺ ▱ ⏢"
+    "show": "▭ ◺ ▱ ⏢",
+    "try": {
+     "p": "What does area tell us?",
+     "opts": [
+      "how much flat space a shape covers",
+      "how long the edge is",
+      "how heavy the shape is"
+     ]
+    }
    },
    {
     "e": "▭",
@@ -2753,7 +2785,15 @@
    {
     "e": "🎒",
     "say": "How heavy are the backpacks in your class? Data helps us answer questions like that!",
-    "show": "question → data → answer"
+    "show": "question → data → answer",
+    "try": {
+     "p": "Which is a statistical question?",
+     "opts": [
+      "How heavy are the backpacks in your class?",
+      "How heavy is my backpack?",
+      "What color is my backpack?"
+     ]
+    }
    },
    {
     "e": "❓",

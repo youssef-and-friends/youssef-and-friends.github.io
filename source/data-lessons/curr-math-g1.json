@@ -277,7 +277,15 @@
    {
     "e": "🍎🍎",
     "say": "Adding means putting groups together. You have 3 apples and get 2 more. How many now?",
-    "show": "🍎🍎🍎 + 🍎🍎\n= 5 apples"
+    "show": "🍎🍎🍎 + 🍎🍎\n= 5 apples",
+    "try": {
+     "p": "You have 4 apples and get 2 more. How many now?",
+     "opts": [
+      "6",
+      "5",
+      "7"
+     ]
+    }
    },
    {
     "e": "🔢",
@@ -446,7 +454,15 @@
    {
     "e": "🍪",
     "say": "Subtracting means taking away. You have 5 cookies and eat 2. How many are left?",
-    "show": "🍪🍪🍪🍪🍪 − 🍪🍪\n= 3 left"
+    "show": "🍪🍪🍪🍪🍪 − 🍪🍪\n= 3 left",
+    "try": {
+     "p": "You have 6 cookies and eat 2. How many are left?",
+     "opts": [
+      "4",
+      "8",
+      "3"
+     ]
+    }
    },
    {
     "e": "⬅️",
@@ -515,7 +531,15 @@
    {
     "e": "🧸",
     "say": "Stories can hide math. Let’s find the numbers and solve them!",
-    "show": "5 🧸 + 3 🧸 = ?"
+    "show": "5 🧸 + 3 🧸 = ?",
+    "try": {
+     "p": "5 bears and 3 more bears. How many bears in all?",
+     "opts": [
+      "8",
+      "7",
+      "2"
+     ]
+    }
    },
    {
     "e": "➕",
@@ -1125,7 +1149,15 @@
    {
     "e": "🐊",
     "say": "Who has more? Today we compare numbers with special signs.",
-    "show": "> greater  < less  = same"
+    "show": "> greater  < less  = same",
+    "try": {
+     "p": "Which sign means greater than?",
+     "opts": [
+      ">",
+      "<",
+      "="
+     ]
+    }
    },
    {
     "e": "🔟",
@@ -1459,7 +1491,15 @@
    {
     "e": "🎈",
     "say": "You have 38 balloons and get 5 more. The ones will make a new ten!",
-    "show": "38 + 5 = ?"
+    "show": "38 + 5 = ?",
+    "try": {
+     "p": "38 + 5 = ?",
+     "opts": [
+      "43",
+      "33",
+      "53"
+     ]
+    }
    },
    {
     "e": "🔢",

@@ -25,7 +25,15 @@
    {
     "e": "🔍",
     "say": "To find the theme, ask: What does the main character learn from the problem?",
-    "show": "Problem → Choices → Lesson"
+    "show": "Problem → Choices → Lesson",
+    "try": {
+     "p": "How can you find the theme?",
+     "opts": [
+      "ask what the character learns",
+      "count the words",
+      "read only the title"
+     ]
+    }
    },
    {
     "e": "🚫",
@@ -510,7 +518,15 @@
    {
     "e": "🎭",
     "say": "Your story of your day sounds different from your friend’s story of it. Who tells a story changes it!",
-    "show": "Who is telling? 🗣️"
+    "show": "Who is telling? 🗣️",
+    "try": {
+     "p": "What changes when a different person tells a story?",
+     "opts": [
+      "the point of view",
+      "the page numbers",
+      "the alphabet"
+     ]
+    }
    },
    {
     "e": "🧑",
@@ -671,7 +687,15 @@
    {
     "e": "📱",
     "say": "Ever told a friend about a whole show in thirty seconds? You were summarizing!",
-    "show": "Long text → short summary"
+    "show": "Long text → short summary",
+    "try": {
+     "p": "What is a summary?",
+     "opts": [
+      "the main points told briefly",
+      "every word again",
+      "a new made-up ending"
+     ]
+    }
    },
    {
     "e": "🎯",
@@ -838,7 +862,15 @@
    {
     "e": "🏡",
     "say": "Which friend? The one who lives next door! Words like who help us add details to a noun.",
-    "show": "the friend who lives next door"
+    "show": "the friend who lives next door",
+    "try": {
+     "p": "In “the girl who sings”, what does “who sings” do?",
+     "opts": [
+      "tells which girl",
+      "tells where",
+      "shows a question"
+     ]
+    }
    },
    {
     "e": "🙋",
@@ -1173,7 +1205,15 @@
    {
     "e": "🎥",
     "say": "What are you doing right now? You are reading! That is the progressive tense.",
-    "show": "I am reading. 📖"
+    "show": "I am reading. 📖",
+    "try": {
+     "p": "Which sentence shows something happening now?",
+     "opts": [
+      "I am reading.",
+      "I read yesterday.",
+      "I will read."
+     ]
+    }
    },
    {
     "e": "▶️",
@@ -1680,7 +1720,15 @@
    {
     "e": "📍",
     "say": "Where is your bag? Under the desk! That little phrase tells where.",
-    "show": "under the desk"
+    "show": "under the desk",
+    "try": {
+     "p": "Which phrase tells where?",
+     "opts": [
+      "under the desk",
+      "very quickly",
+      "last night"
+     ]
+    }
    },
    {
     "e": "🧩",
@@ -2221,7 +2269,15 @@
    {
     "e": "🚲",
     "say": "Can I go? You may go. You must wear a helmet! Little helping verbs change the meaning.",
-    "show": "can • may • must"
+    "show": "can • may • must",
+    "try": {
+     "p": "Which word means you have to do it?",
+     "opts": [
+      "must",
+      "may",
+      "might"
+     ]
+    }
    },
    {
     "e": "💪",

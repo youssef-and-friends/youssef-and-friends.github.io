@@ -1167,7 +1167,15 @@
    {
     "e": "🏚️",
     "say": "What was your town like about 150 years ago? Let’s travel back in time!",
-    "show": "⏪ about 150 years ago  ▶️ today"
+    "show": "⏪ about 150 years ago  ▶️ today",
+    "try": {
+     "p": "How did many people travel 150 years ago?",
+     "opts": [
+      "by horse and wagon",
+      "by airplane",
+      "by electric scooter"
+     ]
+    }
    },
    {
     "e": "🕯️",
@@ -1236,7 +1244,15 @@
    {
     "e": "🚗",
     "say": "How did you get to school today? Car, bus or walking? That is transportation!",
-    "show": "🚶 🚗 🚌 → 🏫"
+    "show": "🚶 🚗 🚌 → 🏫",
+    "try": {
+     "p": "Which one is transportation?",
+     "opts": [
+      "a bus",
+      "a pillow",
+      "a spoon"
+     ]
+    }
    },
    {
     "e": "🐴",
@@ -1513,7 +1529,15 @@
    {
     "e": "🗳️",
     "say": "How does a class pick a game? You can vote! Governments use voting too.",
-    "show": "✋✋✋ vs ✋ → 🗳️"
+    "show": "✋✋✋ vs ✋ → 🗳️",
+    "try": {
+     "p": "How can a class choose a game fairly?",
+     "opts": [
+      "vote",
+      "the loudest child decides",
+      "no one plays"
+     ]
+    }
    },
    {
     "e": "🏛️",
@@ -1683,7 +1707,15 @@
    {
     "e": "🤔",
     "say": "Big question: how can kids help make a community better?",
-    "show": "❓ How can I help?"
+    "show": "❓ How can I help?",
+    "try": {
+     "p": "How can kids help their community?",
+     "opts": [
+      "pick up litter",
+      "break the swings",
+      "waste water"
+     ]
+    }
    },
    {
     "e": "📜",
@@ -2116,7 +2148,15 @@
    {
     "e": "🎁",
     "say": "Imagine you got money on Eid. What will you do with it?",
-    "show": "💵 → ?"
+    "show": "💵 → ?",
+    "try": {
+     "p": "You want something big later. What can you do with Eid money?",
+     "opts": [
+      "save some of it",
+      "lose it",
+      "tear it"
+     ]
+    }
    },
    {
     "e": "🛍️",

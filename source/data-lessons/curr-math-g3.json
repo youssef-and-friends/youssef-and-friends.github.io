@@ -1152,7 +1152,15 @@
    {
     "e": "🎟️",
     "say": "A fair sold 365 tickets on Saturday and 248 on Sunday. How many tickets in all?",
-    "show": "365 + 248 = ?"
+    "show": "365 + 248 = ?",
+    "try": {
+     "p": "365 + 248 = ?",
+     "opts": [
+      "613",
+      "603",
+      "513"
+     ]
+    }
    },
    {
     "e": "📐",
@@ -1335,7 +1343,15 @@
    {
     "e": "⏱️",
     "say": "How long is recess? How many friends like pizza? Time and graphs tell us!",
-    "show": "🕙 → 🕥   📊"
+    "show": "🕙 → 🕥   📊",
+    "try": {
+     "p": "The clock goes from 10:00 to 10:30. How long is that?",
+     "opts": [
+      "30 minutes",
+      "10 minutes",
+      "3 hours"
+     ]
+    }
    },
    {
     "e": "🕐",
@@ -1922,7 +1938,15 @@
    {
     "e": "🍫",
     "say": "Who got more chocolate? Comparing fractions tells us!",
-    "show": "1/2 🍫  or  1/4 🍫 ?"
+    "show": "1/2 🍫  or  1/4 🍫 ?",
+    "try": {
+     "p": "Which is more chocolate, 1/2 or 1/4 of the same bar?",
+     "opts": [
+      "1/2",
+      "1/4",
+      "They are the same"
+     ]
+    }
    },
    {
     "e": "🔢",
@@ -2541,7 +2565,15 @@
    {
     "e": "🐶",
     "say": "You have 12 feet of fence for a dog pen. Which rectangle gives the dog the most room?",
-    "show": "perimeter = 12 ft"
+    "show": "perimeter = 12 ft",
+    "try": {
+     "p": "The fence is 12 feet. Which dog pen has the most room?",
+     "opts": [
+      "3 ft by 3 ft",
+      "5 ft by 1 ft",
+      "4 ft by 2 ft"
+     ]
+    }
    },
    {
     "e": "🔲",

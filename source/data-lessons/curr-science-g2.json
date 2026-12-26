@@ -111,7 +111,15 @@
       {
         "e": "🧱",
         "say": "Why are windows made of glass and not wood? Materials have different properties!",
-        "show": "🪟 glass  🪵 wood  🧸 cotton"
+        "show": "🪟 glass  🪵 wood  🧸 cotton",
+        "try": {
+          "p": "Why is glass good for windows?",
+          "opts": [
+            "you can see through it",
+            "it is very soft",
+            "it soaks up water"
+          ]
+        }
       },
       {
         "e": "🔍",
@@ -630,7 +638,15 @@
       {
         "e": "🪴",
         "say": "Why does a plant wilt in a dark closet? Plants need special things to grow!",
-        "show": "🪴 + ☀️💧 = 🌿"
+        "show": "🪴 + ☀️💧 = 🌿",
+        "try": {
+          "p": "What does a plant in a dark closet need?",
+          "opts": [
+            "light",
+            "more darkness",
+            "a toy"
+          ]
+        }
       },
       {
         "e": "☀️",
@@ -1417,7 +1433,15 @@
       {
         "e": "🏠⛰️",
         "say": "A house sits on a hill. Every rain washes a bit of soil away. How can we help?",
-        "show": "🌧️ → ⛰️ soil slides → 🏠 😟"
+        "show": "🌧️ → ⛰️ soil slides → 🏠 😟",
+        "try": {
+          "p": "What helps stop rain from washing soil away?",
+          "opts": [
+            "planting grass and trees",
+            "removing all plants",
+            "pouring more water"
+          ]
+        }
       },
       {
         "e": "🌊💨",
@@ -1592,7 +1616,15 @@
       {
         "e": "⛰️",
         "say": "Have you seen mountains or the beach? These are shapes of the land.",
-        "show": "⛰️ 🏖️ 🏜️ = landforms"
+        "show": "⛰️ 🏖️ 🏜️ = landforms",
+        "try": {
+          "p": "Which one is a landform?",
+          "opts": [
+            "a mountain",
+            "a chair",
+            "a car"
+          ]
+        }
       },
       {
         "e": "🏔️",
@@ -1933,7 +1965,15 @@
       {
         "e": "🧸",
         "say": "Your toy fell behind the bed. How can you get it? Engineers solve problems like this!",
-        "show": "❓ problem → 💡 idea → 🛠️ build"
+        "show": "❓ problem → 💡 idea → 🛠️ build",
+        "try": {
+          "p": "What do engineers do first?",
+          "opts": [
+            "understand the problem",
+            "give up",
+            "paint the toy"
+          ]
+        }
       },
       {
         "e": "❓",
