@@ -689,7 +689,7 @@ const SUBJECTS = [
 
 { key: 'en', name: 'English', sub: 'إنجليزي', icon: '🔠', lang: 'en', dir: 'ltr', say: "Let's learn English!",
   acts: [
-  { t: 'Hear the Words', i: '🐝', k: 'Bee', type: 'cards', cards: () => BEE.map(w => ({ b: w, say: `${beeSay(w)}. ${w.split('').join(', ')}. ${w}` })) },
+  { t: 'Hear the Words', i: '🐝', k: 'Bee', type: 'cards', cards: () => BEE.map(w => ({ b: w, say: `${beeSay(w)}. ${w.split('').join(', ')}. ${w}!` })) },
   { t: '1. Practice: Bee', i: '✏️', k: 'Bee', type: 'spell' },
   { t: '2. Test: Bee', i: '⌨️', k: 'Bee', type: 'dict' },
   { t: '1. Practice: Exam', i: '📝', k: 'Bee', type: 'spell', words: EXAM_WORDS },
@@ -1907,7 +1907,7 @@ const beeSay = w => BEE_HINT[w] ? `${w}. ${BEE_HINT[w]}. ${w}` : w;
 function sayWord(w, abc) {
   const my = ++speakSeq; stopAudio(); if (hasTTS) speechSynthesis.cancel();
   return new Promise(res => {
-    const au = new Audio(`spell/${w}${abc ? '-abc' : ''}.mp3`);
+    const au = new Audio(`spell/${w}${abc ? '-abc' : ''}.mp3?v=2`);
     curAudio = au; au.playbackRate = vpref.speed || 1;
     let done = false;
     const fin = ok => { if (done) return; done = true;
