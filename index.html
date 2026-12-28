@@ -1903,6 +1903,19 @@ const BEE = 'man nap cat not pin hit miss out clip slip what be hop log hot they
 // words that sound like another word get a short hint
 const BEE_HINT = { two: 'the number two', too: 'me too', be: 'to be good', one: 'the number one', new: 'a new toy', not: 'do not', who: 'who is it', there: 'over there', of: 'a cup of milk' };
 const beeSay = w => BEE_HINT[w] ? `${w}. ${BEE_HINT[w]}. ${w}` : w;
+// spelling words have their own clear recordings in spell/ (word.mp3, and word-abc.mp3 to spell it out)
+function sayWord(w, abc) {
+  const my = ++speakSeq; stopAudio(); if (hasTTS) speechSynthesis.cancel();
+  return new Promise(res => {
+    const au = new Audio(`spell/${w}${abc ? '-abc' : ''}.mp3`);
+    curAudio = au; au.playbackRate = vpref.speed || 1;
+    let done = false;
+    const fin = ok => { if (done) return; done = true;
+      if (!ok && my === speakSeq) speak(abc ? `${w.split('').join(', ')}. ${w}!` : beeSay(w), 'en', 0.75).then(res); else res(); };
+    au.onended = () => fin(true); au.onerror = () => fin(false);
+    au.play().catch(() => fin(false));
+  });
+}
 function renderSpell(s, a) {
   const d = deck('spell', a.words || BEE), words = d.order.slice(d.i, d.i + 10);
   let i = 0, score = 0;
@@ -1916,7 +1929,7 @@ function renderSpell(s, a) {
       <div class="row" style="justify-content:center;gap:10px;margin:14px 0">${letters.map((l, j) => `<button class="pill bee-l" data-j="${j}" style="font-size:28px;min-width:56px">${l.c}</button>`).join('')}</div>
       <div class="row" style="justify-content:center"><button class="pill ghost" id="clear">Start again</button></div>`);
     const sayBtn = $('#say');
-    const ask = () => { sayBtn.classList.add('talk'); speak(beeSay(w), 'en', 0.75).then(() => sayBtn.classList.remove('talk')); };
+    const ask = () => { sayBtn.classList.add('talk'); sayWord(w).then(() => sayBtn.classList.remove('talk')); };
     const paint = () => { $('#slots').textContent = w.split('').map((_, k) => typed[k] || '_').join(' '); };
     const reset = () => { typed = []; view.querySelectorAll('.bee-l').forEach(b => { b.disabled = false; b.style.opacity = 1; }); paint(); };
     sayBtn.onclick = ask;
@@ -1928,7 +1941,7 @@ function renderSpell(s, a) {
       locked = true;
       if (typed.join('') === w) {
         ding(); if (!tried) { score++; addStar(); }
-        await Promise.all([speak(`${w.split('').join(', ')}. ${w}!`, 'en', 0.85), wait(900)]);
+        await Promise.all([sayWord(w, true), wait(900)]);
         if (nav !== navId) return;
         i++; i < words.length ? show() : finish();
       } else {
@@ -1982,7 +1995,7 @@ function renderDict(s, a, same) {
           style="font:800 28px inherit;font-family:inherit;text-align:center;width:min(100%,280px);padding:10px;border-radius:14px;border:3px solid #7c8cff;background:#fff;color:#111">
         <button class="pill" type="submit">Check</button></form>`);
     const sayBtn = $('#say'), box = $('#word');
-    const ask = () => { sayBtn.classList.add('talk'); speak(beeSay(w), 'en', 0.75).then(() => sayBtn.classList.remove('talk')); };
+    const ask = () => { sayBtn.classList.add('talk'); sayWord(w).then(() => sayBtn.classList.remove('talk')); };
     sayBtn.onclick = () => { ask(); box.focus(); };
     $('#dict').onsubmit = async e => {
       e.preventDefault();
@@ -1991,7 +2004,7 @@ function renderDict(s, a, same) {
       locked = true;
       if (typed === w) {
         ding(); if (!tries) { score++; addStar(); }
-        await Promise.all([speak(`${w.split('').join(', ')}. ${w}!`, 'en', 0.85), wait(900)]);
+        await Promise.all([sayWord(w, true), wait(900)]);
         if (nav !== navId) return;
         i++; if (d) { d.i = i; d.score = score; d.save(); }
         i < words.length ? show() : finish();
