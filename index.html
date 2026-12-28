@@ -1904,7 +1904,7 @@ const BEE = 'man nap cat not pin hit miss out clip slip what be hop log hot they
 const BEE_HINT = { two: 'the number two', too: 'me too', be: 'to be good', one: 'the number one', new: 'a new toy', not: 'do not', who: 'who is it', there: 'over there', of: 'a cup of milk' };
 const beeSay = w => BEE_HINT[w] ? `${w}. ${BEE_HINT[w]}. ${w}` : w;
 function renderSpell(s, a) {
-  const words = shuffle((a.words || BEE).slice()).slice(0, 10);
+  const d = deck('spell', a.words || BEE), words = d.order.slice(d.i, d.i + 10);
   let i = 0, score = 0;
   const show = () => {
     const w = words[i], nav = navId, letters = shuffle(w.split('').map((c, k) => ({ c, k })));
@@ -1941,6 +1941,7 @@ function renderSpell(s, a) {
     paint(); ask();
   };
   const finish = () => {
+    d.i += words.length; d.save();
     confetti();
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
       <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
@@ -1954,15 +1955,26 @@ function renderSpell(s, a) {
   show();
 }
 
+// a saved shuffled pass over a whole word list, so every word comes up once and he can stop and continue
+function deck(kind, list) {
+  const key = `yf-${kind}-${list === BEE ? 'bee' : 'exam'}`;
+  let d; try { d = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+  if (!d || d.i >= d.order.length || d.order.length !== list.length || !d.order.every(w => list.includes(w))) d = { order: shuffle(list.slice()), i: 0, score: 0, missed: [] };
+  d.save = () => { try { localStorage.setItem(key, JSON.stringify(d)); } catch (e) {} };
+  return d;
+}
+
 // dictation: he hears the word and types it, with no letters on screen
 function renderDict(s, a, same) {
-  const words = shuffle((same || a.words || BEE).slice()).slice(0, 10);
-  let i = 0, score = 0;
+  const d = same ? null : deck('test', a.words || BEE);
+  const words = d ? d.order : shuffle(same.slice());
+  const missed = d ? d.missed : [];
+  let i = d ? d.i : 0, score = d ? d.score : 0;
   const show = () => {
     const w = words[i], nav = navId;
     let tries = 0, locked = false;
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
-      <div class="dots">${words.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+      <p style="text-align:center;font-weight:800">${i + 1} / ${words.length}</p>
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>Listen, then write the word</h3></div>
       <div class="visual" id="answer" style="font-weight:800" hidden></div>
       <form id="dict" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0">
@@ -1981,9 +1993,11 @@ function renderDict(s, a, same) {
         ding(); if (!tries) { score++; addStar(); }
         await Promise.all([speak(`${w.split('').join(', ')}. ${w}!`, 'en', 0.85), wait(900)]);
         if (nav !== navId) return;
-        i++; i < words.length ? show() : finish();
+        i++; if (d) { d.i = i; d.score = score; d.save(); }
+        i < words.length ? show() : finish();
       } else {
         buzz(); tries++;
+        if (!missed.includes(w)) { missed.push(w); if (d) d.save(); }
         // after two misses show the word, so he can copy it and learn it
         if (tries >= 2) { $('#answer').textContent = w; $('#answer').hidden = false; }
         await Promise.all([speak('Try again', 'en'), wait(900)]);
@@ -1997,8 +2011,8 @@ function renderDict(s, a, same) {
     confetti();
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
       <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
-        <h3>Great job!</h3><p>You wrote ${score} of ${words.length} on the first try.</p>
-        <div class="row"><button class="pill" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
+        <h3>Great job!</h3><p>You wrote ${score} of ${words.length} on the first try.</p>${missed.length ? `<p>Practise: <b>${missed.join(', ')}</b></p>` : ''}
+        <div class="row"><button class="pill" id="again">Test again</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
     speak('Great job!', 'en');
     $('#again').onclick = () => go(() => renderDict(s, a));
     $('#menu').onclick = () => go(() => renderSubject(s));
