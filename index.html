@@ -578,6 +578,54 @@ const EXAM_WORDS = 'spill spin grab grass drop drip two move leg beg men hen hea
 const SUBJECTS = [
 { key: 'ar', name: 'عربي', sub: 'Arabic', icon: 'أ ب', lang: 'ar', dir: 'rtl', say: 'يلا نتعلم عربي',
   acts: [
+  { t: 'امْتِحَانُ الْإِمْلَاءِ', i: '🏫', k: 'امتحان', type: 'quiz', all: true, bank: () => [
+      { w: "الْكَلِمَةُ هِيَ نَسْر", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "نَسْر", opts: [{ t: "نَسْر" }, { t: "نَصْر" }, { t: "نَشْر" }] },
+      { w: "الْكَلِمَةُ هِيَ رَجُل", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "رَجُل", opts: [{ t: "رَجُل" }, { t: "رِجْل" }, { t: "رَجُم" }] },
+      { w: "الْكَلِمَةُ هِيَ تُفَّاح", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "تُفَّاح", opts: [{ t: "تُفَّاح" }, { t: "تُفَّاه" }, { t: "طُفَّاح" }] },
+      { w: "الْكَلِمَةُ هِيَ كِتَاب", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "كِتَاب", opts: [{ t: "كِتَاب" }, { t: "قِتَاب" }, { t: "كِتَات" }] },
+      { w: "الْكَلِمَةُ هِيَ قَارِب", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "قَارِب", opts: [{ t: "قَارِب" }, { t: "كَارِب" }, { t: "قَارِت" }] },
+      { w: "الْكَلِمَةُ هِيَ كَلْب", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "كَلْب", opts: [{ t: "كَلْب" }, { t: "قَلْب" }, { t: "كَلْت" }] },
+      { w: "الْكَلِمَةُ هِيَ مِقَص", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "مِقَص", opts: [{ t: "مِقَص" }, { t: "مِكَص" }, { t: "مِقَس" }] },
+      { w: "الْكَلِمَةُ هِيَ سَمَك", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "سَمَك", opts: [{ t: "سَمَك" }, { t: "سَمَق" }, { t: "شَمَك" }] },
+      { w: "الْكَلِمَةُ هِيَ شَمْس", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "شَمْس", opts: [{ t: "شَمْس" }, { t: "سَمْس" }, { t: "شَمْش" }] },
+      { w: "الْكَلِمَةُ هِيَ عَيْن", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "عَيْن", opts: [{ t: "عَيْن" }, { t: "أَيْن" }, { t: "غَيْن" }] },
+      { w: "الْكَلِمَةُ هِيَ ثُعْبَان", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ثُعْبَان", opts: [{ t: "ثُعْبَان" }, { t: "سُعْبَان" }, { t: "تُعْبَان" }] },
+      { w: "الْكَلِمَةُ هِيَ عِنَب", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "عِنَب", opts: [{ t: "عِنَب" }, { t: "إِنَب" }, { t: "عِنَت" }] },
+      { w: "الْكَلِمَةُ هِيَ هُدْهُد", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "هُدْهُد", opts: [{ t: "هُدْهُد" }, { t: "حُدْحُد" }, { t: "هُدْهُذ" }] },
+      { w: "الْكَلِمَةُ هِيَ هِلَال", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "هِلَال", opts: [{ t: "هِلَال" }, { t: "حِلَال" }, { t: "هِلَار" }] },
+      { w: "الْكَلِمَةُ هِيَ ذَيْل", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ذَيْل", opts: [{ t: "ذَيْل" }, { t: "زَيْل" }, { t: "دَيْل" }] },
+      { w: "الْكَلِمَةُ هِيَ ذُرَة", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ذُرَة", opts: [{ t: "ذُرَة" }, { t: "زُرَة" }, { t: "دُرَة" }] },
+      { w: "الْكَلِمَةُ هِيَ ظَهْر", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ظَهْر", opts: [{ t: "ظَهْر" }, { t: "زَهْر" }, { t: "ضَهْر" }] },
+      { w: "الْكَلِمَةُ هِيَ ظَبْي", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ظَبْي", opts: [{ t: "ظَبْي" }, { t: "ضَبْي" }, { t: "زَبْي" }] },
+      { w: "الْكَلِمَةُ هِيَ عَظْم", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "عَظْم", opts: [{ t: "عَظْم" }, { t: "عَزْم" }, { t: "عَضْم" }] },
+      { w: "الْكَلِمَةُ هِيَ ظُفْر", p: "اسْمَعْ وَاخْتَرِ الْكَلِمَةَ الصَّحِيحَةَ", say: "ظُفْر", opts: [{ t: "ظُفْر" }, { t: "ضُفْر" }, { t: "ذُفْر" }] }
+    ] },
+  { t: 'امْتِحَانُ الْحُرُوفِ', i: '🏫', k: 'امتحان', type: 'quiz', all: true, bank: () => [
+      { w: "رُمَّان تَبْدَأُ بِحَرْفِ الراء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رُمَّان»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ رُمَّان؟", v: "🔴", opts: [{ t: "ر" }, { t: "ز" }, { t: "ل" }] },
+      { w: "فُسْتَان تَبْدَأُ بِحَرْفِ الفاء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «فُسْتَان»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ فُسْتَان؟", v: "👗", opts: [{ t: "ف" }, { t: "ق" }, { t: "و" }] },
+      { w: "كِتَاب تَبْدَأُ بِحَرْفِ الكاف", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «كِتَاب»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ كِتَاب؟", v: "📘", opts: [{ t: "ك" }, { t: "ق" }, { t: "ف" }] },
+      { w: "قِطَار تَبْدَأُ بِحَرْفِ القاف", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قِطَار»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ قِطَار؟", v: "🚂", opts: [{ t: "ق" }, { t: "ك" }, { t: "ف" }] },
+      { w: "يَد تَبْدَأُ بِحَرْفِ الياء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَد»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ يَد؟", v: "✋", opts: [{ t: "ي" }, { t: "ب" }, { t: "ن" }] },
+      { w: "عِنَب تَبْدَأُ بِحَرْفِ العين", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عِنَب»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ عِنَب؟", v: "🍇", opts: [{ t: "ع" }, { t: "غ" }, { t: "ح" }] },
+      { w: "شَجَرَة تَبْدَأُ بِحَرْفِ الشين", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَجَرَة»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ شَجَرَة؟", v: "🌳", opts: [{ t: "ش" }, { t: "س" }, { t: "ث" }] },
+      { w: "وَلَد تَبْدَأُ بِحَرْفِ الواو", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وَلَد»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ وَلَد؟", v: "👦", opts: [{ t: "و" }, { t: "ر" }, { t: "ز" }] },
+      { w: "هَرَم تَبْدَأُ بِحَرْفِ الهاء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «هَرَم»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ هَرَم؟", v: "🔺", opts: [{ t: "ه" }, { t: "ح" }, { t: "خ" }] },
+      { w: "ذِئْب تَبْدَأُ بِحَرْفِ الذال", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ذِئْب»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ذِئْب؟", v: "🐺", opts: [{ t: "ذ" }, { t: "د" }, { t: "ز" }] },
+      { w: "ظَرْف تَبْدَأُ بِحَرْفِ الظاء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ظَرْف»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ظَرْف؟", v: "✉️", opts: [{ t: "ظ" }, { t: "ض" }, { t: "ز" }] },
+      { w: "ضُفْدَع تَبْدَأُ بِحَرْفِ الضاد", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ضُفْدَع»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ضُفْدَع؟", v: "🐸", opts: [{ t: "ض" }, { t: "د" }, { t: "ظ" }] },
+      { w: "ثَعْلَب تَبْدَأُ بِحَرْفِ الثاء", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ثَعْلَب»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ثَعْلَب؟", v: "🦊", opts: [{ t: "ث" }, { t: "ت" }, { t: "س" }] },
+      { w: "غَزَال تَبْدَأُ بِحَرْفِ الغين", p: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غَزَال»؟", say: "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ غَزَال؟", v: "🦌", opts: [{ t: "غ" }, { t: "ع" }, { t: "خ" }] }
+    ] },
+  { t: 'امْتِحَانُ أَسْمَاءِ الْإِشَارَةِ', i: '🏫', k: 'امتحان', type: 'quiz', all: true, bank: () => [
+      { w: "هَذَا وَلَدٌ", p: "___ وَلَدٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ وَلَدٌ", v: "👦", opts: [{ t: "هَذَا" }, { t: "هَذِهِ" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَذَا قَلَمٌ", p: "___ قَلَمٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ قَلَمٌ", v: "✏️", opts: [{ t: "هَذَا" }, { t: "هَذِهِ" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَذَا فِيلٌ", p: "___ فِيلٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ فِيلٌ", v: "🐘", opts: [{ t: "هَذَا" }, { t: "هَذِهِ" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَذِهِ بِنْتٌ", p: "___ بِنْتٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ بِنْتٌ", v: "👧", opts: [{ t: "هَذِهِ" }, { t: "هَذَا" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَذِهِ زَرَافَةٌ", p: "___ زَرَافَةٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ زَرَافَةٌ", v: "🦒", opts: [{ t: "هَذِهِ" }, { t: "هَذَا" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَذِهِ مَدْرَسَةٌ", p: "___ مَدْرَسَةٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ مَدْرَسَةٌ", v: "🏫", opts: [{ t: "هَذِهِ" }, { t: "هَذَا" }, { t: "هَؤُلَاءِ" }] },
+      { w: "هَؤُلَاءِ أَوْلَادٌ", p: "___ أَوْلَادٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ أَوْلَادٌ", v: "👦👦👦", opts: [{ t: "هَؤُلَاءِ" }, { t: "هَذَا" }, { t: "هَذِهِ" }] },
+      { w: "هَؤُلَاءِ بَنَاتٌ", p: "___ بَنَاتٌ", say: "اخْتَرِ اسْمَ الْإِشَارَةِ لِكَلِمَةِ بَنَاتٌ", v: "👧👧👧", opts: [{ t: "هَؤُلَاءِ" }, { t: "هَذَا" }, { t: "هَذِهِ" }] }
+    ] },
   { t: 'الْحُرُوفُ', i: '🔤', k: 'اسمع', type: 'cards', cards: () => AR_LETTERS.map(L => ({ b: L.l, e: L.e, s: L.word, say: `${L.name}. ${L.l} ${L.word}` })) },
   { t: 'اسْمَعْ وَاخْتَرِ الْحَرْفَ', i: '👂', k: 'العب', type: 'quiz', gen: () => { const L = pick(AR_LETTERS);
       return { p: 'اسْمَعْ وَاخْتَرِ الْحَرْفَ', say: `فين حرف ال${L.name}؟`, opts: [L, ...others(AR_LETTERS, L, 3)].map(x => ({ t: x.l })) }; } },
@@ -765,6 +813,18 @@ const SUBJECTS = [
       { w: "Then we went home.", p: "_____ we went home.", opts: [{ t: "Then" }, { t: "They" }, { t: "Too" }] },
       { w: "I see three birds.", p: "I see _____ birds.", opts: [{ t: "three" }, { t: "there" }, { t: "then" }] }
     ] },
+  { t: 'School Lessons: Sentences + Blends', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { w: "A sentence begins with a capital letter.", p: "A sentence begins with a ___ letter.", opts: [{ t: "capital" }, { t: "small" }, { t: "last" }] },
+      { w: "A telling sentence ends with a period.", p: "Which mark ends this sentence? We walk to the store_", opts: [{ t: "period ." }, { t: "question mark ?" }, { t: "comma ," }] },
+      { w: "A question ends with a question mark.", p: "Which mark ends this sentence? What is your name_", opts: [{ t: "question mark ?" }, { t: "period ." }, { t: "comma ," }] },
+      { w: "We use the exclamation mark for strong feelings.", p: "Which mark shows a strong feeling?", opts: [{ t: "exclamation mark !" }, { t: "period ." }, { t: "comma ," }] },
+      { w: "Grass starts with g and r.", p: "Which word starts with an r-blend?", opts: [{ t: "grass" }, { t: "sand" }, { t: "nest" }] },
+      { w: "Spill starts with s and p.", p: "Which word starts with an s-blend?", opts: [{ t: "spill" }, { t: "drip" }, { t: "grab" }] },
+      { w: "Sand ends with n and d.", p: "Which word ends with the blend nd?", opts: [{ t: "sand" }, { t: "ink" }, { t: "nest" }] },
+      { w: "Nest ends with s and t.", p: "Which word ends with the blend st?", opts: [{ t: "nest" }, { t: "sink" }, { t: "lend" }] },
+      { w: "Wink ends with n and k.", p: "Which word ends with the blend nk?", opts: [{ t: "wink" }, { t: "past" }, { t: "hand" }] },
+      { w: "It starts with a capital letter and ends with a period.", p: "Which sentence is written correctly?", opts: [{ t: "I like my school." }, { t: "i like my school." }, { t: "I like my school" }] }
+    ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'The word is "spill": s-p-i-l-l.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? spill', v: '✏️', opts: [{ t: 'spill' }, { t: 'spil' }, { t: 'sbill' }] },
       { w: 'The word is "grass": g-r-a-s-s.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? grass', v: '✏️', opts: [{ t: 'grass' }, { t: 'gras' }, { t: 'grasse' }] },
@@ -842,6 +902,23 @@ const SUBJECTS = [
 
 { key: 'so', name: 'Social Studies', sub: 'دراسات', icon: '🌍', lang: 'en', dir: 'ltr', say: "Let's learn Social Studies!",
   acts: [
+  { t: 'School Review: Social Studies', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { w: "A globe is a round model of the whole Earth.", p: "A round model of the whole Earth is a ___.", opts: [{ t: "globe" }, { t: "map" }, { t: "book" }] },
+      { w: "A map is a flat drawing.", p: "A flat drawing of a part of the Earth is a ___.", opts: [{ t: "map" }, { t: "globe" }, { t: "ball" }] },
+      { w: "We use a map for a city or a neighborhood.", p: "To find my neighborhood, I use a ___.", opts: [{ t: "map" }, { t: "globe" }, { t: "clock" }] },
+      { w: "We use a globe to see the whole Earth.", p: "To look at the whole Earth, I use a ___.", opts: [{ t: "globe" }, { t: "map" }, { t: "ruler" }] },
+      { w: "A continent is a large area of land.", p: "A large area of land is a ___.", opts: [{ t: "continent" }, { t: "ocean" }, { t: "city" }] },
+      { w: "An ocean is a large body of water.", p: "A large body of water is an ___.", opts: [{ t: "ocean" }, { t: "continent" }, { t: "island" }] },
+      { w: "There are 7 continents.", p: "How many continents are there?", opts: [{ t: "7" }, { t: "5" }, { t: "4" }] },
+      { w: "There are 5 oceans.", p: "How many oceans are there?", opts: [{ t: "5" }, { t: "7" }, { t: "2" }] },
+      { w: "Africa is a continent.", p: "Which one is a continent?", opts: [{ t: "Africa" }, { t: "Atlantic" }, { t: "Pacific" }] },
+      { w: "The Pacific is an ocean.", p: "Which one is an ocean?", opts: [{ t: "Pacific" }, { t: "Asia" }, { t: "Europe" }] },
+      { w: "A right is something you are free to do.", p: "Something you are free to do is a ___.", opts: [{ t: "right" }, { t: "responsibility" }, { t: "map" }] },
+      { w: "A responsibility is something you should do.", p: "Something you should do is a ___.", opts: [{ t: "responsibility" }, { t: "right" }, { t: "globe" }] },
+      { w: "Feeding your pet is a responsibility.", p: "Feeding your pet is a ___.", opts: [{ t: "responsibility" }, { t: "right" }, { t: "continent" }] },
+      { w: "Learning is a right.", p: "Going to school to learn is a ___.", opts: [{ t: "right" }, { t: "map" }, { t: "ocean" }] },
+      { w: "Keeping the class clean is a responsibility.", p: "Keeping your class clean is a ___.", opts: [{ t: "responsibility" }, { t: "right" }, { t: "globe" }] }
+    ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: "A right is something you are free to do, like going to school.", p: 'What is a right?', opts: [{ t: 'Something you are free to do' }, { t: 'A drawing of a place' }, { t: 'A small picture on a map' }] },
       { w: "A responsibility is something you should do, like doing your homework.", p: 'What is a responsibility?', opts: [{ t: 'Something you should do' }, { t: 'A model of Earth' }, { t: 'A place on a map' }] },
