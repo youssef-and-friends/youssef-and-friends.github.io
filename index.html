@@ -688,6 +688,8 @@ const SUBJECTS = [
 
 { key: 'en', name: 'English', sub: 'إنجليزي', icon: '🔠', lang: 'en', dir: 'ltr', say: "Let's learn English!",
   acts: [
+  { t: 'Hear the Words', i: '🐝', k: 'Bee', type: 'cards', cards: () => BEE.map(w => ({ b: w, say: `${beeSay(w)}. ${w.split('').join(', ')}. ${w}` })) },
+  { t: 'Spell the Word', i: '✏️', k: 'Bee', type: 'spell' },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'The word is "spill": s-p-i-l-l.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? spill', v: '✏️', opts: [{ t: 'spill' }, { t: 'spil' }, { t: 'sbill' }] },
       { w: 'The word is "grass": g-r-a-s-s.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? grass', v: '✏️', opts: [{ t: 'grass' }, { t: 'gras' }, { t: 'grasse' }] },
@@ -1803,18 +1805,20 @@ function renderSubject(s) {
   const curr = CURR_KEY[s.key];
   const actBtn = (a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`;
   const isEx = a => a.k === 'امتحان' || a.k === 'Exam', hasEx = s.acts.some(isEx);
+  const isBee = a => a.k === 'Bee', bee = s.acts.map((a, i) => isBee(a) ? actBtn(a, i) : '').join('');
   room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
+    ${bee ? `<h3 class="sec-h">🐝 Spelling Bee <span>Round 1</span></h3><div class="acts">${bee}</div>` : ''}
     ${hasEx ? `<h3 class="sec-h">${s.lang === 'ar' ? '📝 امْتِحَانَاتُ نِصْفِ الْعَامِ <span>الصف الأول</span>' : '📝 Mid-Year Exams <span>Grade 1</span>'}</h3><div class="acts">${s.acts.map((a, i) => isEx(a) ? actBtn(a, i) : '').join('')}</div>` : ''}
     ${curr ? (s.lang === 'ar' ? `<h3 class="sec-h">📘 دُرُوسُ الْمَنْهَجِ <span>الصف ${AR_ORD[grade]}</span></h3>
       ${gradeTabs('ar')}<div class="acts" id="currActs"><div class="loading">⏳ بيحمّل...</div></div>
       <h3 class="sec-h">🎮 أَلْعَابٌ وَمُرَاجَعَةٌ</h3>` : `<h3 class="sec-h">📘 US Curriculum <span>Grade ${grade} · ${{ math: 'Common Core', science: 'NGSS', social: 'C3 Social Studies', english: 'Common Core ELA' }[curr]}</span></h3>
       ${gradeTabs('en')}<div class="acts" id="currActs"><div class="loading">⏳ Loading...</div></div>
       <h3 class="sec-h">🎮 Fun Games</h3>`) : ''}
-    <div class="acts">${s.acts.map((a, i) => isEx(a) ? '' : actBtn(a, i)).join('')}</div>`);
+    <div class="acts">${s.acts.map((a, i) => isEx(a) || isBee(a) ? '' : actBtn(a, i)).join('')}</div>`);
   view.querySelectorAll('.act[data-i]').forEach(b => b.onclick = () => {
     const a = s.acts[b.dataset.i]; pop();
-    go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs })[a.type](s, a));
-    if (a.type !== 'quiz') speak(a.t, s.lang); // a quiz reads its own first question
+    go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs, spell: renderSpell })[a.type](s, a));
+    if (a.type !== 'quiz' && a.type !== 'spell') speak(a.t, s.lang); // a quiz reads its own first question
   });
   if (curr) { bindGradeTabs(() => renderSubject(s)); fillCurriculum(s); }
 }
@@ -1850,6 +1854,61 @@ function renderCards(s, a) {
     if (my === run) lite(-1);
   };
   $('#stop').onclick = () => { run++; hush(); lite(-1); };
+}
+
+/* ----- spelling bee ----- */
+const BEE = 'man nap cat not pin hit miss out clip slip what be hop log hot they run cut make send sink who ship sang whip use many can tap hat does win sit kiss up flip flag plan pull top hog lot too fun bug one fast wink fish with want new chin then spill spin grab grass drop drip two move leg beg men hen head down very good nut rug lend past of shop help call live jump'.split(' ');
+// words that sound like another word get a short hint
+const BEE_HINT = { two: 'the number two', too: 'me too', be: 'to be good', one: 'the number one', new: 'a new toy', not: 'do not', who: 'who is it' };
+const beeSay = w => BEE_HINT[w] ? `${w}. ${BEE_HINT[w]}. ${w}` : w;
+function renderSpell(s, a) {
+  const words = shuffle(BEE.slice()).slice(0, 10);
+  let i = 0, score = 0;
+  const show = () => {
+    const w = words[i], nav = navId, letters = shuffle(w.split('').map((c, k) => ({ c, k })));
+    let typed = [], tried = false, locked = false;
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="dots">${words.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+      <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>Listen, then spell the word</h3></div>
+      <div class="visual" id="slots" style="letter-spacing:6px;font-weight:800"></div>
+      <div class="row" style="justify-content:center;gap:10px;margin:14px 0">${letters.map((l, j) => `<button class="pill bee-l" data-j="${j}" style="font-size:28px;min-width:56px">${l.c}</button>`).join('')}</div>
+      <div class="row" style="justify-content:center"><button class="pill ghost" id="clear">Start again</button></div>`);
+    const sayBtn = $('#say');
+    const ask = () => { sayBtn.classList.add('talk'); speak(beeSay(w), 'en', 0.75).then(() => sayBtn.classList.remove('talk')); };
+    const paint = () => { $('#slots').textContent = w.split('').map((_, k) => typed[k] || '_').join(' '); };
+    const reset = () => { typed = []; view.querySelectorAll('.bee-l').forEach(b => { b.disabled = false; b.style.opacity = 1; }); paint(); };
+    sayBtn.onclick = ask;
+    $('#clear').onclick = () => { if (!locked) { pop(); reset(); } };
+    view.querySelectorAll('.bee-l').forEach(b => b.onclick = async () => {
+      if (locked || b.disabled) return;
+      b.disabled = true; b.style.opacity = .3; typed.push(letters[b.dataset.j].c); paint(); pop();
+      if (typed.length < w.length) return;
+      locked = true;
+      if (typed.join('') === w) {
+        ding(); if (!tried) { score++; addStar(); }
+        await Promise.all([speak(`${w.split('').join(', ')}. ${w}!`, 'en', 0.85), wait(900)]);
+        if (nav !== navId) return;
+        i++; i < words.length ? show() : finish();
+      } else {
+        buzz(); tried = true;
+        await Promise.all([speak('Try again', 'en'), wait(900)]);
+        if (nav !== navId) return;
+        locked = false; reset(); ask();
+      }
+    });
+    paint(); ask();
+  };
+  const finish = () => {
+    confetti();
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
+        <h3>Great job!</h3><p>You spelled ${score} of ${words.length} on the first try.</p>
+        <div class="row"><button class="pill" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
+    speak('Great job!', 'en');
+    $('#again').onclick = () => go(() => renderSpell(s, a));
+    $('#menu').onclick = () => go(() => renderSubject(s));
+  };
+  show();
 }
 
 /* ----- quiz ----- */
