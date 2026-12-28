@@ -692,6 +692,8 @@ const SUBJECTS = [
   { t: 'Hear the Words', i: '🐝', k: 'Bee', type: 'cards', cards: () => BEE.map(w => ({ b: w, say: `${beeSay(w)}. ${w.split('').join(', ')}. ${w}` })) },
   { t: 'Spell the Word', i: '✏️', k: 'Bee', type: 'spell' },
   { t: 'Exam Spelling Words', i: '📝', k: 'Bee', type: 'spell', words: EXAM_WORDS },
+  { t: 'Listen and Write', i: '⌨️', k: 'Bee', type: 'dict' },
+  { t: 'Listen and Write: Exam', i: '🎓', k: 'Bee', type: 'dict', words: EXAM_WORDS },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'The word is "spill": s-p-i-l-l.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? spill', v: '✏️', opts: [{ t: 'spill' }, { t: 'spil' }, { t: 'sbill' }] },
       { w: 'The word is "grass": g-r-a-s-s.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? grass', v: '✏️', opts: [{ t: 'grass' }, { t: 'gras' }, { t: 'grasse' }] },
@@ -1857,8 +1859,8 @@ function renderSubject(s) {
     <div class="acts">${s.acts.map((a, i) => isEx(a) || isBee(a) ? '' : actBtn(a, i)).join('')}</div>`);
   view.querySelectorAll('.act[data-i]').forEach(b => b.onclick = () => {
     const a = s.acts[b.dataset.i]; pop();
-    go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs, spell: renderSpell })[a.type](s, a));
-    if (a.type !== 'quiz' && a.type !== 'spell') speak(a.t, s.lang); // a quiz reads its own first question
+    go(() => ({ cards: renderCards, quiz: renderQuiz, read: renderRead, surahs: renderSurahs, spell: renderSpell, dict: renderDict })[a.type](s, a));
+    if (a.type !== 'quiz' && a.type !== 'spell' && a.type !== 'dict') speak(a.t, s.lang); // a quiz reads its own first question
   });
   if (curr) { bindGradeTabs(() => renderSubject(s)); fillCurriculum(s); }
 }
@@ -1946,6 +1948,58 @@ function renderSpell(s, a) {
         <div class="row"><button class="pill" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
     speak('Great job!', 'en');
     $('#again').onclick = () => go(() => renderSpell(s, a));
+    $('#menu').onclick = () => go(() => renderSubject(s));
+  };
+  show();
+}
+
+// dictation: he hears the word and types it, with no letters on screen
+function renderDict(s, a) {
+  const words = shuffle((a.words || BEE).slice()).slice(0, 10);
+  let i = 0, score = 0;
+  const show = () => {
+    const w = words[i], nav = navId;
+    let tries = 0, locked = false;
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="dots">${words.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+      <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>Listen, then write the word</h3></div>
+      <div class="visual" id="answer" style="font-weight:800" hidden></div>
+      <form id="dict" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0">
+        <input id="word" dir="ltr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="12" aria-label="Write the word"
+          style="font:800 28px inherit;font-family:inherit;text-align:center;width:min(100%,280px);padding:10px;border-radius:14px;border:3px solid #7c8cff;background:#fff;color:#111">
+        <button class="pill" type="submit">Check</button></form>`);
+    const sayBtn = $('#say'), box = $('#word');
+    const ask = () => { sayBtn.classList.add('talk'); speak(beeSay(w), 'en', 0.75).then(() => sayBtn.classList.remove('talk')); };
+    sayBtn.onclick = () => { ask(); box.focus(); };
+    $('#dict').onsubmit = async e => {
+      e.preventDefault();
+      const typed = box.value.trim().toLowerCase();
+      if (locked || !typed) return;
+      locked = true;
+      if (typed === w) {
+        ding(); if (!tries) { score++; addStar(); }
+        await Promise.all([speak(`${w.split('').join(', ')}. ${w}!`, 'en', 0.85), wait(900)]);
+        if (nav !== navId) return;
+        i++; i < words.length ? show() : finish();
+      } else {
+        buzz(); tries++;
+        // after two misses show the word, so he can copy it and learn it
+        if (tries >= 2) { $('#answer').textContent = w; $('#answer').hidden = false; }
+        await Promise.all([speak('Try again', 'en'), wait(900)]);
+        if (nav !== navId) return;
+        locked = false; box.value = ''; box.focus(); ask();
+      }
+    };
+    box.focus(); ask();
+  };
+  const finish = () => {
+    confetti();
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+      <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
+        <h3>Great job!</h3><p>You wrote ${score} of ${words.length} on the first try.</p>
+        <div class="row"><button class="pill" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
+    speak('Great job!', 'en');
+    $('#again').onclick = () => go(() => renderDict(s, a));
     $('#menu').onclick = () => go(() => renderSubject(s));
   };
   show();
