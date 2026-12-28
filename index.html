@@ -690,10 +690,10 @@ const SUBJECTS = [
 { key: 'en', name: 'English', sub: 'إنجليزي', icon: '🔠', lang: 'en', dir: 'ltr', say: "Let's learn English!",
   acts: [
   { t: 'Hear the Words', i: '🐝', k: 'Bee', type: 'cards', cards: () => BEE.map(w => ({ b: w, say: `${beeSay(w)}. ${w.split('').join(', ')}. ${w}` })) },
-  { t: 'Spell the Word', i: '✏️', k: 'Bee', type: 'spell' },
-  { t: 'Exam Spelling Words', i: '📝', k: 'Bee', type: 'spell', words: EXAM_WORDS },
-  { t: 'Listen and Write', i: '⌨️', k: 'Bee', type: 'dict' },
-  { t: 'Listen and Write: Exam', i: '🎓', k: 'Bee', type: 'dict', words: EXAM_WORDS },
+  { t: '1. Practice: Bee', i: '✏️', k: 'Bee', type: 'spell' },
+  { t: '2. Test: Bee', i: '⌨️', k: 'Bee', type: 'dict' },
+  { t: '1. Practice: Exam', i: '📝', k: 'Bee', type: 'spell', words: EXAM_WORDS },
+  { t: '2. Test: Exam', i: '🎓', k: 'Bee', type: 'dict', words: EXAM_WORDS },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'The word is "spill": s-p-i-l-l.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? spill', v: '✏️', opts: [{ t: 'spill' }, { t: 'spil' }, { t: 'sbill' }] },
       { w: 'The word is "grass": g-r-a-s-s.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? grass', v: '✏️', opts: [{ t: 'grass' }, { t: 'gras' }, { t: 'grasse' }] },
@@ -1945,8 +1945,9 @@ function renderSpell(s, a) {
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
       <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
         <h3>Great job!</h3><p>You spelled ${score} of ${words.length} on the first try.</p>
-        <div class="row"><button class="pill" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
+        <div class="row"><button class="pill" id="test">Now the test</button><button class="pill ghost" id="again">10 more words</button><button class="pill ghost" id="menu">Menu</button></div></div>`);
     speak('Great job!', 'en');
+    $('#test').onclick = () => go(() => renderDict(s, { t: 'Test', i: '⌨️', words: a.words }, words));
     $('#again').onclick = () => go(() => renderSpell(s, a));
     $('#menu').onclick = () => go(() => renderSubject(s));
   };
@@ -1954,8 +1955,8 @@ function renderSpell(s, a) {
 }
 
 // dictation: he hears the word and types it, with no letters on screen
-function renderDict(s, a) {
-  const words = shuffle((a.words || BEE).slice()).slice(0, 10);
+function renderDict(s, a, same) {
+  const words = shuffle((same || a.words || BEE).slice()).slice(0, 10);
   let i = 0, score = 0;
   const show = () => {
     const w = words[i], nav = navId;
