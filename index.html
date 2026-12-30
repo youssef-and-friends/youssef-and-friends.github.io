@@ -1169,6 +1169,18 @@ const SUBJECTS = [
       { w: "The answer is 8.", p: "5 birds are flying. 3 more birds join them. How many birds are flying now?", opts: [{ t: "8" }, { t: "9" }, { t: "7" }] },
       { w: "0 + 20 = 20", p: "0 + ___ = 20", opts: [{ t: "20" }, { t: "21" }, { t: "19" }] }
     ] },
+    { t: 'School Review: Composite Shapes', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { w: 'Two squares side by side make a rectangle.', p: '2 squares side by side make a ___', v: '🟦🟦', opts: [{ t: 'rectangle' }, { t: 'circle' }, { t: 'triangle' }] },
+      { w: 'Two equal triangles can make a square.', p: '2 equal triangles can make a ___', v: '◤◢', opts: [{ t: 'square' }, { t: 'circle' }, { t: 'oval' }] },
+      { w: 'Four small squares make one big square.', p: '4 small squares can make one big ___', v: '🟨🟨', opts: [{ t: 'square' }, { t: 'circle' }, { t: 'triangle' }] },
+      { w: 'Two small rectangles can make one square.', p: 'Which shapes can make a square?', opts: [{ t: '2 rectangles' }, { t: '2 circles' }, { t: '1 circle and 1 triangle' }] },
+      { w: 'A square and a triangle on top look like a house.', p: 'Which shapes make this house?', v: '🏠', opts: [{ t: 'a square and a triangle' }, { t: '2 circles' }, { t: 'a circle and a rectangle' }] },
+      { w: 'Three triangles can make a trapezoid.', p: '3 equal triangles in a row make a ___', v: '🔺🔻🔺', opts: [{ t: 'trapezoid' }, { t: 'circle' }, { t: 'square' }] },
+      { w: 'Two trapezoids make a hexagon.', p: '2 trapezoids can make a ___', opts: [{ t: 'hexagon' }, { t: 'circle' }, { t: 'triangle' }] },
+      { w: 'Six triangles make a hexagon.', p: 'How many small triangles make a hexagon?', v: '⬢', opts: [{ t: '6' }, { t: '2' }, { t: '3' }] },
+      { w: 'A square cut corner to corner makes 2 triangles.', p: 'Cut a square from corner to corner. You get 2 ___', v: '✂️🟥', opts: [{ t: 'triangles' }, { t: 'circles' }, { t: 'squares' }] },
+      { w: 'A rectangle cut in the middle can make 2 squares.', p: 'Which shape can you cut into 2 squares?', opts: [{ t: 'rectangle' }, { t: 'circle' }, { t: 'triangle' }] }
+    ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: '3 + 2 = 5.', p: '3 ducks swim. 2 more ducks come. How many ducks now?', v: '🦆🦆🦆 ➕ 🦆🦆', opts: [{ t: '5' }, { t: '6' }, { t: '4' }] },
       { w: '4 + 3 = 7.', p: '4 + 3 = ?', opts: [{ t: '7' }, { t: '8' }, { t: '6' }] },
