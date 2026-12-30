@@ -2528,6 +2528,12 @@ function renderQuiz(s, a) {
     saved.res.forEach((r, k) => { if (r) res[k] = r; });
     saved.starred.forEach((x, k) => { if (x) starred[k] = 1; });
     i = Math.min(saved.i, qs.length - 1);
+    // one time only (his mum, 30 Dec 2026): he had solved these before the app restarted, so the ones he skips back over count
+    if (Date.now() < 1798735545931 && !localStorage.getItem('yf_gift') && saved.i > 0) {
+      let n = 0;
+      for (let k = 0; k < i; k++) if (!res[k]) { res[k] = { ok: true, mine: '' }; n++; }
+      if (n) try { localStorage.setItem('yf_gift', '1'); } catch (e) {}
+    }
     if (i) setTimeout(() => toast(AR ? `نُكْمِلُ مِنَ السُّؤَالِ ${arNum(i + 1)}` : `Continuing from question ${i + 1}`, 2500));
   }
   const keep = at => { if (pk) progEdit(p => { p.q[pk] = { i: at, res, starred, sig }; p.open = pk; p.time = Date.now(); }); };
