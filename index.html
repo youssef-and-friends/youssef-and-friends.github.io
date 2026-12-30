@@ -148,6 +148,7 @@ main{zoom:1.25} .act{min-width:0;overflow-wrap:anywhere}
 .opt .ot.big{font-size:52px;line-height:1}
 .opt svg{width:70px;height:70px}
 .opt .objs{font-size:30px}
+html,body{overscroll-behavior-y:contain}
 .opt.picked{border-color:#7c8cff;box-shadow:0 0 0 4px #7c8cff66}
 .opt.right{border-color:var(--ok);background:var(--okbg);animation:bump .5s}
 .opt.wrong{border-color:var(--bad);background:var(--badbg);animation:shake .4s}
@@ -1604,7 +1605,18 @@ const L10N = {
         done: 'Great job, Youssef!', of: 'of', praise: ['Great job, Youssef!', 'Awesome!', 'You got it!', 'Super star!', 'Well done!'], retry: 'Try again!', yourTurn: 'Your turn! Read it out loud 🎤' }
 };
 let navId = 0;
-function go(fn) { navId++; hush(); window.scrollTo(0, 0); fn(); }
+// where he is in an exam, so a reload or a closed app never sends him back to the start
+function progLoad() { try { const p = JSON.parse(localStorage.getItem('yf_prog') || '{}'); return { q: p.q || {}, open: p.open || null, time: p.time || 0 }; } catch (e) { return { q: {}, open: null, time: 0 }; } }
+function progEdit(fn) { const p = progLoad(); fn(p); try { localStorage.setItem('yf_prog', JSON.stringify(p)); } catch (e) {} }
+function progOpen(key) { progEdit(p => { p.open = key; p.time = Date.now(); }); }
+// if the app restarted in the middle of an exam, go straight back into it
+function reopenExam() {
+  const p = progLoad();
+  if (!p.open || Date.now() - p.time > 3 * 60 * 60 * 1000) return;
+  const [key, title] = p.open.split('|'), s = SUBJECTS.find(x => x.key === key), a = s && s.acts.find(x => x.t === title);
+  if (a) go(() => (a.type === 'dict' ? renderDict : renderQuiz)(s, a));
+}
+function go(fn) { navId++; hush(); progOpen(null); window.scrollTo(0, 0); fn(); }
 function bar(s, title, backFn, label) {
   const T = L10N[s.lang];
   setTimeout(() => { const b = $('#back'); if (b) b.onclick = () => { pop(); go(backFn); }; });
@@ -2428,6 +2440,7 @@ function renderDict(s, a, same) {
   };
   const show = () => {
     const my = ++turn, w = words[i], nav = navId;
+    if (d) progOpen(`${s.key}|${a.t}`);
     let tries = 0, locked = false;
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s), L10N[s.lang].menu)}
       <p style="text-align:center;font-weight:800">${i + 1} / ${words.length}</p>
@@ -2467,6 +2480,7 @@ function renderDict(s, a, same) {
   const finish = () => {
     turn++;
     const score = count();
+    progOpen(null);
     if (d) { d.i = words.length; d.save(); }
     if (d && a.words) saveScore(s.key, 'Spelling test', score, words.length);
     confetti();
@@ -2508,6 +2522,15 @@ function renderQuiz(s, a) {
   let i = 0, turn = 0, warned = false;
   const res = [], starred = [];   // res[k] = his latest answer to question k
   const AR = s.lang === 'ar';
+  const pk = isExam(a) ? `${s.key}|${a.t}` : null, sig = pk ? qs.map(q => q.p + (q.say || '')).join('').length + ':' + qs.length : '';
+  const saved = pk && progLoad().q[pk];
+  if (saved && saved.sig === sig) {
+    saved.res.forEach((r, k) => { if (r) res[k] = r; });
+    saved.starred.forEach((x, k) => { if (x) starred[k] = 1; });
+    i = Math.min(saved.i, qs.length - 1);
+    if (i) setTimeout(() => toast(AR ? `نُكْمِلُ مِنَ السُّؤَالِ ${arNum(i + 1)}` : `Continuing from question ${i + 1}`, 2500));
+  }
+  const keep = at => { if (pk) progEdit(p => { p.q[pk] = { i: at, res, starred, sig }; p.open = pk; p.time = Date.now(); }); };
   const move = k => { hush(); if (k >= qs.length) return done(); i = Math.max(0, k); window.scrollTo(0, 0); show(); };
   // questions he skipped are shown to him once before the result
   const done = () => {
@@ -2520,6 +2543,7 @@ function renderQuiz(s, a) {
   const star = () => { if (!starred[i]) { starred[i] = 1; addStar(); } };
   const show = () => {
     const my = ++turn, q = qs[i], nav = navId, was = res[i];
+    keep(i);
     // first option is right, unless q.right names the right label
     const opts = shuffle((q.opts || []).map((o, k) => ({ ...o, ok: q.right ? o.t === q.right : k === 0 })));
     let tried = false, locked = false;
@@ -2554,12 +2578,12 @@ function renderQuiz(s, a) {
     sayBtn.onclick = ask; ask();
     if ($('#sayS')) $('#sayS').onclick = () => speak(q.story, s.lang);
     const win = async mine => {
-      locked = true; ding(); res[i] = { ok: !tried, mine }; if (!tried) star();
+      locked = true; ding(); res[i] = { ok: !tried, mine }; if (!tried) star(); keep(Math.min(i + 1, qs.length - 1));
       await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
       if (nav === navId && my === turn) move(i + 1);
     };
     const lose = (mine, right) => {
-      locked = true; buzz(); res[i] = { ok: false, mine };
+      locked = true; buzz(); res[i] = { ok: false, mine }; keep(i);
       why(`<div class="why" dir="ltr"><p class="why-x">❌ Your answer: <b id="mine"></b></p><p class="why-ok">✅ Correct answer: <b>${right}</b></p>${q.w ? `<p class="why-w">💡 Why: ${q.w}</p>` : ''}${whyBtns()}</div>`);
       $('#mine').textContent = mine;
       speak(`The correct answer is: ${right}. ${q.w || ''}`, s.lang);
@@ -2601,12 +2625,12 @@ function renderQuiz(s, a) {
       view.querySelectorAll('.opt').forEach(x => x.classList.remove('picked'));
       if (o.ok) {
         locked = true; b.classList.add('right'); ding();
-        res[i] = { ok: true, mine }; star();
+        res[i] = { ok: true, mine }; star(); keep(Math.min(i + 1, qs.length - 1));
         await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
         if (nav !== navId || my !== turn) return;
         move(i + 1);
       } else {
-        locked = true; b.classList.add('wrong'); buzz(); res[i] = { ok: false, mine };
+        locked = true; b.classList.add('wrong'); buzz(); res[i] = { ok: false, mine }; keep(i);
         const ok = opts.find(x => x.ok), ar = s.lang === 'ar', lab = x => `${x.e ? x.e + ' ' : ''}${x.t || ''}`.trim();
         view.querySelector(`.opt[data-k="${opts.indexOf(ok)}"]`).classList.add('right');
         why(`<div class="why" dir="${s.dir}"><p class="why-x">❌ ${ar ? 'إِجَابَتُكَ' : 'Your answer'}: <b>${lab(o)}</b></p><p class="why-ok">✅ ${ar ? 'الْإِجَابَةُ الصَّحِيحَةُ' : 'Correct answer'}: <b>${lab(ok)}</b></p>${q.w ? `<p class="why-w">💡 ${ar ? 'السَّبَبُ' : 'Why'}: ${q.w}</p>` : ''}${whyBtns()}</div>`);
@@ -2616,6 +2640,7 @@ function renderQuiz(s, a) {
   };
   const finish = () => {
     turn++;
+    if (pk) progEdit(p => { delete p.q[pk]; p.open = null; });
     const score = res.filter(r => r && r.ok).length;
     if (isExam(a)) saveScore(s.key, a.t, score, qs.length);
     confetti();
@@ -3006,6 +3031,7 @@ if (hasTTS) speechSynthesis.addEventListener && speechSynthesis.addEventListener
 $('#voiceBtn').onclick = () => { pop(); go(renderVoice); };
 $('#homeBtn').onclick = () => { pop(); go(renderHome); };
 renderHome();
+reopenExam();
 </script>
 
 <script>document.getElementById('ver').textContent = 'Version 2026-12-14 11:00';</script>
@@ -3014,7 +3040,7 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(r => { r.update(); setInterval(() => r.update(), 30 * 60 * 1000); }).catch(() => {}));
   // a new version took over: reload once so the child always sees the latest
   let reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded && navigator.serviceWorker.controller && !document.getElementById('qpager')) { reloaded = true; location.reload(); } });
 }
 </script>
 </body>
