@@ -148,6 +148,7 @@ main{zoom:1.25} .act{min-width:0;overflow-wrap:anywhere}
 .opt .ot.big{font-size:52px;line-height:1}
 .opt svg{width:70px;height:70px}
 .opt .objs{font-size:30px}
+.opt.picked{border-color:#7c8cff;box-shadow:0 0 0 4px #7c8cff66}
 .opt.right{border-color:var(--ok);background:var(--okbg);animation:bump .5s}
 .opt.wrong{border-color:var(--bad);background:var(--badbg);animation:shake .4s}
 .story-q{max-width:720px;margin:0 auto 14px;background:var(--card);border:3px solid var(--line);border-radius:22px;padding:12px 16px;display:flex;gap:10px;align-items:flex-start;direction:ltr}
@@ -1604,10 +1605,10 @@ const L10N = {
 };
 let navId = 0;
 function go(fn) { navId++; hush(); window.scrollTo(0, 0); fn(); }
-function bar(s, title, backFn) {
+function bar(s, title, backFn, label) {
   const T = L10N[s.lang];
   setTimeout(() => { const b = $('#back'); if (b) b.onclick = () => { pop(); go(backFn); }; });
-  return `<div class="bar"><button class="back" id="back">${T.back}</button><h2>${title}</h2></div>`;
+  return `<div class="bar"><button class="back" id="back">${label || T.back}</button><h2>${title}</h2></div>`;
 }
 function room(s, inner) { view.innerHTML = `<section class="room" dir="${s.dir}" style="--c:var(--${s.key})">${inner}</section>`; }
 
@@ -2283,6 +2284,13 @@ function renderSubject(s) {
   if (curr) { bindGradeTabs(() => renderSubject(s)); fillCurriculum(s); }
 }
 
+/* Back / Next under every question */
+function qPager(s, i, n) {
+  const T = L10N[s.lang], nm = x => s.lang === 'ar' ? arNum(x) : x, fin = s.lang === 'ar' ? '🏁 خَلَّصْت' : '🏁 Finish';
+  return `<div class="pager" id="qpager"><button class="pill ghost" id="qPrev" ${i === 0 ? 'disabled' : ''}>${T.prev}</button>
+    <span class="pnum">${nm(i + 1)} / ${nm(n)}</span><button class="pill ghost" id="qNext">${i < n - 1 ? T.next : fin}</button></div>`;
+}
+
 /* ----- cards ----- */
 function cardHTML(c, i) {
   const longB = c.b && c.b.length > 3;
@@ -2336,16 +2344,20 @@ function sayWord(w, abc) {
 }
 function renderSpell(s, a) {
   const d = deck('spell', a.words || BEE), words = d.order.slice(d.i, d.i + 10);
-  let i = 0, score = 0;
+  let i = 0, turn = 0;
+  const got = {};
+  const move = k => { hush(); if (k < words.length) { i = Math.max(0, k); show(); } else finish(); };
   const show = () => {
-    const w = words[i], nav = navId, letters = shuffle(w.split('').map((c, k) => ({ c, k })));
+    const my = ++turn, w = words[i], nav = navId, letters = shuffle(w.split('').map((c, k) => ({ c, k })));
     let typed = [], tried = false, locked = false;
-    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s), L10N[s.lang].menu)}
       <div class="dots">${words.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>Listen, then spell the word</h3></div>
       <div class="visual" id="slots" style="letter-spacing:6px;font-weight:800"></div>
       <div class="row" style="justify-content:center;gap:10px;margin:14px 0">${letters.map((l, j) => `<button class="pill bee-l" data-j="${j}" style="font-size:28px;min-width:56px">${l.c}</button>`).join('')}</div>
-      <div class="row" style="justify-content:center"><button class="pill ghost" id="clear">Start again</button></div>`);
+      <div class="row" style="justify-content:center"><button class="pill ghost" id="clear">Start again</button></div>${qPager(s, i, words.length)}`);
+    $('#qPrev').onclick = () => { pop(); move(i - 1); };
+    $('#qNext').onclick = () => { pop(); move(i + 1); };
     const sayBtn = $('#say');
     const ask = () => { sayBtn.classList.add('talk'); sayWord(w).then(() => sayBtn.classList.remove('talk')); };
     const paint = () => { $('#slots').textContent = w.split('').map((_, k) => typed[k] || '_').join(' '); };
@@ -2358,20 +2370,22 @@ function renderSpell(s, a) {
       if (typed.length < w.length) return;
       locked = true;
       if (typed.join('') === w) {
-        ding(); if (!tried) { score++; addStar(); }
+        ding(); if (!tried && !got[i]) { got[i] = 1; addStar(); }
         await Promise.all([sayWord(w, true), wait(900)]);
-        if (nav !== navId) return;
-        i++; i < words.length ? show() : finish();
+        if (nav !== navId || my !== turn) return;
+        move(i + 1);
       } else {
         buzz(); tried = true;
         await Promise.all([speak('Try again', 'en'), wait(900)]);
-        if (nav !== navId) return;
+        if (nav !== navId || my !== turn) return;
         locked = false; reset(); ask();
       }
     });
     paint(); ask();
   };
   const finish = () => {
+    turn++;
+    const score = Object.keys(got).length;
     d.i += words.length; d.save();
     confetti();
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
@@ -2400,18 +2414,31 @@ function renderDict(s, a, same) {
   const d = same ? null : deck('test', a.words || BEE);
   const words = d ? d.order : shuffle(same.slice());
   const missed = d ? d.missed : [];
-  let i = d ? d.i : 0, score = d ? d.score : 0;
+  let i = d ? d.i : 0, turn = 0;
+  // which words were right on the first try (so going back never counts one twice)
+  let got = d && d.got;
+  if (!got) { got = {}; for (let k = 0; k < i; k++) if (!missed.includes(words[k])) got[k] = 1; }
+  const count = () => Object.keys(got).length;
+  const move = k => {
+    hush();
+    if (k >= words.length) return finish();
+    i = Math.max(0, k);
+    if (d) { d.i = i; d.got = got; d.score = count(); d.save(); }
+    show();
+  };
   const show = () => {
-    const w = words[i], nav = navId;
+    const my = ++turn, w = words[i], nav = navId;
     let tries = 0, locked = false;
-    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s), L10N[s.lang].menu)}
       <p style="text-align:center;font-weight:800">${i + 1} / ${words.length}</p>
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>Listen, then write the word</h3></div>
       <div class="visual" id="answer" style="font-weight:800" hidden></div>
       <form id="dict" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0">
         <input id="word" dir="ltr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="12" aria-label="Write the word"
           style="font:800 28px inherit;font-family:inherit;text-align:center;width:min(100%,280px);padding:10px;border-radius:14px;border:3px solid #7c8cff;background:#fff;color:#111">
-        <button class="pill" type="submit">Check</button></form>`);
+        <button class="pill" type="submit">Check</button></form>${qPager(s, i, words.length)}`);
+    $('#qPrev').onclick = () => { pop(); move(i - 1); };
+    $('#qNext').onclick = () => { pop(); move(i + 1); };
     const sayBtn = $('#say'), box = $('#word');
     const ask = () => { sayBtn.classList.add('talk'); sayWord(w).then(() => sayBtn.classList.remove('talk')); };
     sayBtn.onclick = () => { ask(); box.focus(); };
@@ -2421,24 +2448,26 @@ function renderDict(s, a, same) {
       if (locked || !typed) return;
       locked = true;
       if (typed === w) {
-        ding(); if (!tries) { score++; addStar(); }
+        ding(); if (!tries && !got[i]) { got[i] = 1; addStar(); if (d) { d.got = got; d.score = count(); d.save(); } }
         await Promise.all([sayWord(w, true), wait(900)]);
-        if (nav !== navId) return;
-        i++; if (d) { d.i = i; d.score = score; d.save(); }
-        i < words.length ? show() : finish();
+        if (nav !== navId || my !== turn) return;
+        move(i + 1);
       } else {
         buzz(); tries++;
         if (!missed.includes(w)) { missed.push(w); if (d) d.save(); }
         // after two misses show the word, so he can copy it and learn it
         if (tries >= 2) { $('#answer').textContent = w; $('#answer').hidden = false; }
         await Promise.all([speak('Try again', 'en'), wait(900)]);
-        if (nav !== navId) return;
+        if (nav !== navId || my !== turn) return;
         locked = false; box.value = ''; box.focus(); ask();
       }
     };
     box.focus(); ask();
   };
   const finish = () => {
+    turn++;
+    const score = count();
+    if (d) { d.i = words.length; d.save(); }
     if (d && a.words) saveScore(s.key, 'Spelling test', score, words.length);
     confetti();
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
@@ -2476,37 +2505,63 @@ function makeRound(a) {
 }
 function renderQuiz(s, a) {
   const T = L10N[s.lang], qs = makeRound(a);
-  let i = 0, score = 0;
+  let i = 0, turn = 0, warned = false;
+  const res = [], starred = [];   // res[k] = his latest answer to question k
+  const AR = s.lang === 'ar';
+  const move = k => { hush(); if (k >= qs.length) return done(); i = Math.max(0, k); window.scrollTo(0, 0); show(); };
+  // questions he skipped are shown to him once before the result
+  const done = () => {
+    const left = qs.map((_, k) => k).filter(k => !res[k]);
+    if (left.length && !warned) {
+      warned = true; i = left[0]; show();
+      toast(AR ? `فَاضِلْ ${arNum(left.length)} أَسْئِلَةٍ مِنْ غَيْرِ إِجَابَةٍ` : `${left.length} question(s) not answered yet`);
+    } else finish();
+  };
+  const star = () => { if (!starred[i]) { starred[i] = 1; addStar(); } };
   const show = () => {
-    const q = qs[i], nav = navId;
+    const my = ++turn, q = qs[i], nav = navId, was = res[i];
     // first option is right, unless q.right names the right label
     const opts = shuffle((q.opts || []).map((o, k) => ({ ...o, ok: q.right ? o.t === q.right : k === 0 })));
     let tried = false, locked = false;
-    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
-      <div class="dots">${qs.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+    room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s), T.menu)}
+      <div class="dots">${qs.map((_, k) => `<span class="dot ${k === i ? 'now' : res[k] ? 'done' : ''}"></span>`).join('')}</div>
       ${q.story ? `<div class="story-q"><button class="say" id="sayS" aria-label="Read the story">📖</button><p>${q.story}</p></div>` : ''}
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>${q.p}</h3></div>
       ${q.v ? `<div class="visual">${q.v}</div>` : ''}
       ${q.write ? `<form class="typeq" id="typeq"><input id="ans" dir="ltr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="30" aria-label="Write the answer"><button class="pill" type="submit">Check</button></form>`
       : q.order ? `<div class="orderq" dir="ltr"><div class="built" id="built"></div><div class="chips">${mixWords(q.order).map(w => `<button class="chip">${w}</button>`).join('')}</div></div>`
       : q.free ? `<form class="freeq" id="freeq"><textarea id="free" dir="ltr" rows="5" spellcheck="false" aria-label="Write your sentences"></textarea><ul id="checks"></ul><button class="pill" type="submit">Check</button></form>`
-      : `<div class="opts ${opts.length === 3 ? 'n3' : ''}">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>`}`);
+      : `<div class="opts ${opts.length === 3 ? 'n3' : ''}">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>`}
+      ${qPager(s, i, qs.length)}`);
+    $('#qPrev').onclick = () => { pop(); move(i - 1); };
+    $('#qNext').onclick = () => { pop(); move(i + 1); };
+    // coming back: show what he answered last time, so he can change it
+    if (was) {
+      if (q.write) $('#ans').value = was.mine;
+      else if (q.free) $('#free').value = was.mine;
+      else if (!q.order) view.querySelectorAll('.opt').forEach(b => { if ((opts[b.dataset.k].t || opts[b.dataset.k].e || opts[b.dataset.k].h) === was.mine) b.classList.add('picked'); });
+    }
+    const pager = $('#qpager');
+    const why = html => {
+      pager.insertAdjacentHTML('beforebegin', html);
+      $('#redoQ').onclick = () => { pop(); move(i); };
+      const nb = $('#nextQ'); nb.onclick = () => { if (nav !== navId) return; move(i + 1); };
+      nb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    const whyBtns = () => `<div class="row" style="justify-content:center;gap:10px"><button class="pill ghost" id="redoQ">${AR ? '🔁 عَدِّلْ إِجَابَتَكَ' : '🔁 Change my answer'}</button><button class="pill" id="nextQ">${T.next}</button></div>`;
     const sayBtn = $('#say');
     const ask = () => { sayBtn.classList.add('talk'); speak(q.say || q.p.replace(/[«»"…]/g, ''), s.lang).then(() => sayBtn.classList.remove('talk')); };
     sayBtn.onclick = ask; ask();
     if ($('#sayS')) $('#sayS').onclick = () => speak(q.story, s.lang);
-    const next = () => { i++; i < qs.length ? show() : finish(); };
-    const win = async () => {
-      locked = true; ding(); if (!tried) { score++; addStar(); }
+    const win = async mine => {
+      locked = true; ding(); res[i] = { ok: !tried, mine }; if (!tried) star();
       await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
-      if (nav === navId) next();
+      if (nav === navId && my === turn) move(i + 1);
     };
     const lose = (mine, right) => {
-      locked = true; buzz();
-      view.insertAdjacentHTML('beforeend', `<div class="why" dir="ltr"><p class="why-x">❌ Your answer: <b id="mine"></b></p><p class="why-ok">✅ Correct answer: <b>${right}</b></p>${q.w ? `<p class="why-w">💡 Why: ${q.w}</p>` : ''}<button class="pill" id="nextQ">${T.next}</button></div>`);
+      locked = true; buzz(); res[i] = { ok: false, mine };
+      why(`<div class="why" dir="ltr"><p class="why-x">❌ Your answer: <b id="mine"></b></p><p class="why-ok">✅ Correct answer: <b>${right}</b></p>${q.w ? `<p class="why-w">💡 Why: ${q.w}</p>` : ''}${whyBtns()}</div>`);
       $('#mine').textContent = mine;
-      const nb = $('#nextQ'); nb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      nb.onclick = () => { if (nav !== navId) return; hush(); next(); };
       speak(`The correct answer is: ${right}. ${q.w || ''}`, s.lang);
     };
     const same = t => t.toLowerCase().replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim();
@@ -2514,7 +2569,7 @@ function renderQuiz(s, a) {
       e.preventDefault();
       const typed = $('#ans').value.trim();
       if (locked || !typed) return;
-      same(typed) === same(q.write) ? win() : lose(typed, q.write);
+      same(typed) === same(q.write) ? win(typed) : lose(typed, q.write);
     };
     if (q.order) {
       const built = $('#built'), chips = view.querySelector('.chips'), total = chips.children.length;
@@ -2523,7 +2578,7 @@ function renderQuiz(s, a) {
         (c.parentNode === chips ? built : chips).appendChild(c);
         if (built.children.length === total) {
           const got = [...built.children].map(x => x.textContent).join(' ');
-          got === q.order ? win() : lose(got, q.order);
+          got === q.order ? win(got) : lose(got, q.order);
         }
       });
     }
@@ -2538,29 +2593,30 @@ function renderQuiz(s, a) {
         ['Finger spaces between words', parts.length > 0 && parts.every(p => p.trim().split(/\s+/).length >= 3) && !/[.!?][A-Za-z]/.test(txt)]
       ];
       $('#checks').innerHTML = list.map(([t, ok]) => `<li>${ok ? '✅' : '⬜'} ${t}</li>`).join('');
-      if (list.every(x => x[1])) win(); else { tried = true; buzz(); speak(T.retry, s.lang); }
+      if (list.every(x => x[1])) win($('#free').value); else { tried = true; res[i] = { ok: false, mine: $('#free').value }; buzz(); speak(T.retry, s.lang); }
     };
     view.querySelectorAll('.opt').forEach(b => b.onclick = async () => {
       if (locked) return;
-      const o = opts[b.dataset.k];
+      const o = opts[b.dataset.k], mine = o.t || o.e || o.h;
+      view.querySelectorAll('.opt').forEach(x => x.classList.remove('picked'));
       if (o.ok) {
         locked = true; b.classList.add('right'); ding();
-        if (!tried) { score++; addStar(); }
+        res[i] = { ok: true, mine }; star();
         await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
-        if (nav !== navId) return;
-        i++; i < qs.length ? show() : finish();
+        if (nav !== navId || my !== turn) return;
+        move(i + 1);
       } else {
-        locked = true; b.classList.add('wrong'); buzz();
+        locked = true; b.classList.add('wrong'); buzz(); res[i] = { ok: false, mine };
         const ok = opts.find(x => x.ok), ar = s.lang === 'ar', lab = x => `${x.e ? x.e + ' ' : ''}${x.t || ''}`.trim();
         view.querySelector(`.opt[data-k="${opts.indexOf(ok)}"]`).classList.add('right');
-        view.insertAdjacentHTML('beforeend', `<div class="why" dir="${s.dir}"><p class="why-x">❌ ${ar ? 'إِجَابَتُكَ' : 'Your answer'}: <b>${lab(o)}</b></p><p class="why-ok">✅ ${ar ? 'الْإِجَابَةُ الصَّحِيحَةُ' : 'Correct answer'}: <b>${lab(ok)}</b></p>${q.w ? `<p class="why-w">💡 ${ar ? 'السَّبَبُ' : 'Why'}: ${q.w}</p>` : ''}<button class="pill" id="nextQ">${T.next}</button></div>`);
-        const nb = $('#nextQ'); nb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        nb.onclick = () => { if (nav !== navId) return; hush(); i++; i < qs.length ? show() : finish(); };
+        why(`<div class="why" dir="${s.dir}"><p class="why-x">❌ ${ar ? 'إِجَابَتُكَ' : 'Your answer'}: <b>${lab(o)}</b></p><p class="why-ok">✅ ${ar ? 'الْإِجَابَةُ الصَّحِيحَةُ' : 'Correct answer'}: <b>${lab(ok)}</b></p>${q.w ? `<p class="why-w">💡 ${ar ? 'السَّبَبُ' : 'Why'}: ${q.w}</p>` : ''}${whyBtns()}</div>`);
         speak(`${ar ? 'الإجابة الصحيحة' : 'The correct answer is'}: ${ok.t || ''}. ${q.w || ''}`, s.lang);
       }
     });
   };
   const finish = () => {
+    turn++;
+    const score = res.filter(r => r && r.ok).length;
     if (isExam(a)) saveScore(s.key, a.t, score, qs.length);
     confetti();
     const msg = s.lang === 'ar' ? `جمعت ${arNum(score)} نجوم من ${arNum(qs.length)}` : `You got ${score} stars out of ${qs.length}!`;
@@ -2826,11 +2882,12 @@ function renderLibrary() {
 function renderStory(L, st, list) {
   const S = ST[L], T = L10N[L], ST2 = STORY_T[L], qs = normQ(st);
   list = list || [st];
-  let page = 0, auto = false, run = 0, earned = 0;
+  let page = 0, auto = false, run = 0, earned = 0, turn = 0;
+  const starred = {};
   const nav0 = navId;
   const num = n => L === 'ar' ? arNum(n) : String(n);
   const show = () => {
-    run++; hush();
+    turn++; run++; hush();
     if (page >= st.pages.length) return showQuiz(0);
     const [scene, text] = st.pages[page];
     const sents = (text.match(/[^.!?؟]+[.!?؟]*[”"]?/g) || [text]).map(x => x.trim()).filter(Boolean);
@@ -2869,15 +2926,17 @@ function renderStory(L, st, list) {
     if (auto) readPage().then(async ok => { if (ok && auto) { await wait(700); if (auto && navId === nav0) { page++; show(); } } });
   };
   const showQuiz = (qi) => {
-    auto = false;
-    const q = qs[qi], opts = shuffle(q.opts.map((o, k) => ({ ...o, ok: k === 0 })));
+    auto = false; hush();
+    const my = ++turn, q = qs[qi], opts = shuffle(q.opts.map((o, k) => ({ ...o, ok: k === 0 })));
     let tried = false, locked = false;
-    room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary)}
+    room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary, T.menu)}
       <div class="dots">${qs.map((_, k) => `<span class="dot ${k < qi ? 'done' : k === qi ? 'now' : ''}"></span>`).join('')}</div>
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>❓ ${q.p}</h3></div>
       <div class="opts n3">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>
       <div class="pager" style="margin-top:16px"><button class="pill ghost" id="prev">${T.prev}</button>
-        <span class="pnum">${ST2.q} ${num(qi + 1)} / ${num(qs.length)}</span><span></span></div>`);
+        <span class="pnum">${ST2.q} ${num(qi + 1)} / ${num(qs.length)}</span><button class="pill ghost" id="next">${T.next}</button></div>`);
+    const forward = () => { if (qi + 1 < qs.length) showQuiz(qi + 1); else { markRead(st.id); finish(); } };
+    $('#next').onclick = () => { pop(); forward(); };
     const ask = () => speak(q.p, L);
     $('#say').onclick = ask; ask();
     $('#prev').onclick = () => { pop(); if (qi > 0) showQuiz(qi - 1); else { page = st.pages.length - 1; show(); } };
@@ -2886,13 +2945,14 @@ function renderStory(L, st, list) {
       const o = opts[b.dataset.k];
       if (!o.ok) { tried = true; b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong'); buzz(); speak(T.retry, L); return; }
       locked = true; b.classList.add('right'); ding();
-      if (!tried) { addStar(); earned++; }
+      if (!tried && !starred[qi]) { starred[qi] = 1; addStar(); earned++; }
       await Promise.all([speak(pick(T.praise), L), wait(900)]);
-      if (nav0 !== navId) return;
-      if (qi + 1 < qs.length) showQuiz(qi + 1); else { markRead(st.id); finish(); }
+      if (nav0 !== navId || my !== turn) return;
+      forward();
     });
   };
   const finish = () => {
+    turn++;
     confetti();
     const idx = list.indexOf(st), nextSt = list[(idx + 1) % list.length];
     room(S, `${bar(S, `${st.c} ${st.t}`, renderLibrary)}
