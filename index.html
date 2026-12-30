@@ -150,6 +150,16 @@ main{zoom:1.25} .act{min-width:0;overflow-wrap:anywhere}
 .opt .objs{font-size:30px}
 .opt.right{border-color:var(--ok);background:var(--okbg);animation:bump .5s}
 .opt.wrong{border-color:var(--bad);background:var(--badbg);animation:shake .4s}
+.story-q{max-width:720px;margin:0 auto 14px;background:var(--card);border:3px solid var(--line);border-radius:22px;padding:12px 16px;display:flex;gap:10px;align-items:flex-start;direction:ltr}
+.story-q p{margin:0;font-size:clamp(18px,4.4vw,22px);line-height:1.7;text-align:left;min-width:0}
+.typeq,.freeq{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:720px;margin:0 auto}
+.typeq input,.freeq textarea{font-family:inherit;font-weight:800;border-radius:16px;border:3px solid #7c8cff;background:#fff;color:#111;padding:10px;width:min(100%,320px);font-size:28px;text-align:center}
+.freeq textarea{width:100%;font-size:21px;text-align:left;line-height:1.6;font-weight:600}
+.freeq ul{list-style:none;padding:0;margin:0;width:100%;text-align:left;font-size:18px;line-height:1.8}
+.orderq{max-width:720px;margin:0 auto}
+.built,.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;min-height:66px;padding:8px}
+.built{border:3px dashed var(--line);border-radius:22px;margin-bottom:12px}
+.chip{font-family:inherit;font-weight:800;font-size:clamp(20px,5vw,28px);border:3px solid var(--line);border-radius:16px;background:var(--card);color:inherit;padding:8px 14px;cursor:pointer}
 .why{max-width:600px;margin:16px auto 0;background:var(--card);border:4px solid var(--line);border-radius:24px;padding:14px 16px;text-align:center;animation:bump .4s}
 .why p{margin:6px 0;font-size:clamp(17px,4.4vw,22px);line-height:1.7}
 .why-x b{color:var(--bad)}.why-ok b{color:var(--ok)}
@@ -845,6 +855,48 @@ const SUBJECTS = [
       { w: "The letters p and h make the f sound.", p: "Which word has the ph sound?", opts: [{ t: "graph" }, { t: "whip" }, { t: "chin" }] },
       { w: "Whale begins with wh.", p: "Which word begins with wh?", opts: [{ t: "whale" }, { t: "chair" }, { t: "phone" }] }
     ] },
+    { t: 'School Review: Question Types', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { w: "They go to the shop.", p: "Where do Sam and Mom go?", story: "Sam and Mom go to the shop. Sam sees a big fish. Mom gets bread and two nuts. Then Sam helps Mom with the bag. They are happy.", opts: [{ t: "to the shop" }, { t: "to school" }] },
+      { w: "Sam sees a big fish.", p: "What does Sam see?", story: "Sam and Mom go to the shop. Sam sees a big fish. Mom gets bread and two nuts. Then Sam helps Mom with the bag. They are happy.", opts: [{ t: "a big fish" }, { t: "a big bug" }] },
+      { w: "Mom gets two nuts.", p: "How many nuts does Mom get?", story: "Sam and Mom go to the shop. Sam sees a big fish. Mom gets bread and two nuts. Then Sam helps Mom with the bag. They are happy.", opts: [{ t: "two" }, { t: "three" }] },
+      { w: "Sam helps Mom with the bag.", p: "Who helps with the bag?", story: "Sam and Mom go to the shop. Sam sees a big fish. Mom gets bread and two nuts. Then Sam helps Mom with the bag. They are happy.", opts: [{ t: "Sam" }, { t: "the fish" }] },
+      { w: "A ball is a thing, so it is the noun.", p: "Circle the noun: I can catch the ball.", opts: [{ t: "ball" }, { t: "catch" }, { t: "can" }] },
+      { w: "A dog is an animal, so it is the noun.", p: "Circle the noun: The dog can run fast.", opts: [{ t: "dog" }, { t: "run" }, { t: "fast" }] },
+      { w: "A hat is a thing, so it is the noun.", p: "Circle the noun: My hat is red.", opts: [{ t: "hat" }, { t: "my" }, { t: "red" }] },
+      { w: "School is any school, so it is common.", p: "I go to school. Is school a common or a proper noun?", opts: [{ t: "C: common noun" }, { t: "P: proper noun" }] },
+      { w: "Sara is a name, so it is proper.", p: "Sara has a new bag. Is Sara a common or a proper noun?", opts: [{ t: "P: proper noun" }, { t: "C: common noun" }] },
+      { w: "Egypt is the name of a country.", p: "We live in Egypt. Is Egypt a common or a proper noun?", opts: [{ t: "P: proper noun" }, { t: "C: common noun" }] },
+      { w: "Hen is not a special name.", p: "The hen is big. Is hen a common or a proper noun?", opts: [{ t: "C: common noun" }, { t: "P: proper noun" }] },
+      { w: "Omar’s shows that the ball belongs to Omar.", p: "Which sentence has a possessive noun?", opts: [{ t: "This is Omar’s ball." }, { t: "Omar has a ball." }] },
+      { w: "Cat’s shows that the bed belongs to the cat.", p: "Which sentence has a possessive noun?", opts: [{ t: "The cat’s bed is soft." }, { t: "The cats are soft." }] },
+      { w: "One hen, two hens.", p: "Write the plural of: hen", write: "hens" },
+      { w: "One box, two boxes.", p: "Write the plural of: box", write: "boxes" },
+      { w: "One bus, two buses.", p: "Write the plural of: bus", write: "buses" },
+      { w: "One wish, two wishes.", p: "Write the plural of: wish", write: "wishes" },
+      { w: "One man, two men.", p: "Write the plural of: man", write: "men" },
+      { w: "One woman, two women.", p: "Write the plural of: woman", write: "women" },
+      { w: "One child, two children.", p: "Write the plural of: child", write: "children" },
+      { w: "One tooth, two teeth.", p: "Write the plural of: tooth", write: "teeth" },
+      { w: "One foot, two feet.", p: "Write the plural of: foot", write: "feet" },
+      { w: "One mouse, two mice.", p: "Write the plural of: mouse", write: "mice" },
+      { w: "Two men, one man.", p: "Write the singular of: men", write: "man" },
+      { w: "Two children, one child.", p: "Write the singular of: children", write: "child" },
+      { w: "Two geese, one goose.", p: "Write the singular of: geese", write: "goose" },
+      { w: "Two teeth, one tooth.", p: "Write the singular of: teeth", write: "tooth" },
+      { w: "Two fish, one fish.", p: "Write the singular of: fish", write: "fish" },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I want to be kind." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "Please come here." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I can help my mom." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "We have fun at school." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I can make a cake." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "They are my friends." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I live in Egypt." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I have a new bag." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "Then we went home." },
+      { w: "A sentence starts with a capital letter and ends with a mark.", p: "Put the words in order.", order: "I can pull the wagon." },
+      { w: "", p: "Write 3 sentences about what you enjoy doing in winter.", free: true },
+      { w: "", p: "Write 3 sentences about food you like.", free: true }
+    ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'The word is "spill": s-p-i-l-l.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? spill', v: '✏️', opts: [{ t: 'spill' }, { t: 'spil' }, { t: 'sbill' }] },
       { w: 'The word is "grass": g-r-a-s-s.', p: 'Listen. Which word is spelled right?', say: 'Which word is spelled right? grass', v: '✏️', opts: [{ t: 'grass' }, { t: 'gras' }, { t: 'grasse' }] },
@@ -1045,6 +1097,28 @@ const SUBJECTS = [
       { w: "This is the full moon.", p: "Which picture is a full moon?", opts: [{ t: "🌕" }, { t: "🏐" }, { t: "🎈" }] },
       { w: "This is the noon sun.", p: "Which picture is the noon sun?", opts: [{ t: "☀️" }, { t: "🐟" }, { t: "🔭" }] }
     ] },
+    { t: 'School Review: Question Types', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { w: "The sun is the closest star.", p: "The ___ is the closest star to Earth.", opts: [{ t: "sun" }, { t: "full" }, { t: "spring" }, { t: "vibrates" }, { t: "nighttime" }] },
+      { w: "A full moon comes in the middle of the month.", p: "The ___ moon happens in the middle of the month.", opts: [{ t: "full" }, { t: "sun" }, { t: "spring" }, { t: "vibrates" }, { t: "nighttime" }] },
+      { w: "Spring comes before summer.", p: "The season that comes before summer is ___", opts: [{ t: "spring" }, { t: "full" }, { t: "sun" }, { t: "vibrates" }, { t: "nighttime" }] },
+      { w: "We see stars at night.", p: "You can see stars and the moon in the ___ sky.", opts: [{ t: "nighttime" }, { t: "full" }, { t: "sun" }, { t: "spring" }, { t: "vibrates" }] },
+      { w: "Vibrating makes sound.", p: "When an object ___ it makes a sound.", opts: [{ t: "vibrates" }, { t: "full" }, { t: "sun" }, { t: "spring" }, { t: "nighttime" }] },
+      { w: "Pitch is high or low.", p: "___ is how high or low a sound is.", opts: [{ t: "pitch" }, { t: "volume" }, { t: "fall" }, { t: "winter" }, { t: "radio" }] },
+      { w: "Volume is loud or soft.", p: "___ is how loud or soft a sound is.", opts: [{ t: "volume" }, { t: "pitch" }, { t: "fall" }, { t: "winter" }, { t: "radio" }] },
+      { w: "Leaves drop in the fall.", p: "Some leaves change color and drop in the ___", opts: [{ t: "fall" }, { t: "pitch" }, { t: "volume" }, { t: "winter" }, { t: "radio" }] },
+      { w: "Winter is cold.", p: "The weather is cold in the ___", opts: [{ t: "winter" }, { t: "pitch" }, { t: "volume" }, { t: "fall" }, { t: "radio" }] },
+      { w: "A radio sends sound far away.", p: "We can use a ___ to communicate over distances.", opts: [{ t: "radio" }, { t: "pitch" }, { t: "volume" }, { t: "fall" }, { t: "winter" }] },
+      { w: "The moon is a large ball of rock.", p: "True or false? The moon is a small ball of rock.", right: "False", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "We hear sound energy.", p: "True or false? Sound is a kind of energy you hear.", right: "True", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "This happens in fall.", p: "True or false? Some leaves change color and drop off the trees in fall.", right: "True", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "We have 4 seasons.", p: "True or false? We have 2 seasons in the year.", right: "False", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "Pitch is high or low.", p: "True or false? Pitch is how high or low a sound is.", right: "True", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "The Earth moves around the sun.", p: "True or false? The sun rotates around the Earth.", right: "False", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "Stars make their own light.", p: "True or false? A star gives off its own light.", right: "True", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "Summer days are longer.", p: "True or false? There is more daylight in summer than in winter.", right: "True", opts: [{ e: "✅", t: "True" }, { e: "❌", t: "False" }] },
+      { w: "The full moon is a whole circle of rock.", p: "Circle the picture: full moon", opts: [{ t: "🌕" }, { t: "🏐" }, { t: "🎈" }] },
+      { w: "At noon the sun is high in the sky.", p: "Circle the picture: noon sun", opts: [{ t: "☀️" }, { t: "🐟" }, { t: "🔭" }] }
+    ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: 'Sound happens when something vibrates.', p: 'What makes sound?', v: '🔊', opts: [{ t: 'Vibrations' }, { t: 'Colors' }, { t: 'Shadows' }] },
       { w: 'To vibrate is to move back and forth very fast.', p: 'What does vibrate mean?', opts: [{ t: 'Move back and forth fast' }, { t: 'Stay very still' }, { t: 'Change color' }] },
@@ -1200,6 +1274,24 @@ const SUBJECTS = [
       { w: 'Six triangles make a hexagon.', p: 'How many small triangles make a hexagon?', v: '⬢', opts: [{ t: '6' }, { t: '2' }, { t: '3' }] },
       { w: 'A square cut corner to corner makes 2 triangles.', p: 'Cut a square from corner to corner. You get 2 ___', v: '✂️🟥', opts: [{ t: 'triangles' }, { t: 'circles' }, { t: 'squares' }] },
       { w: 'A rectangle cut in the middle can make 2 squares.', p: 'Which shape can you cut into 2 squares?', opts: [{ t: 'rectangle' }, { t: 'circle' }, { t: 'triangle' }] }
+    ] },
+    { t: 'School Review: Question Types', i: '🏫', k: 'Exam', type: 'quiz', all: true, bank: () => [
+      { p: "3 + 4 = ?", write: "7", w: "3 + 4 = 7." },
+      { p: "5 + 0 = ?", write: "5", w: "5 + 0 = 5." },
+      { p: "6 + 6 = ?", write: "12", w: "6 + 6 = 12." },
+      { p: "9 + 4 = ?", write: "13", w: "9 + 4 = 13." },
+      { p: "2 + 3 + 4 = ?", write: "9", w: "2 + 3 + 4 = 9." },
+      { p: "5 + 5 + 3 = ?", write: "13", w: "5 + 5 + 3 = 13." },
+      { p: "9 - 5 = ?", write: "4", w: "9 - 5 = 4." },
+      { p: "7 - 7 = ?", write: "0", w: "7 - 7 = 0." },
+      { p: "8 - 0 = ?", write: "8", w: "8 - 0 = 8." },
+      { p: "10 - 6 = ?", write: "4", w: "10 - 6 = 4." },
+      { p: "8 + ___ = 10", write: "2", w: "8 and 2 make 10." },
+      { p: "10 - ___ = 7", write: "3", w: "10 take away 3 is 7." },
+      { p: "Sam has 5 apples. He gets 3 more. How many apples now?", write: "8", w: "5 + 3 = 8." },
+      { p: "9 birds are in a tree. 4 fly away. How many are left?", write: "5", w: "9 - 4 = 5." },
+      { p: "How many sides does a rectangle have?", write: "4", w: "A rectangle has 4 sides." },
+      { p: "How many corners does a triangle have?", write: "3", w: "A triangle has 3 corners." }
     ] },
   { t: 'Mid-Year Exam 1', i: '📝', k: 'Exam', type: 'quiz', all: true, bank: () => [
       { w: '3 + 2 = 5.', p: '3 ducks swim. 2 more ducks come. How many ducks now?', v: '🦆🦆🦆 ➕ 🦆🦆', opts: [{ t: '5' }, { t: '6' }, { t: '4' }] },
@@ -2299,6 +2391,13 @@ function optHTML(o) {
   if (o.h) return `${o.h}${o.t ? `<span class="ot">${o.t}</span>` : ''}`;
   return `${o.e ? `<span class="oe">${o.e}</span>` : ''}${o.t ? `<span class="ot ${o.t.length <= 2 ? 'big' : ''}">${o.t}</span>` : ''}`;
 }
+// the words of a sentence, never handed over already in order
+function mixWords(t) {
+  const w = t.split(' ');
+  let m = shuffle(w);
+  for (let n = 0; n < 9 && m.join(' ') === t; n++) m = shuffle(w);
+  return m;
+}
 function makeRound(a) {
   if (a.bank) return a.all ? a.bank() : shuffle(a.bank()).slice(0, 10);
   const out = [], seen = new Set();
@@ -2315,16 +2414,66 @@ function renderQuiz(s, a) {
   const show = () => {
     const q = qs[i], nav = navId;
     // first option is right, unless q.right names the right label
-    const opts = shuffle(q.opts.map((o, k) => ({ ...o, ok: q.right ? o.t === q.right : k === 0 })));
+    const opts = shuffle((q.opts || []).map((o, k) => ({ ...o, ok: q.right ? o.t === q.right : k === 0 })));
     let tried = false, locked = false;
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
       <div class="dots">${qs.map((_, k) => `<span class="dot ${k < i ? 'done' : k === i ? 'now' : ''}"></span>`).join('')}</div>
+      ${q.story ? `<div class="story-q"><button class="say" id="sayS" aria-label="Read the story">📖</button><p>${q.story}</p></div>` : ''}
       <div class="prompt"><button class="say" id="say" aria-label="Listen">🔊</button><h3>${q.p}</h3></div>
       ${q.v ? `<div class="visual">${q.v}</div>` : ''}
-      <div class="opts ${opts.length === 3 ? 'n3' : ''}">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>`);
+      ${q.write ? `<form class="typeq" id="typeq"><input id="ans" dir="ltr" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="30" aria-label="Write the answer"><button class="pill" type="submit">Check</button></form>`
+      : q.order ? `<div class="orderq" dir="ltr"><div class="built" id="built"></div><div class="chips">${mixWords(q.order).map(w => `<button class="chip">${w}</button>`).join('')}</div></div>`
+      : q.free ? `<form class="freeq" id="freeq"><textarea id="free" dir="ltr" rows="5" spellcheck="false" aria-label="Write your sentences"></textarea><ul id="checks"></ul><button class="pill" type="submit">Check</button></form>`
+      : `<div class="opts ${opts.length === 3 ? 'n3' : ''}">${opts.map((o, k) => `<button class="opt" data-k="${k}">${optHTML(o)}</button>`).join('')}</div>`}`);
     const sayBtn = $('#say');
     const ask = () => { sayBtn.classList.add('talk'); speak(q.say || q.p.replace(/[«»"…]/g, ''), s.lang).then(() => sayBtn.classList.remove('talk')); };
     sayBtn.onclick = ask; ask();
+    if ($('#sayS')) $('#sayS').onclick = () => speak(q.story, s.lang);
+    const next = () => { i++; i < qs.length ? show() : finish(); };
+    const win = async () => {
+      locked = true; ding(); if (!tried) { score++; addStar(); }
+      await Promise.all([speak(pick(T.praise), s.lang), wait(900)]);
+      if (nav === navId) next();
+    };
+    const lose = (mine, right) => {
+      locked = true; buzz();
+      view.insertAdjacentHTML('beforeend', `<div class="why" dir="ltr"><p class="why-x">❌ Your answer: <b id="mine"></b></p><p class="why-ok">✅ Correct answer: <b>${right}</b></p>${q.w ? `<p class="why-w">💡 Why: ${q.w}</p>` : ''}<button class="pill" id="nextQ">${T.next}</button></div>`);
+      $('#mine').textContent = mine;
+      const nb = $('#nextQ'); nb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      nb.onclick = () => { if (nav !== navId) return; hush(); next(); };
+      speak(`The correct answer is: ${right}. ${q.w || ''}`, s.lang);
+    };
+    const same = t => t.toLowerCase().replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim();
+    if (q.write) $('#typeq').onsubmit = e => {
+      e.preventDefault();
+      const typed = $('#ans').value.trim();
+      if (locked || !typed) return;
+      same(typed) === same(q.write) ? win() : lose(typed, q.write);
+    };
+    if (q.order) {
+      const built = $('#built'), chips = view.querySelector('.chips'), total = chips.children.length;
+      view.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+        if (locked) return;
+        (c.parentNode === chips ? built : chips).appendChild(c);
+        if (built.children.length === total) {
+          const got = [...built.children].map(x => x.textContent).join(' ');
+          got === q.order ? win() : lose(got, q.order);
+        }
+      });
+    }
+    if (q.free) $('#freeq').onsubmit = e => {
+      e.preventDefault();
+      if (locked) return;
+      const txt = $('#free').value.trim(), parts = txt.match(/[^.!?]+[.!?]?/g) || [];
+      const list = [
+        ['Write 3 sentences or more', parts.length >= 3],
+        ['A capital letter at the beginning of each sentence', parts.length > 0 && parts.every(p => /^[A-Z]/.test(p.trim()))],
+        ['An end mark at the end of each sentence', parts.length > 0 && parts.every(p => /[.!?]$/.test(p.trim()))],
+        ['Finger spaces between words', parts.length > 0 && parts.every(p => p.trim().split(/\s+/).length >= 3) && !/[.!?][A-Za-z]/.test(txt)]
+      ];
+      $('#checks').innerHTML = list.map(([t, ok]) => `<li>${ok ? '✅' : '⬜'} ${t}</li>`).join('');
+      if (list.every(x => x[1])) win(); else { tried = true; buzz(); speak(T.retry, s.lang); }
+    };
     view.querySelectorAll('.opt').forEach(b => b.onclick = async () => {
       if (locked) return;
       const o = opts[b.dataset.k];
