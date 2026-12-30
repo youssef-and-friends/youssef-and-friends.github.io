@@ -2189,17 +2189,82 @@ function renderHome() {
     <button class="tile" data-i="${i}" style="--c:var(--${s.key})">
       <span class="tile-ico">${s.icon}</span><span class="tile-name">${s.name}</span><span class="tile-sub">${s.sub}</span>
     </button>`).join('')}</div>
+  <button class="story-tile" id="gradesTile" style="background:linear-gradient(135deg,#0f8a5f,#22c58b)"><span class="st-books">📊</span><span class="st-txt"><b>دَرَجَاتُ الِامْتِحَانَاتِ</b><span>Exam results</span><small>للأم: متوسط كل مادة</small></span><span class="st-go">▶</span></button>
+  <button class="story-tile" id="offTile" style="background:linear-gradient(135deg,#5b47c9,#8b6cf0)"><span class="st-books">⬇️</span><span class="st-txt"><b>تَشْغِيل مِن غِير نِت</b><span>Use offline</span><small id="offState">دوسي هنا والنت شغال، مرة واحدة</small></span><span class="st-go">▶</span></button>
   <div class="tip">💡 للأم: الصوت بيشتغل من الجهاز نفسه. لو الصوت العربي مش شغال، نزّلي اللغة العربية من إعدادات «تحويل النص إلى كلام» في الموبايل أو التابلت.</div>`;
   view.querySelectorAll('.tile').forEach(b => b.onclick = () => { const s = SUBJECTS[b.dataset.i]; pop(); go(() => renderSubject(s)); speak(s.say, s.lang); });
   $('#runTile').onclick = () => { pop(); go(renderRush); };
+  $('#gradesTile').onclick = () => { pop(); go(renderGrades); };
+  $('#offTile').onclick = () => { pop(); downloadOffline(); };
+  offlineLabel();
   $('#storyTile').onclick = () => { pop(); go(renderLibrary); speak('يلا نقرأ قصة', 'ar'); };
   $('#hello').onclick = async () => { await speak('أهلًا يا يوسف! يلا نتعلم ونلعب', 'ar'); speak("Hello Youssef! Let's learn and play!", 'en'); };
+}
+
+/* ----- exam scores: first and latest try of every finished exam ----- */
+const isExam = a => a.k === 'امتحان' || a.k === 'Exam';
+function loadScores() { try { return JSON.parse(localStorage.getItem('yf_scores') || '{}') || {}; } catch (e) { return {}; } }
+function saveScore(subject, title, score, total) {
+  const all = loadScores(), key = subject + '|' + title, now = [score, total];
+  all[key] = { first: all[key] ? all[key].first : now, last: now };
+  try { localStorage.setItem('yf_scores', JSON.stringify(all)); } catch (e) {}
+}
+function renderGrades() {
+  const all = loadScores(), pct = x => Math.round(x[0] / x[1] * 100);
+  const avg = list => Math.round(list.reduce((n, x) => n + pct(x), 0) / list.length);
+  const blocks = SUBJECTS.map(s => {
+    const names = s.acts.filter(isExam).map(a => a.t);
+    if (s.key === 'en') names.push('Spelling test');
+    if (!names.length) return '';
+    const done = names.filter(t => all[s.key + '|' + t]), got = done.map(t => all[s.key + '|' + t]);
+    return `<div class="vbox"><h3 class="sec-h">${s.icon} ${s.name}</h3>
+      <p style="font-weight:800;margin:0 0 6px">${done.length ? `متوسط أول محاولة: ${avg(got.map(g => g.first))}٪ · متوسط آخر محاولة: ${avg(got.map(g => g.last))}٪` : 'لسه ما حلش ولا امتحان'}</p>
+      <p class="vnote" style="margin:0 0 8px">خلّص ${done.length} من ${names.length}</p>
+      ${done.map(t => { const g = all[s.key + '|' + t]; return `<p style="margin:4px 0"><bdi>${t}</bdi>: أول مرة ${pct(g.first)}٪ · آخر مرة ${pct(g.last)}٪</p>`; }).join('')}</div>`;
+  }).join('');
+  view.innerHTML = `<div dir="rtl"><button class="pill ghost" id="gradesBack">→ رجوع</button>
+    <div class="vbox"><p style="margin:0">«أول محاولة» هي أقرب حاجة لمستواه في الامتحان التحريري. دي درجة تدريب مش درجة المدرسة: الامتحان الشفوي مش محسوب هنا. والمتوسط مايتاخدش بجد غير لما يخلص امتحانات المادة كلها.</p></div>${blocks}</div>`;
+  $('#gradesBack').onclick = () => { pop(); go(renderHome); };
+}
+
+/* ----- download everything Grade 1 needs, so it works without internet ----- */
+let offBusy = false;
+const offSay = t => { const el = $('#offState'); if (el) el.textContent = t; };
+function offlineLabel() {
+  let done; try { done = localStorage.getItem('yf_offline'); } catch (e) {}
+  if (offBusy) offSay('بيحمّل...'); else if (done) offSay('✅ متحمّل. دوسي تاني بعد أي تحديث');
+}
+async function downloadOffline() {
+  if (offBusy) return;
+  if (!('caches' in window) || !navigator.serviceWorker) { offSay('المتصفح ده مش بيدعم التشغيل من غير نت'); return; }
+  offBusy = true;
+  try {
+    offSay('بيجهّز القائمة...');
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    const list = await fetch('data/offline-g1.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(); return r.json(); });
+    const cache = await caches.open('yf-audio');
+    const have = new Set((await cache.keys()).map(r => r.url));
+    const todo = list.files.filter(f => !have.has(new URL(f, location.href).href));
+    let i = 0, ok = list.files.length - todo.length, bad = 0;
+    const worker = async () => {
+      while (i < todo.length && bad < 40) {
+        const f = todo[i++];
+        try { const r = await fetch(f, { cache: 'no-cache' }); if (r.status !== 200) throw new Error(); await cache.put(f, r); ok++; }
+        catch (e) { bad++; }
+        if ((ok + bad) % 25 === 0) offSay(`بيحمّل ${Math.floor(ok / list.files.length * 100)}٪ من ${list.mb} ميجا — سيبي الصفحة مفتوحة`);
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, worker));
+    if (ok === list.files.length) { try { localStorage.setItem('yf_offline', '1'); } catch (e) {} offSay('✅ خلص. التطبيق بقى يشتغل من غير نت'); }
+    else offSay(`ناقص ${list.files.length - ok} ملف. دوسي تاني والنت شغال`);
+  } catch (e) { offSay('مقدرش يحمّل. اتأكدي إن النت شغال ودوسي تاني'); }
+  offBusy = false;
 }
 
 function renderSubject(s) {
   const curr = CURR_KEY[s.key];
   const actBtn = (a, i) => `<button class="act" data-i="${i}"><span class="act-ico">${a.i}</span><span class="act-t">${a.t}</span><span class="act-k">${a.k}</span></button>`;
-  const isEx = a => a.k === 'امتحان' || a.k === 'Exam', hasEx = s.acts.some(isEx);
+  const isEx = isExam, hasEx = s.acts.some(isEx);
   const isBee = a => a.k === 'Bee', bee = s.acts.map((a, i) => isBee(a) ? actBtn(a, i) : '').join('');
   room(s, `${bar(s, `${s.icon} ${s.name}`, renderHome)}
     ${bee ? `<h3 class="sec-h">🐝 Spelling Bee <span>Round 1 + Exam words</span></h3><div class="acts">${bee}</div>` : ''}
@@ -2374,6 +2439,7 @@ function renderDict(s, a, same) {
     box.focus(); ask();
   };
   const finish = () => {
+    if (d && a.words) saveScore(s.key, 'Spelling test', score, words.length);
     confetti();
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
       <div class="finish"><div class="big">${score >= 8 ? '🏆' : score >= 5 ? '🌟' : '💪'}</div>
@@ -2495,6 +2561,7 @@ function renderQuiz(s, a) {
     });
   };
   const finish = () => {
+    if (isExam(a)) saveScore(s.key, a.t, score, qs.length);
     confetti();
     const msg = s.lang === 'ar' ? `جمعت ${arNum(score)} نجوم من ${arNum(qs.length)}` : `You got ${score} stars out of ${qs.length}!`;
     room(s, `${bar(s, `${a.i} ${a.t}`, () => renderSubject(s))}
