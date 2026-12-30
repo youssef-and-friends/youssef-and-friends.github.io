@@ -394,7 +394,13 @@ function playRec(key, rate) {
     a.play().catch(() => fin(false));
   });
 }
+// the voice never reads out a blank or its dashes: it just pauses there
+function noBlank(t) {
+  if (!/_{2,}|□|▢|-{3,}|(?:- ){2,}/.test(t)) return t;
+  return String(t).replace(/\s*(?:_{2,}|□|▢|-{3,}|(?:- ){2,}-?)\s*/g, ', ').replace(/^[,\s]+/, '').replace(/,\s*(?=[.!?؟,:])/g, '').replace(/([:=.!?؟])\s*,\s*/g, '$1 ').replace(/[,\s]+$/, '').trim();
+}
 function speak(text, lang = 'en', rate = 0.85, noRec = false) {
+  text = noBlank(text);
   const my = ++speakSeq;
   stopAudio();
   const key = !noRec && text && vpref.rec !== false && audioIdx && audioIdx.has(audioKey(lang, text)) ? audioKey(lang, text) : null;
